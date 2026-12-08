@@ -1,0 +1,1265 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Chapter 10: Fourfold Separation of Logical Paradoxes, Standard Models, and Effective Descent Theory – General Theory of Concepts (GTC)</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../chapters/ch11.html" rel="next">
+<link href="../chapters/ch09.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-c7249dc762bf9f52c62fb7509736123d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-9d0e0275c4d2d0170959c1642496b436.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-c7249dc762bf9f52c62fb7509736123d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+  <script>window.backupDefine = window.define; window.define = undefined;</script><script src="https://cdn.jsdelivr.net/npm/katex@latest/dist/katex.min.js"></script>
+  <script>document.addEventListener("DOMContentLoaded", function () {
+ var mathElements = document.getElementsByClassName("math");
+ var macros = [];
+ for (var i = 0; i < mathElements.length; i++) {
+  var texText = mathElements[i].firstChild;
+  if (mathElements[i].tagName == "SPAN") {
+   katex.render(texText.data, mathElements[i], {
+    displayMode: mathElements[i].classList.contains('display'),
+    throwOnError: false,
+    macros: macros,
+    fleqn: false
+   });
+}}});
+  </script>
+  <script>window.define = window.backupDefine; window.backupDefine = undefined;</script><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@latest/dist/katex.min.css">
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="../_build_meta.css">
+<link rel="stylesheet" href="../styles.css">
+</head>
+
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          toggle.setAttribute("aria-checked", alternate ? "true" : "false");
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+    }
+    // Hack to workaround the fact that safari doesn't
+    // properly recolor the scrollbar when toggling (#1455).
+    // Not run on load: stylesheets are set before first paint there, and
+    // scrolling would undo the scroll to a URL fragment (#14973).
+    // The one pixel nudge keeps the reader where they were.
+    const refreshSafariScrollbar = () => {
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        const scrollY = window.scrollY;
+        window.scrollTo(0, scrollY > 0 ? scrollY - 1 : 1);
+        setTimeout(() => {
+          window.scrollTo(0, scrollY);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      refreshSafariScrollbar();
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/ch00.html">Main Text (Chapters 0–12)</a></li><li class="breadcrumb-item"><a href="../chapters/ch10.html"><span class="chapter-title">Chapter 10: Fourfold Separation of Logical Paradoxes, Standard Models, and Effective Descent Theory</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Site">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">General Theory of Concepts (GTC)</a> 
+        <div class="sidebar-tools-main tools-wide">
+    <a href="../../jp/index.html" title="日本語版 (Japanese)" class="quarto-navigation-tool px-1" aria-label="日本語版 (Japanese)"><i class="bi bi-translate"></i></a>
+    <a href="https://github.com/Sibelius1865/gtc" title="Source Code" class="quarto-navigation-tool px-1" aria-label="Source Code"><i class="bi bi-github"></i></a>
+  <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode" aria-label="Toggle dark mode"><i class="bi"></i></button>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Overview</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">Main Text (Chapters 0–12)</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch00.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Chapter 0: Introduction — Philosophical Principles, Foundational Axiom, and Deductive System</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch01.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Chapter 1: Axiomatic Foundations of the Category of Concepts <span class="math inline">\mathbf{Con}</span> and Its Topos Structure</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch02.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Chapter 2: Contexts, Fibrations, and the Duality of Intension and Extension</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch03.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Chapter 3: Genus–Species Definition, Predication, Categorification of Essence, and the Cantor Obstruction</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch04.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Chapter 4: Duality of Quality and Quantity — Nerve–Realisation Adjunction and Isbell Duality</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch05.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Chapter 5: Internal Logic, Kripke–Joyal Semantics, and Excluded-Middle Subobjects</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch06.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Chapter 6: Critique Functors, State-Transition Coalgebras, and the Adjoint Structure of Meaning</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch07.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Chapter 7: The Concept of Concept, the Concept of Critique <span class="math inline">k</span>, Strong Self-Determinationality, and Four Types of Truth</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch08.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Chapter 8: Classifying Toposes, Topology of Theory Space, and Non-Abelian Cohomological Obstructions</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch09.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Chapter 9: Univalent Higher Topos, the Self-Reflective Functor <span class="math inline">\mathrm{GTC}</span>, and the Terminal Coalgebra <span class="math inline">\mathrm{Verity}</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch10.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">Chapter 10: Fourfold Separation of Logical Paradoxes, Standard Models, and Effective Descent Theory</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch11.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Chapter 11: Applications of General Theory of Concepts — Faithful Subsumption of Categorical Semantics and Formal Epistemology</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch12.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Chapter 12: Conclusion — Axiomatic Synthesis, Incompleteness Boundaries, and Open Problems</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">Appendices &amp; Bibliography</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch13.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Appendix: Axiomatic Glossary of the General Theory of Concepts (GTC)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch14.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">References &amp; Bibliography</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">Ledger &amp; Verification Dashboard</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../ledger_view.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Theorem Ledger &amp; Dependency Graph (Theorem Ledger &amp; DAG)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../verification.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Formal &amp; Empirical Verification</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#two-stage-separation-of-propositional-self-reference-liar-type-and-demarcation-of-intuitionistic-undecidability-and-partial-maps" id="toc-two-stage-separation-of-propositional-self-reference-liar-type-and-demarcation-of-intuitionistic-undecidability-and-partial-maps" class="nav-link active" data-scroll-target="#two-stage-separation-of-propositional-self-reference-liar-type-and-demarcation-of-intuitionistic-undecidability-and-partial-maps">10.1 Two-Stage Separation of Propositional Self-Reference (Liar Type) and Demarcation of Intuitionistic Undecidability and Partial Maps</a>
+  <ul class="collapse">
+  <li><a href="#theorem-10.1-non-existence-of-self-negating-solutions-in-the-extensional-truth-value-object-omega-and-blocking-of-explosion" id="toc-theorem-10.1-non-existence-of-self-negating-solutions-in-the-extensional-truth-value-object-omega-and-blocking-of-explosion" class="nav-link" data-scroll-target="#theorem-10.1-non-existence-of-self-negating-solutions-in-the-extensional-truth-value-object-omega-and-blocking-of-explosion">Theorem 10.1 (Non-Existence of Self-Negating Solutions in the Extensional Truth-Value Object <span class="math inline">\Omega</span> and Blocking of Explosion)</a></li>
+  <li><a href="#proposition-10.2-intuitionistic-undecidability-and-scope-limitation-of-the-partial-map-classifier-widetildeomega" id="toc-proposition-10.2-intuitionistic-undecidability-and-scope-limitation-of-the-partial-map-classifier-widetildeomega" class="nav-link" data-scroll-target="#proposition-10.2-intuitionistic-undecidability-and-scope-limitation-of-the-partial-map-classifier-widetildeomega">Proposition 10.2 (Intuitionistic Undecidability and Scope Limitation of the Partial Map Classifier <span class="math inline">\widetilde{\Omega}</span>)</a></li>
+  <li><a href="#proposition-10.3-non-trivial-1-cycle-realisation-of-boolean-negation-involution-in-the-univalent-higher-topos-mathbfcon_infty" id="toc-proposition-10.3-non-trivial-1-cycle-realisation-of-boolean-negation-involution-in-the-univalent-higher-topos-mathbfcon_infty" class="nav-link" data-scroll-target="#proposition-10.3-non-trivial-1-cycle-realisation-of-boolean-negation-involution-in-the-univalent-higher-topos-mathbfcon_infty">Proposition 10.3 (Non-Trivial <span class="math inline">1</span>-Cycle Realisation of Boolean Negation Involution in the Univalent Higher Topos <span class="math inline">\mathbf{Con}_\infty</span>)</a></li>
+  </ul></li>
+  <li><a href="#fourfold-separation-of-self-referential-and-universality-paradoxes-under-the-foundational-axiom" id="toc-fourfold-separation-of-self-referential-and-universality-paradoxes-under-the-foundational-axiom" class="nav-link" data-scroll-target="#fourfold-separation-of-self-referential-and-universality-paradoxes-under-the-foundational-axiom">10.2 Fourfold Separation of Self-Referential and Universality Paradoxes under the Foundational Axiom</a>
+  <ul class="collapse">
+  <li><a href="#theorem-10.4-fourfold-separation-theorem-for-self-referential-and-universality-paradoxes" id="toc-theorem-10.4-fourfold-separation-theorem-for-self-referential-and-universality-paradoxes" class="nav-link" data-scroll-target="#theorem-10.4-fourfold-separation-theorem-for-self-referential-and-universality-paradoxes">Theorem 10.4 (Fourfold Separation Theorem for Self-Referential and Universality Paradoxes)</a></li>
+  <li><a href="#table-10.1-fourfold-separation-summary-of-self-referentialuniversality-paradoxes-and-undecidability" id="toc-table-10.1-fourfold-separation-summary-of-self-referentialuniversality-paradoxes-and-undecidability" class="nav-link" data-scroll-target="#table-10.1-fourfold-separation-summary-of-self-referentialuniversality-paradoxes-and-undecidability">Table 10.1: Fourfold Separation Summary of Self-Referential/Universality Paradoxes and Undecidability</a></li>
+  <li><a href="#proposition-10.4b-internal-theorisation-of-paraconsistent-logic-lp-and-separation-of-two-static-axes-corresponding-to-the-inclosure-schema" id="toc-proposition-10.4b-internal-theorisation-of-paraconsistent-logic-lp-and-separation-of-two-static-axes-corresponding-to-the-inclosure-schema" class="nav-link" data-scroll-target="#proposition-10.4b-internal-theorisation-of-paraconsistent-logic-lp-and-separation-of-two-static-axes-corresponding-to-the-inclosure-schema">Proposition 10.4b (Internal Theorisation of Paraconsistent Logic LP and Separation of Two Static Axes Corresponding to the Inclosure Schema)</a></li>
+  </ul></li>
+  <li><a href="#existence-of-standard-models-and-verification-scope-of-the-unified-model" id="toc-existence-of-standard-models-and-verification-scope-of-the-unified-model" class="nav-link" data-scroll-target="#existence-of-standard-models-and-verification-scope-of-the-unified-model">10.3 Existence of Standard Models and Verification Scope of the Unified Model</a>
+  <ul class="collapse">
+  <li><a href="#proposition-10.5-existence-of-standard-models-for-the-foundational-axiom-and-the-pro-theory-category" id="toc-proposition-10.5-existence-of-standard-models-for-the-foundational-axiom-and-the-pro-theory-category" class="nav-link" data-scroll-target="#proposition-10.5-existence-of-standard-models-for-the-foundational-axiom-and-the-pro-theory-category">Proposition 10.5 (Existence of Standard Models for the Foundational Axiom and the Pro-Theory Category)</a></li>
+  </ul></li>
+  <li><a href="#inter-contextual-coordination-via-the-fundamental-adjoint-triple-and-effective-descent-theory-canonicalisation-of-monad-and-comonad" id="toc-inter-contextual-coordination-via-the-fundamental-adjoint-triple-and-effective-descent-theory-canonicalisation-of-monad-and-comonad" class="nav-link" data-scroll-target="#inter-contextual-coordination-via-the-fundamental-adjoint-triple-and-effective-descent-theory-canonicalisation-of-monad-and-comonad">10.4 Inter-Contextual Coordination via the Fundamental Adjoint Triple and Effective Descent Theory (Canonicalisation of Monad and Comonad)</a>
+  <ul class="collapse">
+  <li><a href="#definition-10.6-bidirectional-comparison-morphisms-along-a-context-transition-morphism-f-x-to-y-descent-monad-mathbbm_f-and-descent-comonad-mathbbg_f" id="toc-definition-10.6-bidirectional-comparison-morphisms-along-a-context-transition-morphism-f-x-to-y-descent-monad-mathbbm_f-and-descent-comonad-mathbbg_f" class="nav-link" data-scroll-target="#definition-10.6-bidirectional-comparison-morphisms-along-a-context-transition-morphism-f-x-to-y-descent-monad-mathbbm_f-and-descent-comonad-mathbbg_f">Definition 10.6 (Bidirectional Comparison Morphisms along a Context Transition Morphism <span class="math inline">f: X \to Y</span>, Descent Monad <span class="math inline">\mathbb{M}_f</span>, and Descent Comonad <span class="math inline">\mathbb{G}_f</span>)</a></li>
+  <li><a href="#theorem-10.7-monadicity-and-comonadicity-of-pullback-f-along-an-effective-epimorphism-and-the-effective-descent-theorem-bénabouroubaud-1970-joyaltierney-1984" id="toc-theorem-10.7-monadicity-and-comonadicity-of-pullback-f-along-an-effective-epimorphism-and-the-effective-descent-theorem-bénabouroubaud-1970-joyaltierney-1984" class="nav-link" data-scroll-target="#theorem-10.7-monadicity-and-comonadicity-of-pullback-f-along-an-effective-epimorphism-and-the-effective-descent-theorem-bénabouroubaud-1970-joyaltierney-1984">Theorem 10.7 (Monadicity and Comonadicity of Pullback <span class="math inline">f^*</span> along an Effective Epimorphism and the Effective Descent Theorem: Bénabou–Roubaud 1970; Joyal–Tierney 1984)</a></li>
+  <li><a href="#proposition-10.8-mediation-structure-between-heterogeneous-contexts-via-coproduct-cover-juxtaposition-and-kan-extensions" id="toc-proposition-10.8-mediation-structure-between-heterogeneous-contexts-via-coproduct-cover-juxtaposition-and-kan-extensions" class="nav-link" data-scroll-target="#proposition-10.8-mediation-structure-between-heterogeneous-contexts-via-coproduct-cover-juxtaposition-and-kan-extensions">Proposition 10.8 (Mediation Structure between Heterogeneous Contexts via Coproduct Cover Juxtaposition and Kan Extensions)</a></li>
+  </ul></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/ch00.html">Main Text (Chapters 0–12)</a></li><li class="breadcrumb-item"><a href="../chapters/ch10.html"><span class="chapter-title">Chapter 10: Fourfold Separation of Logical Paradoxes, Standard Models, and Effective Descent Theory</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-title">Chapter 10: Fourfold Separation of Logical Paradoxes, Standard Models, and Effective Descent Theory</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>In this chapter, we prove that under the Foundational Axiom of Chapter 0 (Axiom 0.1), paradoxes arising from self-reference and universality are separated and handled without inducing contradiction (explosion <span class="math inline">0 \simeq 1</span>) across four types: the Liar type, the Russell–Girard type, the Tarski type, and the demarcation of intuitionistic undecidability and partial maps (Sections 10.1 and 10.2). Furthermore, we formulate the existence of standard models and the verification scope for each constructed category (<span class="math inline">\mathbf{Con}_\infty, \mathbf{Con}_{\mathrm{geom}}, \mathbf{Th}_\infty</span>) in the metatheory <span class="math inline">\mathsf{ZFC} + \mathsf{LC}_{\mathrm{GTC}}</span> (Section 10.3, Proposition 10.5). Finally, after canonicalising the orientations of the <strong>descent monad</strong> <span class="math inline">\mathbb{M}_f := f^*\Sigma_f</span> and the <strong>descent comonad</strong> <span class="math inline">\mathbb{G}_f := f^*\Pi_f</span> induced by the fundamental adjoint triple <span class="math inline">\Sigma_f \dashv f^* \dashv \Pi_f</span>, we establish two independent effective descent equivalences along effective epimorphisms (<span class="math inline">\mathbf{Con}/Y \simeq \mathrm{Alg}(f^*\Sigma_f)</span> and <span class="math inline">\mathbf{Con}/Y \simeq \mathrm{CoAlg}(f^*\Pi_f)</span>), as well as the contextual mediation structure via Kan extensions (Section 10.4).</p>
+<hr>
+<section id="two-stage-separation-of-propositional-self-reference-liar-type-and-demarcation-of-intuitionistic-undecidability-and-partial-maps" class="level2">
+<h2 class="anchored" data-anchor-id="two-stage-separation-of-propositional-self-reference-liar-type-and-demarcation-of-intuitionistic-undecidability-and-partial-maps">10.1 Two-Stage Separation of Propositional Self-Reference (Liar Type) and Demarcation of Intuitionistic Undecidability and Partial Maps</h2>
+<p>Based on Chapter 5, Theorem 5.9 and Chapter 7, Lemma 7.12, we separate the structural boundary between Liar-type self-reference and intuitionistic undecidability at the levels of the extensional truth-value object <span class="math inline">\Omega</span>, the partial map classifier <span class="math inline">\widetilde{\Omega}</span>, and the univalent higher universe <span class="math inline">\mathcal{U}_0</span>.</p>
+<section id="theorem-10.1-non-existence-of-self-negating-solutions-in-the-extensional-truth-value-object-omega-and-blocking-of-explosion" class="level3">
+<h3 class="anchored" data-anchor-id="theorem-10.1-non-existence-of-self-negating-solutions-in-the-extensional-truth-value-object-omega-and-blocking-of-explosion">Theorem 10.1 (Non-Existence of Self-Negating Solutions in the Extensional Truth-Value Object <span class="math inline">\Omega</span> and Blocking of Explosion)</h3>
+<p>In the non-degenerate extensional <span class="math inline">1</span>-topos <span class="math inline">\mathbf{Con}_{\mathrm{geom}} \simeq \tau_{\le 0}\mathbf{Con}_\infty</span> (<span class="math inline">0 \not\cong 1</span>) derived from the Foundational Axiom (Axiom 0.1), the following two properties hold:</p>
+<ol type="1">
+<li><p><strong>Non-existence of self-negation fixed points over non-empty contexts</strong>: Over any non-empty context object <span class="math inline">U \in \mathrm{Ob}(\mathbf{Con}_{\mathrm{geom}})</span> (<span class="math inline">U \not\cong 0</span>), there exists no proposition <span class="math inline">p : U \to \Omega</span> that is a fixed point of logical negation <span class="math inline">\neg : \Omega \to \Omega</span> (<span class="math inline">p = \neg \circ p</span>). More generally, the subobject on which the self-negation biconditional holds coincides identically with the initial object <span class="math inline">0_U</span>: <span class="math display">
+[\![p \leftrightarrow \neg p]\!] \;=\; (P \Rightarrow \neg P) \land (\neg P \Rightarrow P) \;=\; \neg P \land \neg\neg P \;=\; 0_U
+</span></p></li>
+<li><p><strong>Non-vanishing of the excluded-middle subobject</strong>: For any proposition <span class="math inline">p : U \to \Omega</span>, the excluded-middle subobject (decidable subobject) <span class="math inline">\mathrm{Dec}(p) := [\![p \lor \neg p]\!]</span> satisfies <span class="math inline">\neg\mathrm{Dec}(p) = 0_U</span> and <span class="math inline">\neg\neg\mathrm{Dec}(p) = 1_U</span>, and over any non-empty context <span class="math inline">U \not\cong 0</span> we always have <span class="math inline">\mathrm{Dec}(p) \neq 0_U</span>. Consequently, no contradiction <span class="math inline">P \land \neg P = 1_U</span> (degeneration of the topos, <span class="math inline">0 \cong 1</span>) arises within extensional propositional logic.</p></li>
+</ol>
+<p><strong>Proof</strong>: By Chapter 5, Theorem 5.9. In the Heyting algebra <span class="math inline">\mathrm{Sub}(U)</span>, since <span class="math inline">(P \Rightarrow \neg P) = \neg P</span> and <span class="math inline">(\neg P \Rightarrow P) = \neg\neg P</span>, we have <span class="math inline">[\![p \leftrightarrow \neg p]\!] = \neg P \land \neg\neg P = 0_U</span>. Moreover, <span class="math inline">\neg(P \lor \neg P) = \neg P \land \neg\neg P = 0_U</span> yields <span class="math inline">\neg\neg\mathrm{Dec}(p) = 1_U</span>; when <span class="math inline">U \not\cong 0</span>, we have <span class="math inline">0_U \neq 1_U</span>, hence <span class="math inline">\mathrm{Dec}(p) \neq 0_U</span>. <span class="math inline">\square</span></p>
+</section>
+<section id="proposition-10.2-intuitionistic-undecidability-and-scope-limitation-of-the-partial-map-classifier-widetildeomega" class="level3">
+<h3 class="anchored" data-anchor-id="proposition-10.2-intuitionistic-undecidability-and-scope-limitation-of-the-partial-map-classifier-widetildeomega">Proposition 10.2 (Intuitionistic Undecidability and Scope Limitation of the Partial Map Classifier <span class="math inline">\widetilde{\Omega}</span>)</h3>
+<p>In the non-degenerate <span class="math inline">1</span>-topos <span class="math inline">\mathbf{Con}_{\mathrm{geom}}</span>, the following hold:</p>
+<ol type="1">
+<li><strong>Distinction between undecidability and an empty decidable region</strong>: When <span class="math inline">\mathbf{Con}_{\mathrm{geom}}</span> is non-Boolean, there exists a proposition <span class="math inline">p : U \to \Omega</span> with <span class="math inline">\mathrm{Dec}(p) \neq 1_U</span> (failure of the global law of excluded middle, i.e., intuitionistic undecidability), yet by Theorem 10.1(2) we never have <span class="math inline">\mathrm{Dec}(p) = 0_U</span> over a non-empty context <span class="math inline">U \not\cong 0</span>.</li>
+<li><strong>Scope limitation of the partial map classifier <span class="math inline">\widetilde{\Omega}</span></strong>: The partial map classifier <span class="math inline">\widetilde{\Omega}</span>, which classifies propositions with partial domains given by monomorphisms <span class="math inline">m : A \rightarrowtail U</span> and partial maps <span class="math inline">f : A \to \Omega</span>, is a standard structure for representing partial definedness over undefined regions; it is not a device for accommodating a self-negating proposition such as <span class="math inline">p = \neg p</span> as consistently true (<span class="math inline">\top</span>) (if <span class="math inline">f = \neg \circ f</span> holds as a partial map on <span class="math inline">A</span>, then by Theorem 10.1(1) the domain <span class="math inline">A</span> itself collapses to the initial object <span class="math inline">0</span>).</li>
+</ol>
+<p><strong>Proof</strong>: (1) follows directly from Theorem 10.1(2). (2) follows by applying Theorem 10.1(1) to the partial map <span class="math inline">f : A \to \Omega</span> (if <span class="math inline">A \not\cong 0</span>, no <span class="math inline">f = \neg \circ f</span> exists, so the equality forces <span class="math inline">A \cong 0</span>). <span class="math inline">\square</span></p>
+</section>
+<section id="proposition-10.3-non-trivial-1-cycle-realisation-of-boolean-negation-involution-in-the-univalent-higher-topos-mathbfcon_infty" class="level3">
+<h3 class="anchored" data-anchor-id="proposition-10.3-non-trivial-1-cycle-realisation-of-boolean-negation-involution-in-the-univalent-higher-topos-mathbfcon_infty">Proposition 10.3 (Non-Trivial <span class="math inline">1</span>-Cycle Realisation of Boolean Negation Involution in the Univalent Higher Topos <span class="math inline">\mathbf{Con}_\infty</span>)</h3>
+<p>In the <span class="math inline">0</span>-th univalent universe <span class="math inline">\mathcal{U}_0</span> of the higher topos <span class="math inline">\mathbf{Con}_\infty</span>, consider the negation involution <span class="math inline">\mathrm{not} : \mathbf{2} \xrightarrow{\sim} \mathbf{2}</span> (<span class="math inline">\mathrm{not}(\mathrm{inl}) = \mathrm{inr}, \, \mathrm{not}(\mathrm{inr}) = \mathrm{inl}, \, \mathrm{not} \circ \mathrm{not} \simeq \mathrm{id}_{\mathbf{2}}</span>) on the <span class="math inline">2</span>-point discrete type (Boolean type) <span class="math inline">\mathbf{2} = \mathbf{1} + \mathbf{1} : \mathcal{U}_0</span>. Then:</p>
+<ol type="1">
+<li><p><strong>Emptiness of point-level fixed points</strong>: The type of element-level fixed points <span class="math inline">\mathrm{Fix}(\mathrm{not}) := \sum_{x: \mathbf{2}} \mathrm{Id}_{\mathbf{2}}(x, \mathrm{not}(x))</span> of <span class="math inline">\mathbf{2}</span> is homotopy equivalent to the empty type <span class="math inline">\mathbf{0}</span> (<span class="math inline">\mathrm{Fix}(\mathrm{not}) \simeq \mathbf{0}</span>).</p></li>
+<li><p><strong>Non-trivial <span class="math inline">1</span>-loop at the universe level (generator of the fundamental group)</strong>: On the other hand, applying the Univalence Axiom <span class="math inline">\mathrm{ua} : (\mathbf{2} \simeq \mathbf{2}) \xrightarrow{\sim} \mathrm{Id}_{\mathcal{U}_0}(\mathbf{2}, \mathbf{2})</span>, the self-equivalence <span class="math inline">\mathrm{not} : \mathbf{2} \xrightarrow{\sim} \mathbf{2}</span> is realised as a <strong>non-trivial <span class="math inline">1</span>-cycle not homotopic to the constant path <span class="math inline">\mathrm{refl}_{\mathbf{2}}</span></strong> in the loop space <span class="math inline">\Omega(\mathcal{U}_0, \mathbf{2}) := \mathrm{Id}_{\mathcal{U}_0}(\mathbf{2}, \mathbf{2})</span> based at <span class="math inline">\mathbf{2}</span> in the univalent universe <span class="math inline">\mathcal{U}_0</span>: <span class="math display">
+\gamma_{\mathrm{liar}} \;:=\; \mathrm{ua}(\mathrm{not}) \;\in\; \Omega(\mathcal{U}_0, \mathbf{2}) \;\simeq\; \mathrm{Aut}(\mathbf{2}) \;\cong\; \mathbb{Z}/2\mathbb{Z}
+</span> (<span class="math inline">\gamma_{\mathrm{liar}} \neq \mathrm{refl}_{\mathbf{2}}, \; \gamma_{\mathrm{liar}} \cdot \gamma_{\mathrm{liar}} = \mathrm{refl}_{\mathbf{2}}</span>). (Since <span class="math inline">\mathbf{2}</span> is a <span class="math inline">0</span>-type, <span class="math inline">\Omega(\mathcal{U}_0, \mathbf{2})</span> is also a <span class="math inline">0</span>-type and is canonically identified with <span class="math inline">\pi_1(\mathcal{U}_0, \mathbf{2}) := \|\Omega(\mathcal{U}_0, \mathbf{2})\|_0 \cong \mathbb{Z}/2\mathbb{Z}</span>. Note that in the example <span class="math inline">\mathbf{Con}_\infty = \mathbf{Spc}</span>, the connected component <span class="math inline">\mathcal{U}_0^{(\mathbf{2})} \simeq B(\mathbb{Z}/2\mathbb{Z}) \simeq \mathbb{R}P^\infty</span> corresponds to infinite real projective space.)</p></li>
+</ol>
+<p><strong>Proof</strong>: (1) By disjointness of coproducts (Axiom G6), <span class="math inline">\mathrm{Id}_{\mathbf{2}}(\mathrm{inl}, \mathrm{inr}) \simeq \mathbf{0}</span>, and therefore <span class="math inline">\sum_{x:\mathbf{2}} \mathrm{Id}_{\mathbf{2}}(x, \mathrm{not}(x)) \simeq \mathbf{0} + \mathbf{0} \simeq \mathbf{0}</span>. (2) By the Univalence Axiom, <span class="math inline">\Omega(\mathcal{U}_0, \mathbf{2}) = \mathrm{Id}_{\mathcal{U}_0}(\mathbf{2}, \mathbf{2}) \simeq \mathrm{Eq}(\mathbf{2}, \mathbf{2}) \cong \mathbb{Z}/2\mathbb{Z}</span>, and <span class="math inline">\mathrm{not} \neq \mathrm{id}_{\mathbf{2}}</span> corresponds to the non-trivial generator <span class="math inline">\gamma_{\mathrm{liar}}</span> (HoTT Book, Section 2.10, Chapter 8). <span class="math inline">\square</span></p>
+<blockquote class="blockquote">
+<p><strong>Remark 10.3-A (Separation of Truth Values, Partial Maps, and Higher Homotopy)</strong> Theorem 10.1 through Proposition 10.3 clearly demarcate the structural boundary between Liar-type self-reference and intuitionistic undecidability. In the lattice <span class="math inline">\mathrm{Sub}(U)</span> of mere propositions (<span class="math inline">(-1)</span>-truncated types), we have <span class="math inline">[\![p \leftrightarrow \neg p]\!] = 0_U</span> (identically false) while <span class="math inline">\mathrm{Dec}(p) \neq 0_U</span>, so the naive argument that “one can accommodate <span class="math inline">p = \neg p</span> via <span class="math inline">\mathrm{Dec}(p) = 0_U</span> or the partial map classifier <span class="math inline">\widetilde{\Omega}</span>” does not hold. To geometrise the inversion involution consistently, one must ascend in dimension from <span class="math inline">(-1)</span>-truncated truth values to the non-trivial <span class="math inline">1</span>-loop <span class="math inline">\gamma_{\mathrm{liar}} : \mathbf{2} =_{\mathcal{U}_0} \mathbf{2}</span> of the <span class="math inline">0</span>-type <span class="math inline">\mathbf{2}</span> in the univalent universe <span class="math inline">\mathcal{U}_0</span>.</p>
+</blockquote>
+<blockquote class="blockquote">
+<p><strong>Remark 10.3-B (Higher Geometrisation of the Negation Involution and Analogy with Liar-Type Paradoxes)</strong> If a self-negating schema such as “this sentence is false” is placed on the plane of <span class="math inline">(-1)</span>-truncated truth values (<span class="math inline">\Omega</span>) as a fixed point <span class="math inline">p \leftrightarrow \neg p</span>, it reduces to logical inconsistency (<span class="math inline">[\![p \leftrightarrow \neg p]\!] = 0_U</span>). By contrast, the inversion involution <span class="math inline">\mathrm{not} : \mathbf{2} \xrightarrow{\sim} \mathbf{2}</span> on the Boolean type <span class="math inline">\mathbf{2}</span> in the univalent universe <span class="math inline">\mathcal{U}_0</span> is consistently represented as a non-trivial <span class="math inline">1</span>-loop of order <span class="math inline">2</span>, <span class="math inline">\gamma_{\mathrm{liar}} = \mathrm{ua}(\mathrm{not}) \in \pi_1(\mathcal{U}_0, \mathbf{2}) \cong \mathbb{Z}/2\mathbb{Z}</span> (<span class="math inline">\gamma_{\mathrm{liar}}^2 = \mathrm{refl}_{\mathbf{2}}</span>). Although this is not a syntactic formalisation of the self-referential sentence itself, it provides a geometric analogy that treats the inversion of truth and falsity not as an “equation of static propositions” but as a “self-equivalence loop in a higher type universe.”</p>
+</blockquote>
+<hr>
+</section>
+</section>
+<section id="fourfold-separation-of-self-referential-and-universality-paradoxes-under-the-foundational-axiom" class="level2">
+<h2 class="anchored" data-anchor-id="fourfold-separation-of-self-referential-and-universality-paradoxes-under-the-foundational-axiom">10.2 Fourfold Separation of Self-Referential and Universality Paradoxes under the Foundational Axiom</h2>
+<section id="theorem-10.4-fourfold-separation-theorem-for-self-referential-and-universality-paradoxes" class="level3">
+<h3 class="anchored" data-anchor-id="theorem-10.4-fourfold-separation-theorem-for-self-referential-and-universality-paradoxes">Theorem 10.4 (Fourfold Separation Theorem for Self-Referential and Universality Paradoxes)</h3>
+<p>Under the Foundational Axiom of Chapter 0 (Axiom 0.1: a non-degenerate <span class="math inline">(\infty, 1)</span>-topos <span class="math inline">\mathbf{Con}_\infty</span> equipped with a cumulative hierarchy of univalent universes <span class="math inline">\{\mathcal{U}_i\}</span>) and the Pro-theory category <span class="math inline">\mathbf{Th}_\infty</span> of Chapter 9, paradoxes and undecidability arising from self-reference and universality are separated and handled across the following four types:</p>
+<ol type="1">
+<li><p><strong>[Blocking and Higher-Dimensional Separation of the Liar Type (Propositional Self-Negation)]</strong>: By Theorem 10.1, in the internal logic of a non-degenerate topos, <span class="math inline">\neg : \Omega \to \Omega</span> has no fixed point over any non-empty context, and no proposition satisfying <span class="math inline">p \leftrightarrow \neg p</span> exists. Hence, by the contrapositive of Lawvere’s fixed-point theorem, the non-existence of a surjective coding <span class="math inline">A \twoheadrightarrow \Omega^A</span> itself becomes a theorem of the internal logic as a negated type. Moreover, in the higher universe <span class="math inline">\mathcal{U}_0</span>, the negation involution avoids contradiction by ascending in dimension from a point to a non-trivial <span class="math inline">1</span>-loop <span class="math inline">\gamma_{\mathrm{liar}} \in \pi_1(\mathcal{U}_0, \mathbf{2}) \cong \mathbb{Z}/2\mathbb{Z}</span> (Proposition 10.3).</p></li>
+<li><p><strong>[Blocking of the Russell–Girard Type (Unrestricted Comprehension and Self-Membership of Universes)]</strong>:</p>
+<ul>
+<li>Because of the cumulative hierarchy of univalent universes <span class="math inline">\mathcal{U}_0 \rightarrowtail \mathcal{U}_1 \rightarrowtail \mathcal{U}_2 \rightarrowtail \cdots</span> (<span class="math inline">\mathcal{U}_i : \mathcal{U}_{i+1}</span>), no self-belonging universe <span class="math inline">\mathcal{U}_i : \mathcal{U}_i</span> (Girard–Hurkens-type paradox) arises.</li>
+<li>By the type separation between individual concepts <span class="math inline">X : \mathcal{U}_i</span> and predicate/operator spaces <span class="math inline">[\mathcal{U}_i, \Omega], [\mathcal{U}_i, \mathcal{U}_i] : \mathcal{U}_{i+1}</span>, together with the non-self-exponentiality <span class="math inline">\mathbf{C}_i \not\simeq [\mathbf{C}_i, \mathbf{C}_i]</span> of Chapter 7, Lemma 7.12 and the Cantor obstruction of Chapter 3, Proposition 3.10, explosion from unrestricted comprehension <span class="math inline">\{x \mid \neg(x \in x)\}</span> is avoided.</li>
+</ul></li>
+<li><p><strong>[Separation of the Tarski Type (Undefinability of a Global Truth Predicate)]</strong>: By Chapter 7, Definition 7.16 and Proposition 7.17, together with Chapter 9, Theorems 9.7 and 9.8, the strongly self-determining structures and the concept of critique <span class="math inline">k_i</span> existing internally within a universe (T3) are separated from the terminal coalgebra <span class="math inline">\mathrm{Verity} := \mathbb{T}_\infty \in \partial\mathbf{Th}</span> (T4) placed on the limit boundary of the Pro-theory category <span class="math inline">\mathbf{Th}_\infty := \mathbf{Pro}_{\mathbb{V}_{\kappa_{\mathrm{site}}}}(\mathbf{Th}_{\mathrm{arith}})</span>. For every finitely extended presented arithmetic theory <span class="math inline">\mathbb{T} \in \mathrm{Ob}(\mathbf{Th}_{\mathrm{arith}})</span>, we have <span class="math inline">\mathrm{Iso}_{\mathbf{Th}_\infty}(i_{\mathrm{Th}}(\mathbb{T}), \mathrm{Verity}) = \varnothing</span> (and in the univalent universe representation, <span class="math inline">\mathrm{Id}_{\mathcal{U}_1}(i_{\mathrm{Th}}(\mathbb{T}), \mathrm{Verity}) \simeq \mathbf{0}</span> by Corollary 9.8b), which is consistent with Tarski’s undefinability theorem.</p></li>
+<li><p><strong>[Demarcation of Intuitionistic Undecidability and Partial Maps]</strong>: By Proposition 10.2, in the intuitionistic internal logic of <span class="math inline">\mathbf{Con}_{\mathrm{geom}}</span>, the general failure of the law of excluded middle (<span class="math inline">\mathrm{Dec}(p) \neq 1_U</span>) is distinguished from an empty decidable region (<span class="math inline">\mathrm{Dec}(p) = 0_U</span>), and the partial map classifier <span class="math inline">\widetilde{\Omega}</span> is restricted to describing partial definedness. <span class="math inline">\square</span></p></li>
+</ol>
+</section>
+<section id="table-10.1-fourfold-separation-summary-of-self-referentialuniversality-paradoxes-and-undecidability" class="level3">
+<h3 class="anchored" data-anchor-id="table-10.1-fourfold-separation-summary-of-self-referentialuniversality-paradoxes-and-undecidability">Table 10.1: Fourfold Separation Summary of Self-Referential/Universality Paradoxes and Undecidability</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Type</th>
+<th style="text-align: left;">Classical Trigger / Conflation</th>
+<th style="text-align: left;">Handling Mechanism in the Present System (<span class="math inline">\mathbf{Con}_\infty</span>)</th>
+<th style="text-align: left;">Supporting Theorems / Propositions</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>1. Liar Type</strong><br>(Propositional Self-Negation)</td>
+<td style="text-align: left;">Requirement of a fixed point <span class="math inline">p \leftrightarrow \neg p</span> in two-valued Boolean logic</td>
+<td style="text-align: left;">(i) Non-existence of negation fixed points in <span class="math inline">\Omega</span>, <span class="math inline">[\![p \leftrightarrow \neg p]\!] = 0_U</span>, and Lawvere’s contrapositive<br>(ii) <span class="math inline">1</span>-loop <span class="math inline">\gamma_{\mathrm{liar}} \in \pi_1(\mathcal{U}_0, \mathbf{2}) \cong \mathbb{Z}/2\mathbb{Z}</span> in the univalent universe <span class="math inline">\mathcal{U}_0</span></td>
+<td style="text-align: left;">Theorem 5.9, Lemma 7.12, Theorem 10.1, Proposition 10.3</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>2. Russell–Girard Type</strong><br>(Unrestricted Comprehension / Self-Membership of Universes)</td>
+<td style="text-align: left;">Full power-object isomorphism <span class="math inline">A \cong \Omega^A</span>; self-belonging universe <span class="math inline">\mathcal{U} : \mathcal{U}</span></td>
+<td style="text-align: left;">(i) Cumulative hierarchy of univalent universes <span class="math inline">\mathcal{U}_i : \mathcal{U}_{i+1}</span> (<span class="math inline">\mathcal{U}_i \notin \mathcal{U}_i</span>)<br>(ii) Type separation between <span class="math inline">X : \mathcal{U}_i</span> and <span class="math inline">[\mathcal{U}_i, \Omega], [\mathcal{U}_i, \mathcal{U}_i] : \mathcal{U}_{i+1}</span>, and <span class="math inline">\mathbf{C}_i \not\simeq [\mathbf{C}_i, \mathbf{C}_i]</span></td>
+<td style="text-align: left;">Axiom 0.1, Proposition 3.10, Lemma 7.12, Theorem 10.4(2)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>3. Tarski Type</strong><br>(Global Truth Predicate)</td>
+<td style="text-align: left;">Self-definition of a complete truth predicate for a finite theory <span class="math inline">\mathbb{T}</span> inside <span class="math inline">\mathbb{T}</span></td>
+<td style="text-align: left;">(i) Separation of the internal concept of critique <span class="math inline">k_i</span> / strongly self-determining structures (T3) from external limit truth <span class="math inline">\mathrm{Verity} = \mathbb{T}_\infty</span> (T4)<br>(ii) Boundary placement <span class="math inline">\mathrm{Verity} \in \partial\mathbf{Th}</span> and <span class="math inline">\mathrm{Iso}_{\mathbf{Th}_\infty}(i_{\mathrm{Th}}(\mathbb{T}), \mathrm{Verity}) = \varnothing</span></td>
+<td style="text-align: left;">Definition 7.16, Proposition 7.17, Theorem 9.7, Theorem 9.8, Corollary 9.8b</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>4. Intuitionistic Undecidability and Partial Maps</strong></td>
+<td style="text-align: left;">Conflation of <span class="math inline">\mathrm{Dec}(p) \neq 1_U</span> with <span class="math inline">\mathrm{Dec}(p) = 0_U</span>; misinterpreting <span class="math inline">\widetilde{\Omega}</span> as accommodating contradiction</td>
+<td style="text-align: left;">(i) <span class="math inline">\neg\neg\mathrm{Dec}(p) = 1_U</span> and <span class="math inline">\mathrm{Dec}(p) \neq 0_U</span> over non-empty contexts<br>(ii) Restricting the role of the partial map classifier <span class="math inline">\widetilde{\Omega}</span> to propositions over partial domains</td>
+<td style="text-align: left;">Theorem 5.9, Theorem 10.1(2), Proposition 10.2</td>
+</tr>
+</tbody>
+</table>
+<blockquote class="blockquote">
+<p><strong>Remark 10.4-B (Separation of Paradoxes and Intuitionistic Openness)</strong> Rather than lumping together the various issues accompanying self-reference as a single “indeterminacy,” separating them into four types—logical contradiction (Liar type), size antinomy (Russell–Girard type), semantic unattainability (Tarski type), and contextual indeterminacy (intuitionistic undecidability)—makes it possible to handle the structures of undecidability and unattainability while preserving the consistency of the system.</p>
+</blockquote>
+</section>
+<section id="proposition-10.4b-internal-theorisation-of-paraconsistent-logic-lp-and-separation-of-two-static-axes-corresponding-to-the-inclosure-schema" class="level3">
+<h3 class="anchored" data-anchor-id="proposition-10.4b-internal-theorisation-of-paraconsistent-logic-lp-and-separation-of-two-static-axes-corresponding-to-the-inclosure-schema">Proposition 10.4b (Internal Theorisation of Paraconsistent Logic LP and Separation of Two Static Axes Corresponding to the Inclosure Schema)</h3>
+<p>Under the Foundational Axiom (Axiom 0.1), the structures of paraconsistent logic (Logic of Paradox; LP: Priest 1979) and the Inclosure Schema (Priest 2002) are represented and separated in the following three respects without modifying the consistent base logic of the present system:</p>
+<ol type="1">
+<li><strong>Faithful subsumption (internal objectification) of LP structures and paraconsistent theory <span class="math inline">\mathbb{T}_{\mathrm{LP}}</span></strong>: Inside the non-degenerate <span class="math inline">1</span>-topos <span class="math inline">\mathbf{Con}_{\mathrm{geom}}</span> (equipped with finite coproducts and a natural numbers object <span class="math inline">N</span>), the three-valued truth-value object <span class="math inline">\Omega_{\mathrm{LP}} := \mathbf{1} + \mathbf{1} + \mathbf{1}</span> (with the three values true <span class="math inline">t</span>, false <span class="math inline">f</span>, and both <span class="math inline">i</span>, strong Kleene three-valued operations, and designated-value subobject <span class="math inline">D_{\mathrm{LP}} := \mathbf{1} + \mathbf{1} \rightarrowtail \Omega_{\mathrm{LP}}</span>), modal frames <span class="math inline">\langle W, N, R, v \rangle</span> with non-normal (impossible) worlds <span class="math inline">W \setminus N</span>, and the syntactic system <span class="math inline">\mathbb{T}_{\mathrm{LP}}</span> of paraconsistent logic are consistently constructed as ordinary internal structures and internal theories without altering the intuitionistic internal logic of the base topos or composition of morphisms (modus ponens).</li>
+<li><strong>Distinction between Liar-type blocking (Theorem 10.1) and bi-Heyting boundaries (Chapter 5, Proposition 5.9b)</strong>: The non-existence of self-negation fixed points for Heyting negation <span class="math inline">\neg</span> in <span class="math inline">\mathrm{Sub}(X)</span> (<span class="math inline">[\![p \leftrightarrow \neg p]\!] = 0_X</span>: Theorem 10.1(1)) and the non-emptiness of the boundary <span class="math inline">\partial A := A \land \sim A</span> generated by co-Heyting negation <span class="math inline">\sim</span> in bi-Heyting contexts (<span class="math inline">\partial A \neq 0_X</span>: Chapter 5, Proposition 5.9b) belong to two distinct negation operators satisfying <span class="math inline">\neg A \le \sim A</span>, and hence are logically compatible without conflict.</li>
+<li><strong>Two static axes as a consistent unfolding of the Inclosure Schema (closure and transcendence)</strong>: The two moments of “closure” and “transcendence” accompanying self-referential totalisation hold consistently without invoking temporal delay or external steps, by separating levels and boundaries along the following two static axes:
+<ul>
+<li><strong>Axis 1 (Vertical cumulative hierarchy of universes: Russell–Girard type)</strong>: While the totality of the <span class="math inline">i</span>-th universe <span class="math inline">\mathbf{C}_i := \mathcal{U}_i : \mathcal{U}_{i+1}</span> and the concept of critique <span class="math inline">k_i : \mathcal{U}_{i+1}</span> do not belong to the lower universe (transcendence: <span class="math inline">\mathcal{U}_i \notin \mathcal{U}_i</span>, requiring the higher-level operator <span class="math inline">K_{i+1}^\exists</span> for self-critique), the cumulative embedding <span class="math inline">j_i : \mathcal{U}_i \rightarrowtail \mathcal{U}_{i+1}</span>, level-coherence (Coh2), and the mutual determination of strongly self-determining objects with <span class="math inline">\mathbf{C}_i</span> (closure: Chapter 7, Theorem 7.7 and Proposition 7.11) hold simultaneously.</li>
+<li><strong>Axis 2 (Horizontal boundary of the Pro-theory category: Tarski type)</strong>: While the terminal coalgebra <span class="math inline">\mathrm{Verity} := \mathbb{T}_\infty</span> belongs to the Pro-completion category and satisfies the fixed-point isomorphism (closure: <span class="math inline">\mathrm{Verity} \in \mathrm{Ob}(\mathbf{Th}_\infty)</span> and <span class="math inline">\mathrm{GTC}(\mathbb{T}_\infty) \simeq \mathbb{T}_\infty</span>), it is isolated outside the image of the category of finitely presented theories (transcendence: <span class="math inline">\mathrm{Verity} \in \partial\mathbf{Th} := \mathrm{Ob}(\mathbf{Th}_\infty) \setminus \mathrm{EssIm}(i_{\mathrm{Th}})</span>: Chapter 9, Theorems 9.7 and 9.8).</li>
+</ul></li>
+</ol>
+<p><strong>Proof</strong>: (1) Since the topos <span class="math inline">\mathbf{Con}_{\mathrm{geom}}</span> possesses finite coproducts, finite products, and a natural numbers object <span class="math inline">N</span>, any finite operation tables on the finite discrete object <span class="math inline">\Omega_{\mathrm{LP}} = \mathbf{1} + \mathbf{1} + \mathbf{1}</span> (negation, conjunction, and disjunction of strong Kleene three-valued logic) and countable syntactic objects (inductive definitions of formulas and inference rules) can be constructed as internal objects and morphisms of <span class="math inline">\mathbf{Con}_{\mathrm{geom}}</span>. (2) Theorem 10.1(1) concerns Heyting negation <span class="math inline">\neg A = (A \Rightarrow 0_X)</span>, whereas Chapter 5, Proposition 5.9b concerns co-Heyting negation <span class="math inline">\sim A = (1_X \setminus A)</span>. Under <span class="math inline">\neg A \le \sim A</span>, it is possible for <span class="math inline">A \land \neg A = 0_X</span> and <span class="math inline">A \land \sim A \neq 0_X</span> to hold simultaneously (e.g., the subobject <span class="math inline">A_0</span> in <span class="math inline">\widehat{\mathbf{2}}</span> in Chapter 5, Remark 5.9b-A). (3) Axis 1 follows immediately from Axiom 0.1, Chapter 7, Theorem 7.7, and Proposition 7.11; Axis 2 follows immediately from Chapter 9, Theorems 9.7 and 9.8. <span class="math inline">\square</span></p>
+<blockquote class="blockquote">
+<p><strong>Remark 10.4b-A (Flattened Projection and Asymmetry of Inclusion)</strong> If one applies a “Flattened Projection” to the two static axes of Proposition 10.4b(3)—forgetting the level difference (between <span class="math inline">i</span> and <span class="math inline">i+1</span>) or the domain difference (between <span class="math inline">\mathrm{EssIm}(i_{\mathrm{Th}})</span> and <span class="math inline">\mathbf{Th}_\infty</span>) and collapsing them onto a single symbol <span class="math inline">\Omega</span>—one obtains the contracted notation corresponding to Priest’s Inclosure Schema: <span class="math display">\bigl(\mathrm{Verity} \in \mathbf{Th}_\infty\bigr) \;\land\; \bigl(\mathrm{Verity} \notin \mathrm{EssIm}(i_{\mathrm{Th}})\bigr) \;\longmapsto\; \delta(\Omega) \in \Omega \;\land\; \delta(\Omega) \notin \Omega</span> Here the relationship between the two systems is asymmetric: from the level and boundary structures of GTC, one can obtain the notation corresponding to the Inclosure Schema via flattened projection, whereas from the single plane of the Inclosure Schema alone one cannot reconstruct the non-contractible gaps of higher homotopy preserved by GTC, the composition of morphisms preserving modus ponens, or the divergence between initial algebras and terminal coalgebras (<span class="math inline">\mu F_A \not\cong \nu F_A</span>).</p>
+</blockquote>
+<blockquote class="blockquote">
+<p><strong>Remark 10.4b-B (Contrast with the Inclosure Schema and Boundary Analogue)</strong> From the standpoint of the present system, the description via Priest’s later Inclosure Schema does not replace the base logic, but is contrasted and positioned as a notation obtained by projecting the distinction between the cumulative hierarchy of universes (Axis 1) and the Pro-boundary <span class="math inline">\partial\mathbf{Th}</span> (Axis 2) onto a single plane (together with the internal theory <span class="math inline">\mathbb{T}_{\mathrm{LP}}</span>). Moreover, the placement <span class="math inline">\mathrm{Verity} \in \partial\mathbf{Th}</span> (a boundary point that is a limit in the completion space while not belonging inside any finite theory) corresponds to a Pro-categorical analogue of the co-Heyting boundary <span class="math inline">\partial A = A \land \sim A</span> in Chapter 5, Proposition 5.9b.</p>
+</blockquote>
+<hr>
+</section>
+</section>
+<section id="existence-of-standard-models-and-verification-scope-of-the-unified-model" class="level2">
+<h2 class="anchored" data-anchor-id="existence-of-standard-models-and-verification-scope-of-the-unified-model">10.3 Existence of Standard Models and Verification Scope of the Unified Model</h2>
+<section id="proposition-10.5-existence-of-standard-models-for-the-foundational-axiom-and-the-pro-theory-category" class="level3">
+<h3 class="anchored" data-anchor-id="proposition-10.5-existence-of-standard-models-for-the-foundational-axiom-and-the-pro-theory-category">Proposition 10.5 (Existence of Standard Models for the Foundational Axiom and the Pro-Theory Category)</h3>
+<p>Under the metatheory <span class="math inline">\mathsf{ZFC} + \mathsf{LC}_{\mathrm{GTC}}</span>, obtained by adjoining to <span class="math inline">\mathsf{ZFC}</span> the large-cardinal existence assumption <span class="math inline">\mathsf{LC}_{\mathrm{GTC}}</span> (the existence of a countably increasing sequence of strongly inaccessible cardinals <span class="math inline">\kappa_{\mathrm{site}} &lt; \kappa_0^{\mathrm{univ}} &lt; \kappa_1^{\mathrm{univ}} &lt; \cdots</span>, a strongly inaccessible cardinal <span class="math inline">\lambda</span> satisfying <span class="math inline">\sup_{i &lt; \omega} \kappa_i^{\mathrm{univ}} &lt; \lambda</span>, and <span class="math inline">\omega \in \mathbb{V}_{\kappa_{\mathrm{site}}}</span>; we write the corresponding external Grothendieck universe hierarchy as <span class="math inline">\mathbb{V}_{\kappa_{\mathrm{site}}} \in \mathbb{V}_{\kappa_0^{\mathrm{univ}}} \in \cdots \in \mathbb{V}_\lambda</span>, and set the reference universe of Chapters 0 and 9 to <span class="math inline">\mathcal{U}_0^{\mathrm{ext}} := \mathbb{V}_{\kappa_{\mathrm{site}}}</span>), the Foundational Axiom of Chapter 0 (Axiom 0.1) and the Pro-theory category of Chapter 9 admit the following consistent standard models:</p>
+<ol type="1">
+<li><p><strong>Standard model of the unified foundational higher concept topos <span class="math inline">\mathbf{Con}_\infty</span></strong>: For any <span class="math inline">\mathbb{V}_{\kappa_{\mathrm{site}}}</span>-small site <span class="math inline">(\mathcal{C}, J)</span> satisfying the sufficient condition for non-degeneracy (there exists at least one object <span class="math inline">C \in \mathrm{Ob}(\mathcal{C})</span> such that the empty sieve satisfies <span class="math inline">\varnothing \notin J(C)</span>), the <span class="math inline">(\infty, 1)</span>-topos of <span class="math inline">\mathbb{V}_\lambda</span>-space-valued sheaves <span class="math inline">\mathbf{Con}_\infty := \mathrm{Sh}_\infty^{\mathbb{V}_\lambda}(\mathcal{C}, J)</span> forms a non-degenerate (<span class="math inline">\varnothing \not\simeq 1_{\mathbf{Con}_\infty}</span>) <span class="math inline">(\infty, 1)</span>-topos. By the construction of univalent universes in higher toposes due to Lurie (2009, Definition 6.1.6.4 &amp; Theorem 6.1.6.8), Kapulkin–Lumsdaine (2021), and Shulman (2019), the classifying objects <span class="math inline">\mathcal{U}_i</span> for relatively <span class="math inline">\kappa_i^{\mathrm{univ}}</span>-compact morphisms corresponding to each cardinal <span class="math inline">\kappa_i^{\mathrm{univ}} &lt; \lambda</span> form a cumulative hierarchy of univalent universes <span class="math inline">\mathcal{U}_0 \rightarrowtail \mathcal{U}_1 \rightarrowtail \cdots</span> (equipped with the pullback coherence condition for universal families <span class="math inline">\widetilde{\mathcal{U}}_i \simeq \mathcal{U}_i \times_{\mathcal{U}_{i+1}} \widetilde{\mathcal{U}}_{i+1}</span>), and the subobject classifier <span class="math inline">\Omega \simeq \mathrm{Sub}_{\mathbf{Con}_\infty}(\mathbf{1})</span> is essentially small (<span class="math inline">\Omega : \mathcal{U}_0</span>).</p></li>
+<li><p><strong>Derived model of the extensional <span class="math inline">1</span>-topos layer <span class="math inline">\mathbf{Con}_{\mathrm{geom}}</span></strong>: The <span class="math inline">0</span>-truncated reflective subcategory <span class="math inline">\tau_{\le 0}\mathbf{Con}_\infty \simeq \mathrm{Sh}_{\mathbb{V}_\lambda}(\mathcal{C}, J)</span> of the above <span class="math inline">\mathbf{Con}_\infty</span> forms a non-degenerate Grothendieck <span class="math inline">1</span>-topos, providing the foundational setting for Chapters 1–6, 8, and 11 (Mac Lane–Moerdijk 1992).</p></li>
+<li><p><strong>Standard model of the Pro-theory category <span class="math inline">\mathbf{Th}_\infty</span></strong>: The Pro-completion <span class="math inline">\mathbf{Th}_\infty := \mathbf{Pro}_{\mathbb{V}_{\kappa_{\mathrm{site}}}}(\mathbf{Th}_{\mathrm{arith}})</span> of the <span class="math inline">\mathbb{V}_{\kappa_{\mathrm{site}}}</span>-small preorder category <span class="math inline">\mathbf{Th}_{\mathrm{arith}}</span> has all <span class="math inline">\mathbb{V}_{\kappa_{\mathrm{site}}}</span>-small cofiltered limits by SGA 4, Exposé I, §8.10.15, and by the dual of Proposition 8.7.3 the self-reflective functor <span class="math inline">\mathrm{GTC} := \mathbf{Pro}_{\mathbb{V}_{\kappa_{\mathrm{site}}}}(\mathrm{GTC}_0)</span> preserves cofiltered limits and constructs the terminal coalgebra <span class="math inline">\mathrm{Verity} = \mathbb{T}_\infty \in \partial\mathbf{Th}</span>.</p></li>
+</ol>
+<p><strong>Proof</strong>: (1) follows from Lurie (2009, Theorem 6.1.6.8), Kapulkin–Lumsdaine (2021), and Shulman (2019). (2) follows from standard properties of <span class="math inline">0</span>-truncation in <span class="math inline">(\infty, 1)</span>-toposes (Lurie 2009, Section 6.4). (3) follows from Chapter 9, Lemma 9.6b and Theorem 9.7. <span class="math inline">\square</span></p>
+<blockquote class="blockquote">
+<p><strong>Remark 10.5-A (Unification into a Single Higher Topos and Scope of Formalised Verification)</strong> By unifying the Foundational Axiom into a single higher topos, the topos structure of the conceptual universe is consolidated into a single standard model <span class="math inline">\mathbf{Con}_\infty = \mathrm{Sh}_\infty^{\mathbb{V}_\lambda}(\mathcal{C}, J)</span> (together with its <span class="math inline">0</span>-truncation <span class="math inline">\mathbf{Con}_{\mathrm{geom}}</span>). Note that machine-checked formalisation of all additional gauges—including the metric gauge <span class="math inline">\bar{\mathbb{R}}_+</span> of Chapter 4 and the Grove system of spheres and Giry monad measure structures of Chapter 11—within a single proof assistant (such as Lean 4 or Cubical Agda) lies beyond the scope of the present monograph and is positioned as a direction for future work (Chapter 12, Section 12.5).</p>
+</blockquote>
+<blockquote class="blockquote">
+<p><strong>Remark 10.5-B (Autonomy of the Unified Universe and Openness of Inquiry)</strong> The fact that extensional subsumption (<span class="math inline">\mathbf{Con}_{\mathrm{geom}}</span>) and higher identity, self-determination, and critique structures (<span class="math inline">\mathbf{Con}_\infty</span>) hold consistently within a single standard model, while the infinite reflective limit of arithmetic theories (<span class="math inline">\mathrm{Verity} \in \partial\mathbf{Th}</span>) remains on the external boundary beyond finite grasp, shows that the consistency of the conceptual system and its unattainability by finite theories are compatible within the same model.</p>
+</blockquote>
+<hr>
+</section>
+</section>
+<section id="inter-contextual-coordination-via-the-fundamental-adjoint-triple-and-effective-descent-theory-canonicalisation-of-monad-and-comonad" class="level2">
+<h2 class="anchored" data-anchor-id="inter-contextual-coordination-via-the-fundamental-adjoint-triple-and-effective-descent-theory-canonicalisation-of-monad-and-comonad">10.4 Inter-Contextual Coordination via the Fundamental Adjoint Triple and Effective Descent Theory (Canonicalisation of Monad and Comonad)</h2>
+<p>We canonicalise the orientations of the <strong>descent monad <span class="math inline">\mathbb{M}_f := f^*\Sigma_f</span></strong> and the <strong>descent comonad <span class="math inline">\mathbb{G}_f := f^*\Pi_f</span></strong> induced on <span class="math inline">\mathbf{Con}/X</span> by the fundamental adjoint triple <span class="math inline">\Sigma_f \dashv f^* \dashv \Pi_f</span>, and prove the monadicity and comonadicity of the pullback functor <span class="math inline">f^*</span> along an effective epimorphism <span class="math inline">f: X \twoheadrightarrow Y</span> as two independent equivalences of categories based on Beck’s conditions.</p>
+<section id="definition-10.6-bidirectional-comparison-morphisms-along-a-context-transition-morphism-f-x-to-y-descent-monad-mathbbm_f-and-descent-comonad-mathbbg_f" class="level3">
+<h3 class="anchored" data-anchor-id="definition-10.6-bidirectional-comparison-morphisms-along-a-context-transition-morphism-f-x-to-y-descent-monad-mathbbm_f-and-descent-comonad-mathbbg_f">Definition 10.6 (Bidirectional Comparison Morphisms along a Context Transition Morphism <span class="math inline">f: X \to Y</span>, Descent Monad <span class="math inline">\mathbb{M}_f</span>, and Descent Comonad <span class="math inline">\mathbb{G}_f</span>)</h3>
+<p>For an arbitrary context transition morphism <span class="math inline">f: X \to Y</span> in the topos <span class="math inline">\mathbf{Con}</span> and the fundamental adjoint triple of Chapter 2, Fact 2.3: <span class="math display">
+\Sigma_f \;\dashv\; f^* \;\dashv\; \Pi_f \;:\; \mathbf{Con}/X \;\stackrel{\longrightarrow}{\longleftarrow}\; \mathbf{Con}/Y
+</span> following the general theory of adjunctions (for <span class="math inline">L \dashv R</span>, <span class="math inline">RL</span> is a monad on the domain of <span class="math inline">L</span>, and <span class="math inline">LR</span> is a comonad on the codomain of <span class="math inline">L</span>), we define the following bidirectional coordination structures:</p>
+<ol type="1">
+<li><p><strong>Extensional–intensional comparison natural transformations on the upper context <span class="math inline">\mathbf{Con}/Y</span></strong>: For any upper-context concept <span class="math inline">B \in \mathrm{Ob}(\mathbf{Con}/Y)</span>, between the object <span class="math inline">\Sigma_f f^* B</span> obtained by pulling <span class="math inline">B</span> back along <span class="math inline">f^*</span> to <span class="math inline">X</span> and extensionally pushing it forward via the left adjoint <span class="math inline">\Sigma_f</span>, and the object <span class="math inline">\Pi_f f^* B</span> obtained by intensionally globalising it via the right adjoint <span class="math inline">\Pi_f</span>, there exists a <strong>canonical comparison sequence</strong> formed by composing the counit <span class="math inline">\varepsilon_B^{\Sigma}: \Sigma_f f^* B \to B</span> of <span class="math inline">\Sigma_f \dashv f^*</span> and the unit <span class="math inline">\eta_B^{\Pi}: B \to \Pi_f f^* B</span> of <span class="math inline">f^* \dashv \Pi_f</span>: <span class="math display">
+\Sigma_f f^* B \;\xrightarrow{\;\varepsilon_B^{\Sigma}\;}\; B \;\xrightarrow{\;\eta_B^{\Pi}\;}\; \Pi_f f^* B \qquad \text{in } \mathbf{Con}/Y
+</span></p></li>
+<li><p><strong>Descent monad <span class="math inline">\mathbb{M}_f</span> and descent comonad <span class="math inline">\mathbb{G}_f</span> on the lower context <span class="math inline">\mathbf{Con}/X</span></strong>:</p>
+<ul>
+<li><strong>Descent Monad <span class="math inline">\mathbb{M}_f</span></strong>: The <strong>monad</strong> induced on <span class="math inline">\mathbf{Con}/X</span> as the composite <span class="math inline">RL</span> of the adjunction <span class="math inline">\Sigma_f \dashv f^*</span> (with left adjoint <span class="math inline">L = \Sigma_f: \mathbf{Con}/X \to \mathbf{Con}/Y</span> and right adjoint <span class="math inline">R = f^*: \mathbf{Con}/Y \to \mathbf{Con}/X</span>): <span class="math display">
+\mathbb{M}_f \;:=\; f^* \circ \Sigma_f \;:\; \mathbf{Con}/X \longrightarrow \mathbf{Con}/X
+</span> (with unit <span class="math inline">\eta^{\mathbb{M}}: \mathrm{Id}_{\mathbf{Con}/X} \Rightarrow f^*\Sigma_f</span> and multiplication <span class="math inline">\mu^{\mathbb{M}} := f^*\varepsilon^{\Sigma}\Sigma_f: f^*\Sigma_f f^*\Sigma_f \Rightarrow f^*\Sigma_f</span>). We denote its Eilenberg–Moore category of algebras by <span class="math inline">\mathrm{Alg}(\mathbb{M}_f) = \mathrm{Alg}(f^*\Sigma_f)</span>.</li>
+<li><strong>Descent Comonad <span class="math inline">\mathbb{G}_f</span></strong>: The <strong>comonad</strong> induced on <span class="math inline">\mathbf{Con}/X</span> as the composite <span class="math inline">L'R'</span> of the adjunction <span class="math inline">f^* \dashv \Pi_f</span> (with left adjoint <span class="math inline">L' = f^*: \mathbf{Con}/Y \to \mathbf{Con}/X</span> and right adjoint <span class="math inline">R' = \Pi_f: \mathbf{Con}/X \to \mathbf{Con}/Y</span>): <span class="math display">
+\mathbb{G}_f \;:=\; f^* \circ \Pi_f \;:\; \mathbf{Con}/X \longrightarrow \mathbf{Con}/X
+</span> (with counit <span class="math inline">\varepsilon^{\mathbb{G}}: f^*\Pi_f \Rightarrow \mathrm{Id}_{\mathbf{Con}/X}</span> and comultiplication <span class="math inline">\delta^{\mathbb{G}} := f^*\eta^{\Pi}\Pi_f: f^*\Pi_f \Rightarrow f^*\Pi_f f^*\Pi_f</span>). We denote its Eilenberg–Moore category of coalgebras by <span class="math inline">\mathrm{CoAlg}(\mathbb{G}_f) = \mathrm{CoAlg}(f^*\Pi_f)</span>.</li>
+</ul></li>
+</ol>
+</section>
+<section id="theorem-10.7-monadicity-and-comonadicity-of-pullback-f-along-an-effective-epimorphism-and-the-effective-descent-theorem-bénabouroubaud-1970-joyaltierney-1984" class="level3">
+<h3 class="anchored" data-anchor-id="theorem-10.7-monadicity-and-comonadicity-of-pullback-f-along-an-effective-epimorphism-and-the-effective-descent-theorem-bénabouroubaud-1970-joyaltierney-1984">Theorem 10.7 (Monadicity and Comonadicity of Pullback <span class="math inline">f^*</span> along an Effective Epimorphism and the Effective Descent Theorem: Bénabou–Roubaud 1970; Joyal–Tierney 1984)</h3>
+<p>Suppose that a morphism <span class="math inline">f: X \twoheadrightarrow Y</span> in the topos <span class="math inline">\mathbf{Con}</span> is an <strong>effective epimorphism (regular epimorphism)</strong> (that is, <span class="math inline">f</span> is the coequalizer of its kernel pair <span class="math inline">X \times_Y X \underset{p_2}{\overset{p_1}{\rightrightarrows}} X</span>). Then the following three fundamental properties hold for the pullback functor <span class="math inline">f^*: \mathbf{Con}/Y \to \mathbf{Con}/X</span>:</p>
+<ol type="1">
+<li><p><strong>Faithfulness and conservativity of the pullback functor <span class="math inline">f^*</span></strong>: When <span class="math inline">f: X \twoheadrightarrow Y</span> is an effective epimorphism, <span class="math inline">f^*: \mathbf{Con}/Y \to \mathbf{Con}/X</span> is faithful and <strong>conservative</strong> (it reflects isomorphisms in <span class="math inline">\mathbf{Con}/X</span> back to isomorphisms in <span class="math inline">\mathbf{Con}/Y</span>). Moreover, for every <span class="math inline">B</span>, the counit <span class="math inline">\varepsilon_B^{\Sigma}: \Sigma_f f^* B \twoheadrightarrow B</span> of Definition 10.6(1) is an effective epimorphism, and the unit <span class="math inline">\eta_B^{\Pi}: B \rightarrowtail \Pi_f f^* B</span> is a monomorphism.</p></li>
+<li><p><strong>Monadicity with respect to the monad <span class="math inline">\mathbb{M}_f = f^*\Sigma_f</span> (algebraic representation of effective descent)</strong>: Since the pullback functor <span class="math inline">f^*: \mathbf{Con}/Y \to \mathbf{Con}/X</span> has a right adjoint <span class="math inline">\Pi_f</span>, it <strong>preserves all small colimits</strong>, and by (1) it is conservative. Therefore, it satisfies all hypotheses of the Crude Monadicity Theorem, and the monadic comparison functor <span class="math display">
+\Phi_{\mathbb{M}} \;:\; \mathbf{Con}/Y \;\xrightarrow{\;\simeq\;}\; \mathrm{Alg}(\mathbb{M}_f) \;=\; \mathrm{Alg}\left(f^*\Sigma_f\right), \qquad B \longmapsto \left( f^*B, \; f^*\varepsilon_B^{\Sigma}: f^*\Sigma_f f^*B \to f^*B \right)
+</span> gives an <strong>equivalence of categories</strong>. Furthermore, by the Beck–Chevalley isomorphism <span class="math inline">f^*\Sigma_f \cong \Sigma_{p_2} p_1^*</span> for the kernel-pair diagram <span class="math inline">X \times_Y X \underset{p_2}{\overset{p_1}{\rightrightarrows}} X \xrightarrow{f} Y</span>, specifying an <span class="math inline">\mathbb{M}_f</span>-algebra <span class="math inline">(A, \alpha: f^*\Sigma_f A \to A)</span> is categorically equivalent to specifying a pair consisting of an object <span class="math inline">A \in \mathrm{Ob}(\mathbf{Con}/X)</span> and an isomorphism <span class="math inline">\theta: p_1^* A \xrightarrow{\sim} p_2^* A</span> over the kernel pair satisfying the <span class="math inline">1</span>-cocycle gluing condition <span class="math inline">p_{23}^*(\theta) \circ p_{12}^*(\theta) = p_{13}^*(\theta)</span> and the unit condition <span class="math inline">\Delta^*(\theta) = \mathrm{id}_A</span> (a <strong>descent datum</strong>): <span class="math display">
+\mathbf{Con}/Y \;\xrightarrow{\;\simeq\;}\; \mathrm{Alg}\left(f^*\Sigma_f\right) \;\xrightarrow{\;\simeq\;}\; \mathbf{Desc}(f)
+</span></p></li>
+<li><p><strong>Comonadicity with respect to the comonad <span class="math inline">\mathbb{G}_f = f^*\Pi_f</span> (coalgebraic representation of effective descent)</strong>: Since the pullback functor <span class="math inline">f^*: \mathbf{Con}/Y \to \mathbf{Con}/X</span> has a left adjoint <span class="math inline">\Sigma_f</span>, it <strong>preserves all small limits</strong>, and by (1) it is conservative. Therefore, it satisfies all hypotheses of the dual Beck Comonadicity Theorem (Crude Comonadicity Theorem), and the comonadic comparison functor <span class="math display">
+\Phi_{\mathbb{G}} \;:\; \mathbf{Con}/Y \;\xrightarrow{\;\simeq\;}\; \mathrm{CoAlg}(\mathbb{G}_f) \;=\; \mathrm{CoAlg}\left(f^*\Pi_f\right), \qquad B \longmapsto \left( f^*B, \; f^*\eta_B^{\Pi}: f^*B \to f^*\Pi_f f^*B \right)
+</span> also independently gives an <strong>equivalence of categories</strong>.</p></li>
+</ol>
+<p><strong>Proof</strong>: (1) In a topos, every epimorphism is effective (regular), and by the universality of colimits under pullback (Axiom G6), effective epimorphisms are stable under pullback. If <span class="math inline">h: B_1 \to B_2</span> is a morphism in <span class="math inline">\mathbf{Con}/Y</span> such that <span class="math inline">f^*(h)</span> is an isomorphism, then its pullback to the kernel pair is also an isomorphism; since an effective epimorphism is the coequalizer of its kernel pair, uniqueness of coequalizers implies that <span class="math inline">h</span> itself is an isomorphism (hence <span class="math inline">f^*</span> is conservative). (2) The functor <span class="math inline">R = f^*: \mathbf{Con}/Y \to \mathbf{Con}/X</span> has a left adjoint <span class="math inline">L = \Sigma_f</span>, <span class="math inline">\mathbf{Con}/Y</span> has all coequalizers, <span class="math inline">f^*</span> preserves all colimits (in particular reflexive coequalizers), and <span class="math inline">f^*</span> is conservative by (1). Hence, by Beck’s Monadicity Theorem (Mac Lane 1998, Theorem VI.7.1; Johnstone 2002, A1.5.8), the comparison functor <span class="math inline">\Phi_{\mathbb{M}}: \mathbf{Con}/Y \xrightarrow{\simeq} \mathrm{Alg}(f^*\Sigma_f)</span> is an equivalence of categories. Moreover, by the Beck–Chevalley isomorphism <span class="math inline">f^*\Sigma_f A \cong \Sigma_{p_2} p_1^* A</span> for the pullback square <span class="math inline">f \circ p_1 = f \circ p_2</span> and the adjunction <span class="math inline">\Sigma_{p_2} \dashv p_2^*</span>, structure morphisms <span class="math inline">\alpha: \Sigma_{p_2} p_1^* A \to A</span> correspond bijectively to transpose morphisms <span class="math inline">\theta: p_1^* A \to p_2^* A</span>, and the monad algebra laws (unit and associativity) correspond to the unit and cocycle conditions for descent data (Bénabou–Roubaud theorem). (3) Similarly, <span class="math inline">L' = f^*: \mathbf{Con}/Y \to \mathbf{Con}/X</span> has a right adjoint <span class="math inline">R' = \Pi_f</span>, <span class="math inline">\mathbf{Con}/Y</span> has all equalizers, and <span class="math inline">f^*</span> preserves all limits (in particular equalizers) and is conservative; hence, by the dual Beck theorem (Mac Lane–Moerdijk 1992, Theorem IV.7.4), the comparison functor <span class="math inline">\Phi_{\mathbb{G}}: \mathbf{Con}/Y \xrightarrow{\simeq} \mathrm{CoAlg}(f^*\Pi_f)</span> also independently yields an equivalence of categories. <span class="math inline">\square</span></p>
+</section>
+<section id="proposition-10.8-mediation-structure-between-heterogeneous-contexts-via-coproduct-cover-juxtaposition-and-kan-extensions" class="level3">
+<h3 class="anchored" data-anchor-id="proposition-10.8-mediation-structure-between-heterogeneous-contexts-via-coproduct-cover-juxtaposition-and-kan-extensions">Proposition 10.8 (Mediation Structure between Heterogeneous Contexts via Coproduct Cover Juxtaposition and Kan Extensions)</h3>
+<p>The operation of integrating and mediating concepts (or diagrams) <span class="math inline">F_1 \in [\mathcal{C}_1, \mathbf{Con}], \, F_2 \in [\mathcal{C}_2, \mathbf{Con}]</span> over two distinct local context objects <span class="math inline">X_1, X_2 \in \mathrm{Ob}(\mathbf{Con})</span> that have no direct inclusion relation is formulated by the following two categorical constructions:</p>
+<ol type="1">
+<li><p><strong>Coproduct juxtaposition over the coproduct context <span class="math inline">X_1 \amalg X_2</span> and extensive slice equivalence</strong>: By Axiom G6 (disjointness and pullback-universality of coproducts: extensivity of toposes), the slice topos over the binary coproduct <span class="math inline">X_1 \amalg X_2</span> is canonically equivalent to the product of the respective slice toposes: <span class="math display">
+\mathbf{Con}/(X_1 \amalg X_2) \;\xrightarrow{\;\simeq\;}\; \mathbf{Con}/X_1 \times \mathbf{Con}/X_2, \qquad E \longmapsto \left( \iota_1^* E, \, \iota_2^* E \right)
+</span> (with quasi-inverse <span class="math inline">(A_1 \to X_1, \, A_2 \to X_2) \mapsto (A_1 \amalg A_2 \to X_1 \amalg X_2)</span>).</p></li>
+<li><p><strong>Formation of a mediation interval via left and right Kan extensions into a common upper small category <span class="math inline">\mathcal{D}</span></strong>: When extending diagrams <span class="math inline">F_i: \mathcal{C}_i \to \mathbf{Con}</span> (<span class="math inline">i=1,2</span>) to a common category <span class="math inline">\mathcal{D}</span> along a span of embeddings of small categories <span class="math inline">\mathcal{C}_1 \xhookrightarrow{K_1} \mathcal{D} \xhookleftarrow{K_2} \mathcal{C}_2</span>, the <strong>minimal extensional integration (free gluing)</strong> given by the coproduct of left Kan extensions <span class="math inline">\mathrm{Lan}_{K_1} F_1 \amalg \mathrm{Lan}_{K_2} F_2</span> and the <strong>maximal intensional integration (intersection of common constraints)</strong> given by the product of right Kan extensions <span class="math inline">\mathrm{Ran}_{K_1} F_1 \times \mathrm{Ran}_{K_2} F_2</span> always exist by Chapter 0, Fact 0.3, and provide boundaries bracketing every compatible mediating diagram <span class="math inline">H: \mathcal{D} \to \mathbf{Con}</span> (equipped with natural transformations <span class="math inline">F_i \Rightarrow K_i^* H</span> on the left Kan extension side or <span class="math inline">K_i^* H \Rightarrow F_i</span> on the right Kan extension side, and in particular those satisfying <span class="math inline">K_i^* H \cong F_i</span>).</p></li>
+</ol>
+<p><strong>Proof</strong>: (1) is the standard extensivity theorem for toposes following from Giraud’s Axiom G6 (Carboni–Lack–Walters 1993; Johnstone 2002, A1.4), and (2) follows immediately from the universality of the adjunctions <span class="math inline">\mathrm{Lan}_{K_i} \dashv K_i^* \dashv \mathrm{Ran}_{K_i}</span> of Chapter 0, Fact 0.3. <span class="math inline">\square</span></p>
+<blockquote class="blockquote">
+<p><strong>Remark 10.8-A (Universal Boundaries of Descent Theory and Kan Extensions)</strong> Theorem 10.7 and Proposition 10.8 formulate how local concepts and models can be integrated into a global or shared horizon. When the covering morphism <span class="math inline">f</span> is an effective epimorphism, any object equipped with descent data (satisfying the <span class="math inline">1</span>-cocycle gluing condition) is reconstructed as a global object (Effective Descent Theorem). On the other hand, in mediating heterogeneous categories with a common embedding, no single solution is uniquely determined; rather, a mediation interval is formed, bracketed by two universal boundaries: the free extensional colimit (<span class="math inline">\mathrm{Lan}</span>) and the constrained intensional limit (<span class="math inline">\mathrm{Ran}</span>).</p>
+</blockquote>
+<blockquote class="blockquote">
+<p><strong>Remark 10.8-B (Mediation of Conflicting Contexts and the Structure of Consensus)</strong> When two conceptual systems or claims standing on mutually distinct presuppositions (contexts <span class="math inline">X_1, X_2</span>) are in conflict, the procedure for mediating them corresponds to the two stages of Proposition 10.8. First, at the first stage, rather than directly reducing one context to the other, one constructs the coproduct context <span class="math inline">X_1 \amalg X_2</span> and “juxtaposes them while making explicit which context each claim depends on (extensivity of toposes).” Next, at the second stage, moving to a broader shared horizon <span class="math inline">\mathcal{D}</span>, one can provide two universal boundaries: “extensional subsumption (left Kan extension),” which encompasses the instances of both, and the “intensional consensus core (right Kan extension),” which is compatible from either context.</p>
+</blockquote>
+
+
+</section>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const toggle = window.document.createElement('button');
+      toggle.type = "button";
+      toggle.setAttribute("role", "switch");
+      toggle.setAttribute("aria-checked", "false");
+      toggle.classList.add('top-right');
+      toggle.classList.add('quarto-color-scheme-toggle');
+      toggle.setAttribute("aria-label", "Toggle dark mode");
+      toggle.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      toggle.appendChild(i);
+      // Put the toggle in a landmark of its own, so that landmark navigation
+      // can reach it.
+      //
+      // The container is always a fresh direct child of body, and the toggle is
+      // never moved into page furniture that the theme or the author controls.
+      // The toggle is positioned against the page, so any ancestor that
+      // establishes a containing block captures it: a positioned element or a
+      // grid for position: absolute, and transform, filter, will-change or
+      // contain for position: fixed. A direct child of body has none of these
+      // to inherit, and the shift when one appears is silent and visual.
+      //
+      // ARIA says a document should have at most one banner, and axe reports a
+      // duplicate whether or not the banners carry distinct labels. So use a
+      // header when the page has no banner yet, and a named region otherwise.
+      //
+      // A header is a banner wherever it sits, unless it is inside sectioning
+      // content, so this cannot just look at the children of body: a custom
+      // page layout wraps the title block header in a plain div. An explicit
+      // role="banner" always counts.
+      const sectioning = 'article, aside, main, nav, section, [role="article"], [role="complementary"], [role="main"], [role="navigation"], [role="region"]';
+      const hasBanner = Array.from(
+        window.document.querySelectorAll('header:not([role]), [role="banner"]')
+      ).some(function(el) {
+        return el.hasAttribute("role") || el.closest(sectioning) === null;
+      });
+      const container = window.document.createElement(hasBanner ? "div" : "header");
+      if (hasBanner) {
+        container.setAttribute("role", "region");
+        container.setAttribute("aria-label", "Toggle dark mode");
+      }
+      container.classList.add('quarto-color-scheme-toggle-container');
+      container.appendChild(toggle);
+      window.document.body.appendChild(container);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<nav class="page-navigation" aria-label="Page">
+  <div class="nav-page nav-page-previous">
+      <a href="../chapters/ch09.html" class="pagination-link" aria-label="Chapter 9: Univalent Higher Topos, the Self-Reflective Functor $\mathrm{GTC}$, and the Terminal Coalgebra $\mathrm{Verity}$">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-title">Chapter 9: Univalent Higher Topos, the Self-Reflective Functor <span class="math inline">\mathrm{GTC}</span>, and the Terminal Coalgebra <span class="math inline">\mathrm{Verity}</span></span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../chapters/ch11.html" class="pagination-link" aria-label="Chapter 11: Applications of General Theory of Concepts — Faithful Subsumption of Categorical Semantics and Formal Epistemology">
+        <span class="nav-page-text"><span class="chapter-title">Chapter 11: Applications of General Theory of Concepts — Faithful Subsumption of Categorical Semantics and Formal Epistemology</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

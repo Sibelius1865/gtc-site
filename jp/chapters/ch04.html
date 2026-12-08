@@ -1,0 +1,1142 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ja" xml:lang="ja"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>第4章：質と量の双対性——Nerve–Realisation 随伴と Isbell 双対 – 一般概念論（General Theory of Concepts; GTC）</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../chapters/ch05.html" rel="next">
+<link href="../chapters/ch03.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-c7249dc762bf9f52c62fb7509736123d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-9d0e0275c4d2d0170959c1642496b436.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-c7249dc762bf9f52c62fb7509736123d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "一致なし",
+    "search-matching-documents-text": "一致した文書",
+    "search-copy-link-title": "検索へのリンクをコピー",
+    "search-hide-matches-text": "追加の検索結果を非表示",
+    "search-more-match-text": "追加の検索結果",
+    "search-more-matches-text": "追加の検索結果",
+    "search-clear-button-title": "消去",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "取消",
+    "search-submit-button-title": "検索",
+    "search-label": "サーチ"
+  }
+}</script>
+
+  <script>window.backupDefine = window.define; window.define = undefined;</script><script src="https://cdn.jsdelivr.net/npm/katex@latest/dist/katex.min.js"></script>
+  <script>document.addEventListener("DOMContentLoaded", function () {
+ var mathElements = document.getElementsByClassName("math");
+ var macros = [];
+ for (var i = 0; i < mathElements.length; i++) {
+  var texText = mathElements[i].firstChild;
+  if (mathElements[i].tagName == "SPAN") {
+   katex.render(texText.data, mathElements[i], {
+    displayMode: mathElements[i].classList.contains('display'),
+    throwOnError: false,
+    macros: macros,
+    fleqn: false
+   });
+}}});
+  </script>
+  <script>window.define = window.backupDefine; window.backupDefine = undefined;</script><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@latest/dist/katex.min.css">
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="../_build_meta.css">
+<link rel="stylesheet" href="../styles.css">
+</head>
+
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">メインコンテンツにスキップ</a><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          toggle.setAttribute("aria-checked", alternate ? "true" : "false");
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+    }
+    // Hack to workaround the fact that safari doesn't
+    // properly recolor the scrollbar when toggling (#1455).
+    // Not run on load: stylesheets are set before first paint there, and
+    // scrolling would undo the scroll to a URL fragment (#14973).
+    // The one pixel nudge keeps the reader where they were.
+    const refreshSafariScrollbar = () => {
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        const scrollY = window.scrollY;
+        window.scrollTo(0, scrollY > 0 ? scrollY - 1 : 1);
+        setTimeout(() => {
+          window.scrollTo(0, scrollY);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      refreshSafariScrollbar();
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="ツールバー">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="サイドバーを切り替える" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="パンくずリスト"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/ch00.html">本編（第0章〜第12章）</a></li><li class="breadcrumb-item"><a href="../chapters/ch04.html"><span class="chapter-title">第4章：質と量の双対性——Nerve–Realisation 随伴と Isbell 双対</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="サーチ" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="ウェブサイト">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">一般概念論（General Theory of Concepts; GTC）</a> 
+        <div class="sidebar-tools-main tools-wide">
+    <a href="../../en/index.html" title="English Edition" class="quarto-navigation-tool px-1" aria-label="English Edition"><i class="bi bi-translate"></i></a>
+    <a href="https://github.com/Sibelius1865/gtc" title="ソースコード" class="quarto-navigation-tool px-1" aria-label="ソースコード"><i class="bi bi-github"></i></a>
+  <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="ダークモードの切り替え" aria-label="ダークモードの切り替え"><i class="bi"></i></button>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="サーチ"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">概要</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">本編（第0章〜第12章）</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch00.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">第0章：序論——哲学的基礎原理・基礎公理と演繹体系</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch01.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">第1章：概念の圏 <span class="math inline">\mathbf{Con}</span> の公理的基礎とトポス構造</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch02.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">第2章：文脈・ファイブレーションと内包・外延の双対性</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch03.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">第3章：類種的定義・述語化・本質の圏論化とCantor制約</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch04.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">第4章：質と量の双対性——Nerve–Realisation 随伴と Isbell 双対</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch05.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">第5章：内部論理・Kripke–Joyal意味論と排中律成立部分対象</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch06.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">第6章：批判関手・状態遷移余代数と意味の随伴構造</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch07.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">第7章：概念概念・批判概念 <span class="math inline">k</span>・強自己規定性と真理の4類型</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch08.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">第8章：分類トポス・理論空間の位相幾何学と非アーベルコホモロジー障害</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch09.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">第9章：単価高次トポス・自己反省関手 <span class="math inline">\mathrm{GTC}</span> と終余代数 <span class="math inline">\mathrm{Verity}</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch10.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">第10章：論理的パラドックスの4類型分離・標準モデルと有効降下理論</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch11.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">第11章：一般概念論の応用——圏論的意味論および形式認識論の忠実包摂</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch12.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">第12章：結論——一般概念論の公理的総括・不完全性境界と今後の課題</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">付録・文献表</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch13.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">付録：一般概念論（GTC）公理的用語辞書</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch14.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">参考文献・総合文献表（References &amp; Bibliography）</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">台帳・検証ダッシュボード</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../ledger_view.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">定理台帳・依存関係グラフ (Theorem Ledger &amp; DAG)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../verification.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">検証・実証状況 (Formal &amp; Empirical Verification)</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">目次</h2>
+   
+  <ul>
+  <li><a href="#豊穣化基底変換-mathbf2-rightleftarrows-barmathbbr_-と随伴トリプル-tau_infty-dashv-i_12-dashv-tau_0" id="toc-豊穣化基底変換-mathbf2-rightleftarrows-barmathbbr_-と随伴トリプル-tau_infty-dashv-i_12-dashv-tau_0" class="nav-link active" data-scroll-target="#豊穣化基底変換-mathbf2-rightleftarrows-barmathbbr_-と随伴トリプル-tau_infty-dashv-i_12-dashv-tau_0">4.1 豊穣化基底変換 <span class="math inline">\mathbf{2} \rightleftarrows \bar{\mathbb{R}}_+</span> と随伴トリプル <span class="math inline">\tau_{&lt;\infty} \dashv i_{12} \dashv \tau_0</span></a>
+  <ul class="collapse">
+  <li><a href="#定義-4.1lawvereの拡張非負実数モノイダル閉圏-barmathbbr_lawvere-1973" id="toc-定義-4.1lawvereの拡張非負実数モノイダル閉圏-barmathbbr_lawvere-1973" class="nav-link" data-scroll-target="#定義-4.1lawvereの拡張非負実数モノイダル閉圏-barmathbbr_lawvere-1973">定義 4.1（Lawvereの拡張非負実数モノイダル閉圏 <span class="math inline">\bar{\mathbb{R}}_+</span>：Lawvere 1973）</a></li>
+  <li><a href="#命題-4.2ブール真理値基底-mathbf2-と計量基底-barmathbbr_-の間のモノイダル随伴トリプル" id="toc-命題-4.2ブール真理値基底-mathbf2-と計量基底-barmathbbr_-の間のモノイダル随伴トリプル" class="nav-link" data-scroll-target="#命題-4.2ブール真理値基底-mathbf2-と計量基底-barmathbbr_-の間のモノイダル随伴トリプル">命題 4.2（ブール真理値基底 <span class="math inline">\mathbf{2}</span> と計量基底 <span class="math inline">\bar{\mathbb{R}}_+</span> の間のモノイダル随伴トリプル）</a></li>
+  </ul></li>
+  <li><a href="#ミクロ領域nerverealisation随伴とメゾマクロ領域barmathbbr_-豊穣isbell双対" id="toc-ミクロ領域nerverealisation随伴とメゾマクロ領域barmathbbr_-豊穣isbell双対" class="nav-link" data-scroll-target="#ミクロ領域nerverealisation随伴とメゾマクロ領域barmathbbr_-豊穣isbell双対">4.2 ミクロ領域：Nerve–Realisation随伴とメゾ・マクロ領域：<span class="math inline">\bar{\mathbb{R}}_+</span>-豊穣Isbell双対</a>
+  <ul class="collapse">
+  <li><a href="#事実-4.3nerverealisation随伴kan-1958-mac-lanemoerdijk-1992" id="toc-事実-4.3nerverealisation随伴kan-1958-mac-lanemoerdijk-1992" class="nav-link" data-scroll-target="#事実-4.3nerverealisation随伴kan-1958-mac-lanemoerdijk-1992">事実 4.3（Nerve–Realisation随伴：Kan 1958; Mac Lane–Moerdijk 1992）</a></li>
+  <li><a href="#命題-4.4豊穣isbell共役-mathcalo-dashv-mathrmspec-と-barmathbbr_-上限公式lawvere-1986-willerton-2013" id="toc-命題-4.4豊穣isbell共役-mathcalo-dashv-mathrmspec-と-barmathbbr_-上限公式lawvere-1986-willerton-2013" class="nav-link" data-scroll-target="#命題-4.4豊穣isbell共役-mathcalo-dashv-mathrmspec-と-barmathbbr_-上限公式lawvere-1986-willerton-2013">命題 4.4（豊穣Isbell共役 <span class="math inline">\mathcal{O} \dashv \mathrm{Spec}</span> と <span class="math inline">\bar{\mathbb{R}}_+</span>-上限公式：Lawvere 1986; Willerton 2013）</a></li>
+  <li><a href="#命題-4.52極離散空間-mathcalc_2-のisbell包絡による連続区間-0-1-の代数的生成" id="toc-命題-4.52極離散空間-mathcalc_2-のisbell包絡による連続区間-0-1-の代数的生成" class="nav-link" data-scroll-target="#命題-4.52極離散空間-mathcalc_2-のisbell包絡による連続区間-0-1-の代数的生成">命題 4.5（2極離散空間 <span class="math inline">\mathcal{C}_2</span> のIsbell包絡による連続区間 <span class="math inline">[0, 1]</span> の代数的生成）</a></li>
+  </ul></li>
+  <li><a href="#距離プロファイルゼロ距離核と本質表現の関手的対応" id="toc-距離プロファイルゼロ距離核と本質表現の関手的対応" class="nav-link" data-scroll-target="#距離プロファイルゼロ距離核と本質表現の関手的対応">4.3 距離プロファイル・ゼロ距離核と本質表現の関手的対応</a>
+  <ul class="collapse">
+  <li><a href="#定義-4.6距離プロファイル-l_avarepsilon-近傍切片とゼロ距離核-u_0a" id="toc-定義-4.6距離プロファイル-l_avarepsilon-近傍切片とゼロ距離核-u_0a" class="nav-link" data-scroll-target="#定義-4.6距離プロファイル-l_avarepsilon-近傍切片とゼロ距離核-u_0a">定義 4.6（距離プロファイル <span class="math inline">L_A</span>・<span class="math inline">\varepsilon</span>-近傍切片とゼロ距離核 <span class="math inline">U_0(A)</span>）</a></li>
+  <li><a href="#命題-4.7本質表現の関手的対応と基底変換-tau_0-による情報縮約" id="toc-命題-4.7本質表現の関手的対応と基底変換-tau_0-による情報縮約" class="nav-link" data-scroll-target="#命題-4.7本質表現の関手的対応と基底変換-tau_0-による情報縮約">命題 4.7（本質表現の関手的対応と基底変換 <span class="math inline">\tau_0</span> による情報縮約）</a></li>
+  </ul></li>
+  <li><a href="#単体的nerve-nbarmathbbr_-の可縮性アポリアと実数計量の局所ゲージ化更新コスト-mathrmphilo_xmathbbt" id="toc-単体的nerve-nbarmathbbr_-の可縮性アポリアと実数計量の局所ゲージ化更新コスト-mathrmphilo_xmathbbt" class="nav-link" data-scroll-target="#単体的nerve-nbarmathbbr_-の可縮性アポリアと実数計量の局所ゲージ化更新コスト-mathrmphilo_xmathbbt">4.4 単体的Nerve <span class="math inline">N(\bar{\mathbb{R}}_+)</span> の可縮性アポリアと実数計量の局所ゲージ化・更新コスト <span class="math inline">\mathrm{Philo}_X(\mathbb{T})</span></a>
+  <ul class="collapse">
+  <li><a href="#命題-4.8計量基底-barmathbbr_-の単体的nerveの可縮性と局所ゲージとしての位置づけ" id="toc-命題-4.8計量基底-barmathbbr_-の単体的nerveの可縮性と局所ゲージとしての位置づけ" class="nav-link" data-scroll-target="#命題-4.8計量基底-barmathbbr_-の単体的nerveの可縮性と局所ゲージとしての位置づけ">命題 4.8（計量基底 <span class="math inline">\bar{\mathbb{R}}_+</span> の単体的Nerveの可縮性と局所ゲージとしての位置づけ）</a></li>
+  <li><a href="#定義-4.9理論空間-mathbfth_mathrmarith-上の文脈別非退化ゲージ-d_x-と更新コスト-mathrmphilo_x" id="toc-定義-4.9理論空間-mathbfth_mathrmarith-上の文脈別非退化ゲージ-d_x-と更新コスト-mathrmphilo_x" class="nav-link" data-scroll-target="#定義-4.9理論空間-mathbfth_mathrmarith-上の文脈別非退化ゲージ-d_x-と更新コスト-mathrmphilo_x">定義 4.9（理論空間 <span class="math inline">\mathbf{Th}_{\mathrm{arith}}</span> 上の文脈別非退化ゲージ <span class="math inline">d_X</span> と更新コスト <span class="math inline">\mathrm{Philo}_X</span>）</a></li>
+  <li><a href="#命題-4.101ステップ反省更新コスト-mathrmphilo_xmathbbt-の厳密正値性" id="toc-命題-4.101ステップ反省更新コスト-mathrmphilo_xmathbbt-の厳密正値性" class="nav-link" data-scroll-target="#命題-4.101ステップ反省更新コスト-mathrmphilo_xmathbbt-の厳密正値性">命題 4.10（1ステップ反省更新コスト <span class="math inline">\mathrm{Philo}_X(\mathbb{T})</span> の厳密正値性）</a></li>
+  </ul></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="パンくずリスト"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/ch00.html">本編（第0章〜第12章）</a></li><li class="breadcrumb-item"><a href="../chapters/ch04.html"><span class="chapter-title">第4章：質と量の双対性——Nerve–Realisation 随伴と Isbell 双対</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-title">第4章：質と量の双対性——Nerve–Realisation 随伴と Isbell 双対</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>本章では、第0章の基礎公理（公理 0.1）から導出される外延的概念トポス <span class="math inline">\mathbf{Con}_{\mathrm{geom}} \simeq \tau_{\le 0}\mathbf{Con}_\infty</span> において、第0章命題0.4で導入した豊穣化基底変換（<span class="math inline">\mathbf{2} \to \mathbf{Set} \to \bar{\mathbb{R}}_+</span>）を適用し、概念の「質的構造（圏論的・位相的包摂）」と「量的構造（疑似距離・類似度勾配）」の双対性を定式化する。ここで拡張非負実数半環 <span class="math inline">\bar{\mathbb{R}}_+ = ([0, \infty], \ge, +, 0)</span> は、宇宙の大域的公理ではなく、トポスの自然数対象 <span class="math inline">N</span> から内部構成され特定の文脈における推論コストや到達距離を測定するための<strong>局所的認識論ゲージ（豊穣化基底）</strong>として導入される。</p>
+<p>この設定のもとで、(1) 命題的真偽値束 <span class="math inline">\mathbf{2}</span> と Lawvere 計量基底 <span class="math inline">\bar{\mathbb{R}}_+</span> の間の随伴トリプル <span class="math inline">\tau_{&lt;\infty} \dashv i_{12} \dashv \tau_0</span>（命題4.2）、(2) 幾何学的実現と神経関手の随伴 <span class="math inline">|\cdot| \dashv N</span> および Isbell 共役随伴 <span class="math inline">\mathcal{O} \dashv \mathrm{Spec}</span>（事実4.3・命題4.4）、(3) 通常の離散圏の神経が持つ可縮性アポリアの <span class="math inline">\bar{\mathbb{R}}_+</span>-豊穣化による解消（命題4.8）、ならびに (4) 本質表現の関手的対応（命題4.7）とメゾ領域における完備化欠損距離ゲージ <span class="math inline">\mathrm{Philo}_X(\mathbb{T})</span> の厳密正値性（命題4.10）を順次導出する。</p>
+<hr>
+<section id="豊穣化基底変換-mathbf2-rightleftarrows-barmathbbr_-と随伴トリプル-tau_infty-dashv-i_12-dashv-tau_0" class="level2">
+<h2 class="anchored" data-anchor-id="豊穣化基底変換-mathbf2-rightleftarrows-barmathbbr_-と随伴トリプル-tau_infty-dashv-i_12-dashv-tau_0">4.1 豊穣化基底変換 <span class="math inline">\mathbf{2} \rightleftarrows \bar{\mathbb{R}}_+</span> と随伴トリプル <span class="math inline">\tau_{&lt;\infty} \dashv i_{12} \dashv \tau_0</span></h2>
+<section id="定義-4.1lawvereの拡張非負実数モノイダル閉圏-barmathbbr_lawvere-1973" class="level3">
+<h3 class="anchored" data-anchor-id="定義-4.1lawvereの拡張非負実数モノイダル閉圏-barmathbbr_lawvere-1973">定義 4.1（Lawvereの拡張非負実数モノイダル閉圏 <span class="math inline">\bar{\mathbb{R}}_+</span>：Lawvere 1973）</h3>
+<p>集合 <span class="math inline">[0, \infty] = \mathbb{R}_{\ge 0} \cup \{\infty\}</span> に通常の大小関係の<strong>逆順序 <span class="math inline">\ge</span> によって射を定める薄圏</strong>（すなわち <span class="math inline">a \to b \iff a \ge b</span>。したがって <span class="math inline">\infty</span> が始対象、<span class="math inline">0</span> が終対象となる）を考え、加法 <span class="math inline">+</span> をモノイダル積 <span class="math inline">\otimes</span>、<span class="math inline">0</span> をモノイダル単位 <span class="math inline">I</span> とする対称モノイダル閉圏を <span class="math display">\bar{\mathbb{R}}_+ \;:=\; \left( [0, \infty], \, \ge, \, +, \, 0, \, \ominus \right)</span> と定義する。ここで内部ホム（切り捨て減算 / Truncated Subtraction）<span class="math inline">[a, b] := b \ominus a</span>（すなわち <span class="math inline">\ominus: \bar{\mathbb{R}}_+ \times \bar{\mathbb{R}}_+^{\mathrm{op}} \to \bar{\mathbb{R}}_+</span>、第1引数 <span class="math inline">b</span> に共変・第2引数 <span class="math inline">a</span> に反変；内部ホム表記では <span class="math inline">[-,-]: \bar{\mathbb{R}}_+^{\mathrm{op}} \times \bar{\mathbb{R}}_+ \to \bar{\mathbb{R}}_+</span>）は次式で与えられる： <span class="math display">b \ominus a \;:=\; \max(b - a, \, 0) \qquad (\text{ただし } \infty \ominus \infty = 0, \; a \ominus \infty = 0, \; \infty \ominus a = \infty \text{ for } a &lt; \infty)</span> 任意の <span class="math inline">a, b, c \in [0, \infty]</span> に対して以下の随伴同値が成立する： <span class="math display">\mathrm{Hom}_{\bar{\mathbb{R}}_+}(a + b, \, c) \;\cong\; \mathrm{Hom}_{\bar{\mathbb{R}}_+}(a, \, c \ominus b) \qquad \left(\text{すなわち } a + b \ge c \iff a \ge c \ominus b\right)</span> また、<span class="math inline">\bar{\mathbb{R}}_+</span> における圏論的積（<span class="math inline">\ge</span> に関する積）は実数順序の上限 <span class="math inline">\sup</span> であり、圏論的余積（<span class="math inline">\ge</span> に関する余積）は実数順序の下限 <span class="math inline">\inf</span> である。小 <span class="math inline">\bar{\mathbb{R}}_+</span>-豊穣圏 <span class="math inline">\mathcal{M} = (\mathrm{Ob}(\mathcal{M}), d_{\mathcal{M}})</span> とは、<span class="math inline">d_{\mathcal{M}}(x, x) = 0</span>（恒等射）と <span class="math inline">d_{\mathcal{M}}(x, y) + d_{\mathcal{M}}(y, z) \ge d_{\mathcal{M}}(x, z)</span>（射の合成＝三角不等式）を満たす<strong>Lawvere一般化計量空間（有向擬準距離空間）</strong>である。</p>
+</section>
+<section id="命題-4.2ブール真理値基底-mathbf2-と計量基底-barmathbbr_-の間のモノイダル随伴トリプル" class="level3">
+<h3 class="anchored" data-anchor-id="命題-4.2ブール真理値基底-mathbf2-と計量基底-barmathbbr_-の間のモノイダル随伴トリプル">命題 4.2（ブール真理値基底 <span class="math inline">\mathbf{2}</span> と計量基底 <span class="math inline">\bar{\mathbb{R}}_+</span> の間のモノイダル随伴トリプル）</h3>
+<p>外部（<span class="math inline">\mathbf{Set}</span> レベル）のブール真理値ポセット <span class="math inline">\mathbf{2} = (\{\bot \le \top\}, \land, \top)</span>（射は <span class="math inline">\bot \to \top</span>）と計量基底 <span class="math inline">\bar{\mathbb{R}}_+ = ([0, \infty], \ge, +, 0)</span>（射は <span class="math inline">a \ge b</span>）の間において、以下の3つの単調関手を定義する（なお <span class="math inline">\tau_{&lt;\infty}, \tau_0</span> は古典的 <span class="math inline">\mathbf{2}</span> 値であり、非ブール・トポス内部の実数対象上では <span class="math inline">r = 0 \lor r &gt; 0</span> や <span class="math inline">r &lt; \infty \lor r = \infty</span> が一般に決定不能であるため、本命題の <span class="math inline">\bar{\mathbb{R}}_+</span> は外部 <span class="math inline">\mathbf{Set}</span> レベルの計量基底として扱う）： 1. <strong>離散計量埋め込み関手 <span class="math inline">i_{12}: \mathbf{2} \to \bar{\mathbb{R}}_+</span></strong>： <span class="math display">i_{12}(\top) \;:=\; 0, \qquad i_{12}(\bot) \;:=\; \infty</span> 2. <strong>有限到達可能領域抽出関手（左随伴）<span class="math inline">\tau_{&lt;\infty}: \bar{\mathbb{R}}_+ \to \mathbf{2}</span></strong>： <span class="math display">\tau_{&lt;\infty}(r) \;:=\; \begin{cases} \top &amp; (r &lt; \infty) \\ \bot &amp; (r = \infty) \end{cases}</span> 3. <strong>ゼロ距離核抽出関手（右随伴）<span class="math inline">\tau_0: \bar{\mathbb{R}}_+ \to \mathbf{2}</span></strong>： <span class="math display">\tau_0(r) \;:=\; \begin{cases} \top &amp; (r = 0) \\ \bot &amp; (r &gt; 0) \end{cases}</span></p>
+<p>このとき、これら3つの関手は以下の順序で随伴トリプル（Adjoint Triple）を形成する： <span class="math display">\tau_{&lt;\infty} \;\dashv\; i_{12} \;\dashv\; \tau_0 \;:\; \bar{\mathbb{R}}_+ \;\stackrel{\longrightarrow}{\longleftarrow}\; \mathbf{2}</span> さらに命題0.4により、これらは前順序集合の2-圏 <span class="math inline">\mathbf{2}\text{-}\mathbf{Cat} = \mathbf{Preord}</span> とLawvere計量空間の2-圏 <span class="math inline">\bar{\mathbb{R}}_+\text{-}\mathbf{Cat} = \mathbf{LawMet}</span> の間の基底変換2-随伴トリプル <span class="math display">(\tau_{&lt;\infty})_* \;\dashv\; (i_{12})_* \;\dashv\; (\tau_0)_* \;:\; \mathbf{LawMet} \;\stackrel{\longrightarrow}{\longleftarrow}\; \mathbf{Preord}</span> を誘導する。</p>
+<p><strong>証明</strong>： 1. <strong>左随伴性 <span class="math inline">\tau_{&lt;\infty} \dashv i_{12}</span> の証明</strong>： 任意の <span class="math inline">y \in [0, \infty]</span> と <span class="math inline">x \in \{\bot, \top\}</span> に対し、<span class="math inline">\mathrm{Hom}_{\mathbf{2}}(\tau_{&lt;\infty}(y), x) \cong \mathrm{Hom}_{\bar{\mathbb{R}}_+}(y, i_{12}(x))</span>、すなわち <span class="math inline">\tau_{&lt;\infty}(y) \le_{\mathbf{2}} x \iff y \ge_{\mathbb{R}} i_{12}(x)</span> を示す。 * <span class="math inline">x = \top</span> のとき：左辺 <span class="math inline">\tau_{&lt;\infty}(y) \le \top</span> はすべての <span class="math inline">y \in [0, \infty]</span> で真であり、右辺も <span class="math inline">i_{12}(\top) = 0</span> より <span class="math inline">y \ge 0</span> となってすべての <span class="math inline">y \in [0, \infty]</span> で真である。 * <span class="math inline">x = \bot</span> のとき：左辺は <span class="math inline">\tau_{&lt;\infty}(y) \le \bot \iff \tau_{&lt;\infty}(y) = \bot \iff y = \infty</span> であり、右辺は <span class="math inline">i_{12}(\bot) = \infty</span> より <span class="math inline">y \ge \infty \iff y = \infty</span> である。よって両辺は一致し、<span class="math inline">\tau_{&lt;\infty} \dashv i_{12}</span> が成立する。 2. <strong>右随伴性 <span class="math inline">i_{12} \dashv \tau_0</span> の証明</strong>： 任意の <span class="math inline">x \in \{\bot, \top\}</span> と <span class="math inline">y \in [0, \infty]</span> に対し、<span class="math inline">\mathrm{Hom}_{\bar{\mathbb{R}}_+}(i_{12}(x), y) \cong \mathrm{Hom}_{\mathbf{2}}(x, \tau_0(y))</span>、すなわち <span class="math inline">i_{12}(x) \ge_{\mathbb{R}} y \iff x \le_{\mathbf{2}} \tau_0(y)</span> を示す。 * <span class="math inline">x = \top</span> のとき：左辺は <span class="math inline">i_{12}(\top) = 0</span> より <span class="math inline">0 \ge y \iff y = 0</span> であり、右辺は <span class="math inline">\top \le \tau_0(y) \iff \tau_0(y) = \top \iff y = 0</span> である。 * <span class="math inline">x = \bot</span> のとき：左辺は <span class="math inline">i_{12}(\bot) = \infty</span> より <span class="math inline">\infty \ge y</span> となって常に真であり、右辺 <span class="math inline">\bot \le \tau_0(y)</span> も常に真である。よって両辺は一致し、<span class="math inline">i_{12} \dashv \tau_0</span> が成立する。 3. <strong>モノイダル性と基底変換</strong>： <span class="math inline">i_{12}, \tau_{&lt;\infty}, \tau_0</span> はすべてモノイダル単位とモノイダル積を保存する強モノイダル関手であるため、命題0.4により2-随伴トリプル <span class="math inline">(\tau_{&lt;\infty})_* \dashv (i_{12})_* \dashv (\tau_0)_*</span> が誘導される。<span class="math inline">\square</span></p>
+<blockquote class="blockquote">
+<p><strong>備考 4.2-B（ゼロ距離核と有限到達領域の随伴的対比）</strong> 命題4.2における随伴トリプル <span class="math inline">\tau_{&lt;\infty} \dashv i_{12} \dashv \tau_0</span> は、概念の規定における2つの対照的な抽出操作を定式化している： 1. <strong>右随伴 <span class="math inline">\tau_0</span> による古典的定義核の抽出（情報縮約）</strong>：右随伴 <span class="math inline">\tau_0</span> は、連続的な類似度・プロトタイプ距離空間から距離が <span class="math inline">0</span> である点のみを抽出する。これは正の距離を許容せず、規定条件を満たす古典的必要十分条件としての「概念核」を抽出する操作に対応する。 2. <strong>左随伴 <span class="math inline">\tau_{&lt;\infty}</span> による有限到達可能領域の抽出（連結成分化）</strong>：一方、左随伴 <span class="math inline">\tau_{&lt;\infty}</span> は、有限の距離（<span class="math inline">r &lt; \infty</span>）で到達可能である対象をすべて真（<span class="math inline">\top</span>）へと写し、到達不能な領域（<span class="math inline">r = \infty</span>）のみを偽（<span class="math inline">\bot</span>）として切り離す。これは、距離の大小を問わずに有限の距離連鎖で連結される対象群を単一の前順序クラス（到達可能性領域）として一括抽出する操作に対応する。 中心にある埋め込み <span class="math inline">i_{12}</span>（<span class="math inline">\top \mapsto 0, \, \bot \mapsto \infty</span>）を挟んで、古典的定義核（右随伴 <span class="math inline">\tau_0</span>）と有限到達可能領域（左随伴 <span class="math inline">\tau_{&lt;\infty}</span>）が随伴トリプルとして対置される。</p>
+</blockquote>
+<hr>
+</section>
+</section>
+<section id="ミクロ領域nerverealisation随伴とメゾマクロ領域barmathbbr_-豊穣isbell双対" class="level2">
+<h2 class="anchored" data-anchor-id="ミクロ領域nerverealisation随伴とメゾマクロ領域barmathbbr_-豊穣isbell双対">4.2 ミクロ領域：Nerve–Realisation随伴とメゾ・マクロ領域：<span class="math inline">\bar{\mathbb{R}}_+</span>-豊穣Isbell双対</h2>
+<section id="事実-4.3nerverealisation随伴kan-1958-mac-lanemoerdijk-1992" class="level3">
+<h3 class="anchored" data-anchor-id="事実-4.3nerverealisation随伴kan-1958-mac-lanemoerdijk-1992">事実 4.3（Nerve–Realisation随伴：Kan 1958; Mac Lane–Moerdijk 1992）</h3>
+<p>概念の圏 <span class="math inline">\mathbf{Con}</span> と基本小サイト <span class="math inline">\mathcal{C}</span> の稠密関手 <span class="math inline">i_{\mathcal{C}}: \mathcal{C} \to \mathbf{Con}</span> に対し、米田埋め込み <span class="math inline">y: \mathcal{C} \hookrightarrow \widehat{\mathcal{C}} = [\mathcal{C}^{\mathrm{op}}, \mathbf{Set}]</span> に沿った <span class="math inline">i_{\mathcal{C}}</span> の左Kan拡張である<strong>幾何学的実現関手</strong> <span class="math inline">|-| := \mathrm{Lan}_y i_{\mathcal{C}}: \widehat{\mathcal{C}} \to \mathbf{Con}</span> と、制限米田関手である<strong>神経関手（Nerve Functor）</strong> <span class="math inline">N: \mathbf{Con} \to \widehat{\mathcal{C}}, \, X \mapsto \mathrm{Hom}_{\mathbf{Con}}(i_{\mathcal{C}}(-), X)</span> は随伴対 <span class="math inline">|-| \dashv N</span> をなす。特に <span class="math inline">\mathbf{Con} \simeq \mathrm{Sh}(\mathcal{C}, J)</span> において <span class="math inline">i_{\mathcal{C}} = \mathbf{a} \circ y</span> のとき、<span class="math inline">|-|</span> は層化関手 <span class="math inline">\mathbf{a}</span> に、<span class="math inline">N</span> は充満忠実な層包含関手 <span class="math inline">i</span> に一致する。</p>
+</section>
+<section id="命題-4.4豊穣isbell共役-mathcalo-dashv-mathrmspec-と-barmathbbr_-上限公式lawvere-1986-willerton-2013" class="level3">
+<h3 class="anchored" data-anchor-id="命題-4.4豊穣isbell共役-mathcalo-dashv-mathrmspec-と-barmathbbr_-上限公式lawvere-1986-willerton-2013">命題 4.4（豊穣Isbell共役 <span class="math inline">\mathcal{O} \dashv \mathrm{Spec}</span> と <span class="math inline">\bar{\mathbb{R}}_+</span>-上限公式：Lawvere 1986; Willerton 2013）</h3>
+<p>完備かつ余完備な対称モノイダル閉圏（Bénabou cosmos）<span class="math inline">\mathcal{V}</span> 上の豊穣小圏 <span class="math inline">\mathcal{M}</span> に対し、豊穣米田埋め込み <span class="math inline">y: \mathcal{M} \hookrightarrow [\mathcal{M}^{\mathrm{op}}, \mathcal{V}]</span> および余米田埋め込み <span class="math inline">z: \mathcal{M} \hookrightarrow [\mathcal{M}, \mathcal{V}]^{\mathrm{op}}</span> から左・右Kan拡張として定まる<strong>外延スペクトル関手</strong> <span class="math inline">\mathcal{O} := \mathrm{Lan}_y z</span> と<strong>内包スペクトル関手</strong> <span class="math inline">\mathrm{Spec} := \mathrm{Ran}_z y</span> は、以下のIsbell共役随伴（Isbell Conjugacy Adjunction）をなす： <span class="math display">\mathcal{O} \;\dashv\; \mathrm{Spec} \;:\; [\mathcal{M}^{\mathrm{op}}, \mathcal{V}] \;\stackrel{\longrightarrow}{\longleftarrow}\; [\mathcal{M}, \mathcal{V}]^{\mathrm{op}}</span> 特に <span class="math inline">\mathcal{V} = \bar{\mathbb{R}}_+</span> のとき、Lawvere計量空間 <span class="math inline">\mathcal{M} = (\mathrm{Ob}(\mathcal{M}), d_{\mathcal{M}})</span> 上の反変プロファイル <span class="math inline">\varphi: \mathcal{M}^{\mathrm{op}} \to \bar{\mathbb{R}}_+</span> と共変プロファイル <span class="math inline">\psi: \mathcal{M} \to \bar{\mathbb{R}}_+</span> に対するIsbell共役は、以下の明示的な上限公式（熱帯幾何的Legendre–Fenchel変換）で与えられる： <span class="math display">\mathcal{O}(\varphi)(c) \;=\; \sup_{x \in \mathcal{M}} \left( d_{\mathcal{M}}(x, c) \ominus \varphi(x) \right), \qquad \mathrm{Spec}(\psi)(x) \;=\; \sup_{c \in \mathcal{M}} \left( d_{\mathcal{M}}(x, c) \ominus \psi(c) \right)</span> 随伴 <span class="math inline">\mathcal{O} \dashv \mathrm{Spec}</span> の不動点部分圏 <span class="math inline">\mathcal{E}(\mathcal{M}) := \{(\varphi, \psi) \mid \mathrm{Spec}(\psi) = \varphi, \, \mathcal{O}(\varphi) = \psi\}</span>（すなわち <span class="math inline">\varphi(x) + \psi(c) \ge d_{\mathcal{M}}(x, c)</span> を満たす極小対の空間）は <span class="math inline">\mathcal{M}</span> の<strong>Isbell包絡（Tight Span）</strong>を与え、任意の表現可能プロファイル対 <span class="math inline">(d_{\mathcal{M}}(-, a), d_{\mathcal{M}}(a, -))</span> は <span class="math inline">\mathcal{E}(\mathcal{M})</span> の不動点核へ等長的に埋め込まれる。</p>
+<p><strong>証明</strong>：第0章事実0.3および定義4.1において、<span class="math inline">\bar{\mathbb{R}}_+</span> の内部ホムが切り捨て減算 <span class="math inline">v \ominus u = \max(v - u, 0)</span> であり、逆順序 <span class="math inline">\ge</span> に関するエンド（極限）が実数順序の上限 <span class="math inline">\sup</span> であることから、一般の豊穣エンド公式 <span class="math inline">\mathcal{O}(\varphi)(c) = \int_{x \in \mathcal{M}} [\varphi(x), d_{\mathcal{M}}(x, c)]_{\mathcal{V}}</span> に代入して直ちに上限公式が得られる。また表現可能対象 <span class="math inline">\varphi_a(x) = d_{\mathcal{M}}(x, a)</span> に対しては、三角不等式 <span class="math inline">d_{\mathcal{M}}(x, a) + d_{\mathcal{M}}(a, c) \ge d_{\mathcal{M}}(x, c)</span> と <span class="math inline">d_{\mathcal{M}}(a, a) = 0</span> より <span class="math inline">\mathcal{O}(\varphi_a)(c) = \sup_x (d_{\mathcal{M}}(x, c) \ominus d_{\mathcal{M}}(x, a)) = d_{\mathcal{M}}(a, c) = \psi_a(c)</span>、同様に <span class="math inline">\mathrm{Spec}(\psi_a)(x) = \varphi_a(x)</span> が成立する。<span class="math inline">\square</span></p>
+</section>
+<section id="命題-4.52極離散空間-mathcalc_2-のisbell包絡による連続区間-0-1-の代数的生成" class="level3">
+<h3 class="anchored" data-anchor-id="命題-4.52極離散空間-mathcalc_2-のisbell包絡による連続区間-0-1-の代数的生成">命題 4.5（2極離散空間 <span class="math inline">\mathcal{C}_2</span> のIsbell包絡による連続区間 <span class="math inline">[0, 1]</span> の代数的生成）</h3>
+<p>距離 <span class="math inline">d(p_0, p_1) = d(p_1, p_0) = 1, \, d(p_i, p_i) = 0</span> を持つ2点Lawvere空間 <span class="math inline">\mathcal{C}_2 = \{p_0, p_1\}</span> に対し、その <span class="math inline">\bar{\mathbb{R}}_+</span>-豊穣Isbell包絡 <span class="math inline">\mathcal{E}(\mathcal{C}_2)</span> はユークリッド閉区間 <span class="math inline">[0, 1]</span> と等長同型である： <span class="math display">\mathcal{E}(\mathcal{C}_2) \;=\; \left\{ (\varphi(p_0), \varphi(p_1)) = (t, \, 1 - t) \;\middle|\; t \in [0, 1] \right\} \;\xrightarrow{\;\sim\;}\; [0, 1]</span></p>
+<p><strong>証明</strong>：命題4.4の上限公式を2点空間 <span class="math inline">\mathcal{C}_2</span> 上の <span class="math inline">\varphi = (u, v) \in [0, \infty]^2</span> に適用すると、<span class="math inline">\mathcal{O}(\varphi) = (1 \ominus v, \, 1 \ominus u)</span> となる。不動点条件 <span class="math inline">\mathrm{Spec}(\mathcal{O}(\varphi)) = \varphi</span> は <span class="math inline">u = \max(1 - v, 0)</span> かつ <span class="math inline">v = \max(1 - u, 0)</span>、すなわち <span class="math inline">u + v = 1</span>（<span class="math inline">u, v \ge 0</span>）と同値であり、<span class="math inline">u = t \in [0, 1], \, v = 1 - t</span> と一意に表される。<span class="math inline">\square</span></p>
+<blockquote class="blockquote">
+<p><strong>備考 4.5-A（コヒーシブ 4 連随伴の局所サイト・モジュールとしての位置づけ）</strong> 一般の Grothendieck トポス <span class="math inline">\mathbf{Con}_{\mathrm{geom}} = \mathrm{Sh}(\mathcal{C}, J)</span> には定数層関手と大域切断の随伴 <span class="math inline">\Delta_0 \dashv \Gamma</span> が常に存在するが、ローヴェア（Lawvere 2007）のコヒーシブ・トポスにおける 4 連随伴 <span class="math inline">\Pi_0 \dashv \Delta_0 \dashv \Gamma \dashv \nabla</span>（および誘導される離散化コモナド <span class="math inline">\flat \dashv</span> 密着化モナド <span class="math inline">\sharp</span>）が成立するためには、サイト <span class="math inline">(\mathcal{C}, J)</span> に局所連結性や密着構造などの強い幾何学的制約が必要となる。これを基礎公理（公理 0.1）へ組み込むと離散サイトや第11章の Kripke 的形式認識論モデルへの適用一般性が損なわれるため、コヒーシブ 4 連随伴は基礎公理ではなく、連続性・空間性（質と量の弁証法や合成微分幾何学の微小量構造等）を扱う際の<strong>局所サイト仕様パラメータ（第3種モジュール）</strong>として位置づける。</p>
+</blockquote>
+<blockquote class="blockquote">
+<p><strong>備考 4.5-B（プロトタイプ理論と典型性の勾配）</strong> プロトタイプ理論では、自然言語における概念（「鳥」「家具」等）の境界は古典的な2値的境界（「属するか否か」）ではなく、中心的な典型事例（プロトタイプ）からの連続的な類似度勾配（距離）によって組織されると論じられている。命題4.5において、2つの対立する離散的極点 <span class="math inline">\mathcal{C}_2 = \{p_0, p_1\}</span> から豊穣Isbell包絡（Tight Span）によって連続区間 <span class="math inline">[0, 1]</span> が代数的に構成されることは、対立概念の間の連続的なグラデーションや典型性の濃淡構造が、豊穣圏の随伴（Isbell共役）を通じて表現され得ることを示している。</p>
+</blockquote>
+<hr>
+</section>
+</section>
+<section id="距離プロファイルゼロ距離核と本質表現の関手的対応" class="level2">
+<h2 class="anchored" data-anchor-id="距離プロファイルゼロ距離核と本質表現の関手的対応">4.3 距離プロファイル・ゼロ距離核と本質表現の関手的対応</h2>
+<section id="定義-4.6距離プロファイル-l_avarepsilon-近傍切片とゼロ距離核-u_0a" class="level3">
+<h3 class="anchored" data-anchor-id="定義-4.6距離プロファイル-l_avarepsilon-近傍切片とゼロ距離核-u_0a">定義 4.6（距離プロファイル <span class="math inline">L_A</span>・<span class="math inline">\varepsilon</span>-近傍切片とゼロ距離核 <span class="math inline">U_0(A)</span>）</h3>
+<p>Lawvere計量空間 <span class="math inline">\mathcal{M} = (\mathrm{Ob}(\mathcal{M}), d_{\mathcal{M}})</span> において、対象 <span class="math inline">A \in \mathrm{Ob}(\mathcal{M})</span> が誘導する反変米田距離プロファイルを <span class="math display">L_A \;:=\; y_{\bar{\mathbb{R}}_+}(A) \;=\; d_{\mathcal{M}}(-, A) \;:\; \mathcal{M}^{\mathrm{op}} \longrightarrow \bar{\mathbb{R}}_+</span> と記す。任意の閾値 <span class="math inline">\varepsilon \in [0, \infty)</span> に対し、部分集合 <span class="math inline">U_\varepsilon(A) := \{x \in \mathrm{Ob}(\mathcal{M}) \mid d_{\mathcal{M}}(x, A) \le \varepsilon\}</span> を <span class="math inline">A</span> の<strong><span class="math inline">\varepsilon</span>-外延近傍（プロトタイプ近傍切片）</strong>と呼ぶ。特に <span class="math inline">\varepsilon = 0</span> の切片は、命題4.2の右随伴 <span class="math inline">\tau_0: \bar{\mathbb{R}}_+ \to \mathbf{2}</span> を合成して得られる<strong>ゼロ距離核（Zero-Distance Kernel）</strong>に一致する： <span class="math display">\tau_0 \circ L_A \;:\; \mathcal{M}^{\mathrm{op}} \longrightarrow \mathbf{2}, \qquad (\tau_0 \circ L_A)(x) = \top \;\Longleftrightarrow\; d_{\mathcal{M}}(x, A) = 0 \;\Longleftrightarrow\; x \in U_0(A)</span></p>
+</section>
+<section id="命題-4.7本質表現の関手的対応と基底変換-tau_0-による情報縮約" class="level3">
+<h3 class="anchored" data-anchor-id="命題-4.7本質表現の関手的対応と基底変換-tau_0-による情報縮約">命題 4.7（本質表現の関手的対応と基底変換 <span class="math inline">\tau_0</span> による情報縮約）</h3>
+<p>概念対象 <span class="math inline">A</span> を特徴づける諸表現の間には、以下の関手的関係が成立する： 1. <strong>同一豊穣基底内における充満忠実な一対一対応</strong>： * <strong>（米田表現と神経表現の同型）</strong>：層トポス <span class="math inline">\mathbf{Con} \simeq \mathrm{Sh}(\mathcal{C}, J)</span> において、対象 <span class="math inline">A \in \mathrm{Ob}(\mathbf{Con})</span> の同型類、大域的な被規定関手 <span class="math inline">\mathrm{is}_A = y(A) \in [\mathbf{Con}^{\mathrm{op}}, \mathbf{Set}]</span> の自然同型類、および小サイト <span class="math inline">\mathcal{C}</span> 上の神経プロファイル <span class="math inline">N(A) \in \widehat{\mathcal{C}}</span> の自然同型類は、充満忠実関手 <span class="math inline">y</span> および <span class="math inline">N</span> によって一対一に対応する（事実3.4、事実4.3）。 * <strong>（計量米田表現とIsbell不動点の等長対応）</strong>：Lawvere計量空間 <span class="math inline">\mathcal{M}</span> において、対象 <span class="math inline">A \in \mathrm{Ob}(\mathcal{M})</span> の等長同型類、距離プロファイル <span class="math inline">L_A = d_{\mathcal{M}}(-, A)</span>、およびIsbell包絡 <span class="math inline">\mathcal{E}(\mathcal{M})</span> 内の表現可能不動点対 <span class="math inline">(d_{\mathcal{M}}(-, A), d_{\mathcal{M}}(A, -))</span> は、充満忠実な豊穣米田埋め込みによって一対一に対応する（命題4.4）。 * <strong>（累積的宇宙階層における階層的コード化対応）</strong>：単価宇宙階層 <span class="math inline">\{\mathcal{U}_i\}</span> において、宇宙 <span class="math inline">\mathbf{C}_i = \mathcal{U}_i</span> 上の述語族 <span class="math inline">\varphi : Z \times \mathbf{C}_i \to \Omega</span>（または作用族 <span class="math inline">\psi : Z \times \mathbf{C}_i \to \mathbf{C}_i</span>）と上位宇宙 <span class="math inline">\mathcal{U}_{i+1}</span> 内のカリー化コード <span class="math inline">\tilde{\varphi} : Z \to [\mathbf{C}_i, \Omega]</span>（<span class="math inline">\tilde{\psi} : Z \to [\mathbf{C}_i, \mathbf{C}_i]</span>）は評価射 <span class="math inline">\mathrm{ev}</span> によって一対一に対応する（定理 3.12）。 2. <strong>基底変換 <span class="math inline">\tau_0</span> に伴う非単射的射影（情報縮約）</strong>： 一方、<span class="math inline">\bar{\mathbb{R}}_+</span>-豊穣プロファイル <span class="math inline">L: \mathcal{M}^{\mathrm{op}} \to \bar{\mathbb{R}}_+</span> から命題4.2の右随伴 <span class="math inline">\tau_0: \bar{\mathbb{R}}_+ \to \mathbf{2}</span> によってゼロ距離核 <span class="math inline">U_0(L) = \tau_0 \circ L: \mathcal{M}^{\mathrm{op}} \to \mathbf{2}</span> を取り出す操作は<strong>単射ではない（情報を失う忘却的射影である）</strong>。すなわち、表現可能プロファイル <span class="math inline">L_A = d_{\mathcal{M}}(-, A)</span> に対しては <span class="math inline">A \in U_0(A)</span> によって中心点 <span class="math inline">A</span>（<span class="math inline">d(x, A)=0 \iff x \le A</span>）の論理的順序核が復元されるが、一般の異なる2つの距離プロファイル <span class="math inline">L_1 \neq L_2</span>（正の距離 <span class="math inline">d &gt; 0</span> の勾配分布のみが異なるプロファイル）は同一のゼロ距離核 <span class="math inline">\tau_0 \circ L_1 = \tau_0 \circ L_2</span> へと潰れる。</p>
+<p><strong>証明</strong>：(1)は事実3.4、事実4.3、命題4.4、および定理3.12から直ちに従う。(2) 任意の反変 <span class="math inline">\bar{\mathbb{R}}_+</span>-関手 <span class="math inline">L_1: \mathcal{M}^{\mathrm{op}} \to \bar{\mathbb{R}}_+</span>（1-Lipschitz 条件 <span class="math inline">L_1(x) \ominus L_1(y) \le d_{\mathcal{M}}(x, y)</span> を満たす）に対し、縮小係数 <span class="math inline">\lambda \in (0, 1)</span>（例えば <span class="math inline">\lambda = \frac{1}{2}</span>）による定数倍 <span class="math inline">L_2 := \frac{1}{2} L_1</span>（<span class="math inline">\frac{1}{2} \cdot \infty := \infty</span>）は、切り捨て減算の正斉次性より <span class="math display">\frac{1}{2} L_1(x) \ominus \frac{1}{2} L_1(y) \;=\; \frac{1}{2}\bigl(L_1(x) \ominus L_1(y)\bigr) \;\le\; \frac{1}{2} d_{\mathcal{M}}(x, y) \;\le\; d_{\mathcal{M}}(x, y)</span> を満たすため再び <span class="math inline">\bar{\mathbb{R}}_+</span>-関手となる。一方、<span class="math inline">\tau_0: [0, \infty] \to \{\bot, \top\}</span> は <span class="math inline">(0, \infty]</span> のすべての元を <span class="math inline">\bot</span> に写すため、すべての <span class="math inline">x \in \mathrm{Ob}(\mathcal{M})</span> で <span class="math inline">\tau_0(\frac{1}{2} L_1(x)) = \tau_0(L_1(x))</span>、すなわち <span class="math inline">(\tau_0)_*(L_2) = \tau_0 \circ L_2 = \tau_0 \circ L_1 = (\tau_0)_*(L_1)</span> が成り立つ。具体例として、命題4.5の2点Lawvere空間 <span class="math inline">\mathcal{C}_2 = \{p_0, p_1\}</span>（<span class="math inline">d(p_0, p_1) = d(p_1, p_0) = 1</span>）上で <span class="math inline">L_1 := L_{p_0} = (0, 1)</span> および <span class="math inline">L_2 := \frac{1}{2} L_1 = (0, \frac{1}{2})</span> をとれば、両者は <span class="math inline">\bar{\mathbb{R}}_+</span>-関手であって <span class="math inline">L_1 \neq L_2</span> かつ <span class="math inline">(\tau_0)_*(L_1) = (\top, \bot) = (\tau_0)_*(L_2)</span> となる。<span class="math inline">\square</span></p>
+<blockquote class="blockquote">
+<p><strong>備考 4.7-B（古典的定義核への縮約とプロトタイプ情報の不可逆性）</strong> 命題4.7(2)が示すように、連続的な距離プロファイル <span class="math inline">L_A</span> から基底変換 <span class="math inline">\tau_0</span> によってゼロ距離核 <span class="math inline">U_0(A)</span> を取り出す操作は、正の距離勾配（典型性の濃淡情報）を切り捨てる不可逆な情報縮約である。古典的な必要十分条件による定義は、この縮約された核 <span class="math inline">U_0(A)</span> のみに着目する立場に対応し、認知言語学・プロトタイプ理論が扱う典型性の勾配構造（<span class="math inline">L_A(x) = d(x, A)</span>）は、計量基底 <span class="math inline">\bar{\mathbb{R}}_+</span> を基底変換 <span class="math inline">\tau_0</span> によってブール基底 <span class="math inline">\mathbf{2}</span> へ写したときに失われる情報として位置づけられる。</p>
+</blockquote>
+<hr>
+</section>
+</section>
+<section id="単体的nerve-nbarmathbbr_-の可縮性アポリアと実数計量の局所ゲージ化更新コスト-mathrmphilo_xmathbbt" class="level2">
+<h2 class="anchored" data-anchor-id="単体的nerve-nbarmathbbr_-の可縮性アポリアと実数計量の局所ゲージ化更新コスト-mathrmphilo_xmathbbt">4.4 単体的Nerve <span class="math inline">N(\bar{\mathbb{R}}_+)</span> の可縮性アポリアと実数計量の局所ゲージ化・更新コスト <span class="math inline">\mathrm{Philo}_X(\mathbb{T})</span></h2>
+<section id="命題-4.8計量基底-barmathbbr_-の単体的nerveの可縮性と局所ゲージとしての位置づけ" class="level3">
+<h3 class="anchored" data-anchor-id="命題-4.8計量基底-barmathbbr_-の単体的nerveの可縮性と局所ゲージとしての位置づけ">命題 4.8（計量基底 <span class="math inline">\bar{\mathbb{R}}_+</span> の単体的Nerveの可縮性と局所ゲージとしての位置づけ）</h3>
+<p>定義4.1の拡張非負実数圏 <span class="math inline">\bar{\mathbb{R}}_+ = ([0, \infty], \ge)</span> に対し、単体的集合の圏 <span class="math inline">\mathbf{sSet}</span> におけるその単体的ナーブ（Simplicial Nerve）<span class="math inline">N(\bar{\mathbb{R}}_+) \in \mathrm{Ob}(\mathbf{sSet})</span> を考える。このとき以下が成立する： 1. <strong>Nerve <span class="math inline">N(\bar{\mathbb{R}}_+)</span> のホモトピー可縮性（可縮性アポリア）</strong>： 薄圏 <span class="math inline">\bar{\mathbb{R}}_+</span> は逆順序 <span class="math inline">\ge</span> に関して始対象 <span class="math inline">\infty</span>（任意の <span class="math inline">r \in [0, \infty]</span> に対して <span class="math inline">\infty \ge r</span>）および終対象 <span class="math inline">0</span>（任意の <span class="math inline">r \in [0, \infty]</span> に対して <span class="math inline">r \ge 0</span>）を持つ。したがって、その単体的ナーブ <span class="math inline">N(\bar{\mathbb{R}}_+)</span>（および幾何学的実現 <span class="math inline">|N(\bar{\mathbb{R}}_+)|</span>）はホモトピー的に<strong>可縮（Contractible）</strong>であり、連結成分は一点に同型かつすべての高次ホモトピー群が消滅する： <span class="math display">|N(\bar{\mathbb{R}}_+)| \;\simeq\; *, \qquad \pi_0\bigl(|N(\bar{\mathbb{R}}_+)|\bigr) \;\cong\; *, \qquad \pi_k\bigl(|N(\bar{\mathbb{R}}_+)|, \, 0\bigr) \;=\; 0 \quad (\forall k \ge 1)</span> 2. <strong>マクロ領域のトポロジカル未達性とメゾ領域の局所ゲージ射影の役割分担</strong>： 上記(1)により、実数直線 <span class="math inline">[0, \infty]</span> の順序位相・ホモトピー構造それ自体の中には、<span class="math inline">r &gt; 0</span> から <span class="math inline">0</span> への連続的到達を阻むトポロジカルな障害（非自明なコホモロジー類や空なパス空間）は存在しない。したがって、有限提示理論 <span class="math inline">\mathbb{T} \in \mathrm{Ob}(\mathbf{Th}_{\mathrm{arith}})</span> から理念的真理 <span class="math inline">\mathrm{Verity} = \mathbb{T}_\infty \in \partial\mathbf{Th}</span> への未達性は、実数距離に先立ってマクロ領域（第8章の非アーベルコホモロジー障害 <span class="math inline">\check{H}^2, \check{H}^1</span> および第9章定理9.8の <span class="math inline">\mathrm{Verity} \notin \mathrm{EssIm}(i_{\mathrm{Th}})</span>）によって圏論的・位相的に示される必要があり、<span class="math inline">\bar{\mathbb{R}}_+</span>-豊穣ゲージ <span class="math inline">d_X</span> は、そのマクロ領域の非同値性（<span class="math inline">\mathbb{T}_1 \not\simeq \mathbb{T}_2</span>）を個別文脈 <span class="math inline">X</span> における正のコスト値 <span class="math inline">d_X(\mathbb{T}_1, \mathbb{T}_2) &gt; 0</span> へと数値化する<strong>メゾ領域の局所評価ゲージ（Local Evaluation Gauge）</strong>として機能する。</p>
+<p><strong>証明</strong>：(1) 任意の圏 <span class="math inline">\mathcal{A}</span> が終対象 <span class="math inline">t</span>（または始対象）を持つとき、定数関手 <span class="math inline">c_t: \mathcal{A} \to \mathcal{A}, \, x \mapsto t</span> と恒等関手 <span class="math inline">\mathrm{Id}_{\mathcal{A}}</span> の間には一意な自然変換 <span class="math inline">\eta_x: x \to t</span> が存在する。単体的ナーブ関手 <span class="math inline">N: \mathbf{Cat} \to \mathbf{sSet}</span> は自然変換を単体的ホモトピー <span class="math inline">N(\mathcal{A}) \times \Delta^1 \to N(\mathcal{A})</span> へ写すため（Quillen 1973, Theorem A / Corollary 2）、<span class="math inline">N(\bar{\mathbb{R}}_+)</span> は1点単体的集合 <span class="math inline">\Delta^0 = *</span> と強変位レトラクト同値（可縮）である。(2)は(1)の直接的帰結および以下の定義4.9・命題4.10の構成による。<span class="math inline">\square</span></p>
+</section>
+<section id="定義-4.9理論空間-mathbfth_mathrmarith-上の文脈別非退化ゲージ-d_x-と更新コスト-mathrmphilo_x" class="level3">
+<h3 class="anchored" data-anchor-id="定義-4.9理論空間-mathbfth_mathrmarith-上の文脈別非退化ゲージ-d_x-と更新コスト-mathrmphilo_x">定義 4.9（理論空間 <span class="math inline">\mathbf{Th}_{\mathrm{arith}}</span> 上の文脈別非退化ゲージ <span class="math inline">d_X</span> と更新コスト <span class="math inline">\mathrm{Philo}_X</span>）</h3>
+<p>第0章定義0.9で定めた有限提示算術的理論の骨格的小圏 <span class="math inline">\mathbf{Th}_{\mathrm{arith}}</span> に対し、文脈 <span class="math inline">X</span> における理論間の翻訳・拡張コストを測るメゾ領域局所ゲージ関数 <span class="math display">d_X \;:\; \mathrm{Ob}(\mathbf{Th}_{\mathrm{arith}}) \times \mathrm{Ob}(\mathbf{Th}_{\mathrm{arith}}) \longrightarrow [0, \infty]</span> が以下のLawvereゲージ条件を満たすとする： 1. <strong>反射律と三角不等式</strong>：<span class="math inline">d_X(\mathbb{T}, \mathbb{T}) = 0</span> かつ <span class="math inline">d_X(\mathbb{T}_1, \mathbb{T}_2) + d_X(\mathbb{T}_2, \mathbb{T}_3) \ge d_X(\mathbb{T}_1, \mathbb{T}_3)</span>。 2. <strong>森田非退化性（Separation Property）</strong>： <span class="math display">d_X(\mathbb{T}_1, \mathbb{T}_2) = 0 \quad\text{かつ}\quad d_X(\mathbb{T}_2, \mathbb{T}_1) = 0 \;\Longrightarrow\; \mathbb{T}_1 \simeq \mathbb{T}_2</span> （例えば、<span class="math inline">\mathbb{T}_1</span> から <span class="math inline">\mathbb{T}_2</span> への拡張で新たに独立に追加される公理の最小Gödel記述長や、対応する分類トポス上の確率測度間のKullback–Leibler情報量・1-Wasserstein距離から誘導される非退化擬距離）。</p>
+<p>このとき、第9章定義9.6で定義される1段階自己反省拡張関手 <span class="math inline">\mathrm{GTC}_0: \mathbf{Th}_{\mathrm{arith}} \to \mathbf{Th}_{\mathrm{arith}}, \, \mathbb{T} \mapsto \mathbb{T} + \mathrm{Con}(\mathbb{T})</span> に伴う<strong>1ステップ反省更新コスト関数</strong>を次式で定義する： <span class="math display">\mathrm{Philo}_X(\mathbb{T}) \;:=\; d_X\left(\mathbb{T}, \, \mathrm{GTC}_0(\mathbb{T})\right) + d_X\left(\mathrm{GTC}_0(\mathbb{T}), \, \mathbb{T}\right) \;\in\; [0, \infty]</span></p>
+</section>
+<section id="命題-4.101ステップ反省更新コスト-mathrmphilo_xmathbbt-の厳密正値性" class="level3">
+<h3 class="anchored" data-anchor-id="命題-4.101ステップ反省更新コスト-mathrmphilo_xmathbbt-の厳密正値性">命題 4.10（1ステップ反省更新コスト <span class="math inline">\mathrm{Philo}_X(\mathbb{T})</span> の厳密正値性）</h3>
+<p>定義4.9の非退化ゲージ <span class="math inline">d_X</span> を備えた理論圏 <span class="math inline">\mathbf{Th}_{\mathrm{arith}}</span> において、任意の理論 <span class="math inline">\mathbb{T} \in \mathrm{Ob}(\mathbf{Th}_{\mathrm{arith}})</span> に対し、第9章定理9.8(1)（Gödelの第2不完全性定理による非不動点性 <span class="math inline">\mathrm{GTC}_0(\mathbb{T}) \not\simeq \mathbb{T}</span>）のもとで、常に以下の厳密不等式が成立する： <span class="math display">\mathrm{Philo}_X(\mathbb{T}) \;&gt;\; 0</span> さらに、反復列 <span class="math inline">\mathbb{T}^{(n)} := \mathrm{GTC}_0^n(\mathbb{T})</span> のすべての段階 <span class="math inline">n &lt; \omega</span> において、各ステップの更新増分は <span class="math inline">0</span> にならない（<span class="math inline">\mathrm{Philo}_X(\mathbb{T}^{(n)}) &gt; 0</span>）。</p>
+<p><strong>証明</strong>：各 <span class="math inline">\mathbb{T} \in \mathrm{Ob}(\mathbf{Th}_{\mathrm{arith}})</span> は <span class="math inline">\Sigma^0_1</span>-健全（したがって無矛盾）な有限提示算術的理論であるため、第9章定理9.8(1)により <span class="math inline">\mathrm{GTC}_0(\mathbb{T}) = \mathbb{T} + \mathrm{Con}(\mathbb{T}) \not\simeq \mathbb{T}</span> であり、任意の <span class="math inline">n &lt; \omega</span> についても帰納的に <span class="math inline">\mathbb{T}^{(n)} \in \mathrm{Ob}(\mathbf{Th}_{\mathrm{arith}})</span> ゆえ <span class="math inline">\mathbb{T}^{(n+1)} \not\simeq \mathbb{T}^{(n)}</span> が成立する。もしある <span class="math inline">n</span> で <span class="math inline">\mathrm{Philo}_X(\mathbb{T}^{(n)}) = 0</span> であれば、非負性より <span class="math inline">d_X(\mathbb{T}^{(n)}, \mathbb{T}^{(n+1)}) = 0</span> かつ <span class="math inline">d_X(\mathbb{T}^{(n+1)}, \mathbb{T}^{(n)}) = 0</span> となり、定義4.9(2)の森田非退化性から <span class="math inline">\mathbb{T}^{(n)} \simeq \mathbb{T}^{(n+1)}</span> が導かれ矛盾する。ゆえにすべての <span class="math inline">n &lt; \omega</span> で <span class="math inline">\mathrm{Philo}_X(\mathbb{T}^{(n)}) &gt; 0</span> である。<span class="math inline">\square</span></p>
+<blockquote class="blockquote">
+<p><strong>備考 4.10-A（数理構造の性質と限界）</strong> 命題4.10は「非退化ゲージ <span class="math inline">d_X</span> の定義」と「<span class="math inline">\mathrm{GTC}_0(\mathbb{T}) \not\simeq \mathbb{T}</span>」の2つから導かれる。なお、各ステップの増分 <span class="math inline">\Delta_n := \mathrm{Philo}_X(\mathbb{T}^{(n)}) &gt; 0</span> がすべての <span class="math inline">n</span> で正であることと、無限累積和 <span class="math inline">\sum_{n=0}^{\infty} \Delta_n</span> が発散するか有限値に収束するかは別の問題である（公理記述長のように <span class="math inline">\Delta_n \ge 1</span> であれば <span class="math inline">\sum \Delta_n = \infty</span> に発散し、割引距離 <span class="math inline">d_X = \sum_k 2^{-k} d_k</span> のように構成すれば有限値に収束し得る）。いずれの場合も、有限段階 <span class="math inline">N &lt; \omega</span> で更新コストが <span class="math inline">0</span> に到達して停止することはない。</p>
+</blockquote>
+<blockquote class="blockquote">
+<p><strong>備考 4.10-B（極限理論の非還元性と反省更新コストの正値性）</strong> 命題4.8（可縮性アポリア）と命題4.10は、理論の更新と極限理論 <span class="math inline">\mathrm{Verity}</span> の関係を実数距離の縮小のみに還元できない理由を示している。実数半直線 <span class="math inline">[0, \infty]</span> の順序圏のナーブ自体は可縮（<span class="math inline">|N(\bar{\mathbb{R}}_+)| \simeq *</span>）であるため、有限提示理論と極限理論の非同型性は、第9章で示される不完全性定理とPro-理論圏の極限境界構造（マクロ領域）によって導かれる。<span class="math inline">\mathrm{Philo}_X(\mathbb{T}) &gt; 0</span> は、その構造的非同型性が個別の文脈 <span class="math inline">X</span> 上の非退化ゲージに射影された際の1ステップ反省更新コストの正値性を表している。</p>
+</blockquote>
+
+
+</section>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const toggle = window.document.createElement('button');
+      toggle.type = "button";
+      toggle.setAttribute("role", "switch");
+      toggle.setAttribute("aria-checked", "false");
+      toggle.classList.add('top-right');
+      toggle.classList.add('quarto-color-scheme-toggle');
+      toggle.setAttribute("aria-label", "ダークモードの切り替え");
+      toggle.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      toggle.appendChild(i);
+      // Put the toggle in a landmark of its own, so that landmark navigation
+      // can reach it.
+      //
+      // The container is always a fresh direct child of body, and the toggle is
+      // never moved into page furniture that the theme or the author controls.
+      // The toggle is positioned against the page, so any ancestor that
+      // establishes a containing block captures it: a positioned element or a
+      // grid for position: absolute, and transform, filter, will-change or
+      // contain for position: fixed. A direct child of body has none of these
+      // to inherit, and the shift when one appears is silent and visual.
+      //
+      // ARIA says a document should have at most one banner, and axe reports a
+      // duplicate whether or not the banners carry distinct labels. So use a
+      // header when the page has no banner yet, and a named region otherwise.
+      //
+      // A header is a banner wherever it sits, unless it is inside sectioning
+      // content, so this cannot just look at the children of body: a custom
+      // page layout wraps the title block header in a plain div. An explicit
+      // role="banner" always counts.
+      const sectioning = 'article, aside, main, nav, section, [role="article"], [role="complementary"], [role="main"], [role="navigation"], [role="region"]';
+      const hasBanner = Array.from(
+        window.document.querySelectorAll('header:not([role]), [role="banner"]')
+      ).some(function(el) {
+        return el.hasAttribute("role") || el.closest(sectioning) === null;
+      });
+      const container = window.document.createElement(hasBanner ? "div" : "header");
+      if (hasBanner) {
+        container.setAttribute("role", "region");
+        container.setAttribute("aria-label", "ダークモードの切り替え");
+      }
+      container.classList.add('quarto-color-scheme-toggle-container');
+      container.appendChild(toggle);
+      window.document.body.appendChild(container);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "コピーしました");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "コピーしました");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"スクロール可能なコード","output":"スクロール可能な出力"};
+  </script>
+<nav class="page-navigation" aria-label="ページ">
+  <div class="nav-page nav-page-previous">
+      <a href="../chapters/ch03.html" class="pagination-link" aria-label="第3章：類種的定義・述語化・本質の圏論化とCantor制約">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-title">第3章：類種的定義・述語化・本質の圏論化とCantor制約</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../chapters/ch05.html" class="pagination-link" aria-label="第5章：内部論理・Kripke–Joyal意味論と排中律成立部分対象">
+        <span class="nav-page-text"><span class="chapter-title">第5章：内部論理・Kripke–Joyal意味論と排中律成立部分対象</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

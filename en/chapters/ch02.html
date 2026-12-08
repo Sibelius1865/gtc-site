@@ -1,0 +1,1268 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Chapter 2: Contexts, Fibrations, and the Duality of Intension and Extension – General Theory of Concepts (GTC)</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../chapters/ch03.html" rel="next">
+<link href="../chapters/ch01.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-c7249dc762bf9f52c62fb7509736123d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-9d0e0275c4d2d0170959c1642496b436.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-c7249dc762bf9f52c62fb7509736123d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+  <script>window.backupDefine = window.define; window.define = undefined;</script><script src="https://cdn.jsdelivr.net/npm/katex@latest/dist/katex.min.js"></script>
+  <script>document.addEventListener("DOMContentLoaded", function () {
+ var mathElements = document.getElementsByClassName("math");
+ var macros = [];
+ for (var i = 0; i < mathElements.length; i++) {
+  var texText = mathElements[i].firstChild;
+  if (mathElements[i].tagName == "SPAN") {
+   katex.render(texText.data, mathElements[i], {
+    displayMode: mathElements[i].classList.contains('display'),
+    throwOnError: false,
+    macros: macros,
+    fleqn: false
+   });
+}}});
+  </script>
+  <script>window.define = window.backupDefine; window.backupDefine = undefined;</script><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@latest/dist/katex.min.css">
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="../_build_meta.css">
+<link rel="stylesheet" href="../styles.css">
+</head>
+
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          toggle.setAttribute("aria-checked", alternate ? "true" : "false");
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+    }
+    // Hack to workaround the fact that safari doesn't
+    // properly recolor the scrollbar when toggling (#1455).
+    // Not run on load: stylesheets are set before first paint there, and
+    // scrolling would undo the scroll to a URL fragment (#14973).
+    // The one pixel nudge keeps the reader where they were.
+    const refreshSafariScrollbar = () => {
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        const scrollY = window.scrollY;
+        window.scrollTo(0, scrollY > 0 ? scrollY - 1 : 1);
+        setTimeout(() => {
+          window.scrollTo(0, scrollY);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      refreshSafariScrollbar();
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/ch00.html">Main Text (Chapters 0–12)</a></li><li class="breadcrumb-item"><a href="../chapters/ch02.html"><span class="chapter-title">Chapter 2: Contexts, Fibrations, and the Duality of Intension and Extension</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Site">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">General Theory of Concepts (GTC)</a> 
+        <div class="sidebar-tools-main tools-wide">
+    <a href="../../jp/index.html" title="日本語版 (Japanese)" class="quarto-navigation-tool px-1" aria-label="日本語版 (Japanese)"><i class="bi bi-translate"></i></a>
+    <a href="https://github.com/Sibelius1865/gtc" title="Source Code" class="quarto-navigation-tool px-1" aria-label="Source Code"><i class="bi bi-github"></i></a>
+  <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode" aria-label="Toggle dark mode"><i class="bi"></i></button>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Overview</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">Main Text (Chapters 0–12)</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch00.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Chapter 0: Introduction — Philosophical Principles, Foundational Axiom, and Deductive System</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch01.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Chapter 1: Axiomatic Foundations of the Category of Concepts <span class="math inline">\mathbf{Con}</span> and Its Topos Structure</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch02.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">Chapter 2: Contexts, Fibrations, and the Duality of Intension and Extension</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch03.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Chapter 3: Genus–Species Definition, Predication, Categorification of Essence, and the Cantor Obstruction</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch04.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Chapter 4: Duality of Quality and Quantity — Nerve–Realisation Adjunction and Isbell Duality</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch05.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Chapter 5: Internal Logic, Kripke–Joyal Semantics, and Excluded-Middle Subobjects</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch06.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Chapter 6: Critique Functors, State-Transition Coalgebras, and the Adjoint Structure of Meaning</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch07.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Chapter 7: The Concept of Concept, the Concept of Critique <span class="math inline">k</span>, Strong Self-Determinationality, and Four Types of Truth</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch08.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Chapter 8: Classifying Toposes, Topology of Theory Space, and Non-Abelian Cohomological Obstructions</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch09.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Chapter 9: Univalent Higher Topos, the Self-Reflective Functor <span class="math inline">\mathrm{GTC}</span>, and the Terminal Coalgebra <span class="math inline">\mathrm{Verity}</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch10.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Chapter 10: Fourfold Separation of Logical Paradoxes, Standard Models, and Effective Descent Theory</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch11.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Chapter 11: Applications of General Theory of Concepts — Faithful Subsumption of Categorical Semantics and Formal Epistemology</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch12.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Chapter 12: Conclusion — Axiomatic Synthesis, Incompleteness Boundaries, and Open Problems</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">Appendices &amp; Bibliography</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch13.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Appendix: Axiomatic Glossary of the General Theory of Concepts (GTC)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch14.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">References &amp; Bibliography</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">Ledger &amp; Verification Dashboard</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../ledger_view.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Theorem Ledger &amp; Dependency Graph (Theorem Ledger &amp; DAG)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../verification.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Formal &amp; Empirical Verification</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#fundamental-fibration-and-local-cartesian-closedness-fundamental-adjoint-triple" id="toc-fundamental-fibration-and-local-cartesian-closedness-fundamental-adjoint-triple" class="nav-link active" data-scroll-target="#fundamental-fibration-and-local-cartesian-closedness-fundamental-adjoint-triple">2.1 Fundamental Fibration and Local Cartesian Closedness (Fundamental Adjoint Triple)</a>
+  <ul class="collapse">
+  <li><a href="#definition-2.1-arrow-category-and-codomain-fibration" id="toc-definition-2.1-arrow-category-and-codomain-fibration" class="nav-link" data-scroll-target="#definition-2.1-arrow-category-and-codomain-fibration">Definition 2.1 (Arrow Category and Codomain Fibration)</a></li>
+  <li><a href="#definition-2.2-base-change-dependent-sum-and-dependent-product-along-a-determination-morphism" id="toc-definition-2.2-base-change-dependent-sum-and-dependent-product-along-a-determination-morphism" class="nav-link" data-scroll-target="#definition-2.2-base-change-dependent-sum-and-dependent-product-along-a-determination-morphism">Definition 2.2 (Base Change, Dependent Sum, and Dependent Product along a Determination Morphism)</a></li>
+  <li><a href="#fact-2.3-local-cartesian-closedness-of-toposes-and-the-fundamental-adjoint-triple-mac-lanemoerdijk-1992-theorem-iv.7.2" id="toc-fact-2.3-local-cartesian-closedness-of-toposes-and-the-fundamental-adjoint-triple-mac-lanemoerdijk-1992-theorem-iv.7.2" class="nav-link" data-scroll-target="#fact-2.3-local-cartesian-closedness-of-toposes-and-the-fundamental-adjoint-triple-mac-lanemoerdijk-1992-theorem-iv.7.2">Fact 2.3 (Local Cartesian Closedness of Toposes and the Fundamental Adjoint Triple: Mac Lane–Moerdijk 1992, Theorem IV.7.2)</a></li>
+  <li><a href="#corollary-2.4-contextualisationdecontextualisation-adjoint-triple-along-the-unique-morphism-_x-x-to-1-to-the-global-terminal-object" id="toc-corollary-2.4-contextualisationdecontextualisation-adjoint-triple-along-the-unique-morphism-_x-x-to-1-to-the-global-terminal-object" class="nav-link" data-scroll-target="#corollary-2.4-contextualisationdecontextualisation-adjoint-triple-along-the-unique-morphism-_x-x-to-1-to-the-global-terminal-object">Corollary 2.4 (Contextualisation–Decontextualisation Adjoint Triple along the Unique Morphism <span class="math inline">!_X: X \to 1</span> to the Global Terminal Object)</a></li>
+  <li><a href="#fact-2.5-beckchevalley-condition-and-frobenius-reciprocity-johnstone-2002-a1.5" id="toc-fact-2.5-beckchevalley-condition-and-frobenius-reciprocity-johnstone-2002-a1.5" class="nav-link" data-scroll-target="#fact-2.5-beckchevalley-condition-and-frobenius-reciprocity-johnstone-2002-a1.5">Fact 2.5 (Beck–Chevalley Condition and Frobenius Reciprocity: Johnstone 2002, A1.5)</a></li>
+  </ul></li>
+  <li><a href="#coend-and-end-density-formulas-on-a-dense-small-site-mathcalc-integral-representations-of-extension-and-intension" id="toc-coend-and-end-density-formulas-on-a-dense-small-site-mathcalc-integral-representations-of-extension-and-intension" class="nav-link" data-scroll-target="#coend-and-end-density-formulas-on-a-dense-small-site-mathcalc-integral-representations-of-extension-and-intension">2.2 Coend and End Density Formulas on a Dense Small Site <span class="math inline">\mathcal{C}</span> (Integral Representations of Extension and Intension)</a>
+  <ul class="collapse">
+  <li><a href="#definition-2.6-copower-power-and-extensionintension-functors-restricted-to-a-small-site-mathcalc" id="toc-definition-2.6-copower-power-and-extensionintension-functors-restricted-to-a-small-site-mathcalc" class="nav-link" data-scroll-target="#definition-2.6-copower-power-and-extensionintension-functors-restricted-to-a-small-site-mathcalc">Definition 2.6 (Copower, Power, and Extension/Intension Functors Restricted to a Small Site <span class="math inline">\mathcal{C}</span>)</a></li>
+  <li><a href="#proposition-2.7-dual-nexus-equations-extensional-small-coend-isomorphism-and-conditional-intensional-small-end-isomorphism" id="toc-proposition-2.7-dual-nexus-equations-extensional-small-coend-isomorphism-and-conditional-intensional-small-end-isomorphism" class="nav-link" data-scroll-target="#proposition-2.7-dual-nexus-equations-extensional-small-coend-isomorphism-and-conditional-intensional-small-end-isomorphism">Proposition 2.7 (Dual Nexus Equations — Extensional Small Coend Isomorphism and Conditional Intensional Small End Isomorphism)</a></li>
+  </ul></li>
+  <li><a href="#internal-category-as-a-theory-mathbbt-local-world-representations-barmathbbw_xmathbbt-and-the-translation-adjoint-triple" id="toc-internal-category-as-a-theory-mathbbt-local-world-representations-barmathbbw_xmathbbt-and-the-translation-adjoint-triple" class="nav-link" data-scroll-target="#internal-category-as-a-theory-mathbbt-local-world-representations-barmathbbw_xmathbbt-and-the-translation-adjoint-triple">2.3 Internal Category as a Theory <span class="math inline">\mathbb{T}</span>, Local World Representations <span class="math inline">\bar{\mathbb{W}}_X(\mathbb{T})</span>, and the Translation Adjoint Triple</a>
+  <ul class="collapse">
+  <li><a href="#definition-2.8-internal-category-as-a-theory-mathbbt-and-category-of-internal-functors" id="toc-definition-2.8-internal-category-as-a-theory-mathbbt-and-category-of-internal-functors" class="nav-link" data-scroll-target="#definition-2.8-internal-category-as-a-theory-mathbbt-and-category-of-internal-functors">Definition 2.8 (Internal Category as a Theory <span class="math inline">\mathbb{T}</span> and Category of Internal Functors)</a></li>
+  <li><a href="#definition-2.9-local-world-representation-barmathbbw_xmathbbt-in-context-x-internal-presheaf-model-category" id="toc-definition-2.9-local-world-representation-barmathbbw_xmathbbt-in-context-x-internal-presheaf-model-category" class="nav-link" data-scroll-target="#definition-2.9-local-world-representation-barmathbbw_xmathbbt-in-context-x-internal-presheaf-model-category">Definition 2.9 (Local World Representation <span class="math inline">\bar{\mathbb{W}}_X(\mathbb{T})</span> in Context <span class="math inline">X</span> [Internal Presheaf / Model Category])</a></li>
+  <li><a href="#definition-2.9b-threefold-separation-of-syntax-semantic-domain-and-interpretation-and-interpreted-theory-mathcalt-mathbbt-mathcals-m" id="toc-definition-2.9b-threefold-separation-of-syntax-semantic-domain-and-interpretation-and-interpreted-theory-mathcalt-mathbbt-mathcals-m" class="nav-link" data-scroll-target="#definition-2.9b-threefold-separation-of-syntax-semantic-domain-and-interpretation-and-interpreted-theory-mathcalt-mathbbt-mathcals-m">Definition 2.9b (Threefold Separation of Syntax, Semantic Domain, and Interpretation, and Interpreted Theory <span class="math inline">\mathcal{T} := (\mathbb{T}, \mathcal{S}, M)</span>)</a></li>
+  <li><a href="#proposition-2.10-adjoint-triple-of-world-representations-induced-by-inter-theoretic-translation-f-mathbbt_1-to-mathbbt_2" id="toc-proposition-2.10-adjoint-triple-of-world-representations-induced-by-inter-theoretic-translation-f-mathbbt_1-to-mathbbt_2" class="nav-link" data-scroll-target="#proposition-2.10-adjoint-triple-of-world-representations-induced-by-inter-theoretic-translation-f-mathbbt_1-to-mathbbt_2">Proposition 2.10 (Adjoint Triple of World Representations Induced by Inter-Theoretic Translation <span class="math inline">F: \mathbb{T}_1 \to \mathbb{T}_2</span>)</a></li>
+  </ul></li>
+  <li><a href="#existence-and-non-isomorphism-of-initial-algebras-mu-f-and-terminal-coalgebras-nu-f-for-polynomial-functors" id="toc-existence-and-non-isomorphism-of-initial-algebras-mu-f-and-terminal-coalgebras-nu-f-for-polynomial-functors" class="nav-link" data-scroll-target="#existence-and-non-isomorphism-of-initial-algebras-mu-f-and-terminal-coalgebras-nu-f-for-polynomial-functors">2.4 Existence and Non-Isomorphism of Initial Algebras <span class="math inline">\mu F</span> and Terminal Coalgebras <span class="math inline">\nu F</span> for Polynomial Functors</a>
+  <ul class="collapse">
+  <li><a href="#definition-2.11-algebras-and-coalgebras-of-an-endofunctor-initial-algebra-mu-f-and-terminal-coalgebra-nu-f" id="toc-definition-2.11-algebras-and-coalgebras-of-an-endofunctor-initial-algebra-mu-f-and-terminal-coalgebra-nu-f" class="nav-link" data-scroll-target="#definition-2.11-algebras-and-coalgebras-of-an-endofunctor-initial-algebra-mu-f-and-terminal-coalgebra-nu-f">Definition 2.11 (Algebras and Coalgebras of an Endofunctor, Initial Algebra <span class="math inline">\mu F</span>, and Terminal Coalgebra <span class="math inline">\nu F</span>)</a></li>
+  <li><a href="#proposition-2.12-existence-non-isomorphism-and-coproduct-decomposition-of-initial-algebra-and-terminal-coalgebra-for-the-polynomial-endofunctor-f_ax-1-amalg-a-times-x" id="toc-proposition-2.12-existence-non-isomorphism-and-coproduct-decomposition-of-initial-algebra-and-terminal-coalgebra-for-the-polynomial-endofunctor-f_ax-1-amalg-a-times-x" class="nav-link" data-scroll-target="#proposition-2.12-existence-non-isomorphism-and-coproduct-decomposition-of-initial-algebra-and-terminal-coalgebra-for-the-polynomial-endofunctor-f_ax-1-amalg-a-times-x">Proposition 2.12 (Existence, Non-Isomorphism, and Coproduct Decomposition of Initial Algebra and Terminal Coalgebra for the Polynomial Endofunctor <span class="math inline">F_A(X) = 1 \amalg (A \times X)</span>)</a></li>
+  </ul></li>
+  <li><a href="#mediation-structure-and-non-adjointness-between-the-unspecified-world-w-mathbf1_mathrmcat-and-regulative-truth-mathrmverity" id="toc-mediation-structure-and-non-adjointness-between-the-unspecified-world-w-mathbf1_mathrmcat-and-regulative-truth-mathrmverity" class="nav-link" data-scroll-target="#mediation-structure-and-non-adjointness-between-the-unspecified-world-w-mathbf1_mathrmcat-and-regulative-truth-mathrmverity">2.5 Mediation Structure and Non-Adjointness between the Unspecified World <span class="math inline">W = \mathbf{1}_{\mathrm{Cat}}</span> and Regulative Truth <span class="math inline">\mathrm{Verity}</span></a>
+  <ul class="collapse">
+  <li><a href="#definition-2.13-the-unspecified-world-object-w-mathbf1_mathrmcat-and-trivial-embedding" id="toc-definition-2.13-the-unspecified-world-object-w-mathbf1_mathrmcat-and-trivial-embedding" class="nav-link" data-scroll-target="#definition-2.13-the-unspecified-world-object-w-mathbf1_mathrmcat-and-trivial-embedding">Definition 2.13 (The Unspecified World Object <span class="math inline">W := \mathbf{1}_{\mathrm{Cat}}</span> and Trivial Embedding)</a></li>
+  <li><a href="#proposition-2.14-non-adjointness-and-four-stage-mediation-structure-between-the-world-w-mathbf1_mathrmcat-and-the-regulative-truth-mathrmverity-mathbbt_infty" id="toc-proposition-2.14-non-adjointness-and-four-stage-mediation-structure-between-the-world-w-mathbf1_mathrmcat-and-the-regulative-truth-mathrmverity-mathbbt_infty" class="nav-link" data-scroll-target="#proposition-2.14-non-adjointness-and-four-stage-mediation-structure-between-the-world-w-mathbf1_mathrmcat-and-the-regulative-truth-mathrmverity-mathbbt_infty">Proposition 2.14 (Non-Adjointness and Four-Stage Mediation Structure between the World <span class="math inline">W = \mathbf{1}_{\mathrm{Cat}}</span> and the Regulative Truth <span class="math inline">\mathrm{Verity} = \mathbb{T}_\infty</span>)</a></li>
+  <li><a href="#proposition-2.15-asymmetry-between-the-origin-w-mathbf1_mathrmcat-and-the-limit-mathrmverity-and-the-one-way-implication-from-unspecifiedness-of-the-world-to-plurality-of-theories" id="toc-proposition-2.15-asymmetry-between-the-origin-w-mathbf1_mathrmcat-and-the-limit-mathrmverity-and-the-one-way-implication-from-unspecifiedness-of-the-world-to-plurality-of-theories" class="nav-link" data-scroll-target="#proposition-2.15-asymmetry-between-the-origin-w-mathbf1_mathrmcat-and-the-limit-mathrmverity-and-the-one-way-implication-from-unspecifiedness-of-the-world-to-plurality-of-theories">Proposition 2.15 (Asymmetry between the Origin <span class="math inline">W = \mathbf{1}_{\mathrm{Cat}}</span> and the Limit <span class="math inline">\mathrm{Verity}</span>, and the One-Way Implication from Unspecifiedness of the World to Plurality of Theories)</a></li>
+  <li><a href="#table-2.1-asymmetry-comparison-table-between-the-initial-limit-w-mathbf1_mathrmcat-and-the-terminal-limit-mathrmverity-mathbbt_infty-in-partialmathbfth" id="toc-table-2.1-asymmetry-comparison-table-between-the-initial-limit-w-mathbf1_mathrmcat-and-the-terminal-limit-mathrmverity-mathbbt_infty-in-partialmathbfth" class="nav-link" data-scroll-target="#table-2.1-asymmetry-comparison-table-between-the-initial-limit-w-mathbf1_mathrmcat-and-the-terminal-limit-mathrmverity-mathbbt_infty-in-partialmathbfth">Table 2.1: Asymmetry Comparison Table between the Initial Limit <span class="math inline">W = \mathbf{1}_{\mathrm{Cat}}</span> and the Terminal Limit <span class="math inline">\mathrm{Verity} = \mathbb{T}_\infty \in \partial\mathbf{Th}</span></a></li>
+  <li><a href="#proposition-2.16-base-change-preservation-of-the-relative-four-term-structure-mathfrakdx-on-each-fibre-of-the-fundamental-fibration-and-symmetry-breaking-under-decontextualisation" id="toc-proposition-2.16-base-change-preservation-of-the-relative-four-term-structure-mathfrakdx-on-each-fibre-of-the-fundamental-fibration-and-symmetry-breaking-under-decontextualisation" class="nav-link" data-scroll-target="#proposition-2.16-base-change-preservation-of-the-relative-four-term-structure-mathfrakdx-on-each-fibre-of-the-fundamental-fibration-and-symmetry-breaking-under-decontextualisation">Proposition 2.16 (Base-Change Preservation of the Relative Four-Term Structure <span class="math inline">\mathfrak{D}(X)</span> on Each Fibre of the Fundamental Fibration and Symmetry Breaking under Decontextualisation)</a></li>
+  </ul></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/ch00.html">Main Text (Chapters 0–12)</a></li><li class="breadcrumb-item"><a href="../chapters/ch02.html"><span class="chapter-title">Chapter 2: Contexts, Fibrations, and the Duality of Intension and Extension</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-title">Chapter 2: Contexts, Fibrations, and the Duality of Intension and Extension</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>In this chapter, within the extensional/geometric concept topos <span class="math inline">\mathbf{Con} := \mathbf{Con}_{\mathrm{geom}} \simeq \mathrm{Sh}(\mathcal{C}, J)</span>, we formalise the fibration structure of slice categories (local context categories), the fundamental adjoint triple <span class="math inline">\Sigma_f \dashv f^* \dashv \Pi_f</span>, the density and codensity formulas of extension and intension via coends and ends restricted to a dense small site <span class="math inline">\mathcal{C}</span>, theories <span class="math inline">\mathbb{T}</span> as internal categories and local world representations <span class="math inline">\bar{\mathbb{W}}_X(\mathbb{T})</span>, the adjoint triple <span class="math inline">F_! \dashv F^* \dashv F_*</span> of inter-theoretic translations, the non-isomorphism between the initial algebra <span class="math inline">\mu F</span> and the terminal coalgebra <span class="math inline">\nu F</span> for polynomial endofunctors, and the non-adjointness between the world <span class="math inline">W = \mathbf{1}</span> as a terminal object and the limit theory <span class="math inline">\mathrm{Verity}</span>.</p>
+<hr>
+<section id="fundamental-fibration-and-local-cartesian-closedness-fundamental-adjoint-triple" class="level2">
+<h2 class="anchored" data-anchor-id="fundamental-fibration-and-local-cartesian-closedness-fundamental-adjoint-triple">2.1 Fundamental Fibration and Local Cartesian Closedness (Fundamental Adjoint Triple)</h2>
+<section id="definition-2.1-arrow-category-and-codomain-fibration" class="level3">
+<h3 class="anchored" data-anchor-id="definition-2.1-arrow-category-and-codomain-fibration">Definition 2.1 (Arrow Category and Codomain Fibration)</h3>
+<p>The arrow category whose objects are all morphisms of the category <span class="math inline">\mathbf{Con}</span> and whose morphisms are commutative squares is denoted by <span class="math inline">\mathbf{Con}^{\mathbf{2}}</span>. The functor assigning to each morphism <span class="math inline">(p: A \to X) \in \mathrm{Ob}(\mathbf{Con}^{\mathbf{2}})</span> its codomain <span class="math inline">X</span>, <span class="math display">\mathrm{cod} \;:\; \mathbf{Con}^{\mathbf{2}} \longrightarrow \mathbf{Con}, \qquad (p: A \to X) \longmapsto X,</span> is called the <strong>Fundamental Fibration (Codomain Fibration)</strong> of <span class="math inline">\mathbf{Con}</span>. For any object <span class="math inline">X \in \mathrm{Ob}(\mathbf{Con})</span>, the fibre category <span class="math inline">\mathrm{cod}^{-1}(X)</span> coincides with the slice category <span class="math inline">\mathbf{Con}/X</span> (the local category of concepts in context <span class="math inline">X</span>) defined in Chapter 1, Definition 1.3. By Axiom G1 (existence of pullbacks), <span class="math inline">\mathrm{cod}</span> forms a Grothendieck fibration.</p>
+</section>
+<section id="definition-2.2-base-change-dependent-sum-and-dependent-product-along-a-determination-morphism" class="level3">
+<h3 class="anchored" data-anchor-id="definition-2.2-base-change-dependent-sum-and-dependent-product-along-a-determination-morphism">Definition 2.2 (Base Change, Dependent Sum, and Dependent Product along a Determination Morphism)</h3>
+<p>For any determination morphism <span class="math inline">f: X \to Y</span>, we define the following three functors between the slice categories <span class="math inline">\mathbf{Con}/X</span> and <span class="math inline">\mathbf{Con}/Y</span>: 1. <strong>Base-Change Functor (Pullback Functor) <span class="math inline">f^*</span></strong>: The functor assigning to each <span class="math inline">(q: B \to Y) \in \mathrm{Ob}(\mathbf{Con}/Y)</span> its pullback along <span class="math inline">f</span>, <span class="math inline">(f^*q: X \times_Y B \to X) \in \mathrm{Ob}(\mathbf{Con}/X)</span>, determined by Axiom G1 (finite completeness): <span class="math display">f^* \;:\; \mathbf{Con}/Y \longrightarrow \mathbf{Con}/X</span> 2. <strong>Dependent Sum Functor (Covariant Composition Functor) <span class="math inline">\Sigma_f</span></strong>: The functor assigning to each <span class="math inline">(p: A \to X) \in \mathrm{Ob}(\mathbf{Con}/X)</span> the composite morphism <span class="math inline">(f \circ p: A \to Y) \in \mathrm{Ob}(\mathbf{Con}/Y)</span>: <span class="math display">\Sigma_f \;:\; \mathbf{Con}/X \longrightarrow \mathbf{Con}/Y</span> 3. <strong>Dependent Product Functor (Right Adjoint Globalisation Functor) <span class="math inline">\Pi_f</span></strong>: The functor defined as the right adjoint to the pullback functor <span class="math inline">f^*</span>: <span class="math display">\Pi_f \;:\; \mathbf{Con}/X \longrightarrow \mathbf{Con}/Y</span></p>
+</section>
+<section id="fact-2.3-local-cartesian-closedness-of-toposes-and-the-fundamental-adjoint-triple-mac-lanemoerdijk-1992-theorem-iv.7.2" class="level3">
+<h3 class="anchored" data-anchor-id="fact-2.3-local-cartesian-closedness-of-toposes-and-the-fundamental-adjoint-triple-mac-lanemoerdijk-1992-theorem-iv.7.2">Fact 2.3 (Local Cartesian Closedness of Toposes and the Fundamental Adjoint Triple: Mac Lane–Moerdijk 1992, Theorem IV.7.2)</h3>
+<p>A Grothendieck topos (and any elementary topos) <span class="math inline">\mathbf{Con}</span> is <strong>Locally Cartesian Closed</strong>. That is, for any morphism <span class="math inline">f: X \to Y</span>, the slice categories <span class="math inline">\mathbf{Con}/X</span> and <span class="math inline">\mathbf{Con}/Y</span> are also toposes, and the functors of Definition 2.2 always form the following <strong>Fundamental Adjoint Triple</strong>: <span class="math display">\Sigma_f \;\dashv\; f^* \;\dashv\; \Pi_f \;:\; \mathbf{Con}/X \;\stackrel{\longrightarrow}{\longleftarrow}\; \mathbf{Con}/Y</span> In particular, because the pullback functor <span class="math inline">f^*</span> possesses both a left adjoint <span class="math inline">\Sigma_f</span> and a right adjoint <span class="math inline">\Pi_f</span>, it <strong>preserves all small limits and all small colimits</strong>. Moreover, between the subobject lattices (complete Heyting algebras) of each slice object, an adjoint triple of existential quantification, inverse image, and universal quantification is induced: <span class="math display">\exists_f \;\dashv\; f^* \;\dashv\; \forall_f \;:\; \mathrm{Sub}(X) \;\stackrel{\longrightarrow}{\longleftarrow}\; \mathrm{Sub}(Y)</span></p>
+</section>
+<section id="corollary-2.4-contextualisationdecontextualisation-adjoint-triple-along-the-unique-morphism-_x-x-to-1-to-the-global-terminal-object" class="level3">
+<h3 class="anchored" data-anchor-id="corollary-2.4-contextualisationdecontextualisation-adjoint-triple-along-the-unique-morphism-_x-x-to-1-to-the-global-terminal-object">Corollary 2.4 (Contextualisation–Decontextualisation Adjoint Triple along the Unique Morphism <span class="math inline">!_X: X \to 1</span> to the Global Terminal Object)</h3>
+<p>Setting <span class="math inline">Y = 1</span> (the global terminal object, <span class="math inline">\mathbf{Con}/1 \simeq \mathbf{Con}</span>) and <span class="math inline">f = {!_X}: X \to 1</span> in Fact 2.3, the <strong>Contextualisation Functor (Restriction Functor)</strong> <span class="math display">F_X \;:=\; {!_X}^* \;:\; \mathbf{Con} \longrightarrow \mathbf{Con}/X, \qquad B \longmapsto (B \times X \xrightarrow{\pi_2} X)</span> possesses as its left adjoint the <strong>Extensional Critique Functor (Extensional Decontextualisation Functor)</strong> <span class="math inline">K_X^{\exists} := \Sigma_{!_X}</span> and as its right adjoint the <strong>Intensional Necessitation Functor (Intensional Decontextualisation Functor)</strong> <span class="math inline">K_X^{\forall} := \Pi_{!_X}</span>, forming the following adjoint triple: <span class="math display">K_X^{\exists} \;\dashv\; F_X \;\dashv\; K_X^{\forall} \;:\; \mathbf{Con}/X \;\stackrel{\longrightarrow}{\longleftarrow}\; \mathbf{Con}</span> Here, for any object <span class="math inline">B \in \mathrm{Ob}(\mathbf{Con})</span>, <span class="math display">K_X^{\exists}(F_X(B)) \;=\; B \times X, \qquad K_X^{\forall}(F_X(B)) \;\cong\; B^X</span> hold.</p>
+<p><strong>Proof</strong>: Under <span class="math inline">\mathbf{Con}/1 \simeq \mathbf{Con}</span>, the pullback of <span class="math inline">B \to 1</span> along <span class="math inline">!_X: X \to 1</span> is the second projection <span class="math inline">\pi_2: B \times X \to X</span>. Since the left adjoint <span class="math inline">\Sigma_{!_X}</span> post-composes the codomain of a morphism with <span class="math inline">!_X</span> into <span class="math inline">1</span>, we obtain <span class="math inline">\Sigma_{!_X}(B \times X \xrightarrow{\pi_2} X) = B \times X</span>. Furthermore, for any <span class="math inline">A \in \mathrm{Ob}(\mathbf{Con})</span>, Cartesian closedness (Axiom G3) yields <span class="math display">\mathrm{Hom}_{\mathbf{Con}}(A, \, K_X^{\forall}(F_X(B))) \;\cong\; \mathrm{Hom}_{\mathbf{Con}/X}(F_X(A), \, F_X(B)) \;\cong\; \mathrm{Hom}_{\mathbf{Con}}(A \times X, \, B) \;\cong\; \mathrm{Hom}_{\mathbf{Con}}(A, \, B^X)</span> naturally in <span class="math inline">A</span>, whence <span class="math inline">K_X^{\forall}(F_X(B)) \cong B^X</span> follows by the Yoneda lemma. <span class="math inline">\square</span></p>
+</section>
+<section id="fact-2.5-beckchevalley-condition-and-frobenius-reciprocity-johnstone-2002-a1.5" class="level3">
+<h3 class="anchored" data-anchor-id="fact-2.5-beckchevalley-condition-and-frobenius-reciprocity-johnstone-2002-a1.5">Fact 2.5 (Beck–Chevalley Condition and Frobenius Reciprocity: Johnstone 2002, A1.5)</h3>
+<p>For any pullback square in the topos <span class="math inline">\mathbf{Con}</span>, <span class="math display">\begin{array}{ccc}
+P &amp; \xrightarrow{\quad q \quad} &amp; X \\
+\mathllap{p\;} \Bigg\downarrow &amp; \begin{array}{cc}{\LARGE \lrcorner} &amp; \qquad \\ \phantom{x} &amp;\end{array} &amp; \Bigg\downarrow \mathrlap{\;f} \\
+Y &amp; \xrightarrow[\quad g \quad]{} &amp; Z
+\end{array}</span> the following two fundamental identities hold: 1. <strong>Beck–Chevalley Condition (Commutativity of Adjoints with Pullbacks)</strong>: <span class="math display">\Sigma_p \circ q^* \;\cong\; g^* \circ \Sigma_f, \qquad \Pi_p \circ q^* \;\cong\; g^* \circ \Pi_f</span> (In particular, on subobject lattices, <span class="math inline">\exists_p(q^*(A)) = g^*(\exists_f(A))</span> and <span class="math inline">\forall_p(q^*(A)) = g^*(\forall_f(A))</span> hold.) 2. <strong>Frobenius Reciprocity (Intuitionistic Distributivity Law)</strong>: For any morphism <span class="math inline">f: X \to Y</span> and objects <span class="math inline">A \in \mathrm{Ob}(\mathbf{Con}/X)</span> and <span class="math inline">B \in \mathrm{Ob}(\mathbf{Con}/Y)</span>, the following natural isomorphism holds with respect to the product <span class="math inline">\times_Y</span> in the slice category: <span class="math display">\Sigma_f\left( A \times_X f^*B \right) \;\xrightarrow{\;\sim\;}\; \left(\Sigma_f A\right) \times_Y B</span> (On subobject lattices, <span class="math inline">\exists_f(P \land f^*Q) = \exists_f(P) \land Q</span> holds.)</p>
+<blockquote class="blockquote">
+<p><strong>Remark 2.5-B (Relativity of Contexts and Coherence under Base Change)</strong> 1. <strong>Negation of a Presuppositionless Viewpoint and the Fibration of Contexts</strong>: Against the “absolute observation point independent of any context” often presupposed by modern epistemology, the fundamental fibration <span class="math inline">\mathrm{cod}: \mathbf{Con}^{\mathbf{2}} \to \mathbf{Con}</span> expresses context-dependence (the hermeneutic condition) according to which every conceptual determination and judgement holds only as a fibre <span class="math inline">\mathbf{Con}/X</span> over a specific presupposed context (base object <span class="math inline">X</span>). 2. <strong>Coherence of Base Change and Frobenius Reciprocity</strong>: Context relativity does not imply unconstrained relativism. The Beck–Chevalley condition of Fact 2.5 establishes an invariance condition for inter-contextual transformations: when different contexts <span class="math inline">X, Y</span> are connected via a common pullback <span class="math inline">P</span>, the operation of “shifting context and then quantifying/generalising” and the operation of “quantifying/generalising and then shifting context” coincide up to natural isomorphism. Furthermore, Frobenius reciprocity guarantees that if a presupposition <span class="math inline">B</span> holding in a higher context <span class="math inline">Y</span> is pulled back to a lower context <span class="math inline">X</span> to form a conjunction (<span class="math inline">A \times_X f^*B</span>) and then pushed back up to the higher context via <span class="math inline">\Sigma_f</span>, the conjunctive structure with the original presupposition <span class="math inline">B</span> is preserved intact.</p>
+</blockquote>
+<hr>
+</section>
+</section>
+<section id="coend-and-end-density-formulas-on-a-dense-small-site-mathcalc-integral-representations-of-extension-and-intension" class="level2">
+<h2 class="anchored" data-anchor-id="coend-and-end-density-formulas-on-a-dense-small-site-mathcalc-integral-representations-of-extension-and-intension">2.2 Coend and End Density Formulas on a Dense Small Site <span class="math inline">\mathcal{C}</span> (Integral Representations of Extension and Intension)</h2>
+<p>Coends and ends over the entire large category <span class="math inline">\mathbf{Con}</span> do not exist in general due to size issues; however, by restricting the indexing category to the <strong>dense small site <span class="math inline">\mathcal{C}</span></strong> of basic contexts fixed by Axiom 1.1 (with embedding <span class="math inline">i_{\mathcal{C}}: \mathcal{C} \to \mathbf{Con}</span>), integral representations hold that express any object <span class="math inline">X \in \mathrm{Ob}(\mathbf{Con})</span> as an extensional colimit and an intensional limit.</p>
+<section id="definition-2.6-copower-power-and-extensionintension-functors-restricted-to-a-small-site-mathcalc" class="level3">
+<h3 class="anchored" data-anchor-id="definition-2.6-copower-power-and-extensionintension-functors-restricted-to-a-small-site-mathcalc">Definition 2.6 (Copower, Power, and Extension/Intension Functors Restricted to a Small Site <span class="math inline">\mathcal{C}</span>)</h3>
+<p>For a small set <span class="math inline">S \in \mathrm{Ob}(\mathbf{Set})</span> and an object <span class="math inline">A \in \mathrm{Ob}(\mathbf{Con})</span>, the coproduct of <span class="math inline">S</span> copies of <span class="math inline">A</span> is defined as the <strong>Copower (Tensor)</strong> <span class="math inline">S \odot A := \coprod_{s \in S} A</span>, and the product as the <strong>Power (Cotensor)</strong> <span class="math inline">A^S := \prod_{s \in S} A</span>. For any <span class="math inline">A, B \in \mathrm{Ob}(\mathbf{Con})</span>, these satisfy the adjoint isomorphisms: <span class="math display">\mathrm{Hom}_{\mathbf{Con}}(S \odot A, \, B) \;\cong\; \mathrm{Hom}_{\mathbf{Set}}(S, \, \mathrm{Hom}_{\mathbf{Con}}(A, B)) \;\cong\; \mathrm{Hom}_{\mathbf{Con}}(A, \, B^S)</span> With respect to the dense functor <span class="math inline">i_{\mathcal{C}}: \mathcal{C} \to \mathbf{Con}</span> of the basic small site <span class="math inline">\mathcal{C}</span>, the <strong>Restricted Yoneda Profile (Extensional Profile)</strong> of an object <span class="math inline">X \in \mathrm{Ob}(\mathbf{Con})</span> is defined by <span class="math display">y_{\mathcal{C}}(X) \;:=\; \mathrm{Hom}_{\mathbf{Con}}(i_{\mathcal{C}}(-), X) \;:\; \mathcal{C}^{\mathrm{op}} \longrightarrow \mathbf{Set},</span> and with respect to a small subcategory <span class="math inline">\mathcal{D} \subset \mathbf{Con}</span> (inclusion <span class="math inline">j_{\mathcal{D}}: \mathcal{D} \hookrightarrow \mathbf{Con}</span>), the <strong>Restricted Co-Yoneda Profile (Intensional Profile)</strong> is denoted by <span class="math display">z_{\mathcal{D}}(X) \;:=\; \mathrm{Hom}_{\mathbf{Con}}(X, j_{\mathcal{D}}(-)) \;:\; \mathcal{D} \longrightarrow \mathbf{Set}.</span></p>
+</section>
+<section id="proposition-2.7-dual-nexus-equations-extensional-small-coend-isomorphism-and-conditional-intensional-small-end-isomorphism" class="level3">
+<h3 class="anchored" data-anchor-id="proposition-2.7-dual-nexus-equations-extensional-small-coend-isomorphism-and-conditional-intensional-small-end-isomorphism">Proposition 2.7 (Dual Nexus Equations — Extensional Small Coend Isomorphism and Conditional Intensional Small End Isomorphism)</h3>
+<p>Let <span class="math inline">\mathbf{Con}</span> be a Grothendieck topos. For any object <span class="math inline">X \in \mathrm{Ob}(\mathbf{Con})</span>, the following hold: 1. <strong>Extensional Small Coend Isomorphism (Density Formula)</strong>: When <span class="math inline">i_{\mathcal{C}}: \mathcal{C} \hookrightarrow \mathbf{Con}</span> is a small full dense subcategory (i.e., the restricted Yoneda functor <span class="math inline">N_{\mathcal{C}} = y_{\mathcal{C}}: \mathbf{Con} \to [\mathcal{C}^{\mathrm{op}}, \mathbf{Set}]</span> is fully faithful), the canonical counit morphism <span class="math display">\varepsilon_X^{\mathcal{C}} \;:\; \mathrm{Ext}_{\mathcal{C}}(X) \;:=\; \int^{C \in \mathcal{C}} \mathrm{Hom}_{\mathbf{Con}}(i_{\mathcal{C}}(C), X) \odot i_{\mathcal{C}}(C) \;\xrightarrow{\;\sim\;}\; X</span> is an isomorphism. 2. <strong>Intensional Small End Comparison Morphism and Codensity Condition (Codensity Formula)</strong>: For any small full subcategory <span class="math inline">j_{\mathcal{D}}: \mathcal{D} \hookrightarrow \mathbf{Con}</span>, the small end <span class="math display">T_{\mathcal{D}}(X) \;:=\; \mathrm{Int}_{\mathcal{D}}(X) \;:=\; \int_{D \in \mathcal{D}} j_{\mathcal{D}}(D)^{\mathrm{Hom}_{\mathbf{Con}}(X, j_{\mathcal{D}}(D))}</span> and the canonical comparison morphism <span class="math inline">\eta_X^{\mathcal{D}}: X \to T_{\mathcal{D}}(X)</span> exist. A necessary and sufficient condition for <span class="math inline">\eta_X^{\mathcal{D}}</span> to be an isomorphism for all <span class="math inline">X \in \mathrm{Ob}(\mathbf{Con})</span> is that <span class="math inline">j_{\mathcal{D}}</span> be a full codense subcategory (i.e., the restricted co-Yoneda functor <span class="math inline">M_{\mathcal{D}} = z_{\mathcal{D}}: \mathbf{Con} \to [\mathcal{D}, \mathbf{Set}]^{\mathrm{op}}</span> is fully faithful) (Kelly 1982, Theorem 5.13).</p>
+<p><strong>Proof</strong>: (1) Since <span class="math inline">\mathcal{C}</span> is a small category and <span class="math inline">\mathbf{Con}</span> is small cocomplete (Axiom G5), the coend on the left-hand side exists as an object of <span class="math inline">\mathbf{Con}</span> by Chapter 0, Fact 0.3. For any object <span class="math inline">Y \in \mathrm{Ob}(\mathbf{Con})</span>, by the colimit-preserving property of the hom-functor, the adjoint isomorphism of Definition 2.6, and the full faithfulness of <span class="math inline">N_{\mathcal{C}}</span>, we have <span class="math display">\begin{aligned}
+\mathrm{Hom}_{\mathbf{Con}}\left( \int^{C \in \mathcal{C}} \mathrm{Hom}_{\mathbf{Con}}(i_{\mathcal{C}}(C), X) \odot i_{\mathcal{C}}(C), \; Y \right)
+&amp;\cong \int_{C \in \mathcal{C}} \mathrm{Hom}_{\mathbf{Set}}\left( \mathrm{Hom}_{\mathbf{Con}}(i_{\mathcal{C}}(C), X), \; \mathrm{Hom}_{\mathbf{Con}}(i_{\mathcal{C}}(C), Y) \right) \\
+&amp;\cong \mathrm{Nat}\left( N_{\mathcal{C}}(X), \, N_{\mathcal{C}}(Y) \right) \;\cong\; \mathrm{Hom}_{\mathbf{Con}}(X, Y),
+\end{aligned}</span> so by the Yoneda lemma, <span class="math inline">\varepsilon_X^{\mathcal{C}}</span> is an isomorphism. (2) Since <span class="math inline">\mathcal{D}</span> is a small category and <span class="math inline">\mathbf{Con}</span> is small complete (Axiom G5), the small end <span class="math inline">T_{\mathcal{D}}(X)</span> and the canonical comparison morphism <span class="math inline">\eta_X^{\mathcal{D}}: X \to T_{\mathcal{D}}(X)</span> always exist by Chapter 0, Fact 0.3. For any object <span class="math inline">W \in \mathrm{Ob}(\mathbf{Con})</span>, <span class="math display">\mathrm{Hom}_{\mathbf{Con}}\left(W, \, T_{\mathcal{D}}(X)\right) \;\cong\; \int_{D \in \mathcal{D}} \mathrm{Hom}_{\mathbf{Set}}\left(\mathrm{Hom}_{\mathbf{Con}}(X, j_{\mathcal{D}}(D)), \, \mathrm{Hom}_{\mathbf{Con}}(W, j_{\mathcal{D}}(D))\right) \;\cong\; \mathrm{Nat}\left(M_{\mathcal{D}}(X), \, M_{\mathcal{D}}(W)\right)</span> holds, and <span class="math inline">(\eta_X^{\mathcal{D}})_*</span> coincides with the induced map on natural transformations <span class="math inline">\mathrm{Hom}_{\mathbf{Con}}(W, X) \to \mathrm{Nat}(M_{\mathcal{D}}(X), M_{\mathcal{D}}(W))</span>. Therefore, by the Yoneda lemma and Kelly (1982, Theorem 5.13), <span class="math inline">\eta_X^{\mathcal{D}}</span> being an isomorphism for all <span class="math inline">X</span> is equivalent to <span class="math inline">M_{\mathcal{D}}: \mathbf{Con} \to [\mathcal{D}, \mathbf{Set}]^{\mathrm{op}}</span> being fully faithful (codensity of <span class="math inline">j_{\mathcal{D}}</span>). <span class="math inline">\square</span></p>
+<blockquote class="blockquote">
+<p><strong>Remark 2.7-A (Mathematical Properties and Limitations)</strong> In Proposition 2.7, the integration variable <span class="math inline">U</span> of the coend ranges over the dense small site <span class="math inline">\mathcal{C}</span>, and the integration variable <span class="math inline">Z</span> of the end ranges over the small subcategory <span class="math inline">\mathcal{D}</span>. This avoids the set-theoretic size issues (class-sized coproducts and products) that arise when taking non-small coends or non-small ends over the entire large category <span class="math inline">\mathbf{Con}</span>.</p>
+</blockquote>
+<blockquote class="blockquote">
+<p><strong>Remark 2.7-B (Dual Nexus of Extensional Construction and Intensional Determination)</strong> The two integral formulas of Proposition 2.7 mathematically express the character of a concept <span class="math inline">X</span> as a dual nexus of extensional construction and intensional determination: <span class="math inline">X</span> is constructed from below as an exhaustive gluing of lower basic instances <span class="math inline">i_{\mathcal{C}}(C)</span> (the extensional coend <span class="math inline">\int^C</span>), and simultaneously, when <span class="math inline">j_{\mathcal{D}}</span> is codense, is carved out from above as an intersection of constraints given by higher determinations <span class="math inline">D \in \mathcal{D}</span> (the intensional end <span class="math inline">\int_D</span>).</p>
+</blockquote>
+<hr>
+</section>
+</section>
+<section id="internal-category-as-a-theory-mathbbt-local-world-representations-barmathbbw_xmathbbt-and-the-translation-adjoint-triple" class="level2">
+<h2 class="anchored" data-anchor-id="internal-category-as-a-theory-mathbbt-local-world-representations-barmathbbw_xmathbbt-and-the-translation-adjoint-triple">2.3 Internal Category as a Theory <span class="math inline">\mathbb{T}</span>, Local World Representations <span class="math inline">\bar{\mathbb{W}}_X(\mathbb{T})</span>, and the Translation Adjoint Triple</h2>
+<p>As the foundation for the subsequent Chapter 8 (Classifying Toposes) and Chapter 9 (Dynamics of Theory Space), we formalise “theories (internal categories)” and “local world representations (internal diagrams / model categories)” internal to the topos, together with the adjoint triple induced by an inter-theoretic translation functor.</p>
+<section id="definition-2.8-internal-category-as-a-theory-mathbbt-and-category-of-internal-functors" class="level3">
+<h3 class="anchored" data-anchor-id="definition-2.8-internal-category-as-a-theory-mathbbt-and-category-of-internal-functors">Definition 2.8 (Internal Category as a Theory <span class="math inline">\mathbb{T}</span> and Category of Internal Functors)</h3>
+<p>An <strong>Internal Category</strong> <span class="math inline">\mathbb{T} = (T_0, T_1, d_0, d_1, e, m)</span> in a finitely complete category <span class="math inline">\mathbf{Con}</span> (or a local slice category <span class="math inline">\mathbf{Con}/X</span>) is a 6-tuple consisting of the following data: 1. An <strong>object of objects</strong> <span class="math inline">T_0 \in \mathrm{Ob}(\mathbf{Con})</span> and an <strong>object of morphisms</strong> <span class="math inline">T_1 \in \mathrm{Ob}(\mathbf{Con})</span>. 2. <strong>Domain and codomain morphisms</strong> <span class="math inline">d_0, d_1: T_1 \rightrightarrows T_0</span>, an <strong>identity morphism</strong> <span class="math inline">e: T_0 \to T_1</span>, and a <strong>composition morphism</strong> <span class="math inline">m: T_1 \times_{T_0} T_1 \to T_1</span> defined on the pullback <span class="math inline">T_1 \times_{T_0} T_1 := \{(g, f) \mid d_0(g) = d_1(f)\}</span>. 3. Commutative diagrams expressing the associativity and unit laws of a category.</p>
+<p>In the present framework, a finitely presented syntactic category (or internal category) <span class="math inline">\mathbb{T}</span> is called a <strong>Theory</strong>, and the category (or 2-category) formed by internal categories and internal functors is denoted by <span class="math inline">\mathrm{IntCat}(\mathbf{Con})</span>.</p>
+</section>
+<section id="definition-2.9-local-world-representation-barmathbbw_xmathbbt-in-context-x-internal-presheaf-model-category" class="level3">
+<h3 class="anchored" data-anchor-id="definition-2.9-local-world-representation-barmathbbw_xmathbbt-in-context-x-internal-presheaf-model-category">Definition 2.9 (Local World Representation <span class="math inline">\bar{\mathbb{W}}_X(\mathbb{T})</span> in Context <span class="math inline">X</span> [Internal Presheaf / Model Category])</h3>
+<p>For a theory <span class="math inline">\mathbb{T}</span> and a context object <span class="math inline">X \in \mathrm{Ob}(\mathbf{Con})</span>, an <strong>Internal Diagram (Internal Covariant Functor)</strong> <span class="math inline">M: \mathbb{T} \to \mathbf{Con}/X</span> on <span class="math inline">\mathbb{T}</span> in the slice topos <span class="math inline">\mathbf{Con}/X</span> is a pair consisting of an object <span class="math inline">(p_M: M_0 \to F_X(T_0)) \in \mathrm{Ob}((\mathbf{Con}/X)/F_X(T_0))</span> and an action morphism <span class="math inline">\alpha_M: F_X(T_1) \times_{F_X(T_0)} M_0 \to M_0</span> satisfying the unit and associativity laws. The slice topos (internal functor category) formed by these is denoted by <span class="math display">\bar{\mathbb{W}}_X(\mathbb{T}) \;:=\; [\mathbb{T}, \, \mathbf{Con}/X]_{\mathrm{int}}</span> and is called the <strong>Category of Local World Representations</strong> of the theory <span class="math inline">\mathbb{T}</span> in context <span class="math inline">X</span>. Furthermore, when additional geometric axioms (a set of sequents) are imposed on <span class="math inline">\mathbb{T}</span>, the full subcategory formed by the models satisfying them is denoted by <span class="math inline">\mathrm{Mod}(\mathbb{T}, \mathbf{Con}/X) \hookrightarrow \bar{\mathbb{W}}_X(\mathbb{T})</span>.</p>
+</section>
+<section id="definition-2.9b-threefold-separation-of-syntax-semantic-domain-and-interpretation-and-interpreted-theory-mathcalt-mathbbt-mathcals-m" class="level3">
+<h3 class="anchored" data-anchor-id="definition-2.9b-threefold-separation-of-syntax-semantic-domain-and-interpretation-and-interpreted-theory-mathcalt-mathbbt-mathcals-m">Definition 2.9b (Threefold Separation of Syntax, Semantic Domain, and Interpretation, and Interpreted Theory <span class="math inline">\mathcal{T} := (\mathbb{T}, \mathcal{S}, M)</span>)</h3>
+<p>Following the discipline of functorial semantics (Lawvere 1963), in order to eliminate category confusion in discussions of theories and models, we distinguish and employ the following three notions separately: 1. <strong>Theory in the narrow sense (syntactic system) <span class="math inline">\mathbb{T}</span></strong>: An internal category <span class="math inline">\mathbb{T} \in \mathrm{Ob}(\mathrm{IntCat}(\mathbf{Con}))</span> (or the geometric syntactic category <span class="math inline">\mathcal{C}_{\mathbb{T}}</span> of Chapter 8) independent of any specific semantic domain. The <strong>syntactic intension</strong> of a concept <span class="math inline">c \in \mathrm{Ob}(\mathbb{T})</span> inside the theory is determined by the Yoneda embedding <span class="math inline">y_{\mathbb{T}}(c) = \mathrm{Hom}_{\mathbb{T}}(-, c)</span>. 2. <strong>Semantic domain (target category) <span class="math inline">\mathcal{S}</span></strong>: A category equipped with structure serving as the target of interpretation (such as the extensional topos <span class="math inline">\mathbf{Con}_{\mathrm{geom}}</span>, a context slice topos <span class="math inline">\mathbf{Con}/X</span>, or the Pro/Ind completion <span class="math inline">\widehat{\mathcal{S}}_0</span> of a small subcategory <span class="math inline">\mathcal{S}_0</span>). 3. <strong>Interpretation (model functor) <span class="math inline">M : \mathbb{T} \to \mathcal{S}</span></strong> and <strong>Interpreted Theory <span class="math inline">\mathcal{T} := (\mathbb{T}, \mathcal{S}, M)</span></strong>: A structure-preserving functor <span class="math inline">M \in \mathrm{Ob}(\mathrm{Mod}(\mathbb{T}, \mathcal{S}))</span> mapping <span class="math inline">\mathbb{T}</span> into <span class="math inline">\mathcal{S}</span> while preserving its syntactic structure is called an <strong>interpretation (model)</strong>, and its image <span class="math inline">M(c) \in \mathrm{Ob}(\mathcal{S})</span> (or the extended image <span class="math inline">\widehat{M}(c) \in \mathrm{Ob}(\widehat{\mathcal{S}}_0)</span> in a completion) is called the <strong>extensional realisation</strong> of <span class="math inline">c</span> in <span class="math inline">\mathcal{S}</span>. When referring to a framework incorporating an interpretation into a specific semantic domain, we explicitly distinguish the triple <span class="math inline">\mathcal{T} := (\mathbb{T}, \mathcal{S}, M)</span> as an <strong>Interpreted Theory</strong> from the theory in the narrow sense <span class="math inline">\mathbb{T}</span>.</p>
+<blockquote class="blockquote">
+<p><strong>Remark 2.9b-A (Mathematical Note: Homogeneity of Conceptual Structures, Relativity of Roles, and Explicit Specification of Fixed Variables in the Functor Category <span class="math inline">\mathrm{Mod}(\mathbb{T}, \mathcal{S})</span>)</strong> 1. <strong>Homogeneity as conceptual structures and relativity of functional roles</strong>: In Definition 2.9b, a theory in the narrow sense <span class="math inline">\mathbb{T}</span> and a semantic domain <span class="math inline">\mathcal{S}</span> are not heterogeneous ontological strata, but are both <strong>conceptual structures</strong> of the same type (internal categories / local toposes) inside (or constructed from) the category of concepts. The distinction between them is solely a functional and relative division of roles in an interpretation functor <span class="math inline">M : \mathbb{T} \to \mathcal{S}</span> (and in the syntax–semantics adjunction): which one is placed on the determining side (the syntactic role) and which on the determined side (the representation-space role). A conceptual structure functioning as a semantic domain <span class="math inline">\mathcal{S}</span> in one interpretation may itself function as a theory <span class="math inline">\mathbb{T}'</span> interpreted into another semantic domain <span class="math inline">\mathcal{S}'</span> in another interpretation. 2. <strong>Explicit specification of fixed variables</strong>: In discussions concerning the functor category <span class="math inline">\mathrm{Mod}(\mathbb{T}, \mathcal{S})</span>, one must always distinguish between: (a) fixing <span class="math inline">\mathbb{T}</span> and varying the interpretation <span class="math inline">M</span> (multiplicity of models of the same theory / twisted forms in Chapter 8, Proposition 8.9); (b) fixing <span class="math inline">\mathcal{S}</span> and varying the theory <span class="math inline">\mathbb{T}</span> (inter-theoretic translations <span class="math inline">F: \mathbb{T}_1 \to \mathbb{T}_2</span> in Proposition 2.10 or paradigm comparisons in Chapter 8, Theorem 8.7); and (c) fixing <span class="math inline">\mathbb{T}</span> and varying the semantic domain <span class="math inline">\mathcal{S}</span> via base change or completion (contextual restriction <span class="math inline">F_X</span> or Pro/Ind completion in Chapter 8, Definition 8.10).</p>
+</blockquote>
+</section>
+<section id="proposition-2.10-adjoint-triple-of-world-representations-induced-by-inter-theoretic-translation-f-mathbbt_1-to-mathbbt_2" class="level3">
+<h3 class="anchored" data-anchor-id="proposition-2.10-adjoint-triple-of-world-representations-induced-by-inter-theoretic-translation-f-mathbbt_1-to-mathbbt_2">Proposition 2.10 (Adjoint Triple of World Representations Induced by Inter-Theoretic Translation <span class="math inline">F: \mathbb{T}_1 \to \mathbb{T}_2</span>)</h3>
+<p>For an internal functor between theories (a translation morphism of theories) <span class="math inline">F: \mathbb{T}_1 \to \mathbb{T}_2</span>, between the categories of local world representations <span class="math inline">\bar{\mathbb{W}}_X(\mathbb{T}_1)</span> and <span class="math inline">\bar{\mathbb{W}}_X(\mathbb{T}_2)</span> in any context <span class="math inline">X \in \mathrm{Ob}(\mathbf{Con})</span>, the <strong>model restriction functor (forgetful/pullback functor)</strong> by precomposition <span class="math inline">F^* := (- \circ F): \bar{\mathbb{W}}_X(\mathbb{T}_2) \to \bar{\mathbb{W}}_X(\mathbb{T}_1)</span> is defined, and together with the left Kan extension <span class="math inline">F_! := \mathrm{Lan}_F</span> and the right Kan extension <span class="math inline">F_* := \mathrm{Ran}_F</span>, it forms the following adjoint triple: <span class="math display">F_! \;\dashv\; F^* \;\dashv\; F_* \;:\; \bar{\mathbb{W}}_X(\mathbb{T}_1) \;\stackrel{\longrightarrow}{\longleftarrow}\; \bar{\mathbb{W}}_X(\mathbb{T}_2)</span> Furthermore, for any generalised object <span class="math inline">c : U \to F_X(T_{1,0})</span> over <span class="math inline">\mathbf{Con}/X</span>, with respect to the representable internal diagram <span class="math inline">y_1(c) \in \bar{\mathbb{W}}_X(\mathbb{T}_1)</span> and the representable internal diagram <span class="math inline">y_2(F_X(F_0) \circ c) \in \bar{\mathbb{W}}_X(\mathbb{T}_2)</span> associated with its image <span class="math inline">F_X(F_0) \circ c : U \to F_X(T_{2,0})</span>, there is an isomorphism natural in <span class="math inline">c</span>: <span class="math display">F_!\left(y_1(c)\right) \;\cong\; y_2\left(F_X(F_0) \circ c\right)</span> (with respect to the internal Yoneda embeddings <span class="math inline">y_i</span> on the indexing categories, <span class="math inline">F_! \circ y_1 \cong y_2 \circ F^{\mathrm{op}}</span> commutes up to natural isomorphism).</p>
+<p><strong>Proof</strong>: The internal functor category <span class="math inline">[\mathbb{T}_i, \mathbf{Con}/X]_{\mathrm{int}}</span> is an internal presheaf topos over the slice topos <span class="math inline">\mathbf{Con}/X</span>, and is both small complete and small cocomplete (Johnstone 2002, B2.3). By Chapter 0, Fact 0.3 (and the existence theorem for internal Kan extensions), the precomposition functor <span class="math inline">F^*</span> along the internal functor <span class="math inline">F: \mathbb{T}_1 \to \mathbb{T}_2</span> possesses a left adjoint <span class="math inline">F_! = \mathrm{Lan}_F</span> and a right adjoint <span class="math inline">F_* = \mathrm{Ran}_F</span>. Moreover, by the internal Yoneda lemma (Johnstone 2002, B2.3), for any <span class="math inline">M = (p_M: M_0 \to F_X(T_{2,0}), \alpha_M) \in \bar{\mathbb{W}}_X(\mathbb{T}_2)</span> and generalised object <span class="math inline">c: U \to F_X(T_{1,0})</span>, the adjunction <span class="math inline">F_! \dashv F^*</span> and the universal property of pullbacks give <span class="math display">\begin{aligned}
+\mathrm{Hom}_{\bar{\mathbb{W}}_X(\mathbb{T}_2)}\left(F_!(y_1(c)), \, M\right)
+&amp;\cong \mathrm{Hom}_{\bar{\mathbb{W}}_X(\mathbb{T}_1)}\left(y_1(c), \, F^*(M)\right) \\
+&amp;\cong \mathrm{Hom}_{(\mathbf{Con}/X)/F_X(T_{1,0})}\left(c, \, (F_X(F_0))^* p_M\right) \\
+&amp;\cong \mathrm{Hom}_{(\mathbf{Con}/X)/F_X(T_{2,0})}\left(F_X(F_0) \circ c, \, p_M\right) \;\cong\; \mathrm{Hom}_{\bar{\mathbb{W}}_X(\mathbb{T}_2)}\left(y_2(F_X(F_0) \circ c), \, M\right)
+\end{aligned}</span> naturally in <span class="math inline">M</span> and <span class="math inline">c</span>; hence <span class="math inline">F_!(y_1(c)) \cong y_2(F_X(F_0) \circ c)</span> follows by the Yoneda lemma. <span class="math inline">\square</span></p>
+<blockquote class="blockquote">
+<p><strong>Remark 2.10-B (Free Extension and Conservative Restriction in Inter-Theoretic Translation)</strong> When translating a conceptual system from one theory <span class="math inline">\mathbb{T}_1</span> to another theory <span class="math inline">\mathbb{T}_2</span> (<span class="math inline">F: \mathbb{T}_1 \to \mathbb{T}_2</span>), the problem arises of how to reconstruct a world representation <span class="math inline">M \in \bar{\mathbb{W}}_X(\mathbb{T}_1)</span> of <span class="math inline">\mathbb{T}_1</span> on the side of <span class="math inline">\mathbb{T}_2</span>. The adjoint triple <span class="math inline">F_! \dashv F^* \dashv F_*</span> of Proposition 2.10 provides two canonical responses to this problem. The left adjoint <span class="math inline">F_! = \mathrm{Lan}_F</span> provides a construction that freely and minimally extends the data of the old theory into the vocabulary of the new theory via colimits, whereas the right adjoint <span class="math inline">F_* = \mathrm{Ran}_F</span> provides a maximally conservative construction consistent with the constraints of the old theory via limits. This structural latitude between <span class="math inline">F_!</span> and <span class="math inline">F_*</span> offers a formal perspective on the contrast between generous and conservative interpretation in Davidson’s Principle of Charity, as well as on the degrees of freedom in reconstruction brought about by Quinean indeterminacy of translation.</p>
+</blockquote>
+<hr>
+</section>
+</section>
+<section id="existence-and-non-isomorphism-of-initial-algebras-mu-f-and-terminal-coalgebras-nu-f-for-polynomial-functors" class="level2">
+<h2 class="anchored" data-anchor-id="existence-and-non-isomorphism-of-initial-algebras-mu-f-and-terminal-coalgebras-nu-f-for-polynomial-functors">2.4 Existence and Non-Isomorphism of Initial Algebras <span class="math inline">\mu F</span> and Terminal Coalgebras <span class="math inline">\nu F</span> for Polynomial Functors</h2>
+<p>In this section, for the polynomial endofunctor <span class="math inline">F(X) = 1 \amalg (A \times X)</span>, we prove in three stages: (1) the existence of the initial algebra and terminal coalgebra in a general Grothendieck topos, (2) their non-isomorphism for an object possessing a global element, and (3) the explicit coproduct decomposition into finite lists and infinite streams in a Boolean topos (in particular <span class="math inline">\mathbf{Set}</span>).</p>
+<section id="definition-2.11-algebras-and-coalgebras-of-an-endofunctor-initial-algebra-mu-f-and-terminal-coalgebra-nu-f" class="level3">
+<h3 class="anchored" data-anchor-id="definition-2.11-algebras-and-coalgebras-of-an-endofunctor-initial-algebra-mu-f-and-terminal-coalgebra-nu-f">Definition 2.11 (Algebras and Coalgebras of an Endofunctor, Initial Algebra <span class="math inline">\mu F</span>, and Terminal Coalgebra <span class="math inline">\nu F</span>)</h3>
+<p>For an endofunctor <span class="math inline">F: \mathbf{Con} \to \mathbf{Con}</span> on the category <span class="math inline">\mathbf{Con}</span>: 1. An <strong><span class="math inline">F</span>-Algebra</strong> is a pair <span class="math inline">(X, \alpha: F(X) \to X)</span>, and the <strong>initial object</strong> <span class="math inline">(\mu F, \mathrm{in}_F: F(\mu F) \xrightarrow{\sim} \mu F)</span> of their category <span class="math inline">\mathrm{Alg}(F)</span> is called the <strong>Initial Algebra</strong> of <span class="math inline">F</span>. For any <span class="math inline">F</span>-algebra <span class="math inline">(X, \alpha)</span>, there exists a unique catamorphism <span class="math inline">\mathrm{fold}(\alpha): \mu F \to X</span> satisfying <span class="math inline">\alpha \circ F(\mathrm{fold}(\alpha)) = \mathrm{fold}(\alpha) \circ \mathrm{in}_F</span>. 2. An <strong><span class="math inline">F</span>-Coalgebra</strong> is a pair <span class="math inline">(Y, \beta: Y \to F(Y))</span>, and the <strong>terminal object</strong> <span class="math inline">(\nu F, \mathrm{out}_F: \nu F \xrightarrow{\sim} F(\nu F))</span> of their category <span class="math inline">\mathrm{CoAlg}(F)</span> is called the <strong>Terminal Coalgebra</strong> of <span class="math inline">F</span> (by Lambek’s lemma, both structure morphisms <span class="math inline">\mathrm{in}_F</span> and <span class="math inline">\mathrm{out}_F</span> are isomorphisms). For any <span class="math inline">F</span>-coalgebra <span class="math inline">(Y, \beta)</span>, there exists a unique anamorphism <span class="math inline">\mathrm{unfold}(\beta): Y \to \nu F</span> satisfying <span class="math inline">\mathrm{out}_F \circ \mathrm{unfold}(\beta) = F(\mathrm{unfold}(\beta)) \circ \beta</span>. 3. When the initial algebra <span class="math inline">\mu F</span> is equipped with an <span class="math inline">F</span>-coalgebra structure via the structure morphism <span class="math inline">\mathrm{in}_F^{-1}: \mu F \xrightarrow{\sim} F(\mu F)</span>, the unique coalgebra homomorphism induced by the universality of the terminal coalgebra <span class="math inline">\nu F</span>, <span class="math display">\kappa_F \;:=\; \mathrm{unfold}(\mathrm{in}_F^{-1}) \;:\; \mu F \longrightarrow \nu F,</span> is called the <strong>Canonical Comparison Morphism</strong> from the initial algebra to the terminal coalgebra.</p>
+</section>
+<section id="proposition-2.12-existence-non-isomorphism-and-coproduct-decomposition-of-initial-algebra-and-terminal-coalgebra-for-the-polynomial-endofunctor-f_ax-1-amalg-a-times-x" class="level3">
+<h3 class="anchored" data-anchor-id="proposition-2.12-existence-non-isomorphism-and-coproduct-decomposition-of-initial-algebra-and-terminal-coalgebra-for-the-polynomial-endofunctor-f_ax-1-amalg-a-times-x">Proposition 2.12 (Existence, Non-Isomorphism, and Coproduct Decomposition of Initial Algebra and Terminal Coalgebra for the Polynomial Endofunctor <span class="math inline">F_A(X) = 1 \amalg (A \times X)</span>)</h3>
+<p>In a non-degenerate Grothendieck topos <span class="math inline">\mathbf{Con}</span> (<span class="math inline">0 \not\cong 1</span>), consider the polynomial endofunctor associated with an object <span class="math inline">A \in \mathrm{Ob}(\mathbf{Con})</span>: <span class="math display">F_A(X) \;:=\; 1 \amalg (A \times X) \;:\; \mathbf{Con} \longrightarrow \mathbf{Con}</span> Then the following three statements hold (Note: when <span class="math inline">A \not\cong 0</span>, since <span class="math inline">F_A(0) = 1 \not\cong 0</span> and <span class="math inline">F_A(1) = 1 \amalg A \not\cong 1</span>, <span class="math inline">F_A</span> itself is neither a left adjoint functor nor a right adjoint functor): 1. <strong>Existence of the initial algebra <span class="math inline">\mu F_A</span> and terminal coalgebra <span class="math inline">\nu F_A</span> in a general Grothendieck topos</strong>: * The functor <span class="math inline">F_A</span> preserves colimits of connected <span class="math inline">\omega</span>-chains, and by Adámek’s initial algebra construction, there exists an initial algebra <span class="math inline">\mu F_A</span> giving the finite list object (free monoid object) as the iterated colimit starting from the initial object <span class="math inline">0</span>: <span class="math display">\mu F_A \;\cong\; \varinjlim_{n &lt; \omega} F_A^n(0) \;\cong\; \coprod_{n = 0}^{\infty} A^n \;=\; \mathrm{List}(A)</span> * The functor <span class="math inline">F_A</span> preserves limits of connected <span class="math inline">\omega^{\mathrm{op}}</span>-inverse chains starting from the terminal object <span class="math inline">1</span>, and by Adámek’s dual construction, there exists a terminal coalgebra <span class="math inline">\nu F_A</span> as the projective limit: <span class="math display">\nu F_A \;\cong\; \varprojlim_{n &lt; \omega} F_A^n(1)</span> 2. <strong>Non-isomorphism of the canonical comparison morphism for an object <span class="math inline">A</span> possessing a global element (<span class="math inline">\kappa_{F_A} \notin \mathrm{Iso}(\mathbf{Con})</span>) and <span class="math inline">\mathrm{Eq}(s, \mathrm{id}_N) \cong 0</span></strong>: When the object <span class="math inline">A</span> possesses at least one global element <span class="math inline">a: 1 \to A</span> (for example <span class="math inline">A = 1</span> or <span class="math inline">A = N</span>), the canonical comparison morphism <span class="math inline">\kappa_{F_A}: \mu F_A \rightarrowtail \nu F_A</span> is a monomorphism, but <strong>not an isomorphism</strong> (<span class="math inline">\kappa_{F_A} \notin \mathrm{Iso}(\mathbf{Con})</span>). Moreover, in the natural number object <span class="math inline">1 \xrightarrow{z} N \xrightarrow{s} N</span>, the equalizer of the successor morphism <span class="math inline">s</span> and the identity morphism <span class="math inline">\mathrm{id}_N</span> is isomorphic to the initial object (<span class="math inline">\mathrm{Eq}(s, \mathrm{id}_N) \cong 0</span>). 3. <strong>Explicit coproduct decomposition and object non-isomorphism by cardinality comparison in <span class="math inline">\mathbf{Set}</span> (and Boolean toposes)</strong>: When the base topos is <span class="math inline">\mathbf{Set}</span> (or a Boolean topos satisfying the law of excluded middle and the axiom of countable dependent choice), the terminal coalgebra <span class="math inline">\nu F_A</span> decomposes explicitly into the disjoint coproduct of the finite list object <span class="math inline">\mu F_A = \coprod_{n=0}^{\infty} A^n</span> and the infinite stream object <span class="math inline">A^{\mathbb{N}}</span>: <span class="math display">\nu F_A \;\cong\; \left( \coprod_{n = 0}^{\infty} A^n \right) \;\amalg\; A^{\mathbb{N}} \;=\; \mu F_A \amalg A^{\mathbb{N}}</span> Furthermore, in <span class="math inline">\mathbf{Set}</span>, when <span class="math inline">2 \le |A| \le \aleph_0</span>, we have <span class="math inline">|\mu F_A| = \aleph_0 &lt; 2^{\aleph_0} = |\nu F_A|</span>; and for a general infinite cardinal <span class="math inline">\kappa = |A|</span> satisfying <span class="math inline">\kappa^{\aleph_0} &gt; \kappa</span> (for example <span class="math inline">\mathrm{cf}(\kappa) = \aleph_0</span>), we likewise have <span class="math inline">|\mu F_A| = \kappa &lt; \kappa + \kappa^{\aleph_0} = \kappa^{\aleph_0} = |\nu F_A|</span>. Hence, not only is the canonical comparison morphism not an isomorphism, but <strong><span class="math inline">\mu F_A \not\cong \nu F_A</span> holds even as objects</strong> (Note: when <span class="math inline">|A| = 1</span>, <span class="math inline">\kappa_{F_1} \notin \mathrm{Iso}(\mathbf{Set})</span>, whereas as objects <span class="math inline">|\mu F_1| = \aleph_0 = |\nu F_1|</span>; thus we clearly distinguish <span class="math inline">\kappa_{F_A} \notin \mathrm{Iso}(\mathbf{Con})</span> from object non-isomorphism <span class="math inline">\mu F_A \not\cong \nu F_A</span>).</p>
+<p><strong>Proof</strong>: 1. <strong>(Existence of the initial algebra)</strong>: By Cartesian closedness (Axiom G3), the product functor <span class="math inline">(A \times -)</span> has a right adjoint <span class="math inline">(-)^A</span>, and therefore preserves all small colimits. Moreover, the finite coproduct <span class="math inline">1 \amalg (-)</span> commutes with colimits indexed by non-empty connected categories (in particular the ordinal <span class="math inline">\omega = \{0 &lt; 1 &lt; 2 &lt; \cdots\}</span>). Hence the composite <span class="math inline">F_A(X) = 1 \amalg (A \times X)</span> preserves <span class="math inline">\omega</span>-chain colimits. Since inductively <span class="math inline">F_A(0) = 1</span>, <span class="math inline">F_A^2(0) = 1 \amalg A</span>, and <span class="math inline">F_A^n(0) \cong \coprod_{k=0}^{n-1} A^k</span>, Adámek’s theorem (Adámek 1974) implies that <span class="math inline">\mu F_A \cong \varinjlim_{n&lt;\omega} F_A^n(0) \cong \coprod_{n=0}^{\infty} A^n</span> gives the initial algebra. <strong>(Existence of the terminal coalgebra)</strong>: The product functor <span class="math inline">(A \times -)</span> satisfies the interchange law for limits <span class="math inline">(A \times \varprojlim_n X_n) \cong \varprojlim_n (A \times X_n)</span>. Furthermore, in a Grothendieck topos (Axiom G6), the binary coproduct <span class="math inline">1 \amalg (-)</span> is disjoint and universal under pullback, so for the connected <span class="math inline">\omega^{\mathrm{op}}</span>-inverse chain <span class="math inline">1 \leftarrow F_A(1) \leftarrow F_A^2(1) \leftarrow \cdots</span>, we have <span class="math inline">F_A(\varprojlim_{n&lt;\omega} F_A^n(1)) \cong 1 \amalg (A \times \varprojlim_{n&lt;\omega} F_A^n(1)) \cong \varprojlim_{n&lt;\omega} (1 \amalg (A \times F_A^n(1))) = \varprojlim_{n&lt;\omega} F_A^{n+1}(1) \cong \varprojlim_{n&lt;\omega} F_A^n(1)</span> (Johnstone 2002, Lemma A4.1.12; Barr 1993). Hence <span class="math inline">\nu F_A := \varprojlim_{n&lt;\omega} F_A^n(1)</span> gives the terminal coalgebra of <span class="math inline">F_A</span>. 2. <strong>(Lemma: <span class="math inline">\mathrm{Eq}(s, \mathrm{id}_N) \cong 0</span> and <span class="math inline">\kappa_{F_A} \notin \mathrm{Iso}(\mathbf{Con})</span>)</strong>: First we show <span class="math inline">\mathrm{Eq}(s, \mathrm{id}_N) \cong 0</span> by the Peano–Lawvere induction axiom. Take the subobject <span class="math inline">P := \{n \in N \mid \neg(s(n) =_N n)\} \rightarrowtail N</span>. Since <span class="math inline">z</span> and <span class="math inline">s</span> are the disjoint coproduct injections of the decomposition <span class="math inline">1 \amalg N \xrightarrow{\sim} N</span>, we have <span class="math inline">s(0) \neq 0</span> (i.e., <span class="math inline">0 \in P</span>). Assuming <span class="math inline">n \in P</span> (<span class="math inline">s(n) \neq n</span>), since <span class="math inline">s</span> is a monomorphism (injective), it follows that <span class="math inline">s(s(n)) \neq s(n)</span>, i.e., <span class="math inline">s(n) \in P</span>. By the Peano–Lawvere induction axiom, <span class="math inline">P = N</span> (<span class="math inline">\forall n \in N.\, s(n) \neq n</span>), so the equalizer <span class="math inline">\mathrm{Eq}(s, \mathrm{id}_N)</span> is isomorphic to the initial object <span class="math inline">0</span>. Next, we show that the canonical comparison morphism <span class="math inline">\kappa_{F_A} : \mu F_A \to \nu F_A</span> is a monomorphism. The composite <span class="math inline">p_n \circ \kappa_{F_A} : \coprod_{k=0}^{\infty} A^k \to F_A^n(1)</span> with the limit projection <span class="math inline">p_n : \nu F_A \to F_A^n(1) \cong \left(\coprod_{k=0}^{n-1} A^k\right) \amalg A^n</span>, by inductive definition, maps the <span class="math inline">k</span>-th summand <span class="math inline">A^k</span> identically onto the <span class="math inline">k</span>-th summand <span class="math inline">A^k</span> of <span class="math inline">F_A^n(1)</span> for <span class="math inline">k &lt; n</span>, and projects <span class="math inline">A^k</span> onto the rightmost summand <span class="math inline">A^n</span> for <span class="math inline">k \ge n</span>. Now suppose parallel morphisms <span class="math inline">u, v : Z \rightrightarrows \mu F_A</span> satisfy <span class="math inline">\kappa_{F_A} \circ u = \kappa_{F_A} \circ v</span>. By Axiom G6 (universality of coproducts under pullback), <span class="math inline">Z</span> decomposes as <span class="math inline">Z \cong \coprod_{k, l \ge 0} Z_{k,l}</span>, where <span class="math inline">Z_{k,l} := (u^{-1} A^k) \times_Z (v^{-1} A^l)</span>. When <span class="math inline">k \neq l</span> (without loss of generality <span class="math inline">k &lt; l</span>), setting <span class="math inline">n := k + 1</span>, <span class="math inline">p_n \circ \kappa_{F_A} \circ u|_{Z_{k,l}}</span> lands in the <span class="math inline">k</span>-th summand <span class="math inline">A^k</span>, whereas <span class="math inline">p_n \circ \kappa_{F_A} \circ v|_{Z_{k,l}}</span> lands in the <span class="math inline">l</span>-th summand (or the rightmost summand <span class="math inline">A^n</span>); hence by the disjointness in G6, <span class="math inline">Z_{k,l} \cong 0</span>. When <span class="math inline">k = l</span>, since the <span class="math inline">k</span>-th summand injection <span class="math inline">A^k \rightarrowtail F_A^n(1)</span> for <span class="math inline">n := k + 1</span> is a monomorphism, it follows that <span class="math inline">u|_{Z_{k,k}} = v|_{Z_{k,k}}</span>. Therefore <span class="math inline">u = v</span>, and <span class="math inline">\kappa_{F_A}</span> is a monomorphism. Furthermore, suppose <span class="math inline">A</span> possesses a global element <span class="math inline">a: 1 \to A</span>. Endowing the terminal object <span class="math inline">1</span> with an <span class="math inline">F_A</span>-coalgebra structure via the morphism <span class="math inline">\mathrm{inr} \circ \langle a, \mathrm{id}_1 \rangle: 1 \to 1 \amalg (A \times 1) = F_A(1)</span>, the universality of the terminal coalgebra <span class="math inline">\nu F_A</span> uniquely induces an infinite constant stream morphism <span class="math inline">s_a: 1 \to \nu F_A</span> (<span class="math inline">\mathrm{out}_{F_A} \circ s_a = \mathrm{inr} \circ \langle a, s_a \rangle</span>) that continually selects the right component <span class="math inline">A \times (-)</span> at every unfolding step. For any <span class="math inline">k \ge 0</span>, the projection <span class="math inline">p_{k+1} \circ s_a : 1 \to F_A^{k+1}(1)</span> factors through the rightmost summand <span class="math inline">A^{k+1}</span>, whereas <span class="math inline">p_{k+1} \circ \kappa_{F_A}|_{A^k}</span> factors through the <span class="math inline">k</span>-th summand <span class="math inline">A^k</span>; hence by the disjointness in G6, <span class="math inline">1 \times_{\nu F_A} A^k \cong 0</span> holds for all <span class="math inline">k \ge 0</span>. Again by G6 (universality of coproducts under pullback), we obtain <span class="math inline">1 \times_{\nu F_A} \mu F_A \cong \coprod_{k=0}^{\infty} (1 \times_{\nu F_A} A^k) \cong 0</span>. By non-degeneracy <span class="math inline">0 \not\cong 1</span>, <span class="math inline">s_a</span> cannot factor through <span class="math inline">\kappa_{F_A}</span>; therefore <span class="math inline">\kappa_{F_A}</span> is not an epimorphism, and <span class="math inline">\kappa_{F_A} \notin \mathrm{Iso}(\mathbf{Con})</span> holds. 3. <strong>(Coproduct decomposition and cardinality comparison in <span class="math inline">\mathbf{Set}</span>)</strong>: In <span class="math inline">\mathbf{Set}</span>, an element of the projective limit <span class="math inline">\varprojlim_{n&lt;\omega} F_A^n(1)</span> is a coherent approximating sequence <span class="math inline">(x_1, x_2, \dots) \in \prod_{n=1}^{\infty} (\coprod_{k=0}^{n-1} A^k \amalg A^n)</span>. By the law of excluded middle, each sequence is exclusively classified as either “a sequence that terminates at some least <span class="math inline">n &lt; \omega</span> with length fixed to <span class="math inline">n</span> (an element of <span class="math inline">\coprod_{n=0}^{\infty} A^n</span>)” or “a sequence that has a prefix of length at least <span class="math inline">n</span> for every <span class="math inline">n &lt; \omega</span> and continues indefinitely (an element of <span class="math inline">\varprojlim_n A^n \cong A^{\mathbb{N}}</span>).” Thus <span class="math inline">\nu F_A \cong (\coprod_{n=0}^{\infty} A^n) \amalg A^{\mathbb{N}}</span> holds. For the cardinality estimate, when <span class="math inline">2 \le |A| \le \aleph_0</span>, we have <span class="math inline">|\mu F_A| = \sum_{n=0}^{\infty} |A|^n = \aleph_0 &lt; 2^{\aleph_0} \le |A|^{\aleph_0} \le |\nu F_A|</span> (in fact <span class="math inline">|A|^{\aleph_0} = 2^{\aleph_0}</span>), and for a general infinite cardinal <span class="math inline">\kappa = |A|</span>, <span class="math inline">|\mu F_A| = \sum_{n=0}^{\infty} \kappa^n = \aleph_0 \cdot \kappa = \kappa</span> and <span class="math inline">|\nu F_A| = \kappa + \kappa^{\aleph_0} = \kappa^{\aleph_0}</span>, so under <span class="math inline">\kappa^{\aleph_0} &gt; \kappa</span> we obtain <span class="math inline">|\mu F_A| &lt; |\nu F_A|</span>, i.e., <span class="math inline">\mu F_A \not\cong \nu F_A</span>. <span class="math inline">\square</span></p>
+<blockquote class="blockquote">
+<p><strong>Remark 2.12-B (Non-Isomorphism between Finite Inductive Construction and Infinite Coinductive Unfolding)</strong> The non-isomorphism between the initial algebra <span class="math inline">\mu F_A</span> and the terminal coalgebra <span class="math inline">\nu F_A</span> (<span class="math inline">\kappa_{F_A} \notin \mathrm{Iso}</span>) in Proposition 2.12 formalises the structural difference between finite construction and infinite unfolding. The initial algebra <span class="math inline">\mu F_A = \mathrm{List}(A)</span> represents the domain of finite symbol sequences and finite structures inductively constructed in finitely many steps starting from the initial object (<span class="math inline">0</span>) (potential infinity). By contrast, the terminal coalgebra <span class="math inline">\nu F_A</span> includes the domain of infinite streams whose determinations unfold step by step through iterative observation and decomposition starting from the terminal object (<span class="math inline">1</span>). The fact that the two are not isomorphic indicates the structural difference that finite symbol sequences and inductive definitions (<span class="math inline">\mu F_A</span>) cannot exhaust the infinite response sequences unfolded coinductively (the <span class="math inline">A^{\mathbb{N}}</span> component in <span class="math inline">\nu F_A</span>).</p>
+</blockquote>
+<hr>
+</section>
+</section>
+<section id="mediation-structure-and-non-adjointness-between-the-unspecified-world-w-mathbf1_mathrmcat-and-regulative-truth-mathrmverity" class="level2">
+<h2 class="anchored" data-anchor-id="mediation-structure-and-non-adjointness-between-the-unspecified-world-w-mathbf1_mathrmcat-and-regulative-truth-mathrmverity">2.5 Mediation Structure and Non-Adjointness between the Unspecified World <span class="math inline">W = \mathbf{1}_{\mathrm{Cat}}</span> and Regulative Truth <span class="math inline">\mathrm{Verity}</span></h2>
+<p>We formalise as propositions the four-term relation among “the unspecified world itself <span class="math inline">W = \mathbf{1}_{\mathrm{Cat}}</span>,” “contextualised world representations <span class="math inline">\bar{\mathbb{W}}_X(\mathbb{T})</span>,” “finitely presented theories <span class="math inline">\mathbb{T}</span>,” and “regulative truth <span class="math inline">\mathrm{Verity} = \mathbb{T}_\infty</span>” discussed in <em>“The Relation between Truth and the World in the General Theory of Concepts”</em>, together with the structural reason why <span class="math inline">W</span> and <span class="math inline">\mathrm{Verity}</span> do not form a direct adjoint pair.</p>
+<section id="definition-2.13-the-unspecified-world-object-w-mathbf1_mathrmcat-and-trivial-embedding" class="level3">
+<h3 class="anchored" data-anchor-id="definition-2.13-the-unspecified-world-object-w-mathbf1_mathrmcat-and-trivial-embedding">Definition 2.13 (The Unspecified World Object <span class="math inline">W := \mathbf{1}_{\mathrm{Cat}}</span> and Trivial Embedding)</h3>
+<p>We define “The Unspecified World,” prior to the assignment of any specific theory <span class="math inline">\mathbb{T}</span> or conceptual determination morphism, as the <strong>internal terminal category <span class="math inline">\mathbf{1}_{\mathrm{Cat}}</span></strong> consisting solely of one object and one identity morphism (a categorical object distinct from the terminal object <span class="math inline">1_{\mathbf{Con}}</span> of the topos <span class="math inline">\mathbf{Con}</span>): <span class="math display">W \;:=\; \mathbf{1}_{\mathrm{Cat}}</span> For any theory <span class="math inline">\mathbb{T}</span> and context <span class="math inline">X \in \mathrm{Ob}(\mathbf{Con})</span>, pullback along the unique terminal functor <span class="math inline">!_{\mathbb{T}}: \mathbb{T} \to \mathbf{1}_{\mathrm{Cat}}</span> (the constant diagram functor) <span class="math display">\Delta_{\mathbb{T}} := {!_{\mathbb{T}}}^* \;:\; \bar{\mathbb{W}}_X(\mathbf{1}_{\mathrm{Cat}}) \simeq \mathbf{Con}/X \longrightarrow \bar{\mathbb{W}}_X(\mathbb{T}) = [\mathbb{T}, \mathbf{Con}/X]_{\mathrm{int}}</span> gives the trivial model functor embedding the representation space <span class="math inline">\bar{\mathbb{W}}_X(\mathbf{1}_{\mathrm{Cat}}) \simeq \mathbf{Con}/X</span> of the unspecified base context into the world representation space <span class="math inline">\bar{\mathbb{W}}_X(\mathbb{T})</span> of the theory <span class="math inline">\mathbb{T}</span>.</p>
+</section>
+<section id="proposition-2.14-non-adjointness-and-four-stage-mediation-structure-between-the-world-w-mathbf1_mathrmcat-and-the-regulative-truth-mathrmverity-mathbbt_infty" class="level3">
+<h3 class="anchored" data-anchor-id="proposition-2.14-non-adjointness-and-four-stage-mediation-structure-between-the-world-w-mathbf1_mathrmcat-and-the-regulative-truth-mathrmverity-mathbbt_infty">Proposition 2.14 (Non-Adjointness and Four-Stage Mediation Structure between the World <span class="math inline">W = \mathbf{1}_{\mathrm{Cat}}</span> and the Regulative Truth <span class="math inline">\mathrm{Verity} = \mathbb{T}_\infty</span>)</h3>
+<p>Among the unspecified world <span class="math inline">W = \mathbf{1}_{\mathrm{Cat}}</span>, the local world representation <span class="math inline">\bar{\mathbb{W}}_X(\mathbb{T})</span>, a finitely presented arithmetic theory <span class="math inline">\mathbb{T} \in \mathrm{Ob}(\mathbf{Th}_{\mathrm{arith}})</span>, and the terminal coalgebra (regulative truth) <span class="math inline">\mathrm{Verity} := \mathbb{T}_\infty \in \partial\mathbf{Th} \subset \mathrm{Ob}(\mathbf{Th}_\infty)</span> defined in Chapter 0, Definition 0.9 and Chapter 9, Theorem 9.7, the following structural properties hold: 1. <strong>Failure of direct adjunction due to difference in categorical dimension</strong>: Whereas <span class="math inline">W = \mathbf{1}_{\mathrm{Cat}}</span> is an internal terminal category carrying no syntactic determination (the trivial category on the topos terminal object <span class="math inline">1_{\mathbf{Con}}</span>), <span class="math inline">\mathrm{Verity} = \mathbb{T}_\infty = \varprojlim_{n&lt;\omega} \mathrm{GTC}_0^n(1_{\mathrm{Th}})</span> is an infinite Pro-limit object belonging to the boundary class <span class="math inline">\partial\mathbf{Th}</span> of the Pro-category of theories <span class="math inline">\mathbf{Th}_\infty = \mathbf{Pro}(\mathbf{Th}_{\mathrm{arith}})</span>. Since the two are not mutually opposite functors between the same pair of categories, a direct adjoint pair such as “<span class="math inline">W \dashv \mathrm{Verity}</span>” does not hold by definition. 2. <strong>Mediation structure via a theory <span class="math inline">\mathbb{T}</span> and world representation <span class="math inline">\bar{\mathbb{W}}_X(\mathbb{T})</span>, and non-isomorphism</strong>: The world <span class="math inline">W = \mathbf{1}_{\mathrm{Cat}}</span> and regulative truth <span class="math inline">\mathrm{Verity}</span> are not directly coupled, but stand in the following relation mediated by a finite theory <span class="math inline">\mathbb{T}</span> and its world representation <span class="math inline">\bar{\mathbb{W}}_X(\mathbb{T})</span>: <span class="math display">W = \mathbf{1}_{\mathrm{Cat}} \;\xrightarrow{\;\Delta_{\mathbb{T}}\;}\; \bar{\mathbb{W}}_X(\mathbb{T}) \;\xleftarrow[\;\mathrm{Mod}\;]{\;\mathrm{Th}\;}\; \mathbb{T} \;\xrightarrow{\;i_{\mathrm{Th}}\;}\; i_{\mathrm{Th}}(\mathbb{T}) \;\not\simeq\; \mathrm{Verity} = \mathbb{T}_\infty \in \partial\mathbf{Th}</span> Here, on the left, <span class="math inline">\Delta_{\mathbb{T}}: \bar{\mathbb{W}}_X(\mathbf{1}_{\mathrm{Cat}}) \simeq \mathbf{Con}/X \to \bar{\mathbb{W}}_X(\mathbb{T})</span> possesses a left adjoint <span class="math inline">\varinjlim_{\mathbb{T}}</span> (colimit) and a right adjoint <span class="math inline">\varprojlim_{\mathbb{T}}</span> (limit); in the middle, between semantics and syntax, the Galois connection <span class="math inline">\mathrm{Th} \dashv \mathrm{Mod}</span> (and the geometric morphisms of the classifying topos <span class="math inline">\mathrm{Geom}(\mathbf{Con}/X, \mathcal{E}[\mathbb{T}]) \simeq \mathrm{Mod}(\mathbb{T}, \mathbf{Con}/X)</span>) holds; and on the right, <span class="math inline">i_{\mathrm{Th}}(\mathbb{T})</span> possesses no coalgebra structure morphism by Chapter 9, Theorem 9.8 and therefore is not isomorphic to <span class="math inline">\mathrm{Verity} = \mathbb{T}_\infty</span> (<span class="math inline">i_{\mathrm{Th}}(\mathbb{T}) \not\simeq \mathrm{Verity}</span>).</p>
+<p><strong>Proof</strong>: (1) An adjunction <span class="math inline">L \dashv R</span> is a concept defined solely for a pair of functors <span class="math inline">L: \mathcal{A} \to \mathcal{B}</span> and <span class="math inline">R: \mathcal{B} \to \mathcal{A}</span> between two categories <span class="math inline">\mathcal{A}, \mathcal{B}</span>, and is not defined between an internal terminal category <span class="math inline">W = \mathbf{1}_{\mathrm{Cat}}</span> and a Pro-object <span class="math inline">\mathbb{T}_\infty \in \mathrm{Ob}(\mathbf{Pro}(\mathbf{Th}_{\mathrm{arith}}))</span>. (2) Setting <span class="math inline">F = {!_{\mathbb{T}}}: \mathbb{T} \to \mathbf{1}_{\mathrm{Cat}}</span> in Proposition 2.10 yields <span class="math inline">\varinjlim_{\mathbb{T}} \dashv \Delta_{\mathbb{T}} \dashv \varprojlim_{\mathbb{T}}</span>; the middle correspondence follows from Chapter 8, Fact 8.4 and Theorem 8.5 (Diaconescu’s theorem) and Chapter 11, Definition 11.3 (<span class="math inline">\mathrm{Th} \dashv \mathrm{Mod}</span>); and the non-isomorphism <span class="math inline">i_{\mathrm{Th}}(\mathbb{T}) \not\simeq \mathrm{Verity}</span> and non-existence of a coalgebra morphism on the right follow from Chapter 9, Theorem 9.8. <span class="math inline">\square</span></p>
+<blockquote class="blockquote">
+<p><strong>Remark 2.14-B (Four-Term Mediation of World Representation [Semantics] and Truth Representation [Syntax])</strong> Proposition 2.14 categorically formalises the structure in which the pre-conceptual world (the unspecified <span class="math inline">W = \mathbf{1}_{\mathrm{Cat}}</span>) and regulative truth (<span class="math inline">\mathrm{Verity} = \mathbb{T}_\infty</span>) do not coincide without mediation, but are connected through the mediation of a finite conceptual framework (a theory <span class="math inline">\mathbb{T}</span>) and the world representation articulated by it (<span class="math inline">\bar{\mathbb{W}}_X(\mathbb{T})</span>). Here, <span class="math inline">\bar{\mathbb{W}}_X(\mathbb{T})</span> is the world representation (the semantic aspect) given as a model under a specific context <span class="math inline">X</span> and theory <span class="math inline">\mathbb{T}</span>, while the theory <span class="math inline">\mathbb{T}</span> is the truth representation (the syntactic aspect) serving as an axiomatic skeleton that carves out the world while orienting itself toward the unreachable limit <span class="math inline">\mathrm{Verity}</span>. Model satisfaction within the framework of a specific theory (semantic coherence) is distinguished from limit truth (<span class="math inline">\mathrm{Verity}</span>).</p>
+</blockquote>
+</section>
+<section id="proposition-2.15-asymmetry-between-the-origin-w-mathbf1_mathrmcat-and-the-limit-mathrmverity-and-the-one-way-implication-from-unspecifiedness-of-the-world-to-plurality-of-theories" class="level3">
+<h3 class="anchored" data-anchor-id="proposition-2.15-asymmetry-between-the-origin-w-mathbf1_mathrmcat-and-the-limit-mathrmverity-and-the-one-way-implication-from-unspecifiedness-of-the-world-to-plurality-of-theories">Proposition 2.15 (Asymmetry between the Origin <span class="math inline">W = \mathbf{1}_{\mathrm{Cat}}</span> and the Limit <span class="math inline">\mathrm{Verity}</span>, and the One-Way Implication from Unspecifiedness of the World to Plurality of Theories)</h3>
+<p>With respect to the unspecified internal terminal category <span class="math inline">W = \mathbf{1}_{\mathrm{Cat}} \in \mathrm{Ob}(\mathrm{IntCat}(\mathbf{Con}))</span>, local world representations <span class="math inline">\bar{\mathbb{W}}_X(\mathbb{T})</span>, finitely presented theories <span class="math inline">\mathbb{T}</span>, and the terminal coalgebra <span class="math inline">\mathrm{Verity} = \mathbb{T}_\infty \in \partial\mathbf{Th}</span> of the Pro-theory category <span class="math inline">\mathbf{Th}_\infty = \mathbf{Pro}(\mathbf{Th}_{\mathrm{arith}})</span>, the following three points hold:</p>
+<ol type="1">
+<li><strong>Asymmetry in the direction of morphisms at the origin and at the limit</strong>:
+<ul>
+<li>The origin <span class="math inline">W = \mathbf{1}_{\mathrm{Cat}}</span> is the terminal object of <span class="math inline">\mathrm{IntCat}(\mathbf{Con})</span>, so from any internal category <span class="math inline">\mathbb{T}</span> there exists a unique terminal functor <span class="math inline">!_{\mathbb{T}} : \mathbb{T} \to \mathbf{1}_{\mathrm{Cat}}</span>, whereas there is no left adjoint structure forcing a unique choice of theory from <span class="math inline">\mathbf{1}_{\mathrm{Cat}}</span> to each <span class="math inline">\mathbb{T}</span> (moreover, <span class="math inline">\Delta_{\mathbb{T}} = {!_{\mathbb{T}}}^*</span> is determined dependently on each <span class="math inline">\mathbb{T}</span>).</li>
+<li>From the limit <span class="math inline">\mathrm{Verity} = \mathbb{T}_\infty = \varprojlim_{n&lt;\omega} i_{\mathrm{Th}}(\mathrm{GTC}_0^n(1_{\mathrm{Th}}))</span>, there exist canonical forgetful projections <span class="math inline">\mathrm{pr}_n : \mathbb{T}_\infty \to i_{\mathrm{Th}}(\mathrm{GTC}_0^n(1_{\mathrm{Th}}))</span> to each finite reflective stage, whereas no coalgebra structure morphism <span class="math inline">\alpha : \mathbb{T} \to \mathrm{GTC}_0(\mathbb{T})</span> in the reverse direction exists by Gödel’s second incompleteness theorem (<span class="math inline">\mathrm{Hom}_{\mathbf{Th}_{\mathrm{arith}}}(\mathbb{T}, \mathrm{GTC}_0(\mathbb{T})) = \varnothing</span>: Chapter 9, Theorem 9.8). Moreover, for polynomial endofunctors, the canonical comparison morphism between finite construction and infinite observation is likewise non-isomorphic (<span class="math inline">\kappa_{F_A} \notin \mathrm{Iso}</span>: Proposition 2.12).</li>
+</ul></li>
+<li><strong>Plurality of theories and world representations under a single unspecified world <span class="math inline">W = \mathbf{1}_{\mathrm{Cat}}</span></strong>: The coexistence of multiple mutually non-equivalent theories and world representations sharing a single terminal category <span class="math inline">W = \mathbf{1}_{\mathrm{Cat}}</span> arises from the following three independent mathematical mechanisms:
+<ul>
+<li><strong>(a) Degrees of freedom due to the unspecifiedness of the terminal category</strong>: <span class="math inline">\mathbf{1}_{\mathrm{Cat}}</span> imposes no intrinsic axiomatic constraints and equally admits terminal functors <span class="math inline">!_{\mathbb{T}_i}: \mathbb{T}_i \to \mathbf{1}_{\mathrm{Cat}}</span> from any number of mutually non-equivalent internal categories <span class="math inline">\mathbb{T}_1, \mathbb{T}_2</span> inside a non-degenerate topos <span class="math inline">\mathbf{Con}</span> (e.g., the empty category, the discrete 2-point category, arithmetic syntactic categories, etc.).</li>
+<li><strong>(b) Locality of context slices and global gluing obstructions</strong>: In the local world representation <span class="math inline">\bar{\mathbb{W}}_X(\mathbb{T})</span> over a context <span class="math inline">X</span>, even when a family of local models over a cover is given, a global model may fail to exist due to a 2nd cohomological obstruction <span class="math inline">H^2(X, L) \neq 0</span>; and even when a global model exists, multiple mutually non-isomorphic global models may coexist due to a 1st non-abelian obstruction <span class="math inline">\check{H}^1(\mathcal{U}, \mathcal{A}\mathit{ut}(M_0)) \neq 0</span> (Chapter 8, Proposition 8.9).</li>
+<li><strong>(c) Gödel–Rosser branching in finite consistent arithmetic theories</strong>: Any consistent primitive recursively axiomatised arithmetic theory <span class="math inline">\mathbb{T} \supseteq \mathrm{HA}</span> admits an undecidable sentence such as the Rosser sentence <span class="math inline">R_{\mathbb{T}}</span> (<span class="math inline">\mathbb{T} \nvdash R_{\mathbb{T}}</span> and <span class="math inline">\mathbb{T} \nvdash \neg R_{\mathbb{T}}</span>), and by the deduction theorem, <span class="math inline">\mathbb{T} + R_{\mathbb{T}}</span> and <span class="math inline">\mathbb{T} + \neg R_{\mathbb{T}}</span> branch into two finite extension theories that are both consistent and mutually non-equivalent (Note: in the subcategory <span class="math inline">\mathbf{Th}_{\mathrm{arith}}</span> restricted solely to axioms true in the standard model <span class="math inline">\mathbb{N}</span>, only one branch remains by bivalence, whereas across the totality of consistent finite extension theories, genuine branching occurs iteratively).</li>
+</ul></li>
+<li><strong>One-way directionality of the implication (non-equivalence)</strong>: By (2) above, the one-way implication “setting of a single unspecified terminal category <span class="math inline">W = \mathbf{1}_{\mathrm{Cat}}</span> together with finiteness and local contextuality <span class="math inline">\implies</span> plurality of mutually non-equivalent theories” holds, whereas its converse (“existence of multiple mutually non-equivalent theories <span class="math inline">\implies</span> existence of a unique terminal category <span class="math inline">W</span>”) does not hold as a logical equivalence (<span class="math inline">\iff</span>), since multiple non-equivalent objects can exist even in a category that has no terminal object.</li>
+</ol>
+<p><strong>Proof</strong>: (1) The terminality of <span class="math inline">\mathbf{1}_{\mathrm{Cat}}</span> holds by the definition of <span class="math inline">\mathrm{IntCat}(\mathbf{Con})</span>. On the other hand, if <span class="math inline">\mathbf{1}_{\mathrm{Cat}}</span> were also initial and admitted a unique morphism into every <span class="math inline">\mathbb{T}</span>, then every object of <span class="math inline">\mathrm{IntCat}(\mathbf{Con})</span> would possess at least one global object, contradicting the existence of the empty internal category <span class="math inline">\mathbf{0}_{\mathrm{Cat}}</span> on the initial object <span class="math inline">0_{\mathbf{Con}}</span> (non-degeneracy <span class="math inline">0_{\mathbf{Con}} \not\cong 1_{\mathbf{Con}}</span>). The asymmetry of morphisms on the limit side follows from Chapter 9, Theorems 9.7 and 9.8, and Proposition 2.12 of this chapter. (2) (a) In a non-degenerate topos <span class="math inline">\mathbf{Con}</span>, since <span class="math inline">0_{\mathbf{Con}} \not\cong 1_{\mathbf{Con}}</span>, at least the empty internal category <span class="math inline">\mathbf{0}_{\mathrm{Cat}}</span> and the terminal category <span class="math inline">\mathbf{1}_{\mathrm{Cat}}</span> (and further the discrete category <span class="math inline">\mathbf{1}_{\mathrm{Cat}} \amalg \mathbf{1}_{\mathrm{Cat}}</span>) are mutually non-equivalent internal categories, all mapping uniquely to <span class="math inline">\mathbf{1}_{\mathrm{Cat}}</span>. (b) follows from Chapter 8, Proposition 8.9, and (c) follows from the intuitionistic Rosser incompleteness theorem for consistent primitive recursive extensions of Heyting arithmetic <span class="math inline">\mathrm{HA}</span> (the Rosser sentence <span class="math inline">R_{\mathbb{T}}</span> is a <span class="math inline">\Pi^0_1</span> sentence, i.e., equivalent over <span class="math inline">\mathrm{HA}</span> to the negation of a <span class="math inline">\Sigma^0_1</span> sentence, so <span class="math inline">\mathrm{HA} \vdash \neg\neg R_{\mathbb{T}} \leftrightarrow R_{\mathbb{T}}</span> holds; hence by the deduction theorem of intuitionistic logic, <span class="math inline">\mathbb{T} + R_{\mathbb{T}} \vdash \bot \iff \mathbb{T} \vdash \neg R_{\mathbb{T}}</span> and <span class="math inline">\mathbb{T} + \neg R_{\mathbb{T}} \vdash \bot \iff \mathbb{T} \vdash \neg\neg R_{\mathbb{T}} \iff \mathbb{T} \vdash R_{\mathbb{T}}</span>, so consistency of both extensions follows from <span class="math inline">\mathbb{T} \nvdash R_{\mathbb{T}}</span> and <span class="math inline">\mathbb{T} \nvdash \neg R_{\mathbb{T}}</span>). (3) A category consisting solely of two discrete objects (a category with no terminal object) provides a counterexample, so the reverse implication does not hold. <span class="math inline">\square</span></p>
+</section>
+<section id="table-2.1-asymmetry-comparison-table-between-the-initial-limit-w-mathbf1_mathrmcat-and-the-terminal-limit-mathrmverity-mathbbt_infty-in-partialmathbfth" class="level3">
+<h3 class="anchored" data-anchor-id="table-2.1-asymmetry-comparison-table-between-the-initial-limit-w-mathbf1_mathrmcat-and-the-terminal-limit-mathrmverity-mathbbt_infty-in-partialmathbfth">Table 2.1: Asymmetry Comparison Table between the Initial Limit <span class="math inline">W = \mathbf{1}_{\mathrm{Cat}}</span> and the Terminal Limit <span class="math inline">\mathrm{Verity} = \mathbb{T}_\infty \in \partial\mathbf{Th}</span></h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Axis of Comparison</th>
+<th style="text-align: left;">Origin: Unspecified World <span class="math inline">W = \mathbf{1}_{\mathrm{Cat}}</span></th>
+<th style="text-align: left;">Limit: Regulative Truth <span class="math inline">\mathrm{Verity} = \mathbb{T}_\infty \in \partial\mathbf{Th}</span></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>Ambient category and categorical dimension</strong></td>
+<td style="text-align: left;"><strong>Terminal object</strong> of the category of internal categories <span class="math inline">\mathrm{IntCat}(\mathbf{Con})</span> (trivial internal category)</td>
+<td style="text-align: left;"><strong>Boundary object</strong> of the Pro-theory category <span class="math inline">\mathbf{Th}_\infty = \mathbf{Pro}(\mathbf{Th}_{\mathrm{arith}})</span> (<span class="math inline">\notin \mathrm{EssIm}(i_{\mathrm{Th}})</span>)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Direction of morphisms with finite theories <span class="math inline">\mathbb{T}</span></strong></td>
+<td style="text-align: left;">Unique terminal functor <span class="math inline">!_{\mathbb{T}}: \mathbb{T} \to W</span> from any <span class="math inline">\mathbb{T}</span> (inducing <span class="math inline">\Delta_{\mathbb{T}} = {!_{\mathbb{T}}}^*</span>)</td>
+<td style="text-align: left;">Projections <span class="math inline">\mathrm{pr}_n : \mathbb{T}_\infty \to i_{\mathrm{Th}}(\mathrm{GTC}_0^n(1_{\mathrm{Th}}))</span> to each stage of the reflective chain; no reverse coalgebra morphism <span class="math inline">\mathbb{T} \to \mathrm{GTC}_0(\mathbb{T})</span> exists</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Character of unspecifiedness / limitness</strong></td>
+<td style="text-align: left;"><strong>Unspecifiedness as a starting point</strong> imposing no axiomatic constraints</td>
+<td style="text-align: left;"><strong>Openness as an unreachable limit</strong> permitting no self-closure at any finite stage</td>
+</tr>
+</tbody>
+</table>
+<blockquote class="blockquote">
+<p><strong>Remark 2.15-A (Mathematical Note: Categorical Dimension and Scope of <span class="math inline">\mathbf{Th}_{\mathrm{arith}}</span>)</strong> 1. <span class="math inline">W = \mathbf{1}_{\mathrm{Cat}}</span> is an internal terminal object of <span class="math inline">\mathrm{IntCat}(\mathbf{Con})</span>, not a “finitely non-constructive external object outside the category.” In this respect, its mathematical status differs from that of the infinite Pro-limit <span class="math inline">\mathrm{Verity} \in \partial\mathbf{Th}</span> belonging to the external boundary of <span class="math inline">\mathbf{Th}_{\mathrm{arith}}</span>, and the two must not be lumped together under a single definition of “limit concept.” 2. The branching in Proposition 2.15(2)(c) holds across the totality of consistent finite extension theories. Note that <span class="math inline">\mathbf{Th}_{\mathrm{arith}}</span>, defined in Chapter 9, is a subcategory canonicalised for the terminal coalgebra construction by imposing truth in the standard model <span class="math inline">\mathbb{N}</span> (<span class="math inline">\mathbb{N} \models A_{\mathbb{T}}</span>), where one of the two branches is selected according to truth value in <span class="math inline">\mathbb{N}</span>.</p>
+</blockquote>
+<blockquote class="blockquote">
+<p><strong>Remark 2.15-B (“The Plurality of Theories Derives from the Unspecifiedness of the World”)</strong> Proposition 2.15 structurally explains why multiple theories coexist under a single world. (1) The unspecifiedness of <span class="math inline">W = \mathbf{1}_{\mathrm{Cat}}</span> is not “nothingness,” but corresponds to an unarticulated given that admits multiple theoretical articulations prior to any single specific axiom system. (2) Finite theory construction does not grasp the unspecified world directly, but is mediated by a specific context <span class="math inline">X</span> and a finite theory <span class="math inline">\mathbb{T}</span>. (3) At the same time, each theory is subject both to the local constraint of coherence with world representations (models) in context <span class="math inline">X</span> and to the self-reflective constraint of questioning its own presuppositions and orienting itself toward <span class="math inline">\mathrm{Verity}</span> (Chapter 9).</p>
+</blockquote>
+</section>
+<section id="proposition-2.16-base-change-preservation-of-the-relative-four-term-structure-mathfrakdx-on-each-fibre-of-the-fundamental-fibration-and-symmetry-breaking-under-decontextualisation" class="level3">
+<h3 class="anchored" data-anchor-id="proposition-2.16-base-change-preservation-of-the-relative-four-term-structure-mathfrakdx-on-each-fibre-of-the-fundamental-fibration-and-symmetry-breaking-under-decontextualisation">Proposition 2.16 (Base-Change Preservation of the Relative Four-Term Structure <span class="math inline">\mathfrak{D}(X)</span> on Each Fibre of the Fundamental Fibration and Symmetry Breaking under Decontextualisation)</h3>
+<p>For any base object (context) <span class="math inline">X \in \mathrm{Ob}(\mathbf{Con})</span> of the fundamental fibration <span class="math inline">\mathrm{cod}: \mathbf{Con}^\to \to \mathbf{Con}</span> (Definition 2.1), we define the <strong>Relative Four-Term Structure</strong> <span class="math inline">\mathfrak{D}(X)</span> on its fibre slice topos <span class="math inline">\mathcal{E}_X := \mathbf{Con}/X</span> as follows (when <span class="math inline">X = 1_{\mathbf{Con}}</span>, <span class="math inline">\mathcal{E}_{1_{\mathbf{Con}}} \simeq \mathbf{Con}</span> recovers the global four-term structure of Proposition 2.14): <span class="math display">\mathfrak{D}(X) \;:\quad W_X := \mathbf{1}_{\mathrm{Cat}, \mathcal{E}_X} \;\xrightarrow{\;\Delta_{\mathbb{T}_X}\;}\; \bar{\mathbb{W}}_X(\mathbb{T}_X) \;\xleftarrow[\;\mathrm{Mod}\;]{\;\mathrm{Th}\;}\; \mathbb{T}_X \;\rightsquigarrow\; \partial\mathcal{S}_X \;(\text{and the global limit } \mathrm{Verity} \in \partial\mathbf{Th})</span> Here <span class="math inline">W_X := \mathbf{1}_{\mathrm{Cat}, \mathcal{E}_X}</span> is the trivial internal terminal category on the local terminal object <span class="math inline">1_{\mathcal{E}_X} = (\mathrm{id}_X: X \to X)</span>, <span class="math inline">\mathbb{T}_X \in \mathrm{Ob}(\mathrm{IntCat}(\mathcal{E}_X))</span> is a theory in <span class="math inline">\mathcal{E}_X</span>, <span class="math inline">\bar{\mathbb{W}}_X(\mathbb{T}_X) = [\mathbb{T}_X, \mathcal{E}_X]_{\mathrm{int}}</span> is the category of local world representations, and <span class="math inline">\partial\mathcal{S}_X</span> is the Pro/Ind completion boundary class (Chapter 8, Definition 8.10) for a small semantic domain <span class="math inline">\mathcal{S}_{X, 0}</span> in <span class="math inline">\mathcal{E}_X</span>. Then the following asymmetry holds with respect to context transitions:</p>
+<ol type="1">
+<li><strong>Functorial preservation of the relative four-term structure in the restriction direction (base-change pullback <span class="math inline">u^*: \mathcal{E}_X \to \mathcal{E}_Y</span>)</strong>: For any context morphism <span class="math inline">u: Y \to X</span>, the pullback functor <span class="math inline">u^*: \mathcal{E}_X \to \mathcal{E}_Y</span> is a logical functor preserving finite limits, finite colimits, exponential objects, and the subobject classifier, and therefore induces a functor <span class="math inline">u^*_{\mathrm{Cat}}: \mathrm{IntCat}(\mathcal{E}_X) \to \mathrm{IntCat}(\mathcal{E}_Y)</span> between the categories of internal categories. In particular, the local terminal category <span class="math inline">u^*_{\mathrm{Cat}}(W_X) \simeq W_Y</span> and the constant diagram adjoint triple <span class="math inline">\varinjlim_{\mathbb{T}} \dashv \Delta_{\mathbb{T}} \dashv \varprojlim_{\mathbb{T}}</span> are preserved. Moreover, for a chain of contexts <span class="math inline">Z \xrightarrow{v} Y \xrightarrow{u} X \xrightarrow{!_X} 1_{\mathbf{Con}}</span>, pseudofunctoriality <span class="math inline">(u \circ v)^* \cong v^* \circ u^*</span> holds, so the global mediation structure unfolds self-similarly at any finite level.</li>
+<li><strong>Exposure of hierarchical difference in the decontextualisation direction (left adjoint <span class="math inline">K_X^\exists = \Sigma_{!_X}: \mathcal{E}_X \to \mathbf{Con}</span>)</strong>: Applying the extensional critique functor <span class="math inline">K_X^\exists = \Sigma_{!_X}</span> to a non-trivial context <span class="math inline">X \not\cong 1_{\mathbf{Con}}</span>, the underlying object <span class="math inline">1_{\mathcal{E}_X} = (\mathrm{id}_X: X \to X)</span> of the local origin is not preserved into the global terminal object <span class="math inline">1_{\mathbf{Con}}</span>, but is relativised to <span class="math inline">K_X^\exists(1_{\mathcal{E}_X}) = X \not\cong 1_{\mathbf{Con}}</span> (Chapter 6, Theorem 6.3). Furthermore, even under the dependent sum <span class="math inline">\Sigma_f</span> along a relative morphism <span class="math inline">f: X \to Y</span>, <span class="math inline">\Sigma_f(1_{\mathcal{E}_X}) = (f: X \to Y) \not\cong 1_{\mathcal{E}_Y}</span> (unless <span class="math inline">f</span> is an isomorphism). On the other hand, the global origin <span class="math inline">W = \mathbf{1}_{\mathrm{Cat}}</span> has no higher decontextualisation above it as the internal terminal category belonging to the fibre <span class="math inline">\mathcal{E}_{1_{\mathbf{Con}}} \simeq \mathbf{Con}</span> over the base terminal object <span class="math inline">1_{\mathbf{Con}}</span>, while the global limit <span class="math inline">\mathrm{Verity} = \mathbb{T}_\infty \in \partial\mathbf{Th}</span> remains an external boundary object not isomorphic to any finitely presented arithmetic theory <span class="math inline">i_{\mathrm{Th}}(\mathbb{T})</span> by Chapter 9, Theorem 9.8.</li>
+</ol>
+<p><strong>Proof</strong>: (1) Since the pullback <span class="math inline">u^*: \mathbf{Con}/X \to \mathbf{Con}/Y</span> along any morphism <span class="math inline">u: Y \to X</span> in an elementary topos is a logical functor (Johnstone 2002, Theorem A2.3.1), <span class="math inline">u^*</span> preserves finite limits (in particular the terminal object <span class="math inline">1_{\mathcal{E}_X}</span> and the pullback <span class="math inline">T_1 \times_{T_0} T_1</span>), and thus preserves the structure of internal categories, internal functors, and internal diagrams, whence <span class="math inline">u^*_{\mathrm{Cat}}(W_X) \simeq W_Y</span> follows. Pseudofunctoriality <span class="math inline">(u \circ v)^* \cong v^* \circ u^*</span> is a direct consequence of the fundamental fibration (Definitions 2.1 and 2.2, Fact 2.3). (2) <span class="math inline">K_X^\exists(1_{\mathcal{E}_X}) = \Sigma_{!_X}(\mathrm{id}_X) = X \not\cong 1_{\mathbf{Con}}</span> and <span class="math inline">\Sigma_f(\mathrm{id}_X) = (f: X \to Y)</span> follow from the definition of dependent sum (post-composition) and Chapter 6, Theorem 6.3. The unreachability of <span class="math inline">\mathrm{Verity} \in \partial\mathbf{Th}</span> follows from Chapter 9, Theorem 9.8. <span class="math inline">\square</span></p>
+<blockquote class="blockquote">
+<p><strong>Remark 2.16-A (Mathematical Note: Reconfirmation of the Status of the Global Poles <span class="math inline">W</span> and <span class="math inline">\mathrm{Verity}</span>)</strong> As noted in Remark 2.15-A, in Proposition 2.16(2) as well, the global origin <span class="math inline">W = \mathbf{1}_{\mathrm{Cat}}</span> is the <strong>internal terminal object</strong> of <span class="math inline">\mathrm{IntCat}(\mathbf{Con})</span>, not an external boundary outside the category, and is mapped internally to the local terminal category <span class="math inline">W_X</span> via pullback <span class="math inline">F_X = {!_X}^*</span> to any context <span class="math inline">X</span>. By contrast, <span class="math inline">\mathrm{Verity} \in \partial\mathbf{Th}</span> is an <strong>external boundary object</strong> of the Pro-theory category. The two determine the two ends of the entire nested hierarchy of relative four-term structures with distinct mathematical statuses: the “outermost internal terminal category of the fundamental fibration” and the “external limit boundary of the Pro-completion,” respectively.</p>
+</blockquote>
+<blockquote class="blockquote">
+<p><strong>Remark 2.16-B (Self-Similar Nested Structure of the Global Universe and Individual Contexts)</strong> Proposition 2.16 shows that the four-term mediation structure—“unspecified given (<span class="math inline">W</span>) — world representation (<span class="math inline">\bar{\mathbb{W}}</span>) — theory (<span class="math inline">\mathbb{T}</span>) — unreachable regulative limit (<span class="math inline">\partial\mathcal{S} / \mathrm{Verity}</span>)”—appears self-similarly not only at the global level of the entire universe, but also inside any individual specialised domain or historical context <span class="math inline">X</span>, with the presupposition <span class="math inline">W_X</span> of that context serving as a provisional origin. At the same time, the asymmetry whereby this similarity is preserved in a nested manner in the restriction direction (<span class="math inline">u^*</span>), yet breaks in the decontextualisation direction (<span class="math inline">K_X^\exists</span>) so that the local origin <span class="math inline">W_X</span> is exposed as a relative hypothesis <span class="math inline">X</span>, provides the mathematical structure corresponding to the relativisation of individual contexts.</p>
+</blockquote>
+
+
+</section>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const toggle = window.document.createElement('button');
+      toggle.type = "button";
+      toggle.setAttribute("role", "switch");
+      toggle.setAttribute("aria-checked", "false");
+      toggle.classList.add('top-right');
+      toggle.classList.add('quarto-color-scheme-toggle');
+      toggle.setAttribute("aria-label", "Toggle dark mode");
+      toggle.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      toggle.appendChild(i);
+      // Put the toggle in a landmark of its own, so that landmark navigation
+      // can reach it.
+      //
+      // The container is always a fresh direct child of body, and the toggle is
+      // never moved into page furniture that the theme or the author controls.
+      // The toggle is positioned against the page, so any ancestor that
+      // establishes a containing block captures it: a positioned element or a
+      // grid for position: absolute, and transform, filter, will-change or
+      // contain for position: fixed. A direct child of body has none of these
+      // to inherit, and the shift when one appears is silent and visual.
+      //
+      // ARIA says a document should have at most one banner, and axe reports a
+      // duplicate whether or not the banners carry distinct labels. So use a
+      // header when the page has no banner yet, and a named region otherwise.
+      //
+      // A header is a banner wherever it sits, unless it is inside sectioning
+      // content, so this cannot just look at the children of body: a custom
+      // page layout wraps the title block header in a plain div. An explicit
+      // role="banner" always counts.
+      const sectioning = 'article, aside, main, nav, section, [role="article"], [role="complementary"], [role="main"], [role="navigation"], [role="region"]';
+      const hasBanner = Array.from(
+        window.document.querySelectorAll('header:not([role]), [role="banner"]')
+      ).some(function(el) {
+        return el.hasAttribute("role") || el.closest(sectioning) === null;
+      });
+      const container = window.document.createElement(hasBanner ? "div" : "header");
+      if (hasBanner) {
+        container.setAttribute("role", "region");
+        container.setAttribute("aria-label", "Toggle dark mode");
+      }
+      container.classList.add('quarto-color-scheme-toggle-container');
+      container.appendChild(toggle);
+      window.document.body.appendChild(container);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<nav class="page-navigation" aria-label="Page">
+  <div class="nav-page nav-page-previous">
+      <a href="../chapters/ch01.html" class="pagination-link" aria-label="Chapter 1: Axiomatic Foundations of the Category of Concepts $\mathbf{Con}$ and Its Topos Structure">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-title">Chapter 1: Axiomatic Foundations of the Category of Concepts <span class="math inline">\mathbf{Con}</span> and Its Topos Structure</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../chapters/ch03.html" class="pagination-link" aria-label="Chapter 3: Genus–Species Definition, Predication, Categorification of Essence, and the Cantor Obstruction">
+        <span class="nav-page-text"><span class="chapter-title">Chapter 3: Genus–Species Definition, Predication, Categorification of Essence, and the Cantor Obstruction</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

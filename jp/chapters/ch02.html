@@ -1,0 +1,1268 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ja" xml:lang="ja"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>第2章：文脈・ファイブレーションと内包・外延の双対性 – 一般概念論（General Theory of Concepts; GTC）</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../chapters/ch03.html" rel="next">
+<link href="../chapters/ch01.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-c7249dc762bf9f52c62fb7509736123d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-9d0e0275c4d2d0170959c1642496b436.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-c7249dc762bf9f52c62fb7509736123d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "一致なし",
+    "search-matching-documents-text": "一致した文書",
+    "search-copy-link-title": "検索へのリンクをコピー",
+    "search-hide-matches-text": "追加の検索結果を非表示",
+    "search-more-match-text": "追加の検索結果",
+    "search-more-matches-text": "追加の検索結果",
+    "search-clear-button-title": "消去",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "取消",
+    "search-submit-button-title": "検索",
+    "search-label": "サーチ"
+  }
+}</script>
+
+  <script>window.backupDefine = window.define; window.define = undefined;</script><script src="https://cdn.jsdelivr.net/npm/katex@latest/dist/katex.min.js"></script>
+  <script>document.addEventListener("DOMContentLoaded", function () {
+ var mathElements = document.getElementsByClassName("math");
+ var macros = [];
+ for (var i = 0; i < mathElements.length; i++) {
+  var texText = mathElements[i].firstChild;
+  if (mathElements[i].tagName == "SPAN") {
+   katex.render(texText.data, mathElements[i], {
+    displayMode: mathElements[i].classList.contains('display'),
+    throwOnError: false,
+    macros: macros,
+    fleqn: false
+   });
+}}});
+  </script>
+  <script>window.define = window.backupDefine; window.backupDefine = undefined;</script><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@latest/dist/katex.min.css">
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="../_build_meta.css">
+<link rel="stylesheet" href="../styles.css">
+</head>
+
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">メインコンテンツにスキップ</a><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          toggle.setAttribute("aria-checked", alternate ? "true" : "false");
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+    }
+    // Hack to workaround the fact that safari doesn't
+    // properly recolor the scrollbar when toggling (#1455).
+    // Not run on load: stylesheets are set before first paint there, and
+    // scrolling would undo the scroll to a URL fragment (#14973).
+    // The one pixel nudge keeps the reader where they were.
+    const refreshSafariScrollbar = () => {
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        const scrollY = window.scrollY;
+        window.scrollTo(0, scrollY > 0 ? scrollY - 1 : 1);
+        setTimeout(() => {
+          window.scrollTo(0, scrollY);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      refreshSafariScrollbar();
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="ツールバー">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="サイドバーを切り替える" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="パンくずリスト"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/ch00.html">本編（第0章〜第12章）</a></li><li class="breadcrumb-item"><a href="../chapters/ch02.html"><span class="chapter-title">第2章：文脈・ファイブレーションと内包・外延の双対性</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="サーチ" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="ウェブサイト">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">一般概念論（General Theory of Concepts; GTC）</a> 
+        <div class="sidebar-tools-main tools-wide">
+    <a href="../../en/index.html" title="English Edition" class="quarto-navigation-tool px-1" aria-label="English Edition"><i class="bi bi-translate"></i></a>
+    <a href="https://github.com/Sibelius1865/gtc" title="ソースコード" class="quarto-navigation-tool px-1" aria-label="ソースコード"><i class="bi bi-github"></i></a>
+  <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="ダークモードの切り替え" aria-label="ダークモードの切り替え"><i class="bi"></i></button>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="サーチ"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">概要</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">本編（第0章〜第12章）</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch00.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">第0章：序論——哲学的基礎原理・基礎公理と演繹体系</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch01.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">第1章：概念の圏 <span class="math inline">\mathbf{Con}</span> の公理的基礎とトポス構造</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch02.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">第2章：文脈・ファイブレーションと内包・外延の双対性</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch03.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">第3章：類種的定義・述語化・本質の圏論化とCantor制約</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch04.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">第4章：質と量の双対性——Nerve–Realisation 随伴と Isbell 双対</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch05.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">第5章：内部論理・Kripke–Joyal意味論と排中律成立部分対象</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch06.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">第6章：批判関手・状態遷移余代数と意味の随伴構造</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch07.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">第7章：概念概念・批判概念 <span class="math inline">k</span>・強自己規定性と真理の4類型</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch08.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">第8章：分類トポス・理論空間の位相幾何学と非アーベルコホモロジー障害</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch09.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">第9章：単価高次トポス・自己反省関手 <span class="math inline">\mathrm{GTC}</span> と終余代数 <span class="math inline">\mathrm{Verity}</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch10.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">第10章：論理的パラドックスの4類型分離・標準モデルと有効降下理論</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch11.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">第11章：一般概念論の応用——圏論的意味論および形式認識論の忠実包摂</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch12.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">第12章：結論——一般概念論の公理的総括・不完全性境界と今後の課題</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">付録・文献表</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch13.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">付録：一般概念論（GTC）公理的用語辞書</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch14.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">参考文献・総合文献表（References &amp; Bibliography）</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">台帳・検証ダッシュボード</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../ledger_view.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">定理台帳・依存関係グラフ (Theorem Ledger &amp; DAG)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../verification.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">検証・実証状況 (Formal &amp; Empirical Verification)</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">目次</h2>
+   
+  <ul>
+  <li><a href="#基本ファイブレーションと局所デカルト閉性基本随伴トリプル" id="toc-基本ファイブレーションと局所デカルト閉性基本随伴トリプル" class="nav-link active" data-scroll-target="#基本ファイブレーションと局所デカルト閉性基本随伴トリプル">2.1 基本ファイブレーションと局所デカルト閉性（基本随伴トリプル）</a>
+  <ul class="collapse">
+  <li><a href="#定義-2.1アロー圏と終域ファイブレーション" id="toc-定義-2.1アロー圏と終域ファイブレーション" class="nav-link" data-scroll-target="#定義-2.1アロー圏と終域ファイブレーション">定義 2.1（アロー圏と終域ファイブレーション）</a></li>
+  <li><a href="#定義-2.2規定射に沿った基底変換依存和依存積" id="toc-定義-2.2規定射に沿った基底変換依存和依存積" class="nav-link" data-scroll-target="#定義-2.2規定射に沿った基底変換依存和依存積">定義 2.2（規定射に沿った基底変換・依存和・依存積）</a></li>
+  <li><a href="#事実-2.3トポスの局所デカルト閉性と基本随伴トリプルmac-lanemoerdijk-1992-theorem-iv.7.2" id="toc-事実-2.3トポスの局所デカルト閉性と基本随伴トリプルmac-lanemoerdijk-1992-theorem-iv.7.2" class="nav-link" data-scroll-target="#事実-2.3トポスの局所デカルト閉性と基本随伴トリプルmac-lanemoerdijk-1992-theorem-iv.7.2">事実 2.3（トポスの局所デカルト閉性と基本随伴トリプル：Mac Lane–Moerdijk 1992, Theorem IV.7.2）</a></li>
+  <li><a href="#系-2.4大域終対象への一意射-_x-x-to-1-に沿う文脈化脱文脈化随伴トリプル" id="toc-系-2.4大域終対象への一意射-_x-x-to-1-に沿う文脈化脱文脈化随伴トリプル" class="nav-link" data-scroll-target="#系-2.4大域終対象への一意射-_x-x-to-1-に沿う文脈化脱文脈化随伴トリプル">系 2.4（大域終対象への一意射 <span class="math inline">!_X: X \to 1</span> に沿う文脈化・脱文脈化随伴トリプル）</a></li>
+  <li><a href="#事実-2.5beckchevalley条件とfrobenius相互律johnstone-2002-a1.5" id="toc-事実-2.5beckchevalley条件とfrobenius相互律johnstone-2002-a1.5" class="nav-link" data-scroll-target="#事実-2.5beckchevalley条件とfrobenius相互律johnstone-2002-a1.5">事実 2.5（Beck–Chevalley条件とFrobenius相互律：Johnstone 2002, A1.5）</a></li>
+  </ul></li>
+  <li><a href="#稠密小サイト-mathcalc-上のコエンドエンド密度公式外延と内包の積分表示" id="toc-稠密小サイト-mathcalc-上のコエンドエンド密度公式外延と内包の積分表示" class="nav-link" data-scroll-target="#稠密小サイト-mathcalc-上のコエンドエンド密度公式外延と内包の積分表示">2.2 稠密小サイト <span class="math inline">\mathcal{C}</span> 上のコエンド・エンド密度公式（外延と内包の積分表示）</a>
+  <ul class="collapse">
+  <li><a href="#定義-2.6コパワーとパワーおよび小サイト-mathcalc-に制限された外延内包関手" id="toc-定義-2.6コパワーとパワーおよび小サイト-mathcalc-に制限された外延内包関手" class="nav-link" data-scroll-target="#定義-2.6コパワーとパワーおよび小サイト-mathcalc-に制限された外延内包関手">定義 2.6（コパワーとパワー、および小サイト <span class="math inline">\mathcal{C}</span> に制限された外延・内包関手）</a></li>
+  <li><a href="#命題-2.7双対結節点方程式外延的小コエンド同型と条件付き内包的小エンド同型" id="toc-命題-2.7双対結節点方程式外延的小コエンド同型と条件付き内包的小エンド同型" class="nav-link" data-scroll-target="#命題-2.7双対結節点方程式外延的小コエンド同型と条件付き内包的小エンド同型">命題 2.7（双対結節点方程式——外延的小コエンド同型と条件付き内包的小エンド同型）</a></li>
+  </ul></li>
+  <li><a href="#内部圏としての理論-mathbbt局所世界表現-barmathbbw_xmathbbt-と翻訳随伴トリプル" id="toc-内部圏としての理論-mathbbt局所世界表現-barmathbbw_xmathbbt-と翻訳随伴トリプル" class="nav-link" data-scroll-target="#内部圏としての理論-mathbbt局所世界表現-barmathbbw_xmathbbt-と翻訳随伴トリプル">2.3 内部圏としての理論 <span class="math inline">\mathbb{T}</span>・局所世界表現 <span class="math inline">\bar{\mathbb{W}}_X(\mathbb{T})</span> と翻訳随伴トリプル</a>
+  <ul class="collapse">
+  <li><a href="#定義-2.8内部圏としての理論-mathbbt-と内部関手圏" id="toc-定義-2.8内部圏としての理論-mathbbt-と内部関手圏" class="nav-link" data-scroll-target="#定義-2.8内部圏としての理論-mathbbt-と内部関手圏">定義 2.8（内部圏としての理論 <span class="math inline">\mathbb{T}</span> と内部関手圏）</a></li>
+  <li><a href="#定義-2.9文脈-x-における局所世界表現-barmathbbw_xmathbbt内部前層モデル圏" id="toc-定義-2.9文脈-x-における局所世界表現-barmathbbw_xmathbbt内部前層モデル圏" class="nav-link" data-scroll-target="#定義-2.9文脈-x-における局所世界表現-barmathbbw_xmathbbt内部前層モデル圏">定義 2.9（文脈 <span class="math inline">X</span> における局所世界表現 <span class="math inline">\bar{\mathbb{W}}_X(\mathbb{T})</span>［内部前層・モデル圏］）</a></li>
+  <li><a href="#定義-2.9b構文意味領域解釈の3者分離と解釈付き理論-mathcalt-mathbbt-mathcals-m" id="toc-定義-2.9b構文意味領域解釈の3者分離と解釈付き理論-mathcalt-mathbbt-mathcals-m" class="nav-link" data-scroll-target="#定義-2.9b構文意味領域解釈の3者分離と解釈付き理論-mathcalt-mathbbt-mathcals-m">定義 2.9b（構文・意味領域・解釈の3者分離と解釈付き理論 <span class="math inline">\mathcal{T} := (\mathbb{T}, \mathcal{S}, M)</span>）</a></li>
+  <li><a href="#命題-2.10理論間翻訳-f-mathbbt_1-to-mathbbt_2-が誘導する世界表現の随伴トリプル" id="toc-命題-2.10理論間翻訳-f-mathbbt_1-to-mathbbt_2-が誘導する世界表現の随伴トリプル" class="nav-link" data-scroll-target="#命題-2.10理論間翻訳-f-mathbbt_1-to-mathbbt_2-が誘導する世界表現の随伴トリプル">命題 2.10（理論間翻訳 <span class="math inline">F: \mathbb{T}_1 \to \mathbb{T}_2</span> が誘導する世界表現の随伴トリプル）</a></li>
+  </ul></li>
+  <li><a href="#多項式関手の始代数-mu-f-と終余代数-nu-f-の存在および非同型性" id="toc-多項式関手の始代数-mu-f-と終余代数-nu-f-の存在および非同型性" class="nav-link" data-scroll-target="#多項式関手の始代数-mu-f-と終余代数-nu-f-の存在および非同型性">2.4 多項式関手の始代数 <span class="math inline">\mu F</span> と終余代数 <span class="math inline">\nu F</span> の存在および非同型性</a>
+  <ul class="collapse">
+  <li><a href="#定義-2.11自己関手の代数余代数と始代数-mu-f終余代数-nu-f" id="toc-定義-2.11自己関手の代数余代数と始代数-mu-f終余代数-nu-f" class="nav-link" data-scroll-target="#定義-2.11自己関手の代数余代数と始代数-mu-f終余代数-nu-f">定義 2.11（自己関手の代数・余代数と始代数 <span class="math inline">\mu F</span>・終余代数 <span class="math inline">\nu F</span>）</a></li>
+  <li><a href="#命題-2.12多項式自己関手-f_ax-1-amalg-a-times-x-における始代数と終余代数の存在非同型性直和分解" id="toc-命題-2.12多項式自己関手-f_ax-1-amalg-a-times-x-における始代数と終余代数の存在非同型性直和分解" class="nav-link" data-scroll-target="#命題-2.12多項式自己関手-f_ax-1-amalg-a-times-x-における始代数と終余代数の存在非同型性直和分解">命題 2.12（多項式自己関手 <span class="math inline">F_A(X) = 1 \amalg (A \times X)</span> における始代数と終余代数の存在・非同型性・直和分解）</a></li>
+  </ul></li>
+  <li><a href="#無規定な世界-w-mathbf1_mathrmcat-と理念的真理-mathrmverity-の媒介構造および非随伴性" id="toc-無規定な世界-w-mathbf1_mathrmcat-と理念的真理-mathrmverity-の媒介構造および非随伴性" class="nav-link" data-scroll-target="#無規定な世界-w-mathbf1_mathrmcat-と理念的真理-mathrmverity-の媒介構造および非随伴性">2.5 無規定な世界 <span class="math inline">W = \mathbf{1}_{\mathrm{Cat}}</span> と理念的真理 <span class="math inline">\mathrm{Verity}</span> の媒介構造および非随伴性</a>
+  <ul class="collapse">
+  <li><a href="#定義-2.13無規定な世界対象-w-mathbf1_mathrmcat-と自明埋め込み" id="toc-定義-2.13無規定な世界対象-w-mathbf1_mathrmcat-と自明埋め込み" class="nav-link" data-scroll-target="#定義-2.13無規定な世界対象-w-mathbf1_mathrmcat-と自明埋め込み">定義 2.13（無規定な世界対象 <span class="math inline">W := \mathbf{1}_{\mathrm{Cat}}</span> と自明埋め込み）</a></li>
+  <li><a href="#命題-2.14世界-w-mathbf1_mathrmcat-と理念的真理-mathrmverity-mathbbt_infty-の非随伴性と4段階媒介構造" id="toc-命題-2.14世界-w-mathbf1_mathrmcat-と理念的真理-mathrmverity-mathbbt_infty-の非随伴性と4段階媒介構造" class="nav-link" data-scroll-target="#命題-2.14世界-w-mathbf1_mathrmcat-と理念的真理-mathrmverity-mathbbt_infty-の非随伴性と4段階媒介構造">命題 2.14（世界 <span class="math inline">W = \mathbf{1}_{\mathrm{Cat}}</span> と理念的真理 <span class="math inline">\mathrm{Verity} = \mathbb{T}_\infty</span> の非随伴性と4段階媒介構造）</a></li>
+  <li><a href="#命題-2.15起点-w-mathbf1_mathrmcat-と極限-mathrmverity-の非対称性および世界の無規定性から理論の複数性への一方向的帰結" id="toc-命題-2.15起点-w-mathbf1_mathrmcat-と極限-mathrmverity-の非対称性および世界の無規定性から理論の複数性への一方向的帰結" class="nav-link" data-scroll-target="#命題-2.15起点-w-mathbf1_mathrmcat-と極限-mathrmverity-の非対称性および世界の無規定性から理論の複数性への一方向的帰結">命題 2.15（起点 <span class="math inline">W = \mathbf{1}_{\mathrm{Cat}}</span> と極限 <span class="math inline">\mathrm{Verity}</span> の非対称性、および世界の無規定性から理論の複数性への一方向的帰結）</a></li>
+  <li><a href="#表-2.1起点限界-w-mathbf1_mathrmcat-と極限限界-mathrmverity-mathbbt_infty-in-partialmathbfth-の非対称性対照表" id="toc-表-2.1起点限界-w-mathbf1_mathrmcat-と極限限界-mathrmverity-mathbbt_infty-in-partialmathbfth-の非対称性対照表" class="nav-link" data-scroll-target="#表-2.1起点限界-w-mathbf1_mathrmcat-と極限限界-mathrmverity-mathbbt_infty-in-partialmathbfth-の非対称性対照表">表 2.1：起点限界 <span class="math inline">W = \mathbf{1}_{\mathrm{Cat}}</span> と極限限界 <span class="math inline">\mathrm{Verity} = \mathbb{T}_\infty \in \partial\mathbf{Th}</span> の非対称性対照表</a></li>
+  <li><a href="#命題-2.16基本ファイブレーション各ファイバー上の相対的4項構造-mathfrakdx-の基底変換保存性と脱文脈化による非対称破れ" id="toc-命題-2.16基本ファイブレーション各ファイバー上の相対的4項構造-mathfrakdx-の基底変換保存性と脱文脈化による非対称破れ" class="nav-link" data-scroll-target="#命題-2.16基本ファイブレーション各ファイバー上の相対的4項構造-mathfrakdx-の基底変換保存性と脱文脈化による非対称破れ">命題 2.16（基本ファイブレーション各ファイバー上の相対的4項構造 <span class="math inline">\mathfrak{D}(X)</span> の基底変換保存性と脱文脈化による非対称破れ）</a></li>
+  </ul></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="パンくずリスト"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/ch00.html">本編（第0章〜第12章）</a></li><li class="breadcrumb-item"><a href="../chapters/ch02.html"><span class="chapter-title">第2章：文脈・ファイブレーションと内包・外延の双対性</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-title">第2章：文脈・ファイブレーションと内包・外延の双対性</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>本章では、外延的・幾何学的概念トポス <span class="math inline">\mathbf{Con} := \mathbf{Con}_{\mathrm{geom}} \simeq \mathrm{Sh}(\mathcal{C}, J)</span> におけるスライス圏（局所文脈圏）のファイブレーション構造、基本随伴トリプル <span class="math inline">\Sigma_f \dashv f^* \dashv \Pi_f</span>、稠密小サイト <span class="math inline">\mathcal{C}</span> 上に制限されたコエンド・エンドによる外延・内包の密度公式、内部圏としての理論 <span class="math inline">\mathbb{T}</span> と局所世界表現 <span class="math inline">\bar{\mathbb{W}}_X(\mathbb{T})</span>、理論間翻訳の随伴トリプル <span class="math inline">F_! \dashv F^* \dashv F_*</span>、多項式自己関手における始代数 <span class="math inline">\mu F</span> と終余代数 <span class="math inline">\nu F</span> の非同型性、ならびに終対象としての世界 <span class="math inline">W = \mathbf{1}</span> と極限理論 <span class="math inline">\mathrm{Verity}</span> の非随伴性を定式化する。</p>
+<hr>
+<section id="基本ファイブレーションと局所デカルト閉性基本随伴トリプル" class="level2">
+<h2 class="anchored" data-anchor-id="基本ファイブレーションと局所デカルト閉性基本随伴トリプル">2.1 基本ファイブレーションと局所デカルト閉性（基本随伴トリプル）</h2>
+<section id="定義-2.1アロー圏と終域ファイブレーション" class="level3">
+<h3 class="anchored" data-anchor-id="定義-2.1アロー圏と終域ファイブレーション">定義 2.1（アロー圏と終域ファイブレーション）</h3>
+<p>圏 <span class="math inline">\mathbf{Con}</span> の射全体を対象とし、可換四角形を射とするアロー圏（Arrow Category）を <span class="math inline">\mathbf{Con}^{\mathbf{2}}</span> と記す。各射 <span class="math inline">(p: A \to X) \in \mathrm{Ob}(\mathbf{Con}^{\mathbf{2}})</span> にその終域 <span class="math inline">X</span> を対応させる関手 <span class="math display">\mathrm{cod} \;:\; \mathbf{Con}^{\mathbf{2}} \longrightarrow \mathbf{Con}, \qquad (p: A \to X) \longmapsto X</span> を <span class="math inline">\mathbf{Con}</span> の<strong>基本ファイブレーション（Fundamental Fibration / Codomain Fibration）</strong>と呼ぶ。任意の対象 <span class="math inline">X \in \mathrm{Ob}(\mathbf{Con})</span> 上のファイバー圏 <span class="math inline">\mathrm{cod}^{-1}(X)</span> は、第1章定義1.3で定めたスライス圏 <span class="math inline">\mathbf{Con}/X</span>（文脈 <span class="math inline">X</span> における局所概念圏）に一致する。公理G1（引き戻しの存在）により、<span class="math inline">\mathrm{cod}</span> はGrothendieckファイブレーションをなす。</p>
+</section>
+<section id="定義-2.2規定射に沿った基底変換依存和依存積" class="level3">
+<h3 class="anchored" data-anchor-id="定義-2.2規定射に沿った基底変換依存和依存積">定義 2.2（規定射に沿った基底変換・依存和・依存積）</h3>
+<p>任意の規定射 <span class="math inline">f: X \to Y</span> に対し、スライス圏 <span class="math inline">\mathbf{Con}/X</span> と <span class="math inline">\mathbf{Con}/Y</span> の間の以下の3つの関手を定義する： 1. <strong>基底変換関手（引き戻し関手 / Pullback Functor）<span class="math inline">f^*</span></strong>： 任意の <span class="math inline">(q: B \to Y) \in \mathrm{Ob}(\mathbf{Con}/Y)</span> に対し、公理G1（有限完備性）により定まる <span class="math inline">f</span> に沿った引き戻し <span class="math inline">(f^*q: X \times_Y B \to X) \in \mathrm{Ob}(\mathbf{Con}/X)</span> を対応させる関手： <span class="math display">f^* \;:\; \mathbf{Con}/Y \longrightarrow \mathbf{Con}/X</span> 2. <strong>依存和関手（共変合成関手 / Dependent Sum Functor）<span class="math inline">\Sigma_f</span></strong>： 任意の <span class="math inline">(p: A \to X) \in \mathrm{Ob}(\mathbf{Con}/X)</span> に対し、射の合成 <span class="math inline">(f \circ p: A \to Y) \in \mathrm{Ob}(\mathbf{Con}/Y)</span> を対応させる関手： <span class="math display">\Sigma_f \;:\; \mathbf{Con}/X \longrightarrow \mathbf{Con}/Y</span> 3. <strong>依存積関手（右随伴大域化関手 / Dependent Product Functor）<span class="math inline">\Pi_f</span></strong>： 引き戻し関手 <span class="math inline">f^*</span> の右随伴として定まる関手： <span class="math display">\Pi_f \;:\; \mathbf{Con}/X \longrightarrow \mathbf{Con}/Y</span></p>
+</section>
+<section id="事実-2.3トポスの局所デカルト閉性と基本随伴トリプルmac-lanemoerdijk-1992-theorem-iv.7.2" class="level3">
+<h3 class="anchored" data-anchor-id="事実-2.3トポスの局所デカルト閉性と基本随伴トリプルmac-lanemoerdijk-1992-theorem-iv.7.2">事実 2.3（トポスの局所デカルト閉性と基本随伴トリプル：Mac Lane–Moerdijk 1992, Theorem IV.7.2）</h3>
+<p>Grothendieckトポス（および任意の初等トポス）<span class="math inline">\mathbf{Con}</span> は<strong>局所デカルト閉（Locally Cartesian Closed）</strong>である。すなわち、任意の射 <span class="math inline">f: X \to Y</span> に対してスライス圏 <span class="math inline">\mathbf{Con}/X, \mathbf{Con}/Y</span> もまたトポスをなし、定義2.2の関手は常に以下の<strong>基本随伴トリプル（Fundamental Adjoint Triple）</strong>を形成する： <span class="math display">\Sigma_f \;\dashv\; f^* \;\dashv\; \Pi_f \;:\; \mathbf{Con}/X \;\stackrel{\longrightarrow}{\longleftarrow}\; \mathbf{Con}/Y</span> 特に、引き戻し関手 <span class="math inline">f^*</span> は左随伴 <span class="math inline">\Sigma_f</span> と右随伴 <span class="math inline">\Pi_f</span> の双方を持つため、<strong>すべての小極限およびすべての小余極限を保存する</strong>。また、各スライス対象の部分対象束（完備Heyting代数）の間には、存在量化・逆像・全称量化の随伴トリプルが誘導される： <span class="math display">\exists_f \;\dashv\; f^* \;\dashv\; \forall_f \;:\; \mathrm{Sub}(X) \;\stackrel{\longrightarrow}{\longleftarrow}\; \mathrm{Sub}(Y)</span></p>
+</section>
+<section id="系-2.4大域終対象への一意射-_x-x-to-1-に沿う文脈化脱文脈化随伴トリプル" class="level3">
+<h3 class="anchored" data-anchor-id="系-2.4大域終対象への一意射-_x-x-to-1-に沿う文脈化脱文脈化随伴トリプル">系 2.4（大域終対象への一意射 <span class="math inline">!_X: X \to 1</span> に沿う文脈化・脱文脈化随伴トリプル）</h3>
+<p>事実2.3において <span class="math inline">Y = 1</span>（大域終対象、<span class="math inline">\mathbf{Con}/1 \simeq \mathbf{Con}</span>）、<span class="math inline">f = {!_X}: X \to 1</span> と置くとき、<strong>文脈化関手（限定関手）</strong> <span class="math display">F_X \;:=\; {!_X}^* \;:\; \mathbf{Con} \longrightarrow \mathbf{Con}/X, \qquad B \longmapsto (B \times X \xrightarrow{\pi_2} X)</span> は、左随伴である<strong>外延的批判関手（外延的脱文脈化関手）</strong> <span class="math inline">K_X^{\exists} := \Sigma_{!_X}</span> と、右随伴である<strong>内包的必然化関手（内包的脱文脈化関手）</strong> <span class="math inline">K_X^{\forall} := \Pi_{!_X}</span> を持ち、以下の随伴トリプルをなす： <span class="math display">K_X^{\exists} \;\dashv\; F_X \;\dashv\; K_X^{\forall} \;:\; \mathbf{Con}/X \;\stackrel{\longrightarrow}{\longleftarrow}\; \mathbf{Con}</span> ここで、任意の対象 <span class="math inline">B \in \mathrm{Ob}(\mathbf{Con})</span> に対して <span class="math display">K_X^{\exists}(F_X(B)) \;=\; B \times X, \qquad K_X^{\forall}(F_X(B)) \;\cong\; B^X</span> が成立する。</p>
+<p><strong>証明</strong>：<span class="math inline">\mathbf{Con}/1 \simeq \mathbf{Con}</span> において、<span class="math inline">!_X: X \to 1</span> に沿った <span class="math inline">B \to 1</span> の引き戻しは第2射影 <span class="math inline">\pi_2: B \times X \to X</span> である。左随伴 <span class="math inline">\Sigma_{!_X}</span> は射の終域を <span class="math inline">1</span> へ合成するため <span class="math inline">\Sigma_{!_X}(B \times X \xrightarrow{\pi_2} X) = B \times X</span> となる。また任意の <span class="math inline">A \in \mathrm{Ob}(\mathbf{Con})</span> に対し、デカルト閉性（公理G3）より <span class="math display">\mathrm{Hom}_{\mathbf{Con}}(A, \, K_X^{\forall}(F_X(B))) \;\cong\; \mathrm{Hom}_{\mathbf{Con}/X}(F_X(A), \, F_X(B)) \;\cong\; \mathrm{Hom}_{\mathbf{Con}}(A \times X, \, B) \;\cong\; \mathrm{Hom}_{\mathbf{Con}}(A, \, B^X)</span> が <span class="math inline">A</span> について自然に成立し、米田の補題により <span class="math inline">K_X^{\forall}(F_X(B)) \cong B^X</span> が従う。<span class="math inline">\square</span></p>
+</section>
+<section id="事実-2.5beckchevalley条件とfrobenius相互律johnstone-2002-a1.5" class="level3">
+<h3 class="anchored" data-anchor-id="事実-2.5beckchevalley条件とfrobenius相互律johnstone-2002-a1.5">事実 2.5（Beck–Chevalley条件とFrobenius相互律：Johnstone 2002, A1.5）</h3>
+<p>トポス <span class="math inline">\mathbf{Con}</span> における任意の引き戻し四角形 <span class="math display">\begin{array}{ccc}
+P &amp; \xrightarrow{\quad q \quad} &amp; X \\
+\mathllap{p\;} \Bigg\downarrow &amp; \begin{array}{cc}{\LARGE \lrcorner} &amp; \qquad \\ \phantom{x} &amp;\end{array} &amp; \Bigg\downarrow \mathrlap{\;f} \\
+Y &amp; \xrightarrow[\quad g \quad]{} &amp; Z
+\end{array}</span> に対し、以下の2つの基本恒等式が成立する： 1. <strong>Beck–Chevalley条件（随伴と引き戻しの可換性）</strong>： <span class="math display">\Sigma_p \circ q^* \;\cong\; g^* \circ \Sigma_f, \qquad \Pi_p \circ q^* \;\cong\; g^* \circ \Pi_f</span> （特に部分対象束において <span class="math inline">\exists_p(q^*(A)) = g^*(\exists_f(A))</span> および <span class="math inline">\forall_p(q^*(A)) = g^*(\forall_f(A))</span> が成立する。） 2. <strong>Frobenius相互律（直観主義的分配律）</strong>： 任意の射 <span class="math inline">f: X \to Y</span>、対象 <span class="math inline">A \in \mathrm{Ob}(\mathbf{Con}/X), \, B \in \mathrm{Ob}(\mathbf{Con}/Y)</span> に対し、スライス圏の直積 <span class="math inline">\times_Y</span> に関して以下の自然同型が成立する： <span class="math display">\Sigma_f\left( A \times_X f^*B \right) \;\xrightarrow{\;\sim\;}\; \left(\Sigma_f A\right) \times_Y B</span> （部分対象束において <span class="math inline">\exists_f(P \land f^*Q) = \exists_f(P) \land Q</span> が成立する。）</p>
+<blockquote class="blockquote">
+<p><strong>備考 2.5-B（文脈の相対性と基底変換における整合性）</strong> 1. <strong>無前提視点の否定と文脈のファイブレーション</strong>：近代認識論がしばしば前提とした「いかなる文脈にも依存しない絶対的な観察点」に対し、基本ファイブレーション <span class="math inline">\mathrm{cod}: \mathbf{Con}^{\mathbf{2}} \to \mathbf{Con}</span> は、すべての概念規定や判断が常に特定の前提文脈（基底対象 <span class="math inline">X</span>）の上のファイバー <span class="math inline">\mathbf{Con}/X</span> としてのみ成立するという文脈依存性（解釈学的条件）を表現している。 2. <strong>基底変換の整合性とFrobenius相互律</strong>：文脈相対性は無制約な相対主義を意味しない。事実2.5のBeck–Chevalley条件は、異なる文脈 <span class="math inline">X, Y</span> が共通の引き戻し <span class="math inline">P</span> を介して接続されるとき、「文脈を移してから量化・一般化する操作」と「量化・一般化してから文脈を移す操作」が自然同型によって一致するという、文脈間変換の不変条件を定めている。またFrobenius相互律は、上位文脈 <span class="math inline">Y</span> で成立している前提 <span class="math inline">B</span> を下位文脈 <span class="math inline">X</span> へ引き戻して連言（<span class="math inline">A \times_X f^*B</span>）をとった後に再び <span class="math inline">\Sigma_f</span> で上位へ戻しても、元の前提 <span class="math inline">B</span> との連言構造がそのまま保存されることを保証している。</p>
+</blockquote>
+<hr>
+</section>
+</section>
+<section id="稠密小サイト-mathcalc-上のコエンドエンド密度公式外延と内包の積分表示" class="level2">
+<h2 class="anchored" data-anchor-id="稠密小サイト-mathcalc-上のコエンドエンド密度公式外延と内包の積分表示">2.2 稠密小サイト <span class="math inline">\mathcal{C}</span> 上のコエンド・エンド密度公式（外延と内包の積分表示）</h2>
+<p>大きな圏 <span class="math inline">\mathbf{Con}</span> 全体にわたるコエンドやエンドは一般にはサイズの問題により存在しないが、公理1.1により固定された基本文脈の<strong>稠密小サイト <span class="math inline">\mathcal{C}</span></strong>（埋め込み <span class="math inline">i_{\mathcal{C}}: \mathcal{C} \to \mathbf{Con}</span>）に添字圏を制限することで、任意の対象 <span class="math inline">X \in \mathrm{Ob}(\mathbf{Con})</span> を外延的余極限および内包的極限として表す積分表示が成立する。</p>
+<section id="定義-2.6コパワーとパワーおよび小サイト-mathcalc-に制限された外延内包関手" class="level3">
+<h3 class="anchored" data-anchor-id="定義-2.6コパワーとパワーおよび小サイト-mathcalc-に制限された外延内包関手">定義 2.6（コパワーとパワー、および小サイト <span class="math inline">\mathcal{C}</span> に制限された外延・内包関手）</h3>
+<p>小集合 <span class="math inline">S \in \mathrm{Ob}(\mathbf{Set})</span> と対象 <span class="math inline">A \in \mathrm{Ob}(\mathbf{Con})</span> に対し、<span class="math inline">S</span> 個の <span class="math inline">A</span> の余積を<strong>コパワー（Copower / テンソル）</strong> <span class="math inline">S \odot A := \coprod_{s \in S} A</span>、積を<strong>パワー（Power / コテンソル）</strong> <span class="math inline">A^S := \prod_{s \in S} A</span> と定義する。これらは任意の <span class="math inline">A, B \in \mathrm{Ob}(\mathbf{Con})</span> に対して以下の随伴同型を満たす： <span class="math display">\mathrm{Hom}_{\mathbf{Con}}(S \odot A, \, B) \;\cong\; \mathrm{Hom}_{\mathbf{Set}}(S, \, \mathrm{Hom}_{\mathbf{Con}}(A, B)) \;\cong\; \mathrm{Hom}_{\mathbf{Con}}(A, \, B^S)</span> 基本小サイト <span class="math inline">\mathcal{C}</span> の稠密関手 <span class="math inline">i_{\mathcal{C}}: \mathcal{C} \to \mathbf{Con}</span> に対し、対象 <span class="math inline">X \in \mathrm{Ob}(\mathbf{Con})</span> の<strong>制限米田プロファイル（外延プロファイル）</strong>を <span class="math display">y_{\mathcal{C}}(X) \;:=\; \mathrm{Hom}_{\mathbf{Con}}(i_{\mathcal{C}}(-), X) \;:\; \mathcal{C}^{\mathrm{op}} \longrightarrow \mathbf{Set}</span> と定め、小部分圏 <span class="math inline">\mathcal{D} \subset \mathbf{Con}</span>（包含 <span class="math inline">j_{\mathcal{D}}: \mathcal{D} \hookrightarrow \mathbf{Con}</span>）に対する<strong>制限余米田プロファイル（内包プロファイル）</strong>を <span class="math display">z_{\mathcal{D}}(X) \;:=\; \mathrm{Hom}_{\mathbf{Con}}(X, j_{\mathcal{D}}(-)) \;:\; \mathcal{D} \longrightarrow \mathbf{Set}</span> と記す。</p>
+</section>
+<section id="命題-2.7双対結節点方程式外延的小コエンド同型と条件付き内包的小エンド同型" class="level3">
+<h3 class="anchored" data-anchor-id="命題-2.7双対結節点方程式外延的小コエンド同型と条件付き内包的小エンド同型">命題 2.7（双対結節点方程式——外延的小コエンド同型と条件付き内包的小エンド同型）</h3>
+<p><span class="math inline">\mathbf{Con}</span> をGrothendieckトポスとする。任意の対象 <span class="math inline">X \in \mathrm{Ob}(\mathbf{Con})</span> に対し、以下が成立する： 1. <strong>外延的小コエンド同型（Density Formula）</strong>： <span class="math inline">i_{\mathcal{C}}: \mathcal{C} \hookrightarrow \mathbf{Con}</span> が小さな充満稠密部分圏（制限米田関手 <span class="math inline">N_{\mathcal{C}} = y_{\mathcal{C}}: \mathbf{Con} \to [\mathcal{C}^{\mathrm{op}}, \mathbf{Set}]</span> が充満忠実）であるとき、正準余単位射 <span class="math display">\varepsilon_X^{\mathcal{C}} \;:\; \mathrm{Ext}_{\mathcal{C}}(X) \;:=\; \int^{C \in \mathcal{C}} \mathrm{Hom}_{\mathbf{Con}}(i_{\mathcal{C}}(C), X) \odot i_{\mathcal{C}}(C) \;\xrightarrow{\;\sim\;}\; X</span> は同型射となる。 2. <strong>内包的小エンド比較射と余稠密性条件（Codensity Formula）</strong>： 任意の小充満部分圏 <span class="math inline">j_{\mathcal{D}}: \mathcal{D} \hookrightarrow \mathbf{Con}</span> に対し、小エンド <span class="math display">T_{\mathcal{D}}(X) \;:=\; \mathrm{Int}_{\mathcal{D}}(X) \;:=\; \int_{D \in \mathcal{D}} j_{\mathcal{D}}(D)^{\mathrm{Hom}_{\mathbf{Con}}(X, j_{\mathcal{D}}(D))}</span> と正準比較射 <span class="math inline">\eta_X^{\mathcal{D}}: X \to T_{\mathcal{D}}(X)</span> が存在する。<span class="math inline">\eta_X^{\mathcal{D}}</span> がすべての <span class="math inline">X \in \mathrm{Ob}(\mathbf{Con})</span> で同型となるための必要十分条件は、<span class="math inline">j_{\mathcal{D}}</span> が充満余稠密部分圏（制限余米田関手 <span class="math inline">M_{\mathcal{D}} = z_{\mathcal{D}}: \mathbf{Con} \to [\mathcal{D}, \mathbf{Set}]^{\mathrm{op}}</span> が充満忠実）であることである（Kelly 1982, Theorem 5.13）。</p>
+<p><strong>証明</strong>： (1) <span class="math inline">\mathcal{C}</span> は小圏であり <span class="math inline">\mathbf{Con}</span> は小余完備（公理G5）であるため、左辺のコエンドは第0章事実0.3により <span class="math inline">\mathbf{Con}</span> の対象として存在する。任意の対象 <span class="math inline">Y \in \mathrm{Ob}(\mathbf{Con})</span> に対し、ホム関手の余極限保存性と定義2.6の随伴同型および <span class="math inline">N_{\mathcal{C}}</span> の充満忠実性により、 <span class="math display">\begin{aligned}
+\mathrm{Hom}_{\mathbf{Con}}\left( \int^{C \in \mathcal{C}} \mathrm{Hom}_{\mathbf{Con}}(i_{\mathcal{C}}(C), X) \odot i_{\mathcal{C}}(C), \; Y \right)
+&amp;\cong \int_{C \in \mathcal{C}} \mathrm{Hom}_{\mathbf{Set}}\left( \mathrm{Hom}_{\mathbf{Con}}(i_{\mathcal{C}}(C), X), \; \mathrm{Hom}_{\mathbf{Con}}(i_{\mathcal{C}}(C), Y) \right) \\
+&amp;\cong \mathrm{Nat}\left( N_{\mathcal{C}}(X), \, N_{\mathcal{C}}(Y) \right) \;\cong\; \mathrm{Hom}_{\mathbf{Con}}(X, Y)
+\end{aligned}</span> が成立し、米田の補題により <span class="math inline">\varepsilon_X^{\mathcal{C}}</span> は同型射となる。 (2) <span class="math inline">\mathcal{D}</span> は小圏であり <span class="math inline">\mathbf{Con}</span> は小完備（公理G5）であるため、第0章事実0.3により小エンド <span class="math inline">T_{\mathcal{D}}(X)</span> と正準比較射 <span class="math inline">\eta_X^{\mathcal{D}}: X \to T_{\mathcal{D}}(X)</span> が常に存在する。任意の対象 <span class="math inline">W \in \mathrm{Ob}(\mathbf{Con})</span> に対して <span class="math display">\mathrm{Hom}_{\mathbf{Con}}\left(W, \, T_{\mathcal{D}}(X)\right) \;\cong\; \int_{D \in \mathcal{D}} \mathrm{Hom}_{\mathbf{Set}}\left(\mathrm{Hom}_{\mathbf{Con}}(X, j_{\mathcal{D}}(D)), \, \mathrm{Hom}_{\mathbf{Con}}(W, j_{\mathcal{D}}(D))\right) \;\cong\; \mathrm{Nat}\left(M_{\mathcal{D}}(X), \, M_{\mathcal{D}}(W)\right)</span> が成立し、<span class="math inline">(\eta_X^{\mathcal{D}})_*</span> は自然変換の誘導写像 <span class="math inline">\mathrm{Hom}_{\mathbf{Con}}(W, X) \to \mathrm{Nat}(M_{\mathcal{D}}(X), M_{\mathcal{D}}(W))</span> に一致する。よって米田の補題および Kelly (1982, Theorem 5.13) により、すべての <span class="math inline">X</span> で <span class="math inline">\eta_X^{\mathcal{D}}</span> が同型であることと、<span class="math inline">M_{\mathcal{D}}: \mathbf{Con} \to [\mathcal{D}, \mathbf{Set}]^{\mathrm{op}}</span> が充満忠実であること（<span class="math inline">j_{\mathcal{D}}</span> の余稠密性）は同値である。<span class="math inline">\square</span></p>
+<blockquote class="blockquote">
+<p><strong>備考 2.7-A（数理構造の性質と限界）</strong> 命題2.7において、コエンドの積分変数 <span class="math inline">U</span> は稠密小サイト <span class="math inline">\mathcal{C}</span> の上を走り、エンドの積分変数 <span class="math inline">Z</span> は小部分圏 <span class="math inline">\mathcal{D}</span> の上を走る。これにより、大きな圏 <span class="math inline">\mathbf{Con}</span> 全体にわたる非小コエンド・非小エンドを取る際に生じる集合論的サイズの問題（クラスサイズの直和・直積）が回避される。</p>
+</blockquote>
+<blockquote class="blockquote">
+<p><strong>備考 2.7-B（外延的構成と内包的規定の双対的結節点）</strong> 命題2.7の2つの積分公式は、概念 <span class="math inline">X</span> が「下位の基本事例 <span class="math inline">i_{\mathcal{C}}(C)</span> の網羅的な貼り合わせ（外延的コエンド <span class="math inline">\int^C</span>）」として下から構成されるとともに、<span class="math inline">j_{\mathcal{D}}</span> が余稠密である場合には「上位の規定群 <span class="math inline">D \in \mathcal{D}</span> による制約の交差（内包的エンド <span class="math inline">\int_D</span>）」として上から切り出されるという、外延的構成と内包的規定の双対的結節点としての性格を数学的に表現している。</p>
+</blockquote>
+<hr>
+</section>
+</section>
+<section id="内部圏としての理論-mathbbt局所世界表現-barmathbbw_xmathbbt-と翻訳随伴トリプル" class="level2">
+<h2 class="anchored" data-anchor-id="内部圏としての理論-mathbbt局所世界表現-barmathbbw_xmathbbt-と翻訳随伴トリプル">2.3 内部圏としての理論 <span class="math inline">\mathbb{T}</span>・局所世界表現 <span class="math inline">\bar{\mathbb{W}}_X(\mathbb{T})</span> と翻訳随伴トリプル</h2>
+<p>後続の第8章（分類トポス）および第9章（理論空間の動態）の基礎として、トポス内部における「理論（内部圏）」と「局所世界表現（内部図式・モデル圏）」、および理論間翻訳関手が誘導する随伴トリプルを定式化する。</p>
+<section id="定義-2.8内部圏としての理論-mathbbt-と内部関手圏" class="level3">
+<h3 class="anchored" data-anchor-id="定義-2.8内部圏としての理論-mathbbt-と内部関手圏">定義 2.8（内部圏としての理論 <span class="math inline">\mathbb{T}</span> と内部関手圏）</h3>
+<p>有限完備な圏 <span class="math inline">\mathbf{Con}</span>（または局所スライス圏 <span class="math inline">\mathbf{Con}/X</span>）における<strong>内部圏（Internal Category）</strong> <span class="math inline">\mathbb{T} = (T_0, T_1, d_0, d_1, e, m)</span> とは、以下のデータからなる6つ組である： 1. <strong>対象の対象</strong> <span class="math inline">T_0 \in \mathrm{Ob}(\mathbf{Con})</span> および <strong>射の対象</strong> <span class="math inline">T_1 \in \mathrm{Ob}(\mathbf{Con})</span>。 2. <strong>始域射・終域射</strong> <span class="math inline">d_0, d_1: T_1 \rightrightarrows T_0</span>、<strong>恒等射</strong> <span class="math inline">e: T_0 \to T_1</span>、および引き戻し <span class="math inline">T_1 \times_{T_0} T_1 := \{(g, f) \mid d_0(g) = d_1(f)\}</span> 上で定義された <strong>合成射</strong> <span class="math inline">m: T_1 \times_{T_0} T_1 \to T_1</span>。 3. これらが圏の結合律および単位律を表す可換図式を満たすこと。</p>
+<p>本枠組みにおいて、有限提示された構文圏（または内部圏）<span class="math inline">\mathbb{T}</span> を<strong>理論（Theory）</strong>と呼び、内部圏と内部関手がなす圏（または2-圏）を <span class="math inline">\mathrm{IntCat}(\mathbf{Con})</span> と記す。</p>
+</section>
+<section id="定義-2.9文脈-x-における局所世界表現-barmathbbw_xmathbbt内部前層モデル圏" class="level3">
+<h3 class="anchored" data-anchor-id="定義-2.9文脈-x-における局所世界表現-barmathbbw_xmathbbt内部前層モデル圏">定義 2.9（文脈 <span class="math inline">X</span> における局所世界表現 <span class="math inline">\bar{\mathbb{W}}_X(\mathbb{T})</span>［内部前層・モデル圏］）</h3>
+<p>理論 <span class="math inline">\mathbb{T}</span> と文脈対象 <span class="math inline">X \in \mathrm{Ob}(\mathbf{Con})</span> に対し、スライス・トポス <span class="math inline">\mathbf{Con}/X</span> における <span class="math inline">\mathbb{T}</span> 上の<strong>内部図式（Internal Diagram / 内部共変関手）</strong> <span class="math inline">M: \mathbb{T} \to \mathbf{Con}/X</span> とは、対象 <span class="math inline">(p_M: M_0 \to F_X(T_0)) \in \mathrm{Ob}((\mathbf{Con}/X)/F_X(T_0))</span> と作用射 <span class="math inline">\alpha_M: F_X(T_1) \times_{F_X(T_0)} M_0 \to M_0</span> の対であって単位律と結合律を満たすものである。 これらがなすスライス・トポス（内部関手圏）を <span class="math display">\bar{\mathbb{W}}_X(\mathbb{T}) \;:=\; [\mathbb{T}, \, \mathbf{Con}/X]_{\mathrm{int}}</span> と記し、文脈 <span class="math inline">X</span> における理論 <span class="math inline">\mathbb{T}</span> の<strong>局所世界表現の圏（Category of Local World Representations）</strong>と呼ぶ。また <span class="math inline">\mathbb{T}</span> に追加の幾何学的公理系（シークエント集合）が課されているとき、それを満たすモデルがなす充満部分圏を <span class="math inline">\mathrm{Mod}(\mathbb{T}, \mathbf{Con}/X) \hookrightarrow \bar{\mathbb{W}}_X(\mathbb{T})</span> と記す。</p>
+</section>
+<section id="定義-2.9b構文意味領域解釈の3者分離と解釈付き理論-mathcalt-mathbbt-mathcals-m" class="level3">
+<h3 class="anchored" data-anchor-id="定義-2.9b構文意味領域解釈の3者分離と解釈付き理論-mathcalt-mathbbt-mathcals-m">定義 2.9b（構文・意味領域・解釈の3者分離と解釈付き理論 <span class="math inline">\mathcal{T} := (\mathbb{T}, \mathcal{S}, M)</span>）</h3>
+<p>関手意味論（Lawvere 1963）の規律に従い、理論とモデルの議論におけるカテゴリー混同を排除するため、以下の3者を分離して用いる： 1. <strong>狭義の理論（構文的体系）<span class="math inline">\mathbb{T}</span></strong>：特定の意味領域に依存しない内部圏 <span class="math inline">\mathbb{T} \in \mathrm{Ob}(\mathrm{IntCat}(\mathbf{Con}))</span>（または第8章の幾何学的構文圏 <span class="math inline">\mathcal{C}_{\mathbb{T}}</span>）。概念 <span class="math inline">c \in \mathrm{Ob}(\mathbb{T})</span> の理論内部における<strong>構文的内包</strong>は米田埋め込み <span class="math inline">y_{\mathbb{T}}(c) = \mathrm{Hom}_{\mathbb{T}}(-, c)</span> によって規定される。 2. <strong>意味領域（標的圏）<span class="math inline">\mathcal{S}</span></strong>：解釈の受け皿となる構造を備えた圏（外延的トポス <span class="math inline">\mathbf{Con}_{\mathrm{geom}}</span>、文脈スライス・トポス <span class="math inline">\mathbf{Con}/X</span>、または小部分圏 <span class="math inline">\mathcal{S}_0</span> の Pro/Ind 完備化 <span class="math inline">\widehat{\mathcal{S}}_0</span> など）。 3. <strong>解釈（モデル関手）<span class="math inline">M : \mathbb{T} \to \mathcal{S}</span></strong> および <strong>解釈付き理論 <span class="math inline">\mathcal{T} := (\mathbb{T}, \mathcal{S}, M)</span></strong>：<span class="math inline">\mathbb{T}</span> の構文的構造を保存して <span class="math inline">\mathcal{S}</span> へ写す構造保存関手 <span class="math inline">M \in \mathrm{Ob}(\mathrm{Mod}(\mathbb{T}, \mathcal{S}))</span> を<strong>解釈（モデル）</strong>と呼び、その像 <span class="math inline">M(c) \in \mathrm{Ob}(\mathcal{S})</span>（または完備化への拡張像 <span class="math inline">\widehat{M}(c) \in \mathrm{Ob}(\widehat{\mathcal{S}}_0)</span>）を <span class="math inline">c</span> の <span class="math inline">\mathcal{S}</span> における<strong>外延的実現</strong>と呼ぶ。特定の意味領域への解釈を組み込んだ枠組みを指すときは、3つ組 <span class="math inline">\mathcal{T} := (\mathbb{T}, \mathcal{S}, M)</span> を<strong>解釈付き理論（Interpreted Theory）</strong>として狭義の理論 <span class="math inline">\mathbb{T}</span> と明示的に区別する。</p>
+<blockquote class="blockquote">
+<p><strong>備考 2.9b-A（数理的注意：概念構造の同質性・役割の相対性と関手圏 <span class="math inline">\mathrm{Mod}(\mathbb{T}, \mathcal{S})</span> における固定変数の明示）</strong> 1. <strong>概念構造としての同質性と機能的役割の相対性</strong>：定義2.9b において、狭義の理論 <span class="math inline">\mathbb{T}</span> と意味領域 <span class="math inline">\mathcal{S}</span> は異質な実体的階層ではなく、ともに概念圏内部（あるいはそこから構成される圏）における同一型の<strong>概念構造</strong>（内部圏・局所トポス）である。両者の区別は、解釈関手 <span class="math inline">M : \mathbb{T} \to \mathcal{S}</span>（および構文–意味随伴）において、どちらを規定する側（構文役）に置き、どちらを規定される側（表現空間役）に置くかという機能的・相対的な役割分担にすぎない。ある解釈で意味領域 <span class="math inline">\mathcal{S}</span> として機能する概念構造も、別の解釈においては理論 <span class="math inline">\mathbb{T}'</span> として別の意味領域 <span class="math inline">\mathcal{S}'</span> へと解釈され得る。 2. <strong>固定変数の明示</strong>：関手圏 <span class="math inline">\mathrm{Mod}(\mathbb{T}, \mathcal{S})</span> に関する議論では、(a) <span class="math inline">\mathbb{T}</span> を固定して解釈 <span class="math inline">M</span> を動かす比較（同一理論のモデル多義性・第8章命題8.9の捻じれ形式）、(b) <span class="math inline">\mathcal{S}</span> を固定して理論 <span class="math inline">\mathbb{T}</span> を動かす比較（命題2.10の理論間翻訳 <span class="math inline">F: \mathbb{T}_1 \to \mathbb{T}_2</span> や第8章定理8.7のパラダイム比較）、および (c) <span class="math inline">\mathbb{T}</span> を固定して意味領域 <span class="math inline">\mathcal{S}</span> を基底変換・完備化で動かす操作（文脈限定 <span class="math inline">F_X</span> や第8章定義8.10の Pro/Ind 完備化）を常に区別しなければならない。</p>
+</blockquote>
+</section>
+<section id="命題-2.10理論間翻訳-f-mathbbt_1-to-mathbbt_2-が誘導する世界表現の随伴トリプル" class="level3">
+<h3 class="anchored" data-anchor-id="命題-2.10理論間翻訳-f-mathbbt_1-to-mathbbt_2-が誘導する世界表現の随伴トリプル">命題 2.10（理論間翻訳 <span class="math inline">F: \mathbb{T}_1 \to \mathbb{T}_2</span> が誘導する世界表現の随伴トリプル）</h3>
+<p>理論間の内部関手（理論の翻訳射）<span class="math inline">F: \mathbb{T}_1 \to \mathbb{T}_2</span> に対し、任意の文脈 <span class="math inline">X \in \mathrm{Ob}(\mathbf{Con})</span> における局所世界表現の圏 <span class="math inline">\bar{\mathbb{W}}_X(\mathbb{T}_1)</span> と <span class="math inline">\bar{\mathbb{W}}_X(\mathbb{T}_2)</span> の間には、前合成による<strong>モデル制限関手（忘却・引き戻し関手）</strong> <span class="math inline">F^* := (- \circ F): \bar{\mathbb{W}}_X(\mathbb{T}_2) \to \bar{\mathbb{W}}_X(\mathbb{T}_1)</span> が定義され、左Kan拡張 <span class="math inline">F_! := \mathrm{Lan}_F</span> と右Kan拡張 <span class="math inline">F_* := \mathrm{Ran}_F</span> によって以下の随伴トリプルが形成される： <span class="math display">F_! \;\dashv\; F^* \;\dashv\; F_* \;:\; \bar{\mathbb{W}}_X(\mathbb{T}_1) \;\stackrel{\longrightarrow}{\longleftarrow}\; \bar{\mathbb{W}}_X(\mathbb{T}_2)</span> さらに、<span class="math inline">\mathbf{Con}/X</span> 上の任意の一般化対象 <span class="math inline">c : U \to F_X(T_{1,0})</span> に対する表現可能内部図式 <span class="math inline">y_1(c) \in \bar{\mathbb{W}}_X(\mathbb{T}_1)</span> と、その像 <span class="math inline">F_X(F_0) \circ c : U \to F_X(T_{2,0})</span> に対する表現可能内部図式 <span class="math inline">y_2(F_X(F_0) \circ c) \in \bar{\mathbb{W}}_X(\mathbb{T}_2)</span> に関して、<span class="math inline">c</span> について自然な同型 <span class="math display">F_!\left(y_1(c)\right) \;\cong\; y_2\left(F_X(F_0) \circ c\right)</span> が成立する（添字圏上の内部米田埋め込み <span class="math inline">y_i</span> に関して <span class="math inline">F_! \circ y_1 \cong y_2 \circ F^{\mathrm{op}}</span> が自然同型を除いて可換となる）。</p>
+<p><strong>証明</strong>：内部関手圏 <span class="math inline">[\mathbb{T}_i, \mathbf{Con}/X]_{\mathrm{int}}</span> はスライス・トポス <span class="math inline">\mathbf{Con}/X</span> 上の内部前層トポスであり、小完備かつ小余完備である（Johnstone 2002, B2.3）。第0章事実0.3（および内部Kan拡張の存在定理）により、内部関手 <span class="math inline">F: \mathbb{T}_1 \to \mathbb{T}_2</span> に沿った前合成関手 <span class="math inline">F^*</span> は左随伴 <span class="math inline">F_! = \mathrm{Lan}_F</span> および右随伴 <span class="math inline">F_* = \mathrm{Ran}_F</span> を持つ。また内部米田の補題（Johnstone 2002, B2.3）により、任意の <span class="math inline">M = (p_M: M_0 \to F_X(T_{2,0}), \alpha_M) \in \bar{\mathbb{W}}_X(\mathbb{T}_2)</span> と一般化対象 <span class="math inline">c: U \to F_X(T_{1,0})</span> に対し、随伴 <span class="math inline">F_! \dashv F^*</span> と引き戻しの普遍性より <span class="math display">\begin{aligned}
+\mathrm{Hom}_{\bar{\mathbb{W}}_X(\mathbb{T}_2)}\left(F_!(y_1(c)), \, M\right)
+&amp;\cong \mathrm{Hom}_{\bar{\mathbb{W}}_X(\mathbb{T}_1)}\left(y_1(c), \, F^*(M)\right) \\
+&amp;\cong \mathrm{Hom}_{(\mathbf{Con}/X)/F_X(T_{1,0})}\left(c, \, (F_X(F_0))^* p_M\right) \\
+&amp;\cong \mathrm{Hom}_{(\mathbf{Con}/X)/F_X(T_{2,0})}\left(F_X(F_0) \circ c, \, p_M\right) \;\cong\; \mathrm{Hom}_{\bar{\mathbb{W}}_X(\mathbb{T}_2)}\left(y_2(F_X(F_0) \circ c), \, M\right)
+\end{aligned}</span> が <span class="math inline">M</span> および <span class="math inline">c</span> について自然に成立するため、米田の補題より <span class="math inline">F_!(y_1(c)) \cong y_2(F_X(F_0) \circ c)</span> が従う。<span class="math inline">\square</span></p>
+<blockquote class="blockquote">
+<p><strong>備考 2.10-B（異理論間翻訳における自由拡張と保守的制限）</strong> ある理論 <span class="math inline">\mathbb{T}_1</span> から別の理論 <span class="math inline">\mathbb{T}_2</span> へと概念体系を翻訳する（<span class="math inline">F: \mathbb{T}_1 \to \mathbb{T}_2</span>）際、<span class="math inline">\mathbb{T}_1</span> の世界表現 <span class="math inline">M \in \bar{\mathbb{W}}_X(\mathbb{T}_1)</span> を <span class="math inline">\mathbb{T}_2</span> の側でどのように再構成するかという問題が生じる。命題2.10の随伴トリプル <span class="math inline">F_! \dashv F^* \dashv F_*</span> は、この問題に対して2つの正準な対応を与える。左随伴 <span class="math inline">F_! = \mathrm{Lan}_F</span> は旧理論のデータを新理論の語彙へ余極限によって自由かつ最小限に拡張する構成を与え、右随伴 <span class="math inline">F_* = \mathrm{Ran}_F</span> は極限によって旧理論の制約と整合する最大限の保守的構成を与える。この <span class="math inline">F_!</span> と <span class="math inline">F_*</span> の間の構造的な幅は、デイヴィドソンの「寛容の原理（Principle of Charity）」における積極的解釈と保守的解釈の対比や、クワイン的な「翻訳の不確定性」がもたらす再構成の自由度に対し、一つの形式的な示唆を与える。</p>
+</blockquote>
+<hr>
+</section>
+</section>
+<section id="多項式関手の始代数-mu-f-と終余代数-nu-f-の存在および非同型性" class="level2">
+<h2 class="anchored" data-anchor-id="多項式関手の始代数-mu-f-と終余代数-nu-f-の存在および非同型性">2.4 多項式関手の始代数 <span class="math inline">\mu F</span> と終余代数 <span class="math inline">\nu F</span> の存在および非同型性</h2>
+<p>本節では、多項式自己関手 <span class="math inline">F(X) = 1 \amalg (A \times X)</span> について、(1) 一般のGrothendieckトポスにおける始代数・終余代数の存在、(2) 大域要素を持つ対象に対する両者の非同型性、(3) ブール・トポス（特に <span class="math inline">\mathbf{Set}</span>）における有限リストと無限ストリームへの明示的直和分解、の3段階に分けて証明する。</p>
+<section id="定義-2.11自己関手の代数余代数と始代数-mu-f終余代数-nu-f" class="level3">
+<h3 class="anchored" data-anchor-id="定義-2.11自己関手の代数余代数と始代数-mu-f終余代数-nu-f">定義 2.11（自己関手の代数・余代数と始代数 <span class="math inline">\mu F</span>・終余代数 <span class="math inline">\nu F</span>）</h3>
+<p>圏 <span class="math inline">\mathbf{Con}</span> 上の自己関手 <span class="math inline">F: \mathbf{Con} \to \mathbf{Con}</span> に対し： 1. <strong><span class="math inline">F</span>-代数（<span class="math inline">F</span>-Algebra）</strong>とは対 <span class="math inline">(X, \alpha: F(X) \to X)</span> であり、その圏 <span class="math inline">\mathrm{Alg}(F)</span> の<strong>始対象</strong> <span class="math inline">(\mu F, \mathrm{in}_F: F(\mu F) \xrightarrow{\sim} \mu F)</span> を <span class="math inline">F</span> の<strong>始代数（Initial Algebra）</strong>と呼ぶ。任意の <span class="math inline">F</span>-代数 <span class="math inline">(X, \alpha)</span> に対し、<span class="math inline">\alpha \circ F(\mathrm{fold}(\alpha)) = \mathrm{fold}(\alpha) \circ \mathrm{in}_F</span> を満たす一意な帰納射（Catamorphism）<span class="math inline">\mathrm{fold}(\alpha): \mu F \to X</span> が存在する。 2. <strong><span class="math inline">F</span>-余代数（<span class="math inline">F</span>-Coalgebra）</strong>とは対 <span class="math inline">(Y, \beta: Y \to F(Y))</span> であり、その圏 <span class="math inline">\mathrm{CoAlg}(F)</span> の<strong>終対象</strong> <span class="math inline">(\nu F, \mathrm{out}_F: \nu F \xrightarrow{\sim} F(\nu F))</span> を <span class="math inline">F</span> の<strong>終余代数（Terminal Coalgebra）</strong>と呼ぶ（Lambekの補題により、構造射 <span class="math inline">\mathrm{in}_F</span> および <span class="math inline">\mathrm{out}_F</span> はともに同型射である）。任意の <span class="math inline">F</span>-余代数 <span class="math inline">(Y, \beta)</span> に対し、<span class="math inline">\mathrm{out}_F \circ \mathrm{unfold}(\beta) = F(\mathrm{unfold}(\beta)) \circ \beta</span> を満たす一意な余帰納射（Anamorphism）<span class="math inline">\mathrm{unfold}(\beta): Y \to \nu F</span> が存在する。 3. 始代数 <span class="math inline">\mu F</span> 上に構造射 <span class="math inline">\mathrm{in}_F^{-1}: \mu F \xrightarrow{\sim} F(\mu F)</span> によって <span class="math inline">F</span>-余代数構造を入れるとき、終余代数 <span class="math inline">\nu F</span> の普遍性から一意に定まる余代数準同型射 <span class="math display">\kappa_F \;:=\; \mathrm{unfold}(\mathrm{in}_F^{-1}) \;:\; \mu F \longrightarrow \nu F</span> を、始代数から終余代数への<strong>正準比較射（Canonical Comparison Morphism）</strong>と呼ぶ。</p>
+</section>
+<section id="命題-2.12多項式自己関手-f_ax-1-amalg-a-times-x-における始代数と終余代数の存在非同型性直和分解" class="level3">
+<h3 class="anchored" data-anchor-id="命題-2.12多項式自己関手-f_ax-1-amalg-a-times-x-における始代数と終余代数の存在非同型性直和分解">命題 2.12（多項式自己関手 <span class="math inline">F_A(X) = 1 \amalg (A \times X)</span> における始代数と終余代数の存在・非同型性・直和分解）</h3>
+<p>非退化なGrothendieckトポス <span class="math inline">\mathbf{Con}</span>（<span class="math inline">0 \not\cong 1</span>）において、対象 <span class="math inline">A \in \mathrm{Ob}(\mathbf{Con})</span> に対する多項式自己関手 <span class="math display">F_A(X) \;:=\; 1 \amalg (A \times X) \;:\; \mathbf{Con} \longrightarrow \mathbf{Con}</span> を考える。このとき、以下の3つの主張が成立する（注：<span class="math inline">A \not\cong 0</span> のとき <span class="math inline">F_A(0) = 1 \not\cong 0</span> かつ <span class="math inline">F_A(1) = 1 \amalg A \not\cong 1</span> であるため、<span class="math inline">F_A</span> 自身は左随伴関手でも右随伴関手でもない）： 1. <strong>一般のGrothendieckトポスにおける始代数 <span class="math inline">\mu F_A</span> と終余代数 <span class="math inline">\nu F_A</span> の存在</strong>： * 関手 <span class="math inline">F_A</span> は連結な <span class="math inline">\omega</span>-鎖の余極限を保存し、Adámekの始代数構成により、始対象 <span class="math inline">0</span> からの反復余極限として有限リスト対象（自由モノイド対象）を与える始代数 <span class="math inline">\mu F_A</span> が存在する： <span class="math display">\mu F_A \;\cong\; \varinjlim_{n &lt; \omega} F_A^n(0) \;\cong\; \coprod_{n = 0}^{\infty} A^n \;=\; \mathrm{List}(A)</span> * 関手 <span class="math inline">F_A</span> は終対象 <span class="math inline">1</span> からの連結な <span class="math inline">\omega^{\mathrm{op}}</span>-逆鎖の極限を保存し、Adámekの双対構成により、終余代数 <span class="math inline">\nu F_A</span> が射影極限として存在する： <span class="math display">\nu F_A \;\cong\; \varprojlim_{n &lt; \omega} F_A^n(1)</span> 2. <strong>大域要素を持つ対象 <span class="math inline">A</span> に対する正準比較射の非同型性（<span class="math inline">\kappa_{F_A} \notin \mathrm{Iso}(\mathbf{Con})</span>）および <span class="math inline">\mathrm{Eq}(s, \mathrm{id}_N) \cong 0</span></strong>： 対象 <span class="math inline">A</span> が少なくとも1つの大域要素 <span class="math inline">a: 1 \to A</span> を持つとき（例えば <span class="math inline">A = 1</span> や <span class="math inline">A = N</span>）、正準比較射 <span class="math inline">\kappa_{F_A}: \mu F_A \rightarrowtail \nu F_A</span> はモノ射であるが<strong>同型射ではない</strong>（<span class="math inline">\kappa_{F_A} \notin \mathrm{Iso}(\mathbf{Con})</span>）。また自然数対象 <span class="math inline">1 \xrightarrow{z} N \xrightarrow{s} N</span> において、後者射 <span class="math inline">s</span> と恒等射 <span class="math inline">\mathrm{id}_N</span> の等化子は始対象に同型である（<span class="math inline">\mathrm{Eq}(s, \mathrm{id}_N) \cong 0</span>）。 3. <strong>集合圏 <span class="math inline">\mathbf{Set}</span>（およびブール・トポス）における明示的直和分解と濃度比較による対象非同型性</strong>： 基礎トポスが <span class="math inline">\mathbf{Set}</span>（または排中律と可算従属選択公理を満たすブール・トポス）であるとき、終余代数 <span class="math inline">\nu F_A</span> は有限リスト対象 <span class="math inline">\mu F_A = \coprod_{n=0}^{\infty} A^n</span> と無限ストリーム対象 <span class="math inline">A^{\mathbb{N}}</span> の非交直和へと明示的に分解される： <span class="math display">\nu F_A \;\cong\; \left( \coprod_{n = 0}^{\infty} A^n \right) \;\amalg\; A^{\mathbb{N}} \;=\; \mu F_A \amalg A^{\mathbb{N}}</span> さらに <span class="math inline">\mathbf{Set}</span> において <span class="math inline">2 \le |A| \le \aleph_0</span> のとき <span class="math inline">|\mu F_A| = \aleph_0 &lt; 2^{\aleph_0} = |\nu F_A|</span> であり、一般の無限基数 <span class="math inline">\kappa = |A|</span> で <span class="math inline">\kappa^{\aleph_0} &gt; \kappa</span>（例えば <span class="math inline">\mathrm{cf}(\kappa) = \aleph_0</span>）を満たすときも <span class="math inline">|\mu F_A| = \kappa &lt; \kappa + \kappa^{\aleph_0} = \kappa^{\aleph_0} = |\nu F_A|</span> となるため、正準比較射だけでなく<strong>対象としても <span class="math inline">\mu F_A \not\cong \nu F_A</span></strong> が成立する（注：<span class="math inline">|A| = 1</span> のときは <span class="math inline">\kappa_{F_1} \notin \mathrm{Iso}(\mathbf{Set})</span> であるが対象としては <span class="math inline">|\mu F_1| = \aleph_0 = |\nu F_1|</span> となるため、<span class="math inline">\kappa_{F_A} \notin \mathrm{Iso}(\mathbf{Con})</span> と対象非同型 <span class="math inline">\mu F_A \not\cong \nu F_A</span> を明確に区別する）。</p>
+<p><strong>証明</strong>： 1. <strong>（始代数の存在）</strong>：デカルト閉性（公理G3）により直積関手 <span class="math inline">(A \times -)</span> は右随伴 <span class="math inline">(-)^A</span> を持つため、すべての小余極限を保存する。また有限余積 <span class="math inline">1 \amalg (-)</span> は非空な連結圏（特に順序数 <span class="math inline">\omega = \{0 &lt; 1 &lt; 2 &lt; \cdots\}</span>）からの余極限と可換である。したがって合成 <span class="math inline">F_A(X) = 1 \amalg (A \times X)</span> は <span class="math inline">\omega</span>-鎖余極限を保存する。<span class="math inline">F_A(0) = 1, \, F_A^2(0) = 1 \amalg A, \, F_A^n(0) \cong \coprod_{k=0}^{n-1} A^k</span> と帰納的に計算されるため、Adámekの定理（Adámek 1974）により <span class="math inline">\mu F_A \cong \varinjlim_{n&lt;\omega} F_A^n(0) \cong \coprod_{n=0}^{\infty} A^n</span> が始代数を与える。 <strong>（終余代数の存在）</strong>：直積関手 <span class="math inline">(A \times -)</span> は極限の交換法則 <span class="math inline">(A \times \varprojlim_n X_n) \cong \varprojlim_n (A \times X_n)</span> を満たす。またGrothendieckトポス（公理G6）において2項余積 <span class="math inline">1 \amalg (-)</span> は互いに素（disjoint）かつ引き戻し普遍的であるため、連結な <span class="math inline">\omega^{\mathrm{op}}</span>-逆鎖 <span class="math inline">1 \leftarrow F_A(1) \leftarrow F_A^2(1) \leftarrow \cdots</span> に対して <span class="math inline">F_A(\varprojlim_{n&lt;\omega} F_A^n(1)) \cong 1 \amalg (A \times \varprojlim_{n&lt;\omega} F_A^n(1)) \cong \varprojlim_{n&lt;\omega} (1 \amalg (A \times F_A^n(1))) = \varprojlim_{n&lt;\omega} F_A^{n+1}(1) \cong \varprojlim_{n&lt;\omega} F_A^n(1)</span> が成立する（Johnstone 2002, Lemma A4.1.12; Barr 1993）。よって <span class="math inline">\nu F_A := \varprojlim_{n&lt;\omega} F_A^n(1)</span> は <span class="math inline">F_A</span> の終余代数を与える。 2. <strong>（補題：<span class="math inline">\mathrm{Eq}(s, \mathrm{id}_N) \cong 0</span> および <span class="math inline">\kappa_{F_A} \notin \mathrm{Iso}(\mathbf{Con})</span>）</strong>： まず Peano–Lawvere の帰納法公理により <span class="math inline">\mathrm{Eq}(s, \mathrm{id}_N) \cong 0</span> を示す。部分対象 <span class="math inline">P := \{n \in N \mid \neg(s(n) =_N n)\} \rightarrowtail N</span> をとる。<span class="math inline">z</span> と <span class="math inline">s</span> は余積分解 <span class="math inline">1 \amalg N \xrightarrow{\sim} N</span> の互いに素な入射であるから <span class="math inline">s(0) \neq 0</span>（すなわち <span class="math inline">0 \in P</span>）が成立する。また <span class="math inline">n \in P</span>（<span class="math inline">s(n) \neq n</span>）と仮定すると、<span class="math inline">s</span> がモノ射（単射）であることから <span class="math inline">s(s(n)) \neq s(n)</span> すなわち <span class="math inline">s(n) \in P</span> が従う。Peano–Lawvere の帰納法公理により <span class="math inline">P = N</span>（<span class="math inline">\forall n \in N.\, s(n) \neq n</span>）となるため、等化子 <span class="math inline">\mathrm{Eq}(s, \mathrm{id}_N)</span> は始対象 <span class="math inline">0</span> に同型である。 次に、正準比較射 <span class="math inline">\kappa_{F_A} : \mu F_A \to \nu F_A</span> のモノ射性を示す。極限射影 <span class="math inline">p_n : \nu F_A \to F_A^n(1) \cong \left(\coprod_{k=0}^{n-1} A^k\right) \amalg A^n</span> との合成 <span class="math inline">p_n \circ \kappa_{F_A} : \coprod_{k=0}^{\infty} A^k \to F_A^n(1)</span> は、帰納的定義により <span class="math inline">k &lt; n</span> に対して第 <span class="math inline">k</span> 成分 <span class="math inline">A^k</span> をそのまま <span class="math inline">F_A^n(1)</span> の第 <span class="math inline">k</span> 成分 <span class="math inline">A^k</span> へ恒等に写し、<span class="math inline">k \ge n</span> に対しては <span class="math inline">A^k</span> を右端成分 <span class="math inline">A^n</span> へ射影する。いま平行射 <span class="math inline">u, v : Z \rightrightarrows \mu F_A</span> が <span class="math inline">\kappa_{F_A} \circ u = \kappa_{F_A} \circ v</span> を満たすとする。公理 G6（余積の引き戻し普遍性）により <span class="math inline">Z \cong \coprod_{k, l \ge 0} Z_{k,l}</span>（<span class="math inline">Z_{k,l} := (u^{-1} A^k) \times_Z (v^{-1} A^l)</span>）と分解される。<span class="math inline">k \neq l</span>（一般性を失わず <span class="math inline">k &lt; l</span>）のとき <span class="math inline">n := k + 1</span> とおけば、<span class="math inline">p_n \circ \kappa_{F_A} \circ u|_{Z_{k,l}}</span> は第 <span class="math inline">k</span> 成分 <span class="math inline">A^k</span> に落ちる一方、<span class="math inline">p_n \circ \kappa_{F_A} \circ v|_{Z_{k,l}}</span> は第 <span class="math inline">l</span> 成分（または右端成分 <span class="math inline">A^n</span>）に落ちるため、G6 の互いに素性より <span class="math inline">Z_{k,l} \cong 0</span> となる。また <span class="math inline">k = l</span> のとき <span class="math inline">n := k + 1</span> に対する第 <span class="math inline">k</span> 成分入射 <span class="math inline">A^k \rightarrowtail F_A^n(1)</span> はモノ射であるため <span class="math inline">u|_{Z_{k,k}} = v|_{Z_{k,k}}</span> が従う。よって <span class="math inline">u = v</span> であり、<span class="math inline">\kappa_{F_A}</span> はモノ射である。 さらに、<span class="math inline">A</span> が大域要素 <span class="math inline">a: 1 \to A</span> を持つとする。終対象 <span class="math inline">1</span> 上に射 <span class="math inline">\mathrm{inr} \circ \langle a, \mathrm{id}_1 \rangle: 1 \to 1 \amalg (A \times 1) = F_A(1)</span> によって <span class="math inline">F_A</span>-余代数構造を定めると、終余代数 <span class="math inline">\nu F_A</span> の普遍性から、すべての展開段階で右成分 <span class="math inline">A \times (-)</span> を選び続ける無限定数ストリーム射 <span class="math inline">s_a: 1 \to \nu F_A</span>（<span class="math inline">\mathrm{out}_{F_A} \circ s_a = \mathrm{inr} \circ \langle a, s_a \rangle</span>）が一意に誘導される。任意の <span class="math inline">k \ge 0</span> に対し、射影 <span class="math inline">p_{k+1} \circ s_a : 1 \to F_A^{k+1}(1)</span> は右端成分 <span class="math inline">A^{k+1}</span> を経由する一方、<span class="math inline">p_{k+1} \circ \kappa_{F_A}|_{A^k}</span> は第 <span class="math inline">k</span> 成分 <span class="math inline">A^k</span> を経由するため、G6 の互いに素性により <span class="math inline">1 \times_{\nu F_A} A^k \cong 0</span> がすべての <span class="math inline">k \ge 0</span> で成立する。再び G6（余積の引き戻し普遍性）により <span class="math inline">1 \times_{\nu F_A} \mu F_A \cong \coprod_{k=0}^{\infty} (1 \times_{\nu F_A} A^k) \cong 0</span> を得る。非退化性 <span class="math inline">0 \not\cong 1</span> により <span class="math inline">s_a</span> は <span class="math inline">\kappa_{F_A}</span> を経由して分解され得ず、したがって <span class="math inline">\kappa_{F_A}</span> は全射（エピ）ではなく、<span class="math inline">\kappa_{F_A} \notin \mathrm{Iso}(\mathbf{Con})</span> が成立する。 3. <strong>（<span class="math inline">\mathbf{Set}</span> における直和分解と濃度比較）</strong>：<span class="math inline">\mathbf{Set}</span> において射影極限 <span class="math inline">\varprojlim_{n&lt;\omega} F_A^n(1)</span> の要素は、整合的な近似列 <span class="math inline">(x_1, x_2, \dots) \in \prod_{n=1}^{\infty} (\coprod_{k=0}^{n-1} A^k \amalg A^n)</span> である。排中律により、各列は「ある最小の <span class="math inline">n &lt; \omega</span> で長さが <span class="math inline">n</span> に確定して停止する列（<span class="math inline">\coprod_{n=0}^{\infty} A^n</span> の元）」か「すべての <span class="math inline">n &lt; \omega</span> で長さ <span class="math inline">n</span> 以上の接頭辞を持ち無限に続く列（<span class="math inline">\varprojlim_n A^n \cong A^{\mathbb{N}}</span> の元）」のいずれか一方に排他的に分類される。よって <span class="math inline">\nu F_A \cong (\coprod_{n=0}^{\infty} A^n) \amalg A^{\mathbb{N}}</span> が成立する。濃度の評価について、<span class="math inline">2 \le |A| \le \aleph_0</span> のときは <span class="math inline">|\mu F_A| = \sum_{n=0}^{\infty} |A|^n = \aleph_0 &lt; 2^{\aleph_0} \le |A|^{\aleph_0} \le |\nu F_A|</span>（実際 <span class="math inline">|A|^{\aleph_0} = 2^{\aleph_0}</span>）となり、一般の無限基数 <span class="math inline">\kappa = |A|</span> に対しては <span class="math inline">|\mu F_A| = \sum_{n=0}^{\infty} \kappa^n = \aleph_0 \cdot \kappa = \kappa</span>、<span class="math inline">|\nu F_A| = \kappa + \kappa^{\aleph_0} = \kappa^{\aleph_0}</span> であるため、<span class="math inline">\kappa^{\aleph_0} &gt; \kappa</span> のもとで <span class="math inline">|\mu F_A| &lt; |\nu F_A|</span> すなわち <span class="math inline">\mu F_A \not\cong \nu F_A</span> が従う。<span class="math inline">\square</span></p>
+<blockquote class="blockquote">
+<p><strong>備考 2.12-B（有限的帰納構成と無限的余帰納展開の非同型性）</strong> 命題2.12における始代数 <span class="math inline">\mu F_A</span> と終余代数 <span class="math inline">\nu F_A</span> の非同型性（<span class="math inline">\kappa_{F_A} \notin \mathrm{Iso}</span>）は、有限的構成と無限的展開の構造的差異を定式化している。始代数 <span class="math inline">\mu F_A = \mathrm{List}(A)</span> は、始対象（<span class="math inline">0</span>）から出発して有限回のステップで帰納的に構成された有限記号列・有限構造の領域（可能無限）を表す。これに対し終余代数 <span class="math inline">\nu F_A</span> は、終対象（<span class="math inline">1</span>）から出発して反復的な観測・分解によって規定が段階的に展開される無限ストリームの領域を含む。両者が同型にならないことは、有限の記号列や帰納的定義（<span class="math inline">\mu F_A</span>）によって余帰納的に展開される無限の応答列（<span class="math inline">\nu F_A</span> における <span class="math inline">A^{\mathbb{N}}</span> 成分）を尽くせないという構造的差異を示している。</p>
+</blockquote>
+<hr>
+</section>
+</section>
+<section id="無規定な世界-w-mathbf1_mathrmcat-と理念的真理-mathrmverity-の媒介構造および非随伴性" class="level2">
+<h2 class="anchored" data-anchor-id="無規定な世界-w-mathbf1_mathrmcat-と理念的真理-mathrmverity-の媒介構造および非随伴性">2.5 無規定な世界 <span class="math inline">W = \mathbf{1}_{\mathrm{Cat}}</span> と理念的真理 <span class="math inline">\mathrm{Verity}</span> の媒介構造および非随伴性</h2>
+<p>『一般概念論における真理と世界の関係』で論じられた「無規定な世界そのもの <span class="math inline">W = \mathbf{1}_{\mathrm{Cat}}</span>」「文脈化された世界表現 <span class="math inline">\bar{\mathbb{W}}_X(\mathbb{T})</span>」「有限提示理論 <span class="math inline">\mathbb{T}</span>」「理念的真理 <span class="math inline">\mathrm{Verity} = \mathbb{T}_\infty</span>」の4項関係と、<span class="math inline">W</span> と <span class="math inline">\mathrm{Verity}</span> が直接の随伴対をなさない構造的理由を命題として定式化する。</p>
+<section id="定義-2.13無規定な世界対象-w-mathbf1_mathrmcat-と自明埋め込み" class="level3">
+<h3 class="anchored" data-anchor-id="定義-2.13無規定な世界対象-w-mathbf1_mathrmcat-と自明埋め込み">定義 2.13（無規定な世界対象 <span class="math inline">W := \mathbf{1}_{\mathrm{Cat}}</span> と自明埋め込み）</h3>
+<p>いかなる特定の理論 <span class="math inline">\mathbb{T}</span> や概念的規定射も付与される以前の「無規定な世界（The Unspecified World）」を、1対象1恒等射のみからなる<strong>内部終圏 <span class="math inline">\mathbf{1}_{\mathrm{Cat}}</span></strong>（トポス <span class="math inline">\mathbf{Con}</span> の終対象 <span class="math inline">1_{\mathbf{Con}}</span> とは区別される圏対象）として <span class="math display">W \;:=\; \mathbf{1}_{\mathrm{Cat}}</span> と定義する。任意の理論 <span class="math inline">\mathbb{T}</span> と文脈 <span class="math inline">X \in \mathrm{Ob}(\mathbf{Con})</span> に対し、一意な終関手 <span class="math inline">!_{\mathbb{T}}: \mathbb{T} \to \mathbf{1}_{\mathrm{Cat}}</span> に沿った引き戻し（定数図式関手） <span class="math display">\Delta_{\mathbb{T}} := {!_{\mathbb{T}}}^* \;:\; \bar{\mathbb{W}}_X(\mathbf{1}_{\mathrm{Cat}}) \simeq \mathbf{Con}/X \longrightarrow \bar{\mathbb{W}}_X(\mathbb{T}) = [\mathbb{T}, \mathbf{Con}/X]_{\mathrm{int}}</span> は、無規定な基底文脈の表現空間 <span class="math inline">\bar{\mathbb{W}}_X(\mathbf{1}_{\mathrm{Cat}}) \simeq \mathbf{Con}/X</span> を理論 <span class="math inline">\mathbb{T}</span> の世界表現空間 <span class="math inline">\bar{\mathbb{W}}_X(\mathbb{T})</span> へと埋め込む自明モデル関手を与える。</p>
+</section>
+<section id="命題-2.14世界-w-mathbf1_mathrmcat-と理念的真理-mathrmverity-mathbbt_infty-の非随伴性と4段階媒介構造" class="level3">
+<h3 class="anchored" data-anchor-id="命題-2.14世界-w-mathbf1_mathrmcat-と理念的真理-mathrmverity-mathbbt_infty-の非随伴性と4段階媒介構造">命題 2.14（世界 <span class="math inline">W = \mathbf{1}_{\mathrm{Cat}}</span> と理念的真理 <span class="math inline">\mathrm{Verity} = \mathbb{T}_\infty</span> の非随伴性と4段階媒介構造）</h3>
+<p>無規定な世界 <span class="math inline">W = \mathbf{1}_{\mathrm{Cat}}</span>、局所世界表現 <span class="math inline">\bar{\mathbb{W}}_X(\mathbb{T})</span>、有限提示算術的理論 <span class="math inline">\mathbb{T} \in \mathrm{Ob}(\mathbf{Th}_{\mathrm{arith}})</span>、および第0章定義0.9・第9章定理9.7で定まる終余代数（理念的真理）<span class="math inline">\mathrm{Verity} := \mathbb{T}_\infty \in \partial\mathbf{Th} \subset \mathrm{Ob}(\mathbf{Th}_\infty)</span> の間には、以下の構造的性質が成立する： 1. <strong>圏論的次元の相違による直接随伴の不成立</strong>： <span class="math inline">W = \mathbf{1}_{\mathrm{Cat}}</span> は構文的規定を持たない内部終圏（トポス終対象 <span class="math inline">1_{\mathbf{Con}}</span> 上の自明圏）であるのに対し、<span class="math inline">\mathrm{Verity} = \mathbb{T}_\infty = \varprojlim_{n&lt;\omega} \mathrm{GTC}_0^n(1_{\mathrm{Th}})</span> は理論のPro-圏 <span class="math inline">\mathbf{Th}_\infty = \mathbf{Pro}(\mathbf{Th}_{\mathrm{arith}})</span> の境界クラス <span class="math inline">\partial\mathbf{Th}</span> に属する無限Pro-極限対象である。両者は同一の圏の間の互いに逆向きの関手ではないため、「<span class="math inline">W \dashv \mathrm{Verity}</span>」のような直接の随伴対は定義上成り立たない。 2. <strong>理論 <span class="math inline">\mathbb{T}</span> と世界表現 <span class="math inline">\bar{\mathbb{W}}_X(\mathbb{T})</span> を介した媒介構造と非同型性</strong>： 世界 <span class="math inline">W = \mathbf{1}_{\mathrm{Cat}}</span> と理念的真理 <span class="math inline">\mathrm{Verity}</span> は、直接結合されるのではなく、有限の理論 <span class="math inline">\mathbb{T}</span> とその世界表現 <span class="math inline">\bar{\mathbb{W}}_X(\mathbb{T})</span> を媒介として以下の関係に置かれる： <span class="math display">W = \mathbf{1}_{\mathrm{Cat}} \;\xrightarrow{\;\Delta_{\mathbb{T}}\;}\; \bar{\mathbb{W}}_X(\mathbb{T}) \;\xleftarrow[\;\mathrm{Mod}\;]{\;\mathrm{Th}\;}\; \mathbb{T} \;\xrightarrow{\;i_{\mathrm{Th}}\;}\; i_{\mathrm{Th}}(\mathbb{T}) \;\not\simeq\; \mathrm{Verity} = \mathbb{T}_\infty \in \partial\mathbf{Th}</span> ここで左端の <span class="math inline">\Delta_{\mathbb{T}}: \bar{\mathbb{W}}_X(\mathbf{1}_{\mathrm{Cat}}) \simeq \mathbf{Con}/X \to \bar{\mathbb{W}}_X(\mathbb{T})</span> は左随伴 <span class="math inline">\varinjlim_{\mathbb{T}}</span>（余極限）と右随伴 <span class="math inline">\varprojlim_{\mathbb{T}}</span>（極限）を持ち、中央の意味論と構文論の間にはGalois接続 <span class="math inline">\mathrm{Th} \dashv \mathrm{Mod}</span>（および分類トポスの幾何学的射 <span class="math inline">\mathrm{Geom}(\mathbf{Con}/X, \mathcal{E}[\mathbb{T}]) \simeq \mathrm{Mod}(\mathbb{T}, \mathbf{Con}/X)</span>）が成立し、右端の <span class="math inline">i_{\mathrm{Th}}(\mathbb{T})</span> は第9章定理9.8により余代数構造射を持たないため <span class="math inline">\mathrm{Verity} = \mathbb{T}_\infty</span> と同型にならない（<span class="math inline">i_{\mathrm{Th}}(\mathbb{T}) \not\simeq \mathrm{Verity}</span>）。</p>
+<p><strong>証明</strong>：(1) 随伴 <span class="math inline">L \dashv R</span> は2つの圏 <span class="math inline">\mathcal{A}, \mathcal{B}</span> の間の関手対 <span class="math inline">L: \mathcal{A} \to \mathcal{B}, \, R: \mathcal{B} \to \mathcal{A}</span> に対してのみ定義される概念であり、内部終圏 <span class="math inline">W = \mathbf{1}_{\mathrm{Cat}}</span> とPro-対象 <span class="math inline">\mathbb{T}_\infty \in \mathrm{Ob}(\mathbf{Pro}(\mathbf{Th}_{\mathrm{arith}}))</span> の間には定義されない。(2) 命題2.10において <span class="math inline">F = {!_{\mathbb{T}}}: \mathbb{T} \to \mathbf{1}_{\mathrm{Cat}}</span> と置けば <span class="math inline">\varinjlim_{\mathbb{T}} \dashv \Delta_{\mathbb{T}} \dashv \varprojlim_{\mathbb{T}}</span> が従い、中央の対応は第8章事実8.4・定理8.5（Diaconescuの定理）および第11章定義11.3（<span class="math inline">\mathrm{Th} \dashv \mathrm{Mod}</span>）、右端の非同型性 <span class="math inline">i_{\mathrm{Th}}(\mathbb{T}) \not\simeq \mathrm{Verity}</span> および余代数射非存在は第9章定理9.8から従う。<span class="math inline">\square</span></p>
+<blockquote class="blockquote">
+<p><strong>備考 2.14-B（世界表現［意味］と真理表現［構文］の4項媒介）</strong> 命題2.14は、概念以前の世界（無規定な <span class="math inline">W = \mathbf{1}_{\mathrm{Cat}}</span>）と理念的真理（<span class="math inline">\mathrm{Verity} = \mathbb{T}_\infty</span>）が無媒介には一致せず、有限の概念枠組み（理論 <span class="math inline">\mathbb{T}</span>）と、それによって分節化された世界表現（<span class="math inline">\bar{\mathbb{W}}_X(\mathbb{T})</span>）を媒介として接続される構造を圏論的に定式化している。ここで、<span class="math inline">\bar{\mathbb{W}}_X(\mathbb{T})</span> は特定文脈 <span class="math inline">X</span> と理論 <span class="math inline">\mathbb{T}</span> のもとでモデルとして与えられる世界表現（意味論的側面）であり、理論 <span class="math inline">\mathbb{T}</span> は到達不可能な極限 <span class="math inline">\mathrm{Verity}</span> を志向しつつ世界を切り取る公理的骨格としての真理表現（構文論的側面）である。特定理論の枠内でのモデル充足（意味の整合性）と、極限的真理（<span class="math inline">\mathrm{Verity}</span>）とは区別される。</p>
+</blockquote>
+</section>
+<section id="命題-2.15起点-w-mathbf1_mathrmcat-と極限-mathrmverity-の非対称性および世界の無規定性から理論の複数性への一方向的帰結" class="level3">
+<h3 class="anchored" data-anchor-id="命題-2.15起点-w-mathbf1_mathrmcat-と極限-mathrmverity-の非対称性および世界の無規定性から理論の複数性への一方向的帰結">命題 2.15（起点 <span class="math inline">W = \mathbf{1}_{\mathrm{Cat}}</span> と極限 <span class="math inline">\mathrm{Verity}</span> の非対称性、および世界の無規定性から理論の複数性への一方向的帰結）</h3>
+<p>無規定な内部終圏 <span class="math inline">W = \mathbf{1}_{\mathrm{Cat}} \in \mathrm{Ob}(\mathrm{IntCat}(\mathbf{Con}))</span>、局所世界表現 <span class="math inline">\bar{\mathbb{W}}_X(\mathbb{T})</span>、有限提示理論 <span class="math inline">\mathbb{T}</span>、および Pro-理論圏 <span class="math inline">\mathbf{Th}_\infty = \mathbf{Pro}(\mathbf{Th}_{\mathrm{arith}})</span> の終余代数 <span class="math inline">\mathrm{Verity} = \mathbb{T}_\infty \in \partial\mathbf{Th}</span> に関し、以下の 3 点が成立する：</p>
+<ol type="1">
+<li><strong>起点と極限の射の向きの非対称性</strong>：
+<ul>
+<li>起点 <span class="math inline">W = \mathbf{1}_{\mathrm{Cat}}</span> は <span class="math inline">\mathrm{IntCat}(\mathbf{Con})</span> の終対象であり、任意の内部圏 <span class="math inline">\mathbb{T}</span> から一意な終関手 <span class="math inline">!_{\mathbb{T}} : \mathbb{T} \to \mathbf{1}_{\mathrm{Cat}}</span> が存在する一方、<span class="math inline">\mathbf{1}_{\mathrm{Cat}}</span> から各 <span class="math inline">\mathbb{T}</span> への一意な理論選択を強制する左随伴構造は存在しない（さらに <span class="math inline">\Delta_{\mathbb{T}} = {!_{\mathbb{T}}}^*</span> は各 <span class="math inline">\mathbb{T}</span> に依存して定まる）。</li>
+<li>極限 <span class="math inline">\mathrm{Verity} = \mathbb{T}_\infty = \varprojlim_{n&lt;\omega} i_{\mathrm{Th}}(\mathrm{GTC}_0^n(1_{\mathrm{Th}}))</span> からは各有限反省段階への正準忘却射影 <span class="math inline">\mathrm{pr}_n : \mathbb{T}_\infty \to i_{\mathrm{Th}}(\mathrm{GTC}_0^n(1_{\mathrm{Th}}))</span> が存在するが、逆向きの余代数構造射 <span class="math inline">\alpha : \mathbb{T} \to \mathrm{GTC}_0(\mathbb{T})</span> は Gödel の第 2 不完全性定理により存在しない（<span class="math inline">\mathrm{Hom}_{\mathbf{Th}_{\mathrm{arith}}}(\mathbb{T}, \mathrm{GTC}_0(\mathbb{T})) = \varnothing</span>：第9章定理9.8）。また多項式自己関手における有限構成と無限観測の正準比較射も非同型である（<span class="math inline">\kappa_{F_A} \notin \mathrm{Iso}</span>：命題2.12）。</li>
+</ul></li>
+<li><strong>単一の無規定世界 <span class="math inline">W = \mathbf{1}_{\mathrm{Cat}}</span> のもとでの理論・世界表現の複数性</strong>： 単一の終圏 <span class="math inline">W = \mathbf{1}_{\mathrm{Cat}}</span> を共有しながら互いに非同値な複数の理論および世界表現が並立することは、以下の 3 つの独立した数理的機構から生じる：
+<ul>
+<li><strong>(a) 終圏の無規定性による自由度</strong>：<span class="math inline">\mathbf{1}_{\mathrm{Cat}}</span> は固有の公理的制約を持たず、非退化トポス <span class="math inline">\mathbf{Con}</span> 内の任意の複数の非同値な内部圏 <span class="math inline">\mathbb{T}_1, \mathbb{T}_2</span>（例えば空圏、離散 2 点圏、算術的構文圏等）に対して等しく終関手 <span class="math inline">!_{\mathbb{T}_i}: \mathbb{T}_i \to \mathbf{1}_{\mathrm{Cat}}</span> を許容する。</li>
+<li><strong>(b) 文脈スライスの局所性と大域貼り合わせ障害</strong>：文脈 <span class="math inline">X</span> 上の局所世界表現 <span class="math inline">\bar{\mathbb{W}}_X(\mathbb{T})</span> において、被覆上の局所モデル族が与えられても 2 次コホモロジー障害 <span class="math inline">H^2(X, L) \neq 0</span> により大域モデルが存在しない場合があり、また大域モデルが存在する場合でも 1 次非アーベル障害 <span class="math inline">\check{H}^1(\mathcal{U}, \mathcal{A}\mathit{ut}(M_0)) \neq 0</span> により互いに非同型な複数の大域モデルが並立し得る（第8章命題8.9）。</li>
+<li><strong>(c) 有限無矛盾算術理論における Gödel–Rosser 分岐</strong>：任意の無矛盾かつ原始再帰的に公理化された算術的理論 <span class="math inline">\mathbb{T} \supseteq \mathrm{HA}</span> には、Rosser 文 <span class="math inline">R_{\mathbb{T}}</span> のような決定不能文（<span class="math inline">\mathbb{T} \nvdash R_{\mathbb{T}}</span> かつ <span class="math inline">\mathbb{T} \nvdash \neg R_{\mathbb{T}}</span>）が存在し、演繹定理により <span class="math inline">\mathbb{T} + R_{\mathbb{T}}</span> と <span class="math inline">\mathbb{T} + \neg R_{\mathbb{T}}</span> はともに無矛盾かつ互いに非同値な 2 つの有限拡張理論へと分岐する（注：標準モデル <span class="math inline">\mathbb{N}</span> で真なる公理のみに制限した部分圏 <span class="math inline">\mathbf{Th}_{\mathrm{arith}}</span> では2値性により一方のみが残るが、無矛盾な有限拡張理論の全体においては真の分岐が反復的に生じる）。</li>
+</ul></li>
+<li><strong>帰結の一方向性（非同値性）</strong>： 上記 (2) により「単一の無規定な終圏 <span class="math inline">W = \mathbf{1}_{\mathrm{Cat}}</span> の設定と有限性・局所文脈性 <span class="math inline">\implies</span> 互いに非同値な理論の複数性」という一方向の帰結は成立するが、その逆（「互いに非同値な複数の理論が存在する <span class="math inline">\implies</span> 唯一の終圏 <span class="math inline">W</span> が存在する」）は、終対象を持たない圏においても複数の非同値な対象が存在し得るため、論理的同値（<span class="math inline">\iff</span>）としては成立しない。</li>
+</ol>
+<p><strong>証明</strong>： (1) <span class="math inline">\mathbf{1}_{\mathrm{Cat}}</span> の終対象性は <span class="math inline">\mathrm{IntCat}(\mathbf{Con})</span> の定義から成り立つ。一方、もし <span class="math inline">\mathbf{1}_{\mathrm{Cat}}</span> が始対象でもあって任意の <span class="math inline">\mathbb{T}</span> へ一意射を持つならば、<span class="math inline">\mathrm{IntCat}(\mathbf{Con})</span> のすべての対象は少なくとも 1 つの大域対象を持つことになり、始対象 <span class="math inline">0_{\mathbf{Con}}</span> 上の空内部圏 <span class="math inline">\mathbf{0}_{\mathrm{Cat}}</span> の存在（非退化性 <span class="math inline">0_{\mathbf{Con}} \not\cong 1_{\mathbf{Con}}</span>）に矛盾する。極限側の射の非対称性は第9章定理9.7・定理9.8および本節命題2.12による。 (2) (a) 非退化トポス <span class="math inline">\mathbf{Con}</span> において <span class="math inline">0_{\mathbf{Con}} \not\cong 1_{\mathbf{Con}}</span> より少なくとも空内部圏 <span class="math inline">\mathbf{0}_{\mathrm{Cat}}</span> と終圏 <span class="math inline">\mathbf{1}_{\mathrm{Cat}}</span>（さらに離散圏 <span class="math inline">\mathbf{1}_{\mathrm{Cat}} \amalg \mathbf{1}_{\mathrm{Cat}}</span>）は互いに非同値な内部圏であり、すべて一意に <span class="math inline">\mathbf{1}_{\mathrm{Cat}}</span> へ写る。(b) は第8章命題8.9、(c) は Heyting 算術 <span class="math inline">\mathrm{HA}</span> の無矛盾な原始再帰的拡張に対する直観主義的 Rosser 不完全性定理による（Rosser 文 <span class="math inline">R_{\mathbb{T}}</span> は <span class="math inline">\Pi^0_1</span> 文、すなわち <span class="math inline">\Sigma^0_1</span> 文の否定と <span class="math inline">\mathrm{HA}</span> 上同値であり、<span class="math inline">\mathrm{HA} \vdash \neg\neg R_{\mathbb{T}} \leftrightarrow R_{\mathbb{T}}</span> が成立するため、直観主義論理の演繹定理より <span class="math inline">\mathbb{T} + R_{\mathbb{T}} \vdash \bot \iff \mathbb{T} \vdash \neg R_{\mathbb{T}}</span> かつ <span class="math inline">\mathbb{T} + \neg R_{\mathbb{T}} \vdash \bot \iff \mathbb{T} \vdash \neg\neg R_{\mathbb{T}} \iff \mathbb{T} \vdash R_{\mathbb{T}}</span> となり、<span class="math inline">\mathbb{T} \nvdash R_{\mathbb{T}}</span> かつ <span class="math inline">\mathbb{T} \nvdash \neg R_{\mathbb{T}}</span> から双方の無矛盾性が従う）。 (3) 2 つの離散対象のみからなる圏（終対象を持たない圏）が反例を与えるため、逆向きの含意は成立しない。<span class="math inline">\square</span></p>
+</section>
+<section id="表-2.1起点限界-w-mathbf1_mathrmcat-と極限限界-mathrmverity-mathbbt_infty-in-partialmathbfth-の非対称性対照表" class="level3">
+<h3 class="anchored" data-anchor-id="表-2.1起点限界-w-mathbf1_mathrmcat-と極限限界-mathrmverity-mathbbt_infty-in-partialmathbfth-の非対称性対照表">表 2.1：起点限界 <span class="math inline">W = \mathbf{1}_{\mathrm{Cat}}</span> と極限限界 <span class="math inline">\mathrm{Verity} = \mathbb{T}_\infty \in \partial\mathbf{Th}</span> の非対称性対照表</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">比較軸</th>
+<th style="text-align: left;">起点：無規定な世界 <span class="math inline">W = \mathbf{1}_{\mathrm{Cat}}</span></th>
+<th style="text-align: left;">極限：理念的真理 <span class="math inline">\mathrm{Verity} = \mathbb{T}_\infty \in \partial\mathbf{Th}</span></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>所属圏と圏論的次元</strong></td>
+<td style="text-align: left;">内部圏の圏 <span class="math inline">\mathrm{IntCat}(\mathbf{Con})</span> の<strong>終対象</strong>（自明内部圏）</td>
+<td style="text-align: left;">Pro-理論圏 <span class="math inline">\mathbf{Th}_\infty = \mathbf{Pro}(\mathbf{Th}_{\mathrm{arith}})</span> の<strong>境界対象</strong>（<span class="math inline">\notin \mathrm{EssIm}(i_{\mathrm{Th}})</span>）</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>有限理論 <span class="math inline">\mathbb{T}</span> との射の向き</strong></td>
+<td style="text-align: left;">任意の <span class="math inline">\mathbb{T}</span> から一意な終関手 <span class="math inline">!_{\mathbb{T}}: \mathbb{T} \to W</span> が存在（<span class="math inline">\Delta_{\mathbb{T}} = {!_{\mathbb{T}}}^*</span> を誘導）</td>
+<td style="text-align: left;">反省鎖の各段階へ射影 <span class="math inline">\mathrm{pr}_n : \mathbb{T}_\infty \to i_{\mathrm{Th}}(\mathrm{GTC}_0^n(1_{\mathrm{Th}}))</span> が存在；逆向きの余代数射 <span class="math inline">\mathbb{T} \to \mathrm{GTC}_0(\mathbb{T})</span> は非存在</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>無規定性／極限性の性格</strong></td>
+<td style="text-align: left;">公理的制約を課さない<strong>出発点としての無規定性</strong></td>
+<td style="text-align: left;">有限段階での自己完結を許さない<strong>到達不能な極限としての開放性</strong></td>
+</tr>
+</tbody>
+</table>
+<blockquote class="blockquote">
+<p><strong>備考 2.15-A（数理的注意：圏論的次元と <span class="math inline">\mathbf{Th}_{\mathrm{arith}}</span> の範囲）</strong> 1. <span class="math inline">W = \mathbf{1}_{\mathrm{Cat}}</span> は <span class="math inline">\mathrm{IntCat}(\mathbf{Con})</span> の内部終対象であって「有限非構成的な圏外対象」ではない。この点で、<span class="math inline">\mathbf{Th}_{\mathrm{arith}}</span> の外部境界に属する無限 Pro-極限 <span class="math inline">\mathrm{Verity} \in \partial\mathbf{Th}</span> とは数理的身分が異なり、両者を同一の「限界概念」の定義へ一括してはならない。 2. 命題2.15(2)(c) の分岐は、無矛盾な有限拡張理論の全体において成立する。第9章で定義される <span class="math inline">\mathbf{Th}_{\mathrm{arith}}</span> は標準モデル <span class="math inline">\mathbb{N}</span> における真理性（<span class="math inline">\mathbb{N} \models A_{\mathbb{T}}</span>）を課して終余代数構成を正準化した部分圏であり、そこでは <span class="math inline">\mathbb{N}</span> 上の真偽により一方の枝が選択される点に注意されたい。</p>
+</blockquote>
+<blockquote class="blockquote">
+<p><strong>備考 2.15-B（「理論の複数性は世界の無規定性に由来する」）</strong> 命題2.15は、単一の世界のもとで複数の理論が並立する理由を構造的に説明する。(1) <span class="math inline">W = \mathbf{1}_{\mathrm{Cat}}</span> の無規定性は「虚無」ではなく、特定の単一公理系に先立って複数の理論的切り出しを許容する未分節の所与に対応する。(2) 有限な理論構成は無規定な世界を直接把握するのではなく、特定の文脈 <span class="math inline">X</span> と有限理論 <span class="math inline">\mathbb{T}</span> を媒介とする。(3) 同時に、各理論は、文脈 <span class="math inline">X</span> における世界表現（モデル）との整合性という局所的制約と、自己の前提を問い直し <span class="math inline">\mathrm{Verity}</span> を志向する自己反省的制約（第9章）のもとにある。</p>
+</blockquote>
+</section>
+<section id="命題-2.16基本ファイブレーション各ファイバー上の相対的4項構造-mathfrakdx-の基底変換保存性と脱文脈化による非対称破れ" class="level3">
+<h3 class="anchored" data-anchor-id="命題-2.16基本ファイブレーション各ファイバー上の相対的4項構造-mathfrakdx-の基底変換保存性と脱文脈化による非対称破れ">命題 2.16（基本ファイブレーション各ファイバー上の相対的4項構造 <span class="math inline">\mathfrak{D}(X)</span> の基底変換保存性と脱文脈化による非対称破れ）</h3>
+<p>基本ファイブレーション <span class="math inline">\mathrm{cod}: \mathbf{Con}^\to \to \mathbf{Con}</span>（定義2.1）の任意の基底対象（文脈）<span class="math inline">X \in \mathrm{Ob}(\mathbf{Con})</span> に対し、そのファイバー・スライストポス <span class="math inline">\mathcal{E}_X := \mathbf{Con}/X</span> 上で以下からなる<strong>相対的4項構造</strong> <span class="math inline">\mathfrak{D}(X)</span> を定義する（<span class="math inline">X = 1_{\mathbf{Con}}</span> のとき <span class="math inline">\mathcal{E}_{1_{\mathbf{Con}}} \simeq \mathbf{Con}</span> となり命題2.14の大域4項構造を回収する）： <span class="math display">\mathfrak{D}(X) \;:\quad W_X := \mathbf{1}_{\mathrm{Cat}, \mathcal{E}_X} \;\xrightarrow{\;\Delta_{\mathbb{T}_X}\;}\; \bar{\mathbb{W}}_X(\mathbb{T}_X) \;\xleftarrow[\;\mathrm{Mod}\;]{\;\mathrm{Th}\;}\; \mathbb{T}_X \;\rightsquigarrow\; \partial\mathcal{S}_X \;(\text{および大域極限 } \mathrm{Verity} \in \partial\mathbf{Th})</span> ここで <span class="math inline">W_X := \mathbf{1}_{\mathrm{Cat}, \mathcal{E}_X}</span> は局所終対象 <span class="math inline">1_{\mathcal{E}_X} = (\mathrm{id}_X: X \to X)</span> 上の自明内部終圏、<span class="math inline">\mathbb{T}_X \in \mathrm{Ob}(\mathrm{IntCat}(\mathcal{E}_X))</span> は <span class="math inline">\mathcal{E}_X</span> 内の理論、<span class="math inline">\bar{\mathbb{W}}_X(\mathbb{T}_X) = [\mathbb{T}_X, \mathcal{E}_X]_{\mathrm{int}}</span> は局所世界表現の圏、<span class="math inline">\partial\mathcal{S}_X</span> は <span class="math inline">\mathcal{E}_X</span> 内の小意味領域 <span class="math inline">\mathcal{S}_{X, 0}</span> に対する Pro/Ind 完備化境界クラス（第8章定義8.10）である。このとき、文脈遷移に関し以下の非対称性が成立する：</p>
+<ol type="1">
+<li><strong>限定方向（基底変換引き戻し <span class="math inline">u^*: \mathcal{E}_X \to \mathcal{E}_Y</span>）による相対4項構造の関手的保存</strong>： 任意の文脈射 <span class="math inline">u: Y \to X</span> に対する引き戻し関手 <span class="math inline">u^*: \mathcal{E}_X \to \mathcal{E}_Y</span> は有限極限・有限余極限・指数対象・部分対象分類子を保存する論理関手であり、したがって内部圏の圏の間に関手 <span class="math inline">u^*_{\mathrm{Cat}}: \mathrm{IntCat}(\mathcal{E}_X) \to \mathrm{IntCat}(\mathcal{E}_Y)</span> を誘導する。特に局所終圏 <span class="math inline">u^*_{\mathrm{Cat}}(W_X) \simeq W_Y</span> および定数図式随伴トリプル <span class="math inline">\varinjlim_{\mathbb{T}} \dashv \Delta_{\mathbb{T}} \dashv \varprojlim_{\mathbb{T}}</span> が保存される。さらに文脈の鎖 <span class="math inline">Z \xrightarrow{v} Y \xrightarrow{u} X \xrightarrow{!_X} 1_{\mathbf{Con}}</span> に対し擬関手性 <span class="math inline">(u \circ v)^* \cong v^* \circ u^*</span> が成立するため、大域の媒介構造は任意の有限階層で自己相似的に展開される。</li>
+<li><strong>脱文脈化方向（左随伴 <span class="math inline">K_X^\exists = \Sigma_{!_X}: \mathcal{E}_X \to \mathbf{Con}</span>）による階層差の露出</strong>： 非自明な文脈 <span class="math inline">X \not\cong 1_{\mathbf{Con}}</span> に対して外延的批判関手 <span class="math inline">K_X^\exists = \Sigma_{!_X}</span> を作用させると、局所起点の台対象 <span class="math inline">1_{\mathcal{E}_X} = (\mathrm{id}_X: X \to X)</span> は大域終対象 <span class="math inline">1_{\mathbf{Con}}</span> へ保存されず <span class="math inline">K_X^\exists(1_{\mathcal{E}_X}) = X \not\cong 1_{\mathbf{Con}}</span> へと相対化される（第6章定理6.3）。さらに相対射 <span class="math inline">f: X \to Y</span> に沿う依存和 <span class="math inline">\Sigma_f</span> のもとでも <span class="math inline">\Sigma_f(1_{\mathcal{E}_X}) = (f: X \to Y) \not\cong 1_{\mathcal{E}_Y}</span>（<span class="math inline">f</span> が同型でない限り）となる。一方、大域起点 <span class="math inline">W = \mathbf{1}_{\mathrm{Cat}}</span> は基底終対象 <span class="math inline">1_{\mathbf{Con}}</span> 上のファイバー <span class="math inline">\mathcal{E}_{1_{\mathbf{Con}}} \simeq \mathbf{Con}</span> に属する内部終圏としてそれ以上の上位脱文脈化を持たず、また大域極限 <span class="math inline">\mathrm{Verity} = \mathbb{T}_\infty \in \partial\mathbf{Th}</span> は第9章定理9.8によりいかなる有限提示算術理論 <span class="math inline">i_{\mathrm{Th}}(\mathbb{T})</span> とも同型にならない外部境界対象として留まる。</li>
+</ol>
+<p><strong>証明</strong>： (1) 初等トポスにおける任意の射 <span class="math inline">u: Y \to X</span> に沿った引き戻し <span class="math inline">u^*: \mathbf{Con}/X \to \mathbf{Con}/Y</span> が論理関手であること（Johnstone 2002, Theorem A2.3.1）により、<span class="math inline">u^*</span> は有限極限（特に終対象 <span class="math inline">1_{\mathcal{E}_X}</span> と引き戻し <span class="math inline">T_1 \times_{T_0} T_1</span>）を保存するため内部圏・内部関手および内部図式の構造を保存し、<span class="math inline">u^*_{\mathrm{Cat}}(W_X) \simeq W_Y</span> が従う。擬関手性 <span class="math inline">(u \circ v)^* \cong v^* \circ u^*</span> は基本ファイブレーション（定義2.1・定義2.2・事実2.3）の直接の帰結である。 (2) <span class="math inline">K_X^\exists(1_{\mathcal{E}_X}) = \Sigma_{!_X}(\mathrm{id}_X) = X \not\cong 1_{\mathbf{Con}}</span> および <span class="math inline">\Sigma_f(\mathrm{id}_X) = (f: X \to Y)</span> は依存和の定義（合成による後合成）と第6章定理6.3による。<span class="math inline">\mathrm{Verity} \in \partial\mathbf{Th}</span> の非到達性は第9章定理9.8による。<span class="math inline">\square</span></p>
+<blockquote class="blockquote">
+<p><strong>備考 2.16-A（数理的注意：大域両極 <span class="math inline">W</span> と <span class="math inline">\mathrm{Verity}</span> の身分の再確認）</strong> 備考2.15-A で注意した通り、命題2.16(2)においても、大域起点 <span class="math inline">W = \mathbf{1}_{\mathrm{Cat}}</span> は <span class="math inline">\mathrm{IntCat}(\mathbf{Con})</span> の<strong>内部終対象</strong>であって圏外境界ではなく、任意の文脈 <span class="math inline">X</span> への引き戻し <span class="math inline">F_X = {!_X}^*</span> によって局所終圏 <span class="math inline">W_X</span> へと内部的に写される。これに対し <span class="math inline">\mathrm{Verity} \in \partial\mathbf{Th}</span> は Pro-理論圏の<strong>外部境界対象</strong>である。両者はそれぞれ「基本ファイブレーション最外部の内部終圏」と「Pro-完備化の外部極限境界」という異なる数学的身分として、相対4項構造の入れ子全体の両端を定めている。</p>
+</blockquote>
+<blockquote class="blockquote">
+<p><strong>備考 2.16-B（大域宇宙と個別文脈の自己相似的入れ子構造）</strong> 命題2.16は、「無規定な所与（<span class="math inline">W</span>）—世界表現（<span class="math inline">\bar{\mathbb{W}}</span>）—理論（<span class="math inline">\mathbb{T}</span>）—到達不能な理念的極限（<span class="math inline">\partial\mathcal{S} / \mathrm{Verity}</span>）」という4項媒介構造が、宇宙全体の大域レベルだけでなく、任意の個別専門領域・歴史的文脈 <span class="math inline">X</span> の内部でも、その文脈の前提 <span class="math inline">W_X</span> を仮の起点として自己相似的に現れることを示している。同時に、限定方向（<span class="math inline">u^*</span>）では入れ子状に保存されるこの相似性が、脱文脈化方向（<span class="math inline">K_X^\exists</span>）においては破れ、局所的起点 <span class="math inline">W_X</span> が相対的な一仮説 <span class="math inline">X</span> へと露出する非対称性が、個別文脈の相対化に対応する数理的構造を与えている。</p>
+</blockquote>
+
+
+</section>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const toggle = window.document.createElement('button');
+      toggle.type = "button";
+      toggle.setAttribute("role", "switch");
+      toggle.setAttribute("aria-checked", "false");
+      toggle.classList.add('top-right');
+      toggle.classList.add('quarto-color-scheme-toggle');
+      toggle.setAttribute("aria-label", "ダークモードの切り替え");
+      toggle.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      toggle.appendChild(i);
+      // Put the toggle in a landmark of its own, so that landmark navigation
+      // can reach it.
+      //
+      // The container is always a fresh direct child of body, and the toggle is
+      // never moved into page furniture that the theme or the author controls.
+      // The toggle is positioned against the page, so any ancestor that
+      // establishes a containing block captures it: a positioned element or a
+      // grid for position: absolute, and transform, filter, will-change or
+      // contain for position: fixed. A direct child of body has none of these
+      // to inherit, and the shift when one appears is silent and visual.
+      //
+      // ARIA says a document should have at most one banner, and axe reports a
+      // duplicate whether or not the banners carry distinct labels. So use a
+      // header when the page has no banner yet, and a named region otherwise.
+      //
+      // A header is a banner wherever it sits, unless it is inside sectioning
+      // content, so this cannot just look at the children of body: a custom
+      // page layout wraps the title block header in a plain div. An explicit
+      // role="banner" always counts.
+      const sectioning = 'article, aside, main, nav, section, [role="article"], [role="complementary"], [role="main"], [role="navigation"], [role="region"]';
+      const hasBanner = Array.from(
+        window.document.querySelectorAll('header:not([role]), [role="banner"]')
+      ).some(function(el) {
+        return el.hasAttribute("role") || el.closest(sectioning) === null;
+      });
+      const container = window.document.createElement(hasBanner ? "div" : "header");
+      if (hasBanner) {
+        container.setAttribute("role", "region");
+        container.setAttribute("aria-label", "ダークモードの切り替え");
+      }
+      container.classList.add('quarto-color-scheme-toggle-container');
+      container.appendChild(toggle);
+      window.document.body.appendChild(container);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "コピーしました");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "コピーしました");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"スクロール可能なコード","output":"スクロール可能な出力"};
+  </script>
+<nav class="page-navigation" aria-label="ページ">
+  <div class="nav-page nav-page-previous">
+      <a href="../chapters/ch01.html" class="pagination-link" aria-label="第1章：概念の圏 $\mathbf{Con}$ の公理的基礎とトポス構造">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-title">第1章：概念の圏 <span class="math inline">\mathbf{Con}</span> の公理的基礎とトポス構造</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../chapters/ch03.html" class="pagination-link" aria-label="第3章：類種的定義・述語化・本質の圏論化とCantor制約">
+        <span class="nav-page-text"><span class="chapter-title">第3章：類種的定義・述語化・本質の圏論化とCantor制約</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

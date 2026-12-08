@@ -1,0 +1,1229 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Chapter 7: The Concept of Concept, the Concept of Critique k, Strong Self-Determinationality, and Four Types of Truth – General Theory of Concepts (GTC)</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../chapters/ch08.html" rel="next">
+<link href="../chapters/ch06.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-c7249dc762bf9f52c62fb7509736123d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-9d0e0275c4d2d0170959c1642496b436.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-c7249dc762bf9f52c62fb7509736123d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+  <script>window.backupDefine = window.define; window.define = undefined;</script><script src="https://cdn.jsdelivr.net/npm/katex@latest/dist/katex.min.js"></script>
+  <script>document.addEventListener("DOMContentLoaded", function () {
+ var mathElements = document.getElementsByClassName("math");
+ var macros = [];
+ for (var i = 0; i < mathElements.length; i++) {
+  var texText = mathElements[i].firstChild;
+  if (mathElements[i].tagName == "SPAN") {
+   katex.render(texText.data, mathElements[i], {
+    displayMode: mathElements[i].classList.contains('display'),
+    throwOnError: false,
+    macros: macros,
+    fleqn: false
+   });
+}}});
+  </script>
+  <script>window.define = window.backupDefine; window.backupDefine = undefined;</script><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@latest/dist/katex.min.css">
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="../_build_meta.css">
+<link rel="stylesheet" href="../styles.css">
+</head>
+
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          toggle.setAttribute("aria-checked", alternate ? "true" : "false");
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+    }
+    // Hack to workaround the fact that safari doesn't
+    // properly recolor the scrollbar when toggling (#1455).
+    // Not run on load: stylesheets are set before first paint there, and
+    // scrolling would undo the scroll to a URL fragment (#14973).
+    // The one pixel nudge keeps the reader where they were.
+    const refreshSafariScrollbar = () => {
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        const scrollY = window.scrollY;
+        window.scrollTo(0, scrollY > 0 ? scrollY - 1 : 1);
+        setTimeout(() => {
+          window.scrollTo(0, scrollY);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      refreshSafariScrollbar();
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/ch00.html">Main Text (Chapters 0–12)</a></li><li class="breadcrumb-item"><a href="../chapters/ch07.html"><span class="chapter-title">Chapter 7: The Concept of Concept, the Concept of Critique <span class="math inline">k</span>, Strong Self-Determinationality, and Four Types of Truth</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Site">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">General Theory of Concepts (GTC)</a> 
+        <div class="sidebar-tools-main tools-wide">
+    <a href="../../jp/index.html" title="日本語版 (Japanese)" class="quarto-navigation-tool px-1" aria-label="日本語版 (Japanese)"><i class="bi bi-translate"></i></a>
+    <a href="https://github.com/Sibelius1865/gtc" title="Source Code" class="quarto-navigation-tool px-1" aria-label="Source Code"><i class="bi bi-github"></i></a>
+  <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode" aria-label="Toggle dark mode"><i class="bi"></i></button>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Overview</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">Main Text (Chapters 0–12)</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch00.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Chapter 0: Introduction — Philosophical Principles, Foundational Axiom, and Deductive System</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch01.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Chapter 1: Axiomatic Foundations of the Category of Concepts <span class="math inline">\mathbf{Con}</span> and Its Topos Structure</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch02.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Chapter 2: Contexts, Fibrations, and the Duality of Intension and Extension</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch03.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Chapter 3: Genus–Species Definition, Predication, Categorification of Essence, and the Cantor Obstruction</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch04.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Chapter 4: Duality of Quality and Quantity — Nerve–Realisation Adjunction and Isbell Duality</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch05.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Chapter 5: Internal Logic, Kripke–Joyal Semantics, and Excluded-Middle Subobjects</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch06.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Chapter 6: Critique Functors, State-Transition Coalgebras, and the Adjoint Structure of Meaning</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch07.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">Chapter 7: The Concept of Concept, the Concept of Critique <span class="math inline">k</span>, Strong Self-Determinationality, and Four Types of Truth</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch08.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Chapter 8: Classifying Toposes, Topology of Theory Space, and Non-Abelian Cohomological Obstructions</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch09.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Chapter 9: Univalent Higher Topos, the Self-Reflective Functor <span class="math inline">\mathrm{GTC}</span>, and the Terminal Coalgebra <span class="math inline">\mathrm{Verity}</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch10.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Chapter 10: Fourfold Separation of Logical Paradoxes, Standard Models, and Effective Descent Theory</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch11.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Chapter 11: Applications of General Theory of Concepts — Faithful Subsumption of Categorical Semantics and Formal Epistemology</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch12.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Chapter 12: Conclusion — Axiomatic Synthesis, Incompleteness Boundaries, and Open Problems</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">Appendices &amp; Bibliography</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch13.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Appendix: Axiomatic Glossary of the General Theory of Concepts (GTC)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch14.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">References &amp; Bibliography</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">Ledger &amp; Verification Dashboard</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../ledger_view.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Theorem Ledger &amp; Dependency Graph (Theorem Ledger &amp; DAG)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../verification.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Formal &amp; Empirical Verification</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#individual-concepts-the-concept-of-concept-mathbfc_i-and-the-concept-of-conceptuality-mathbfesscon_i" id="toc-individual-concepts-the-concept-of-concept-mathbfc_i-and-the-concept-of-conceptuality-mathbfesscon_i" class="nav-link active" data-scroll-target="#individual-concepts-the-concept-of-concept-mathbfc_i-and-the-concept-of-conceptuality-mathbfesscon_i">7.1 Individual Concepts, the Concept of Concept <span class="math inline">\mathbf{C}_i</span>, and the Concept of Conceptuality <span class="math inline">\mathbf{EssCon}_i</span></a>
+  <ul class="collapse">
+  <li><a href="#definition-7.1-individual-concepts-the-concept-of-concept-and-the-structure-of-conceptuality" id="toc-definition-7.1-individual-concepts-the-concept-of-concept-and-the-structure-of-conceptuality" class="nav-link" data-scroll-target="#definition-7.1-individual-concepts-the-concept-of-concept-and-the-structure-of-conceptuality">Definition 7.1 (Individual Concepts, the Concept of Concept, and the Structure of Conceptuality)</a></li>
+  <li><a href="#proposition-7.2-concept-theoretic-difference-non-degenerate-existence-and-horizontal-closure-of-the-essence-of-individual-concepts" id="toc-proposition-7.2-concept-theoretic-difference-non-degenerate-existence-and-horizontal-closure-of-the-essence-of-individual-concepts" class="nav-link" data-scroll-target="#proposition-7.2-concept-theoretic-difference-non-degenerate-existence-and-horizontal-closure-of-the-essence-of-individual-concepts">Proposition 7.2 (Concept-Theoretic Difference, Non-Degenerate Existence, and Horizontal Closure of the Essence of Individual Concepts)</a></li>
+  </ul></li>
+  <li><a href="#contextualised-concept-space-mathbfctx_i-the-concept-of-critique-k_i-and-level-coherent-self-critique" id="toc-contextualised-concept-space-mathbfctx_i-the-concept-of-critique-k_i-and-level-coherent-self-critique" class="nav-link" data-scroll-target="#contextualised-concept-space-mathbfctx_i-the-concept-of-critique-k_i-and-level-coherent-self-critique">7.2 Contextualised Concept Space <span class="math inline">\mathbf{Ctx}_i</span>, the Concept of Critique <span class="math inline">k_i</span>, and Level-Coherent Self-Critique</a>
+  <ul class="collapse">
+  <li><a href="#definition-7.3-contextualised-concept-space-mathbfctx_i" id="toc-definition-7.3-contextualised-concept-space-mathbfctx_i" class="nav-link" data-scroll-target="#definition-7.3-contextualised-concept-space-mathbfctx_i">Definition 7.3 (Contextualised Concept Space <span class="math inline">\mathbf{Ctx}_i</span>)</a></li>
+  <li><a href="#definition-7.4-critique-predicate-mathrmiscrit_if-and-the-concept-of-critique-k_i" id="toc-definition-7.4-critique-predicate-mathrmiscrit_if-and-the-concept-of-critique-k_i" class="nav-link" data-scroll-target="#definition-7.4-critique-predicate-mathrmiscrit_if-and-the-concept-of-critique-k_i">Definition 7.4 (Critique Predicate <span class="math inline">\mathrm{IsCrit}_i(F)</span> and the Concept of Critique <span class="math inline">k_i</span>)</a></li>
+  <li><a href="#theorem-7.5-non-degenerate-existence-of-the-concept-of-critique-k_i" id="toc-theorem-7.5-non-degenerate-existence-of-the-concept-of-critique-k_i" class="nav-link" data-scroll-target="#theorem-7.5-non-degenerate-existence-of-the-concept-of-critique-k_i">Theorem 7.5 (Non-Degenerate Existence of the Concept of Critique <span class="math inline">k_i</span>)</a></li>
+  <li><a href="#definition-7.6-level-coherent-family-of-critique-operators-mathbfk" id="toc-definition-7.6-level-coherent-family-of-critique-operators-mathbfk" class="nav-link" data-scroll-target="#definition-7.6-level-coherent-family-of-critique-operators-mathbfk">Definition 7.6 (Level-Coherent Family of Critique Operators <span class="math inline">\mathbf{K}</span>)</a></li>
+  <li><a href="#theorem-7.7-non-trivial-validity-of-level-coherent-self-critique" id="toc-theorem-7.7-non-trivial-validity-of-level-coherent-self-critique" class="nav-link" data-scroll-target="#theorem-7.7-non-trivial-validity-of-level-coherent-self-critique">Theorem 7.7 (Non-Trivial Validity of Level-Coherent Self-Critique)</a></li>
+  </ul></li>
+  <li><a href="#strong-self-determinationality-and-mutual-determination-with-the-concept-of-concept" id="toc-strong-self-determinationality-and-mutual-determination-with-the-concept-of-concept" class="nav-link" data-scroll-target="#strong-self-determinationality-and-mutual-determination-with-the-concept-of-concept">7.3 Strong Self-Determinationality and Mutual Determination with the Concept of Concept</a>
+  <ul class="collapse">
+  <li><a href="#definition-7.8-non-trivial-predicative-determination-and-functorial-action" id="toc-definition-7.8-non-trivial-predicative-determination-and-functorial-action" class="nav-link" data-scroll-target="#definition-7.8-non-trivial-predicative-determination-and-functorial-action">Definition 7.8 (Non-Trivial Predicative Determination and Functorial Action)</a></li>
+  <li><a href="#definition-7.9-strong-self-determinationality-predicative-self-satisfaction-and-functorial-fixed-point-equivalence" id="toc-definition-7.9-strong-self-determinationality-predicative-self-satisfaction-and-functorial-fixed-point-equivalence" class="nav-link" data-scroll-target="#definition-7.9-strong-self-determinationality-predicative-self-satisfaction-and-functorial-fixed-point-equivalence">Definition 7.9 (Strong Self-Determinationality: Predicative Self-Satisfaction and Functorial Fixed-Point Equivalence)</a></li>
+  <li><a href="#proposition-7.10-non-trivial-existence-of-strongly-self-determining-objects" id="toc-proposition-7.10-non-trivial-existence-of-strongly-self-determining-objects" class="nav-link" data-scroll-target="#proposition-7.10-non-trivial-existence-of-strongly-self-determining-objects">Proposition 7.10 (Non-Trivial Existence of Strongly Self-Determining Objects)</a></li>
+  <li><a href="#proposition-7.11-mutual-determination-with-the-concept-of-concept-mathbfc_i-by-a-strongly-self-determining-object" id="toc-proposition-7.11-mutual-determination-with-the-concept-of-concept-mathbfc_i-by-a-strongly-self-determining-object" class="nav-link" data-scroll-target="#proposition-7.11-mutual-determination-with-the-concept-of-concept-mathbfc_i-by-a-strongly-self-determining-object">Proposition 7.11 (Mutual Determination with the Concept of Concept <span class="math inline">\mathbf{C}_i</span> by a Strongly Self-Determining Object)</a></li>
+  </ul></li>
+  <li><a href="#the-limit-k_mathrmlim-of-a-family-of-strongly-self-determining-objects-and-its-ternary-relation-with-the-concept-of-critique-k_i" id="toc-the-limit-k_mathrmlim-of-a-family-of-strongly-self-determining-objects-and-its-ternary-relation-with-the-concept-of-critique-k_i" class="nav-link" data-scroll-target="#the-limit-k_mathrmlim-of-a-family-of-strongly-self-determining-objects-and-its-ternary-relation-with-the-concept-of-critique-k_i">7.4 The Limit <span class="math inline">k_{\mathrm{lim}}</span> of a Family of Strongly Self-Determining Objects and Its Ternary Relation with the Concept of Critique <span class="math inline">k_i</span></a>
+  <ul class="collapse">
+  <li><a href="#lemma-7.12-non-self-exponentiality-of-the-concept-of-concept-via-lawveres-contrapositive" id="toc-lemma-7.12-non-self-exponentiality-of-the-concept-of-concept-via-lawveres-contrapositive" class="nav-link" data-scroll-target="#lemma-7.12-non-self-exponentiality-of-the-concept-of-concept-via-lawveres-contrapositive">Lemma 7.12 (Non-Self-Exponentiality of the Concept of Concept via Lawvere’s Contrapositive)</a></li>
+  <li><a href="#definition-7.13-finite-self-determining-diagram" id="toc-definition-7.13-finite-self-determining-diagram" class="nav-link" data-scroll-target="#definition-7.13-finite-self-determining-diagram">Definition 7.13 (Finite Self-Determining Diagram)</a></li>
+  <li><a href="#theorem-7.14-inheritance-of-functorial-fixed-point-equivalence-by-the-limit-object-k_mathrmlim" id="toc-theorem-7.14-inheritance-of-functorial-fixed-point-equivalence-by-the-limit-object-k_mathrmlim" class="nav-link" data-scroll-target="#theorem-7.14-inheritance-of-functorial-fixed-point-equivalence-by-the-limit-object-k_mathrmlim">Theorem 7.14 (Inheritance of Functorial Fixed-Point Equivalence by the Limit Object <span class="math inline">k_{\mathrm{lim}}</span>)</a></li>
+  <li><a href="#theorem-7.15-ternary-relation-among-the-concept-of-concept-mathbfc_i-the-concept-of-critique-k_i-and-the-limit-core-k_mathrmlim" id="toc-theorem-7.15-ternary-relation-among-the-concept-of-concept-mathbfc_i-the-concept-of-critique-k_i-and-the-limit-core-k_mathrmlim" class="nav-link" data-scroll-target="#theorem-7.15-ternary-relation-among-the-concept-of-concept-mathbfc_i-the-concept-of-critique-k_i-and-the-limit-core-k_mathrmlim">Theorem 7.15 (Ternary Relation among the Concept of Concept <span class="math inline">\mathbf{C}_i</span>, the Concept of Critique <span class="math inline">k_i</span>, and the Limit Core <span class="math inline">k_{\mathrm{lim}}</span>)</a></li>
+  </ul></li>
+  <li><a href="#classification-theorem-for-the-four-types-of-truth-t1t4-in-the-topos-hierarchy" id="toc-classification-theorem-for-the-four-types-of-truth-t1t4-in-the-topos-hierarchy" class="nav-link" data-scroll-target="#classification-theorem-for-the-four-types-of-truth-t1t4-in-the-topos-hierarchy">7.5 Classification Theorem for the Four Types of Truth (T1–T4) in the Topos Hierarchy</a>
+  <ul class="collapse">
+  <li><a href="#definition-7.16-four-types-of-truth-t1t4" id="toc-definition-7.16-four-types-of-truth-t1t4" class="nav-link" data-scroll-target="#definition-7.16-four-types-of-truth-t1t4">Definition 7.16 (Four Types of Truth: T1–T4)</a></li>
+  <li><a href="#proposition-7.17-distinction-between-intra-universe-existence-of-internal-strong-self-determinationality-t3-and-boundary-unreachability-of-external-limit-truth-t4" id="toc-proposition-7.17-distinction-between-intra-universe-existence-of-internal-strong-self-determinationality-t3-and-boundary-unreachability-of-external-limit-truth-t4" class="nav-link" data-scroll-target="#proposition-7.17-distinction-between-intra-universe-existence-of-internal-strong-self-determinationality-t3-and-boundary-unreachability-of-external-limit-truth-t4">Proposition 7.17 (Distinction between Intra-Universe Existence of Internal Strong Self-Determinationality [T3] and Boundary Unreachability of External Limit Truth [T4])</a></li>
+  </ul></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/ch00.html">Main Text (Chapters 0–12)</a></li><li class="breadcrumb-item"><a href="../chapters/ch07.html"><span class="chapter-title">Chapter 7: The Concept of Concept, the Concept of Critique <span class="math inline">k</span>, Strong Self-Determinationality, and Four Types of Truth</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-title">Chapter 7: The Concept of Concept, the Concept of Critique <span class="math inline">k</span>, Strong Self-Determinationality, and Four Types of Truth</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>Under the single non-degenerate <span class="math inline">(\infty, 1)</span>-topos <span class="math inline">\mathbf{Con}_\infty</span> and the cumulative hierarchy of univalent universes <span class="math inline">\{\mathcal{U}_i\}_{i \in \mathbb{N}}</span> (<span class="math inline">\mathcal{U}_i : \mathcal{U}_{i+1}</span>) posited by the Foundational Axiom of Chapter 0 (Axiom 0.1), the totality of concepts, conceptuality, critical operations, Strong Self-Determinationality, and the hierarchy of truth are all formulated uniformly as internal structures of <span class="math inline">\mathbf{Con}_\infty</span>, without introducing any external computational models or domain theory.</p>
+<p>In this chapter, we establish: (1) the definitions of individual concepts <span class="math inline">X : \mathcal{U}_i</span>, the concept of concept <span class="math inline">\mathbf{C}_i := \mathcal{U}_i</span>, and the concept of conceptuality <span class="math inline">\mathbf{EssCon}_i</span>, together with their non-degenerate existence and horizontal closure (Section 7.1); (2) the construction of the concept of critique <span class="math inline">k_i</span> via the critique predicate <span class="math inline">\mathrm{IsCrit}_i</span> on the contextualised concept space <span class="math inline">\mathbf{Ctx}_i</span>, and the theorem of level-coherent self-critique (Section 7.2); (3) the formulation of Strong Self-Determinationality based on non-trivial predicative determination and functorial action, and its mutual determination with the concept of concept <span class="math inline">\mathbf{C}_i</span> (Section 7.3); (4) the proof of <span class="math inline">\mathbf{C}_i \not\simeq [\mathbf{C}_i, \mathbf{C}_i]</span> via Lawvere’s contrapositive, the inheritance of structure by the limit object <span class="math inline">k_{\mathrm{lim}}</span> of a finite self-determining diagram, and the ternary relation among <span class="math inline">\mathbf{C}_i</span>, <span class="math inline">k_i</span>, and <span class="math inline">k_{\mathrm{lim}}</span> (Section 7.4); and (5) the classification of the Four Types of Truth (T1–T4) in the topos hierarchy (Section 7.5).</p>
+<hr>
+<section id="individual-concepts-the-concept-of-concept-mathbfc_i-and-the-concept-of-conceptuality-mathbfesscon_i" class="level2">
+<h2 class="anchored" data-anchor-id="individual-concepts-the-concept-of-concept-mathbfc_i-and-the-concept-of-conceptuality-mathbfesscon_i">7.1 Individual Concepts, the Concept of Concept <span class="math inline">\mathbf{C}_i</span>, and the Concept of Conceptuality <span class="math inline">\mathbf{EssCon}_i</span></h2>
+<section id="definition-7.1-individual-concepts-the-concept-of-concept-and-the-structure-of-conceptuality" class="level3">
+<h3 class="anchored" data-anchor-id="definition-7.1-individual-concepts-the-concept-of-concept-and-the-structure-of-conceptuality">Definition 7.1 (Individual Concepts, the Concept of Concept, and the Structure of Conceptuality)</h3>
+<p>Under the Foundational Axiom (Axiom 0.1), for any universe level <span class="math inline">i \in \mathbb{N}</span>, we define the following three notions:</p>
+<ol type="1">
+<li><strong>Individual Concept</strong>: An object <span class="math inline">X : \mathcal{U}_i</span> of the <span class="math inline">i</span>-th universe. Determination relations between concepts are given by morphisms <span class="math inline">f : X \to Y</span> in <span class="math inline">\mathbf{Con}_\infty</span>.</li>
+<li><strong>The Concept of Concept</strong>: The univalent object classifier obtained by objectifying the <span class="math inline">i</span>-th universe itself as an object of the <span class="math inline">(i+1)</span>-th universe: <span class="math display">\mathbf{C}_i \;:=\; \mathcal{U}_i \;:\; \mathcal{U}_{i+1}.</span></li>
+<li><strong>Structure of Conceptuality <span class="math inline">\mathrm{Str}_{\mathrm{Con}}(X)</span> and the Concept of Conceptuality <span class="math inline">\mathbf{EssCon}_i</span></strong>: For an object <span class="math inline">X : \mathcal{U}_i</span>, the <strong>structure of conceptuality</strong> <span class="math inline">\mathrm{Str}_{\mathrm{Con}}(X) : \mathcal{U}_{i+1}</span> is defined as the dependent sum type of the following three pieces of data:
+<ul>
+<li><strong>(St1) Pair of Determination Profiles</strong>: The extensional determination profile <span class="math inline">y_X := \lambda Y.\,(Y \to X) : [\mathcal{U}_i, \mathcal{U}_i]</span> and the intensional determination profile <span class="math inline">z_X := \lambda Z.\,(X \to Z) : [\mathcal{U}_i, \mathcal{U}_i]</span>.</li>
+<li><strong>(St2) Non-Isolation</strong>: The internal proposition expressing that <span class="math inline">X</span> participates in at least one non-trivial morphism that is neither an equivalence (a morphism transported to the identity under univalence) nor a constant morphism (a morphism <span class="math inline">f : A \to B</span> factoring through the terminal object <span class="math inline">\mathbf{1}</span>, i.e., satisfying <span class="math inline">\mathrm{isConst}(f) := \|\Sigma_{c : B}\Pi_{a : A}(f(a) =_B c)\|_{-1}</span>): <span class="math display">\mathrm{NonTrivRel}_i(X) \;:=\; \left\|\,\Sigma_{Y : \mathcal{U}_i}\Sigma_{f : Y \to X}\, \mathrm{NonTriv}(f) \;+\; \Sigma_{Z : \mathcal{U}_i}\Sigma_{g : X \to Z}\, \mathrm{NonTriv}(g)\,\right\|_{-1} \;:\; \Omega</span> (where <span class="math inline">\mathrm{NonTriv}(f) := \neg\mathrm{isEquiv}(f) \land \neg\mathrm{isConst}(f) : \Omega</span>).</li>
+<li><strong>(St3) Predicative Expandability</strong>: The accompaniment of at least one non-trivial discriminating predicate <span class="math inline">\Phi_X : [\mathcal{U}_i, \Omega]</span> in the sense of Section 7.3 (Definition 7.8(1)).</li>
+</ul>
+Since both function spaces <span class="math inline">[\mathcal{U}_i, \mathcal{U}_i]</span> and <span class="math inline">[\mathcal{U}_i, \Omega]</span> belong to <span class="math inline">\mathcal{U}_{i+1}</span>, and <span class="math inline">\Omega : \mathcal{U}_0 \hookrightarrow \mathcal{U}_{i+1}</span> holds by propositional resizing in Axiom 0.1, we have <span class="math inline">\mathrm{Str}_{\mathrm{Con}}(X) : \mathcal{U}_{i+1}</span>. The dependent sum type bundling these structures, <span class="math display">\mathbf{EssCon}_i \;:=\; \Sigma_{X : \mathcal{U}_i}\; \mathrm{Str}_{\mathrm{Con}}(X) \;:\; \mathcal{U}_{i+1},</span> is defined as the <strong>concept of conceptuality</strong> at level <span class="math inline">i</span>.</li>
+</ol>
+</section>
+<section id="proposition-7.2-concept-theoretic-difference-non-degenerate-existence-and-horizontal-closure-of-the-essence-of-individual-concepts" class="level3">
+<h3 class="anchored" data-anchor-id="proposition-7.2-concept-theoretic-difference-non-degenerate-existence-and-horizontal-closure-of-the-essence-of-individual-concepts">Proposition 7.2 (Concept-Theoretic Difference, Non-Degenerate Existence, and Horizontal Closure of the Essence of Individual Concepts)</h3>
+<p>At any level <span class="math inline">i \in \mathbb{N}</span>, the following hold: 1. <strong>Difference between the Concept of Concept and Conceptuality</strong>: The forgetful morphism given by the first projection <span class="math inline">\mathrm{pr}_1 : \mathbf{EssCon}_i \to \mathbf{C}_i</span> is not an equivalence in general. 2. <strong>Non-Degenerate Existence (<span class="math inline">\mathbf{EssCon}_i \not\simeq \mathbf{0}</span>)</strong>: <span class="math inline">\mathbf{EssCon}_i</span> is non-empty and possesses at least one global element. 3. <strong>Horizontal Closure of the Essence of Individual Concepts</strong>: For any individual concept <span class="math inline">X : \mathcal{U}_i</span>, its extensional essence <span class="math inline">\Omega^{\Omega^X}</span> and any substructure type <span class="math inline">\Sigma_{x : X} P(x)</span> (<span class="math inline">P : X \to \mathcal{U}_i</span>) remain at the same level <span class="math inline">\mathcal{U}_i</span> by the closure properties of the small universe <span class="math inline">\mathcal{U}_i</span>. A level shift <span class="math inline">\mathcal{U}_i \to \mathcal{U}_{i+1}</span> is required only when objectifying the universe totality <span class="math inline">\mathcal{U}_i</span> itself.</p>
+<p><strong>Proof</strong>: 1. For the object <span class="math inline">X := \mathbf{1} + \mathbf{1} : \mathcal{U}_i</span> constructed in (2) below, take the two non-trivial discriminating predicates <span class="math inline">\Phi_1(Y) := \|Y \simeq (\mathbf{1} + \mathbf{1})\|_{-1}</span> and <span class="math inline">\Phi_2(Y) := \|Y \simeq \mathbf{0}\|_{-1}</span>. Since <span class="math inline">\Phi_1(\mathbf{1} + \mathbf{1}) = \top, \, \Phi_1(\mathbf{0}) = \bot</span> and <span class="math inline">\Phi_2(\mathbf{0}) = \top, \, \Phi_2(\mathbf{1} + \mathbf{1}) = \bot</span>, both are non-trivial, and <span class="math inline">\Phi_1(\mathbf{0}) \neq \Phi_2(\mathbf{0})</span> implies <span class="math inline">\Phi_1 \neq \Phi_2</span>. Consequently, the pairs <span class="math inline">\langle X, (y_X, z_X, r, \Phi_1) \rangle</span> and <span class="math inline">\langle X, (y_X, z_X, r, \Phi_2) \rangle</span> both map to <span class="math inline">X</span> under <span class="math inline">\mathrm{pr}_1</span> yet are non-equivalent in <span class="math inline">\mathbf{EssCon}_i</span>. Hence <span class="math inline">\mathrm{pr}_1</span> is not an equivalence. 2. Set <span class="math inline">X := \mathbf{1} + \mathbf{1} : \mathcal{U}_i</span> and <span class="math inline">Z := X + \mathbf{1} = (\mathbf{1} + \mathbf{1}) + \mathbf{1} : \mathcal{U}_i</span>, and consider the left coproduct inclusion <span class="math inline">g := \mathrm{inl} : X \to Z</span>. By the non-degeneracy of <span class="math inline">\mathbf{Con}_\infty</span> (<span class="math inline">\mathbf{0} \not\simeq \mathbf{1}</span>) and the disjointness of coproducts, the homotopy fibre of <span class="math inline">g</span> over <span class="math inline">\mathrm{inr}(\ast) : Z</span> is equivalent to <span class="math inline">\mathbf{0}</span>; hence if <span class="math inline">g</span> were an equivalence, we would obtain <span class="math inline">\mathbf{0} \simeq \mathbf{1}</span>, a contradiction (so <span class="math inline">\neg\mathrm{isEquiv}(g)</span>). Moreover, if <span class="math inline">g</span> were a constant morphism, then for some <span class="math inline">c : Z</span> we would have <span class="math inline">g(\mathrm{inl}_X(\ast)) =_Z c =_Z g(\mathrm{inr}_X(\ast))</span>; since the coproduct inclusion <span class="math inline">g = \mathrm{inl}</span> is an embedding (monomorphism), this yields <span class="math inline">\mathrm{inl}_X(\ast) =_X \mathrm{inr}_X(\ast)</span>, contradicting the disjointness of <span class="math inline">\mathbf{1} + \mathbf{1}</span> (<span class="math inline">\mathbf{0} \not\simeq \mathbf{1}</span>) (so <span class="math inline">\neg\mathrm{isConst}(g)</span>). Therefore <span class="math inline">g : X \to Z</span> satisfies <span class="math inline">\mathrm{NonTriv}(g)</span> and provides a witness for (St2). Furthermore, the discriminating predicate <span class="math inline">\Phi_1(Y) := \|Y \simeq (\mathbf{1} + \mathbf{1})\|_{-1} : \Omega</span> satisfies <span class="math inline">\Phi_1(\mathbf{1} + \mathbf{1}) = \top</span>, and assuming <span class="math inline">\mathbf{0} \simeq \mathbf{1} + \mathbf{1}</span> yields a morphism <span class="math inline">\mathbf{1} \to \mathbf{0}</span>, contradicting non-degeneracy, so <span class="math inline">\Phi_1(\mathbf{0}) = \bot</span>. Thus <span class="math inline">\Phi_1</span> is non-trivial and satisfies (St3). Hence <span class="math inline">\langle \mathbf{1} + \mathbf{1}, (y_X, z_X, |g|, \Phi_1) \rangle : \mathbf{EssCon}_i</span> exists, and <span class="math inline">\mathbf{EssCon}_i \not\simeq \mathbf{0}</span>. 3. By the Foundational Axiom (Axiom 0.1), each universe <span class="math inline">\mathcal{U}_i</span> is closed under <span class="math inline">\Sigma</span>-types, <span class="math inline">\Pi</span>-types (in particular, exponential types), and contains the proposition classifier <span class="math inline">\Omega : \mathcal{U}_0 \hookrightarrow \mathcal{U}_i</span>. Therefore, for <span class="math inline">X : \mathcal{U}_i</span>, we have <span class="math inline">\Omega^X : \mathcal{U}_i</span>, <span class="math inline">\Omega^{\Omega^X} : \mathcal{U}_i</span>, and <span class="math inline">\Sigma_{x:X} P(x) : \mathcal{U}_i</span>. <span class="math inline">\square</span></p>
+<blockquote class="blockquote">
+<p><strong>Remark 7.2-A (Size Hierarchy and Typical Ambiguity)</strong> Rather than accommodating all concepts within a single size, the cumulative hierarchy of univalent universes <span class="math inline">\mathcal{U}_0 \hookrightarrow \mathcal{U}_1 \hookrightarrow \cdots</span> raises the type level by one step when objectifying the totality <span class="math inline">\mathcal{U}_i</span>, thereby avoiding Russell–Girard-type paradoxes (Chapter 10). In mathematical proofs we always display the level index <span class="math inline">i \in \mathbb{N}</span> explicitly, whereas in philosophical exposition the index may be omitted under Typical Ambiguity.</p>
+</blockquote>
+<blockquote class="blockquote">
+<p><strong>Remark 7.2-B (Desubstantialisation of Concepts, Equal Pairing of Static and Dynamic Poles, and Distinction of Structural Qualification)</strong> Distinguishing in this section between the totality of the concept of concept <span class="math inline">\mathbf{C}_i := \mathcal{U}_i</span> (extensional totality) and the type of conceptuality <span class="math inline">\mathbf{EssCon}_i := \Sigma_{X : \mathcal{U}_i}\mathrm{Str}_{\mathrm{Con}}(X)</span> (the type of pairs equipped with structural qualification) is not intended to privilege the concept of concept, but rather to distinguish explicitly at the level of types between merely being an element of the universe <span class="math inline">\mathcal{U}_i</span> and possessing the determinational structure <span class="math inline">\mathrm{Str}_{\mathrm{Con}}(X)</span>. Furthermore, condition (St1) of <span class="math inline">\mathrm{Str}_{\mathrm{Con}}(X)</span> (the pair of determination profiles <span class="math inline">(y_X, z_X)</span>) expresses that a concept is constituted not as an isolated substance but as a nexus in a web of relations, and at the same time shows that the static receptive pole (<span class="math inline">y_X : Y \mapsto (Y \to X)</span>: extensional determinality) and the dynamic active pole (<span class="math inline">z_X : Z \mapsto (X \to Z)</span>: intensional determinality) are built in from the outset as an equal dual pair in the foundational conditions for the constitution of a concept.</p>
+</blockquote>
+<hr>
+</section>
+</section>
+<section id="contextualised-concept-space-mathbfctx_i-the-concept-of-critique-k_i-and-level-coherent-self-critique" class="level2">
+<h2 class="anchored" data-anchor-id="contextualised-concept-space-mathbfctx_i-the-concept-of-critique-k_i-and-level-coherent-self-critique">7.2 Contextualised Concept Space <span class="math inline">\mathbf{Ctx}_i</span>, the Concept of Critique <span class="math inline">k_i</span>, and Level-Coherent Self-Critique</h2>
+<p>In a locally Cartesian closed category, the fundamental adjoint triple <span class="math inline">\Sigma_{!_X} \dashv !_X^* \dashv \Pi_{!_X}</span> exists automatically for every object <span class="math inline">X</span>; accordingly, we define critical operations via substantive conditions on endomaps of the contextualised concept space.</p>
+<section id="definition-7.3-contextualised-concept-space-mathbfctx_i" class="level3">
+<h3 class="anchored" data-anchor-id="definition-7.3-contextualised-concept-space-mathbfctx_i">Definition 7.3 (Contextualised Concept Space <span class="math inline">\mathbf{Ctx}_i</span>)</h3>
+<p>For any level <span class="math inline">i \in \mathbb{N}</span>, the <strong>contextualised concept space</strong> at level <span class="math inline">i</span> is defined as the following dependent sum type: <span class="math display">\mathbf{Ctx}_i \;:=\; \Sigma_{A : \mathcal{U}_i}\Sigma_{X : \mathcal{U}_i}\; (A \to X) \;:\; \mathcal{U}_{i+1}.</span> For each element <span class="math inline">(A \xrightarrow{p} X) : \mathbf{Ctx}_i</span>, we call <span class="math inline">\mathrm{dom}(p) := A</span> the underlying object, <span class="math inline">\mathrm{ctx}(p) := X</span> the context, and <span class="math inline">\mathbf{1}_{/X} := (X \xrightarrow{\mathrm{id}_X} X) : \mathbf{Ctx}_i</span> the local terminal object in the context <span class="math inline">X</span>.</p>
+</section>
+<section id="definition-7.4-critique-predicate-mathrmiscrit_if-and-the-concept-of-critique-k_i" class="level3">
+<h3 class="anchored" data-anchor-id="definition-7.4-critique-predicate-mathrmiscrit_if-and-the-concept-of-critique-k_i">Definition 7.4 (Critique Predicate <span class="math inline">\mathrm{IsCrit}_i(F)</span> and the Concept of Critique <span class="math inline">k_i</span>)</h3>
+<p>For a map <span class="math inline">F : [\mathbf{Ctx}_i, \mathbf{Ctx}_i]</span>, we specify the following three conditions (types): 1. <strong>(Cr1) Preservation of the Underlying Object</strong>: <span class="math display">\mathrm{(Cr1)}(F) \;:=\; \prod_{(A \xrightarrow{p} X) : \mathbf{Ctx}_i} \bigl(\mathrm{dom}(F(p)) \simeq A\bigr).</span> 2. <strong>(Cr2) Factorisation via Base Change</strong>: <span class="math display">\mathrm{(Cr2)}(F) \;:=\; \prod_{X : \mathcal{U}_i} \sum_{X' : \mathcal{U}_i} \sum_{u_X : X \to X'} \prod_{A : \mathcal{U}_i} \prod_{p : A \to X} \mathrm{Id}_{\mathbf{Ctx}_i}\!\left(F(A \xrightarrow{p} X),\; (A \xrightarrow{u_X \circ p} X')\right)</span> That is, for each <span class="math inline">X : \mathcal{U}_i</span>, there exists a pair <span class="math inline">(X', u_X)</span> consisting of a new context <span class="math inline">X' : \mathcal{U}_i</span> and a base-change morphism <span class="math inline">u_X : X \to X'</span> such that for every <span class="math inline">(A \xrightarrow{p} X) : \mathbf{Ctx}_i</span>, <span class="math inline">F</span> acts as the dependent sum functor <span class="math inline">\Sigma_{u_X}</span>. 3. <strong>(Cr3) Non-Preservation of Local Terminal Objects</strong>: <span class="math display">\mathrm{(Cr3)}(F) \;:=\; \sum_{X : \mathcal{U}_i} \Bigl((X \not\simeq \mathbf{1}) \times \bigl(F(\mathbf{1}_{/X}) \neq_{\mathbf{Ctx}_i} \mathbf{1}_{/\mathrm{ctx}(F(\mathbf{1}_{/X}))}\bigr)\Bigr)</span> That is, for at least one non-trivial context <span class="math inline">X : \mathcal{U}_i</span> (<span class="math inline">X \not\simeq \mathbf{1}</span>), <span class="math inline">F(\mathbf{1}_{/X})</span> does not coincide with the local terminal object of the image context <span class="math inline">\mathrm{ctx}(F(\mathbf{1}_{/X}))</span> (under (Cr2), this is equivalent to requiring that the corresponding base-change morphism <span class="math inline">u_X : X \to X'</span> is not an equivalence).</p>
+<p>Using the <span class="math inline">(-1)</span>-truncated internal proposition <span class="math inline">\mathrm{IsCrit}_i(F) := \|\mathrm{(Cr1)}(F) \times \mathrm{(Cr2)}(F) \times \mathrm{(Cr3)}(F)\|_{-1} : \Omega</span>, we define the <strong>concept of critique <span class="math inline">k_i</span></strong> at level <span class="math inline">i</span> (or simply <strong><span class="math inline">k</span></strong> under Typical Ambiguity) by: <span class="math display">k_i \;:=\; \mathrm{Crit}_i \;:=\; \Sigma_{F : [\mathbf{Ctx}_i, \mathbf{Ctx}_i]}\; \mathrm{IsCrit}_i(F) \;:\; \mathcal{U}_{i+1}.</span> In algebraic settings where closure under composition (monoid structure) is considered, we also introduce the broad critique monoid <span class="math inline">\mathrm{CritMon}_i := \Sigma_{F : [\mathbf{Ctx}_i, \mathbf{Ctx}_i]} \|\mathrm{(Cr1)}(F) \times \mathrm{(Cr2)}(F)\|_{-1}</span> imposing only (Cr1) and (Cr2), with <span class="math inline">k_i \rightarrowtail \mathrm{CritMon}_i</span> as its subspace.</p>
+</section>
+<section id="theorem-7.5-non-degenerate-existence-of-the-concept-of-critique-k_i" class="level3">
+<h3 class="anchored" data-anchor-id="theorem-7.5-non-degenerate-existence-of-the-concept-of-critique-k_i">Theorem 7.5 (Non-Degenerate Existence of the Concept of Critique <span class="math inline">k_i</span>)</h3>
+<p>At any level <span class="math inline">i \in \mathbb{N}</span>, the concept of critique <span class="math inline">k_i</span> possesses at least two mutually non-equivalent global elements; in particular, <span class="math inline">k_i \not\simeq \mathbf{0}</span> and <span class="math inline">k_i \not\simeq \mathbf{1}</span>.</p>
+<p><strong>Proof</strong>: Define the following two maps <span class="math inline">K_i^\exists, K_i^+ : [\mathbf{Ctx}_i, \mathbf{Ctx}_i]</span>: * <strong>Complete Decontextualisation Map</strong>: <span class="math inline">K_i^\exists(A \xrightarrow{p} X) := (A \xrightarrow{!_A} \mathbf{1})</span> (for each <span class="math inline">X</span>, <span class="math inline">X' = \mathbf{1},\; u_X = !_X : X \to \mathbf{1}</span>). * <strong>Coproduct-Extension Critique Map</strong>: <span class="math inline">K_i^+(A \xrightarrow{p} X) := (A \xrightarrow{\mathrm{inl}_X \circ p} X + \mathbf{1})</span> (for each <span class="math inline">X</span>, <span class="math inline">X' = X + \mathbf{1},\; u_X = \mathrm{inl}_X : X \to X + \mathbf{1}</span>).</p>
+<p>By construction, both satisfy (Cr1) and (Cr2). For (Cr3), taking <span class="math inline">X := \mathbf{1} + \mathbf{1} : \mathcal{U}_i</span> (which satisfies <span class="math inline">X \not\simeq \mathbf{1}</span> by non-degeneracy and disjointness of coproducts): * <span class="math inline">K_i^\exists(\mathbf{1}_{/X}) = (X \xrightarrow{!_X} \mathbf{1})</span> has underlying object <span class="math inline">X \not\simeq \mathbf{1}</span> and is therefore non-equivalent to <span class="math inline">\mathbf{1}_{/\mathbf{1}} = (\mathbf{1} \xrightarrow{\mathrm{id}_{\mathbf{1}}} \mathbf{1})</span>. * <span class="math inline">K_i^+(\mathbf{1}_{/X}) = (X \xrightarrow{\mathrm{inl}_X} X + \mathbf{1})</span> is non-equivalent to <span class="math inline">\mathbf{1}_{/(X + \mathbf{1})}</span>, because by disjointness of coproducts the fibre over <span class="math inline">\mathrm{inr}_X</span> is <span class="math inline">\mathbf{0}</span> and hence <span class="math inline">\mathrm{inl}_X</span> is not an equivalence.</p>
+<p>Therefore <span class="math inline">\mathrm{IsCrit}_i(K_i^\exists)</span> and <span class="math inline">\mathrm{IsCrit}_i(K_i^+)</span> hold, yielding <span class="math inline">\ulcorner K_i^\exists \urcorner, \ulcorner K_i^+ \urcorner : k_i</span>. Comparing the context components of their images at <span class="math inline">\mathbf{1}_{/\mathbf{1}}</span>, we have <span class="math inline">\mathrm{ctx}(K_i^\exists(\mathbf{1}_{/\mathbf{1}})) = \mathbf{1} \not\simeq \mathbf{1} + \mathbf{1} = \mathrm{ctx}(K_i^+(\mathbf{1}_{/\mathbf{1}}))</span>, so <span class="math inline">\ulcorner K_i^\exists \urcorner \not\simeq \ulcorner K_i^+ \urcorner</span>. Hence <span class="math inline">k_i \not\simeq \mathbf{0}</span> and <span class="math inline">k_i \not\simeq \mathbf{1}</span>. <span class="math inline">\square</span></p>
+</section>
+<section id="definition-7.6-level-coherent-family-of-critique-operators-mathbfk" class="level3">
+<h3 class="anchored" data-anchor-id="definition-7.6-level-coherent-family-of-critique-operators-mathbfk">Definition 7.6 (Level-Coherent Family of Critique Operators <span class="math inline">\mathbf{K}</span>)</h3>
+<p>Let <span class="math inline">\tilde{j}_i : \mathbf{Ctx}_i \hookrightarrow \mathbf{Ctx}_{i+1}</span> denote the canonical embedding induced by the cumulative embedding <span class="math inline">j_i : \mathcal{U}_i \rightarrowtail \mathcal{U}_{i+1}</span>. A family of maps <span class="math inline">\mathbf{K} = \{K_i : \mathbf{Ctx}_i \to \mathbf{Ctx}_i\}_{i \in \mathbb{N}}</span> is called a <strong>level-coherent family of critique operators</strong> if for all <span class="math inline">i \in \mathbb{N}</span> it satisfies: * <strong>(Coh1)</strong> <span class="math inline">\mathrm{IsCrit}_i(K_i)</span> holds (i.e., <span class="math inline">\ulcorner K_i \urcorner : k_i</span>). * <strong>(Coh2)</strong> <span class="math inline">K_{i+1} \circ \tilde{j}_i \simeq \tilde{j}_i \circ K_i : \mathbf{Ctx}_i \to \mathbf{Ctx}_{i+1}</span>.</p>
+</section>
+<section id="theorem-7.7-non-trivial-validity-of-level-coherent-self-critique" class="level3">
+<h3 class="anchored" data-anchor-id="theorem-7.7-non-trivial-validity-of-level-coherent-self-critique">Theorem 7.7 (Non-Trivial Validity of Level-Coherent Self-Critique)</h3>
+<ol type="1">
+<li>Both the complete decontextualisation family <span class="math inline">\mathbf{K}^\exists = \{K_i^\exists\}_{i \in \mathbb{N}}</span> and the coproduct-extension critique family <span class="math inline">\mathbf{K}^+ = \{K_i^+\}_{i \in \mathbb{N}}</span> form level-coherent families of critique operators.</li>
+<li>For any <span class="math inline">i \in \mathbb{N}</span>, applying <span class="math inline">K_{i+1}^\exists</span> to the local terminal object <span class="math inline">\mathbf{1}_{/k_i} := (k_i \xrightarrow{\mathrm{id}_{k_i}} k_i) : \mathbf{Ctx}_{i+1}</span> associated with the concept of critique <span class="math inline">k_i : \mathcal{U}_{i+1}</span> yields <span class="math display">K_{i+1}^\exists(\mathbf{1}_{/k_i}) \;=\; (k_i \xrightarrow{\,!_{k_i}\,} \mathbf{1}) \;\neq_{\mathbf{Ctx}_{i+1}}\; \mathbf{1}_{/\mathbf{1}},</span> while preserving <span class="math inline">\mathrm{dom}\!\left(K_{i+1}^\exists(\mathbf{1}_{/k_i})\right) \simeq k_i</span>.</li>
+</ol>
+<p><strong>Proof</strong>: 1. By the Foundational Axiom (Axiom 0.1), the cumulative embedding <span class="math inline">j_i : \mathcal{U}_i \rightarrowtail \mathcal{U}_{i+1}</span> preserves the terminal object <span class="math inline">\mathbf{1}</span> and finite coproducts <span class="math inline">+</span>. Hence for any <span class="math inline">(A \xrightarrow{p} X) : \mathbf{Ctx}_i</span>, we have <span class="math inline">K_{i+1}^\exists(\tilde{j}_i(p)) \simeq (j_i(A) \xrightarrow{!} \mathbf{1}) \simeq \tilde{j}_i(K_i^\exists(p))</span> and <span class="math inline">K_{i+1}^+(\tilde{j}_i(p)) \simeq (j_i(A) \xrightarrow{\mathrm{inl} \circ j_i(p)} j_i(X) + \mathbf{1}) \simeq \tilde{j}_i(K_i^+(p))</span>, so (Coh2) holds. (Coh1) follows from Theorem 7.5. 2. By Theorem 7.5, <span class="math inline">k_i \not\simeq \mathbf{1}</span>, so the underlying object <span class="math inline">k_i</span> of <span class="math inline">(k_i \xrightarrow{!_{k_i}} \mathbf{1})</span> is not equivalent to the underlying object <span class="math inline">\mathbf{1}</span> of <span class="math inline">\mathbf{1}_{/\mathbf{1}}</span>. Moreover, <span class="math inline">\mathrm{dom}(K_{i+1}^\exists(\mathbf{1}_{/k_i})) \simeq k_i</span> holds by (Cr1). <span class="math inline">\square</span></p>
+<blockquote class="blockquote">
+<p><strong>Remark 7.7-A (Connection with the Fundamental Adjoint Triple)</strong> The extensional critique functor <span class="math inline">K_X^\exists = \Sigma_{!_X} : \mathbf{Con}/X \to \mathbf{Con}</span> and the relative extensional critique functor <span class="math inline">K_f^\exists = \Sigma_f : \mathbf{Con}/X \to \mathbf{Con}/Y</span> of Chapter 6 are uniformly internalised via condition (Cr2) of Definition 7.4 as families of maps on the contextualised concept space <span class="math inline">\mathbf{Ctx}_i</span>. The identity map <span class="math inline">\mathrm{id}_{\mathbf{Ctx}_i}</span> is excluded from <span class="math inline">k_i</span> by (Cr3), but is situated as the unit element in the broad critique monoid <span class="math inline">\mathrm{CritMon}_i</span>.</p>
+</blockquote>
+<blockquote class="blockquote">
+<p><strong>Remark 7.7-B (De-Absolutisation of Presuppositions and Self-Critique)</strong> Condition (Cr1) expresses that “critique neither destroys nor replaces the object itself, but calls only its presupposition into question”; (Cr2) expresses “relativising the presupposition context to another horizon”; and (Cr3) expresses “relativising a presupposition previously taken for granted (the local terminal object <span class="math inline">\mathbf{1}_{/X}</span>) without preserving its local terminality.” Theorem 7.7 shows that the concept of critique <span class="math inline">k_i</span> itself does not remain fixed as a local terminal object (<span class="math inline">\mathbf{1}_{/k_i}</span>), but can be relativised while preserving its underlying object.</p>
+</blockquote>
+<hr>
+</section>
+</section>
+<section id="strong-self-determinationality-and-mutual-determination-with-the-concept-of-concept" class="level2">
+<h2 class="anchored" data-anchor-id="strong-self-determinationality-and-mutual-determination-with-the-concept-of-concept">7.3 Strong Self-Determinationality and Mutual Determination with the Concept of Concept</h2>
+<section id="definition-7.8-non-trivial-predicative-determination-and-functorial-action" class="level3">
+<h3 class="anchored" data-anchor-id="definition-7.8-non-trivial-predicative-determination-and-functorial-action">Definition 7.8 (Non-Trivial Predicative Determination and Functorial Action)</h3>
+<p>For any level <span class="math inline">i \in \mathbb{N}</span>, we define the following: 1. <strong>Predicative Determination</strong>: A pair <span class="math inline">(A, \Phi_A)</span> consisting of an object <span class="math inline">A : \mathcal{U}_i</span> and a predicate <span class="math inline">\Phi_A : \mathcal{U}_i \to \Omega</span> that satisfies <strong>discriminating non-triviality</strong>: <span class="math display">\neg\bigl(\forall X : \mathcal{U}_i.\; \Phi_A(X) = \top\bigr) \;\land\; \neg\bigl(\forall X : \mathcal{U}_i.\; \Phi_A(X) = \bot\bigr).</span> 2. <strong>Functorial Action</strong>: A pair <span class="math inline">(A, \Psi_A)</span> consisting of an object <span class="math inline">A : \mathcal{U}_i</span> and a <span class="math inline">\mathcal{U}_i</span>-smallness-preserving <span class="math inline">(\infty, 1)</span>-endofunctor <span class="math inline">\Psi_A : \mathcal{U}_i \to \mathcal{U}_i</span> (an internal endofunctor acting functorially not merely on types, but also on morphisms and higher homotopies) that satisfies <strong>transformational non-triviality</strong>: <span class="math display">\neg\bigl(\forall X : \mathcal{U}_i.\; \Psi_A(X) \simeq X\bigr).</span></p>
+</section>
+<section id="definition-7.9-strong-self-determinationality-predicative-self-satisfaction-and-functorial-fixed-point-equivalence" class="level3">
+<h3 class="anchored" data-anchor-id="definition-7.9-strong-self-determinationality-predicative-self-satisfaction-and-functorial-fixed-point-equivalence">Definition 7.9 (Strong Self-Determinationality: Predicative Self-Satisfaction and Functorial Fixed-Point Equivalence)</h3>
+<ol type="1">
+<li><strong>Predicative Self-Satisfaction</strong>: A non-trivial predicative determination <span class="math inline">(A, \Phi_A)</span> satisfies self-application <span class="math inline">\Phi_A(A) = \top</span> (i.e., <span class="math inline">A</span> itself appears as an element <span class="math inline">\langle A, p_A \rangle</span> of the extension <span class="math inline">E(\Phi_A) := \Sigma_{X : \mathcal{U}_i} \Phi_A(X) : \mathcal{U}_{i+1}</span>).</li>
+<li><strong>Functorial Fixed-Point Equivalence</strong>: A non-trivial functorial action <span class="math inline">(A, \Psi_A)</span> satisfies the following two conditions:
+<ul>
+<li><strong>(SD1) Existence of an Equivalence Path</strong>: There exists an equivalence <span class="math inline">p_A : \Psi_A(A) \xrightarrow{\sim} A</span>.</li>
+<li><strong>(SD2) Coherence of the Algebraic Structure</strong>: The equivalence <span class="math inline">p_A</span> endows <span class="math inline">A</span> with the structure of a <span class="math inline">\Psi_A</span>-algebra <span class="math inline">(A, p_A)</span>, and under the functoriality of <span class="math inline">\Psi_A</span> the iterated action <span class="math inline">p_A^{(2)} := p_A \circ \Psi_A(p_A) : \Psi_A(\Psi_A(A)) \xrightarrow{\sim} A</span> is induced as an equivalence (in particular, when <span class="math inline">\Psi_A</span> is a reflective functor or a monad <span class="math inline">(\Psi_A, \eta, \mu)</span>, it satisfies the algebra laws <span class="math inline">p_A \circ \eta_A \simeq \mathrm{id}_A</span> and <span class="math inline">p_A \circ \mu_A \simeq p_A \circ \Psi_A(p_A)</span>).</li>
+</ul></li>
+</ol>
+</section>
+<section id="proposition-7.10-non-trivial-existence-of-strongly-self-determining-objects" class="level3">
+<h3 class="anchored" data-anchor-id="proposition-7.10-non-trivial-existence-of-strongly-self-determining-objects">Proposition 7.10 (Non-Trivial Existence of Strongly Self-Determining Objects)</h3>
+<p>In the univalent universe <span class="math inline">\mathcal{U}_i</span>, non-trivial objects satisfying predicative self-satisfaction and functorial fixed-point equivalence exist (below, as a witness of a non-trivial <span class="math inline">1</span>-type <span class="math inline">B : \mathcal{U}_i</span>, for <span class="math inline">i \ge 1</span> we take <span class="math inline">\mathrm{B}\mathbb{Z}_2 := \Sigma_{X : \mathcal{U}_0} \|X \simeq (\mathbf{1} + \mathbf{1})\|_{-1} : \mathcal{U}_1 \hookrightarrow \mathcal{U}_i</span>, which is obtained directly from univalence, and for <span class="math inline">i = 0</span>, under the closure of <span class="math inline">\mathcal{U}_0</span> under finite homotopy pushouts [such as the standard model of Chapter 10, Proposition 10.5], we take the circle <span class="math inline">S^1 := \mathbf{1} \sqcup_{\mathbf{1}+\mathbf{1}}^{\mathbb{L}} \mathbf{1} : \mathcal{U}_0</span> [which satisfies <span class="math inline">\pi_1^{\mathrm{int}}(S^1, b) \cong \Delta_0(\mathbb{Z}) \not\cong \mathbf{1}</span> by Chapter 3, Proposition 3.3]): 1. <strong>Instance of Predicative Self-Satisfaction</strong>: In a universe <span class="math inline">\mathcal{U}_i</span> containing the non-trivial <span class="math inline">1</span>-type <span class="math inline">B : \mathcal{U}_i</span> above (<span class="math inline">\mathrm{isSet}(B) = \bot</span>), the <span class="math inline">0</span>-type object <span class="math inline">A := \Omega : \mathcal{U}_0 \hookrightarrow \mathcal{U}_i</span> from Axiom 0.1 and the discriminating predicate <span class="math inline">\Phi_\Omega(X) := \mathrm{isSet}(X) : \mathcal{U}_i \to \Omega</span> satisfy <span class="math inline">\Phi_\Omega(\Omega) = \top</span> and <span class="math inline">\Phi_\Omega(B) = \bot</span>, and therefore satisfy non-trivial predicative self-satisfaction. 2. <strong>Instances of Functorial Fixed-Point Equivalence</strong>: * The <span class="math inline">0</span>-truncation reflective functor <span class="math inline">\Psi(X) := \tau_{\le 0}(X) : \mathcal{U}_i \to \mathcal{U}_i</span> satisfies transformational non-triviality since <span class="math inline">\Psi(B) \simeq \mathbf{1} \not\simeq B</span> for the non-trivial <span class="math inline">1</span>-type <span class="math inline">B : \mathcal{U}_i</span> above; on the other hand, for any <span class="math inline">0</span>-type object <span class="math inline">A : \mathcal{U}_i</span> (e.g., <span class="math inline">A = \Omega</span> or <span class="math inline">A = \mathbf{1} + \mathbf{1}</span>), the inverse <span class="math inline">p_A := \eta_A^{-1} : \tau_{\le 0}(A) \xrightarrow{\sim} A</span> of the reflection unit <span class="math inline">\eta_A : A \xrightarrow{\sim} \tau_{\le 0}(A)</span> satisfies the monad algebra laws, so <span class="math inline">(A, \tau_{\le 0}, p_A)</span> satisfies non-trivial functorial fixed-point equivalence. * Likewise, for any non-trivial left-exact modality on <span class="math inline">\mathbf{Con}_\infty</span> (a sheafification reflective functor <span class="math inline">L_j</span> associated with a Lawvere–Tierney topology <span class="math inline">j</span>, in particular the double-negation modality <span class="math inline">L_{\neg\neg}</span> in a non-classical topos), every <span class="math inline">L_j</span>-sheaf object <span class="math inline">A</span> satisfies non-trivial functorial fixed-point equivalence as <span class="math inline">(A, L_j, \eta_A^{-1})</span>, and <span class="math inline">L_j</span> preserves finite limits. <span class="math inline">\square</span></p>
+</section>
+<section id="proposition-7.11-mutual-determination-with-the-concept-of-concept-mathbfc_i-by-a-strongly-self-determining-object" class="level3">
+<h3 class="anchored" data-anchor-id="proposition-7.11-mutual-determination-with-the-concept-of-concept-mathbfc_i-by-a-strongly-self-determining-object">Proposition 7.11 (Mutual Determination with the Concept of Concept <span class="math inline">\mathbf{C}_i</span> by a Strongly Self-Determining Object)</h3>
+<p>Via the cumulative embedding <span class="math inline">j_i : \mathcal{U}_i \rightarrowtail \mathcal{U}_{i+1}</span>, a strongly self-determining object <span class="math inline">A : \mathcal{U}_i</span> at level <span class="math inline">i</span> is placed at the same level as the concept of concept <span class="math inline">\mathbf{C}_i := \mathcal{U}_i : \mathcal{U}_{i+1}</span> in the <span class="math inline">(i+1)</span>-th universe and enters into the following bidirectional relation: 1. <strong>Subsumption into the Totality</strong>: Via the structural morphism <span class="math inline">a : \mathbf{1} \to \mathbf{C}_i</span>, the object <span class="math inline">A</span> itself is subsumed as an element of <span class="math inline">\mathbf{C}_i</span>. 2. <strong>Action and Determination upon the Totality</strong>: The discriminating predicate <span class="math inline">\Phi_A : \mathbf{C}_i \to \Omega</span> of a predicative determination <span class="math inline">(A, \Phi_A)</span> directly classifies <span class="math inline">\mathbf{C}_i</span> itself; and when a functorial action is given as a universe-polymorphic family of functors <span class="math inline">\{\Psi_{A, k} : \mathcal{U}_k \to \mathcal{U}_k\}_{k \in \mathbb{N}}</span> (such as <span class="math inline">\tau_{\le 0}</span> or <span class="math inline">L_j</span>), the application of the higher component <span class="math inline">\Psi_{A,\,i+1}(\mathbf{C}_i)</span> yields a determining action upon <span class="math inline">\mathbf{C}_i</span> itself. <span class="math inline">\square</span></p>
+<blockquote class="blockquote">
+<p><strong>Remark 7.11-A (Exclusion of Trivialisation and Type Coherence)</strong> Imposing discriminating non-triviality and transformational non-triviality in Definition 7.8 excludes the trivial collapse in which every object becomes vacuously self-determining via the constant true predicate <span class="math inline">\lambda X.\,\top</span> or the identity functor <span class="math inline">\mathrm{id}_{\mathcal{U}_i}</span>. Moreover, since the bidirectional relation in Proposition 7.11 holds through level coherence via <span class="math inline">j_i : \mathcal{U}_i \rightarrowtail \mathcal{U}_{i+1}</span>, it does not generate any self-membership contradiction.</p>
+</blockquote>
+<blockquote class="blockquote">
+<p><strong>Remark 7.11-B (Self-Determining Fixed Points and Hierarchical Mutual Determination)</strong> The two modes in Definition 7.8 correspond to predicative determination <span class="math inline">\Phi_A</span>, which demarcates a collection of objects, and functorial action <span class="math inline">\Psi_A</span>, which transforms objects on the universe. Strong Self-Determinationality in Definition 7.9 (<span class="math inline">\Phi_A(A) = \top</span> and <span class="math inline">p_A : \Psi_A(A) \xrightarrow{\sim} A</span>) is a structure possessing fixed-point equivalence under its own action, bearing a loose structural analogy to the self-returning structure of Fichte’s <em>Tathandlung</em> (fact-act). Moreover, Proposition 7.11 formulates in a level-coherent manner that a strongly self-determining object <span class="math inline">A : \mathcal{U}_i</span>, while being an element of the totality <span class="math inline">\mathbf{C}_i : \mathcal{U}_{i+1}</span> via the cumulative embedding <span class="math inline">j_i</span>, simultaneously plays the role of classifying and transforming the totality <span class="math inline">\mathbf{C}_i</span> itself through the discriminating predicate <span class="math inline">\Phi_A : \mathbf{C}_i \to \Omega</span> (and the universe-polymorphic functor <span class="math inline">\Psi_{A, i+1}</span>).</p>
+</blockquote>
+<hr>
+</section>
+</section>
+<section id="the-limit-k_mathrmlim-of-a-family-of-strongly-self-determining-objects-and-its-ternary-relation-with-the-concept-of-critique-k_i" class="level2">
+<h2 class="anchored" data-anchor-id="the-limit-k_mathrmlim-of-a-family-of-strongly-self-determining-objects-and-its-ternary-relation-with-the-concept-of-critique-k_i">7.4 The Limit <span class="math inline">k_{\mathrm{lim}}</span> of a Family of Strongly Self-Determining Objects and Its Ternary Relation with the Concept of Critique <span class="math inline">k_i</span></h2>
+<section id="lemma-7.12-non-self-exponentiality-of-the-concept-of-concept-via-lawveres-contrapositive" class="level3">
+<h3 class="anchored" data-anchor-id="lemma-7.12-non-self-exponentiality-of-the-concept-of-concept-via-lawveres-contrapositive">Lemma 7.12 (Non-Self-Exponentiality of the Concept of Concept via Lawvere’s Contrapositive)</h3>
+<p>At any level <span class="math inline">i \in \mathbb{N}</span>, there exists no point-surjective morphism from the concept of concept <span class="math inline">\mathbf{C}_i := \mathcal{U}_i : \mathcal{U}_{i+1}</span> to the full endomap space <span class="math inline">[\mathbf{C}_i, \mathbf{C}_i] : \mathcal{U}_{i+1}</span>. In particular, <span class="math display">\mathbf{C}_i \;\not\simeq\; [\mathbf{C}_i, \mathbf{C}_i]</span> holds.</p>
+<p><strong>Proof</strong>: Consider the negation endomap <span class="math inline">N : \mathcal{U}_i \to \mathcal{U}_i,\; N(X) := (X \to \mathbf{0})</span>. Suppose that <span class="math inline">N</span> has a fixed point, i.e., there exists an equivalence <span class="math inline">e : A \xrightarrow{\sim} (A \to \mathbf{0})</span> for some <span class="math inline">A : \mathcal{U}_i</span>. Defining the diagonal morphism <span class="math inline">f : A \to \mathbf{0}</span> by <span class="math inline">f(a) := e(a)(a)</span>, for <span class="math inline">a_0 := e^{-1}(f) : A</span> we obtain <span class="math inline">f(a_0) = e(e^{-1}(f))(a_0) : \mathbf{0}</span>, which yields a global element <span class="math inline">\mathbf{1} \to \mathbf{0}</span>, contradicting non-degeneracy <span class="math inline">\mathbf{0} \not\simeq \mathbf{1}</span>. Hence <span class="math inline">N</span> has no fixed point. On the other hand, if there existed a point-surjective morphism <span class="math inline">s : \mathbf{C}_i \twoheadrightarrow [\mathbf{C}_i, \mathbf{C}_i]</span>, then by Lawvere’s fixed-point theorem (for the diagonal morphism <span class="math inline">d(X) := s(X)(X)</span>, a representing element <span class="math inline">A_0 : \mathbf{C}_i</span> of <span class="math inline">N \circ d</span> merely exists, giving <span class="math inline">d(A_0) \simeq N(d(A_0))</span>), inhabitation of <span class="math inline">\mathbf{0}</span> would follow, a contradiction. Therefore no point-surjective morphism exists, and <span class="math inline">\mathbf{C}_i \not\simeq [\mathbf{C}_i, \mathbf{C}_i]</span>. <span class="math inline">\square</span></p>
+<blockquote class="blockquote">
+<p><strong>Remark 7.12-A (Principle of Type Separation and Dual Pairing Structure)</strong> The non-equivalence <span class="math inline">\mathbf{C}_i \not\simeq [\mathbf{C}_i, \mathbf{C}_i]</span> of Lemma 7.12 provides, on the universe hierarchy of the <span class="math inline">(\infty, 1)</span>-topos <span class="math inline">\mathbf{Con}_\infty</span>, a <strong>principle of type separation</strong> isomorphic to the structure in linear algebra whereby, unless an additional inner-product structure is assumed, a vector space <span class="math inline">V</span> (the static space of points) and its dual space <span class="math inline">V^*</span> (the dynamic space of linear functionals) are not canonically isomorphic (<span class="math inline">V \not\cong V^*</span>), yet stand in a dual relation via the evaluation pairing <span class="math inline">\langle \varphi, v \rangle := \varphi(v)</span>. That is, rather than conflating the object totality <span class="math inline">\mathbf{C}_i</span> and the action space <span class="math inline">[\mathbf{C}_i, \mathbf{C}_i]</span> into a single type, keeping them separated as distinct types while retaining their dual pairing via the evaluation morphism <span class="math inline">\mathrm{ev}</span> and the pair of determination profiles <span class="math inline">(y_X, z_X)</span> (Definition 7.1(3)(St1)) serves as the mathematical foundation for maintaining the tension between the static pole (object/reception) and the dynamic pole (action/determination) without incurring contradiction (for a cross-cutting synthesis, see Chapter 12, Proposition 12.2b).</p>
+</blockquote>
+</section>
+<section id="definition-7.13-finite-self-determining-diagram" class="level3">
+<h3 class="anchored" data-anchor-id="definition-7.13-finite-self-determining-diagram">Definition 7.13 (Finite Self-Determining Diagram)</h3>
+<p>A diagram <span class="math inline">\mathcal{A} : I \to \mathcal{U}_i</span> (<span class="math inline">\alpha \mapsto A_\alpha</span>, mapping a morphism <span class="math inline">u : \alpha \to \beta</span> to <span class="math inline">f_u : A_\alpha \to A_\beta</span>) indexed by a finite category (or a <span class="math inline">\kappa_i^{\mathrm{univ}}</span>-small category) <span class="math inline">I</span> is called a <strong>self-determining diagram</strong> with respect to a common non-trivial <span class="math inline">\mathcal{U}_i</span>-smallness-preserving <span class="math inline">(\infty, 1)</span>-endofunctor <span class="math inline">\Psi : \mathcal{U}_i \to \mathcal{U}_i</span> if <span class="math inline">\mathcal{A}</span> is lifted to a diagram <span class="math inline">\widetilde{\mathcal{A}} \in \mathrm{Fun}(I, \mathrm{Alg}_\Psi(\mathcal{U}_i))</span> in the <span class="math inline">(\infty, 1)</span>-category of <span class="math inline">\Psi</span>-algebras such that the structure morphism <span class="math inline">p_\alpha : \Psi(A_\alpha) \xrightarrow{\sim} A_\alpha</span> at every vertex <span class="math inline">\alpha \in I</span> is an equivalence (at the <span class="math inline">1</span>-morphism level, every transition morphism <span class="math inline">f_u : A_\alpha \to A_\beta</span> is a <span class="math inline">\Psi</span>-algebra homomorphism <span class="math inline">f_u \circ p_\alpha \simeq p_\beta \circ \Psi(f_u)</span>; note that when <span class="math inline">\Psi</span> is a reflective modality such as <span class="math inline">L_j</span> or <span class="math inline">\tau_{\le 0}</span>, being a <span class="math inline">\Psi</span>-fixed point defines a full subcategory, so a lift including all higher coherences is determined automatically for any diagram).</p>
+</section>
+<section id="theorem-7.14-inheritance-of-functorial-fixed-point-equivalence-by-the-limit-object-k_mathrmlim" class="level3">
+<h3 class="anchored" data-anchor-id="theorem-7.14-inheritance-of-functorial-fixed-point-equivalence-by-the-limit-object-k_mathrmlim">Theorem 7.14 (Inheritance of Functorial Fixed-Point Equivalence by the Limit Object <span class="math inline">k_{\mathrm{lim}}</span>)</h3>
+<p>Let <span class="math inline">\mathcal{A} : I \to \mathcal{U}_i</span> be a self-determining diagram (i.e., equipped with a lift <span class="math inline">\widetilde{\mathcal{A}} \in \mathrm{Fun}(I, \mathrm{Alg}_\Psi(\mathcal{U}_i))</span>; automatically coherent for reflective modalities such as <span class="math inline">L_j</span> and <span class="math inline">\tau_{\le 0}</span>) with respect to a non-trivial <span class="math inline">\mathcal{U}_i</span>-smallness-preserving <span class="math inline">(\infty, 1)</span>-endofunctor <span class="math inline">\Psi : \mathcal{U}_i \to \mathcal{U}_i</span> that preserves finite limits (or <span class="math inline">\kappa_i^{\mathrm{univ}}</span>-small limits) (for example, a left-exact modality <span class="math inline">L_j</span> from Proposition 7.10(2); note that for <span class="math inline">\Psi = \tau_{\le 0}</span>, this is restricted to discrete diagrams, i.e., finite products). Then, by the limit closure of <span class="math inline">\mathcal{U}_i</span>, the homotopy limit <span class="math display">k_{\mathrm{lim}} \;:=\; \varprojlim_{\alpha \in I} A_\alpha \;:\; \mathcal{U}_i</span> and the family of canonical projections <span class="math inline">\pi_\alpha : k_{\mathrm{lim}} \to A_\alpha</span> (<span class="math inline">\alpha \in I</span>) exist inside <span class="math inline">\mathcal{U}_i</span>, and the following hold: 1. By the composite of the limit-preservation equivalence <span class="math inline">\theta : \Psi(k_{\mathrm{lim}}) \xrightarrow{\sim} \varprojlim_{\alpha \in I} \Psi(A_\alpha)</span> of <span class="math inline">\Psi</span> with the limit of the natural equivalence <span class="math inline">\{p_\alpha\}_{\alpha \in I}</span>, <span class="math display">p_{\mathrm{lim}} \;:=\; \left(\varprojlim_{\alpha \in I} p_\alpha\right) \circ \theta \;:\; \Psi(k_{\mathrm{lim}}) \xrightarrow{\;\sim\;} k_{\mathrm{lim}},</span> the triple <span class="math inline">(k_{\mathrm{lim}}, \Psi, p_{\mathrm{lim}})</span> itself satisfies functorial fixed-point equivalence (Definition 7.9(2)). 2. Every canonical projection <span class="math inline">\pi_\alpha : k_{\mathrm{lim}} \to A_\alpha</span> is a <span class="math inline">\Psi</span>-algebra homomorphism (<span class="math inline">\pi_\alpha \circ p_{\mathrm{lim}} \simeq p_\alpha \circ \Psi(\pi_\alpha)</span>).</p>
+<p><strong>Proof</strong>: Since <span class="math inline">\mathcal{U}_i</span> is closed under small limits, <span class="math inline">k_{\mathrm{lim}} : \mathcal{U}_i</span> exists. Because the diagram <span class="math inline">\mathcal{A}</span> is lifted to <span class="math inline">\mathrm{Fun}(I, \mathrm{Alg}_\Psi(\mathcal{U}_i))</span>, the family of structure equivalences <span class="math inline">\{p_\alpha : \Psi(A_\alpha) \xrightarrow{\sim} A_\alpha\}_{\alpha \in I}</span> forms a natural equivalence <span class="math inline">\Psi \circ \mathcal{A} \xrightarrow{\sim} \mathcal{A}</span> in <span class="math inline">\mathrm{Fun}(I, \mathcal{U}_i)</span>, and functoriality of the limit functor induces an equivalence <span class="math inline">\varprojlim_\alpha p_\alpha : \varprojlim_\alpha \Psi(A_\alpha) \xrightarrow{\sim} \varprojlim_\alpha A_\alpha = k_{\mathrm{lim}}</span>. The composite <span class="math inline">p_{\mathrm{lim}}</span> with the limit-preservation equivalence <span class="math inline">\theta</span> of <span class="math inline">\Psi</span> is an equivalence, and (SD1), (SD2), and <span class="math inline">\pi_\alpha \circ p_{\mathrm{lim}} \simeq p_\alpha \circ \Psi(\pi_\alpha)</span> follow immediately from the universal property of the limit and the coherence at each vertex. <span class="math inline">\square</span></p>
+</section>
+<section id="theorem-7.15-ternary-relation-among-the-concept-of-concept-mathbfc_i-the-concept-of-critique-k_i-and-the-limit-core-k_mathrmlim" class="level3">
+<h3 class="anchored" data-anchor-id="theorem-7.15-ternary-relation-among-the-concept-of-concept-mathbfc_i-the-concept-of-critique-k_i-and-the-limit-core-k_mathrmlim">Theorem 7.15 (Ternary Relation among the Concept of Concept <span class="math inline">\mathbf{C}_i</span>, the Concept of Critique <span class="math inline">k_i</span>, and the Limit Core <span class="math inline">k_{\mathrm{lim}}</span>)</h3>
+<p>For any level <span class="math inline">i \in \mathbb{N}</span> and any self-determining diagram <span class="math inline">\mathcal{A} : I \to \mathcal{U}_i</span> as in Theorem 7.14, the following relations hold among the concept of concept <span class="math inline">\mathbf{C}_i : \mathcal{U}_{i+1}</span>, the concept of critique <span class="math inline">k_i : \mathcal{U}_{i+1}</span>, and the limit object <span class="math inline">k_{\mathrm{lim}} : \mathcal{U}_i</span>: 1. <strong>Non-Self-Exponentiality</strong>: By Lemma 7.12, <span class="math inline">\mathbf{C}_i \not\simeq [\mathbf{C}_i, \mathbf{C}_i]</span>. 2. <strong>Evaluation Action of the Concept of Critique <span class="math inline">k_i</span> on <span class="math inline">k_{\mathrm{lim}}</span></strong>: <span class="math inline">k_i : \mathcal{U}_{i+1}</span> and <span class="math inline">k_{\mathrm{lim}} : \mathcal{U}_i</span> belong to different type constructions (an action space versus a limit object) and are not unconditionally equivalent. Under the evaluation action <span class="math inline">\mathrm{act}_i : k_i \times \mathbf{Ctx}_i \to \mathbf{Ctx}_i</span>, we have <span class="math inline">K_i^\exists(\mathbf{1}_{/k_{\mathrm{lim}}}) = (k_{\mathrm{lim}} \xrightarrow{!} \mathbf{1})</span>, so as long as <span class="math inline">k_{\mathrm{lim}} \not\simeq \mathbf{1}</span>, the local terminality of <span class="math inline">k_{\mathrm{lim}}</span> is also de-absolutised. 3. <strong>Relative and Global Critique Operations Induced by Canonical Projections of a Non-Degenerate Self-Determining Diagram</strong>: When the diagram <span class="math inline">\mathcal{A}</span> satisfies <strong>preservation of individuality (non-degeneracy)</strong>—that is, <span class="math inline">k_{\mathrm{lim}} \not\simeq A_\alpha</span> for at least one vertex <span class="math inline">\alpha \in I</span>—the following hold for the canonical projection <span class="math inline">\pi_\alpha : k_{\mathrm{lim}} \to A_\alpha</span>: * <strong>(a) Non-Triviality of the Relative Critique Functor</strong>: The relative extensional critique functor <span class="math inline">K_{\pi_\alpha}^\exists := \Sigma_{\pi_\alpha} : (\mathbf{Con}_\infty)_{/k_{\mathrm{lim}}} \to (\mathbf{Con}_\infty)_{/A_\alpha}</span> along <span class="math inline">\pi_\alpha</span> satisfies <span class="math inline">K_{\pi_\alpha}^\exists(\mathbf{1}_{/k_{\mathrm{lim}}}) = (k_{\mathrm{lim}} \xrightarrow{\pi_\alpha} A_\alpha) \not\simeq \mathbf{1}_{/A_\alpha}</span>. * <strong>(b) Induction of a Global Critique Element</strong>: The homotopy cofiber (mapping cone) <span class="math inline">C_{\pi_\alpha} := A_\alpha \sqcup_{k_{\mathrm{lim}}} \mathbf{1} : \mathcal{U}_i</span> of <span class="math inline">\pi_\alpha</span> has a canonical point <span class="math inline">\mathbf{1} \to C_{\pi_\alpha}</span> and therefore satisfies <span class="math inline">C_{\pi_\alpha} \not\simeq \mathbf{0}</span>; hence the coproduct-extension map <span class="math inline">K_{\pi_\alpha}^+(A \xrightarrow{p} X) := (A \xrightarrow{\mathrm{inl}_X \circ p} X + C_{\pi_\alpha})</span> satisfies (Cr1)–(Cr3) and constructively induces a global element <span class="math inline">\ulcorner K_{\pi_\alpha}^+ \urcorner : k_i</span> (note that the assumption <span class="math inline">k_{\mathrm{lim}} \not\simeq A_\alpha</span> serves to distinguish the non-triviality of the cofiber <span class="math inline">C_{\pi_\alpha}</span>: if <span class="math inline">k_{\mathrm{lim}} \simeq A_\alpha</span> and <span class="math inline">\pi_\alpha</span> is an equivalence, then <span class="math inline">C_{\pi_\alpha} \simeq \mathbf{1}</span>, and <span class="math inline">K_{\pi_\alpha}^+</span> reduces to <span class="math inline">K_i^+</span> of Theorem 7.5).</p>
+<p><strong>Proof</strong>: (1) follows from Lemma 7.12, and (2) follows from Theorem 7.5 and the definition of the evaluation action. For (3)(a), if <span class="math inline">(k_{\mathrm{lim}} \xrightarrow{\pi_\alpha} A_\alpha) \simeq (A_\alpha \xrightarrow{\mathrm{id}_{A_\alpha}} A_\alpha)</span>, then an equivalence of underlying objects <span class="math inline">k_{\mathrm{lim}} \simeq A_\alpha</span> would follow, contradicting the assumption of preservation of individuality. For (3)(b), since <span class="math inline">C_{\pi_\alpha}</span> has a canonical point, disjointness of coproducts implies that for any <span class="math inline">X : \mathcal{U}_i</span> the inclusion <span class="math inline">\mathrm{inl}_X : X \to X + C_{\pi_\alpha}</span> is not an equivalence, so <span class="math inline">\mathrm{IsCrit}_i(K_{\pi_\alpha}^+)</span> holds in the same way as in Theorem 7.5. <span class="math inline">\square</span></p>
+<blockquote class="blockquote">
+<p><strong>Remark 7.15-A (Constructive Induction without Assuming Decidable Equality)</strong> In Theorem 7.15(3)(b), because the global element <span class="math inline">\ulcorner K_{\pi_\alpha}^+ \urcorner : k_i</span> is constructed via coproduct extension using the homotopy cofiber <span class="math inline">C_{\pi_\alpha}</span> without assuming decidability of equality on the universe <span class="math inline">\mathcal{U}_i</span> (case distinction on <span class="math inline">X \simeq k_{\mathrm{lim}}</span>), the theorem holds constructively in the intuitionistic and homotopy type-theoretic internal logic of <span class="math inline">\mathbf{Con}_\infty</span>.</p>
+</blockquote>
+<blockquote class="blockquote">
+<p><strong>Remark 7.15-B (Non-Identifying Linkage between the Limit Core and Critical Operations)</strong> Theorem 7.15 relates the limit core <span class="math inline">k_{\mathrm{lim}} : \mathcal{U}_i</span> of an arbitrary self-determining diagram <span class="math inline">\mathcal{A} : I \to \mathcal{U}_i</span> to the space of critical operations <span class="math inline">k_i : \mathcal{U}_{i+1}</span> without identifying them, preserving the difference in their type structures. While the limit core <span class="math inline">k_{\mathrm{lim}}</span> itself can also be relativised by the evaluation action <span class="math inline">\mathrm{act}_i</span>, its non-equivalence with an individual object <span class="math inline">A_\alpha</span> in the diagram (<span class="math inline">k_{\mathrm{lim}} \not\simeq A_\alpha</span>) serves as the condition that induces non-trivial critical operations directed from <span class="math inline">k_{\mathrm{lim}}</span> to each object <span class="math inline">A_\alpha</span>.</p>
+</blockquote>
+<hr>
+</section>
+</section>
+<section id="classification-theorem-for-the-four-types-of-truth-t1t4-in-the-topos-hierarchy" class="level2">
+<h2 class="anchored" data-anchor-id="classification-theorem-for-the-four-types-of-truth-t1t4-in-the-topos-hierarchy">7.5 Classification Theorem for the Four Types of Truth (T1–T4) in the Topos Hierarchy</h2>
+<section id="definition-7.16-four-types-of-truth-t1t4" class="level3">
+<h3 class="anchored" data-anchor-id="definition-7.16-four-types-of-truth-t1t4">Definition 7.16 (Four Types of Truth: T1–T4)</h3>
+<p>Under the Foundational Axiom of Chapter 0 (Axiom 0.1) and the Pro-theory category <span class="math inline">\mathbf{Th}_\infty</span> of Chapter 9, we separate and define the categorical structures associated with “Truth / Verity” into the following four types (T1–T4):</p>
+<ol type="1">
+<li><strong>[T1: Contextual Local Terminal Truth] <span class="math inline">\mathbf{1}_{/X} = (\mathrm{id}_X : X \to X)</span></strong>: The local terminal object of the slice category <span class="math inline">\mathbf{Con}/X</span> (the greatest element <span class="math inline">1_X</span> of the subobject lattice <span class="math inline">\mathrm{Sub}(X)</span>). Inside the context <span class="math inline">X</span> it behaves as tautologically true, but when brought out to the global category by the extensional critique functor <span class="math inline">K_X^\exists</span>, it is relativised to a general object <span class="math inline">X \not\simeq \mathbf{1}</span> (Chapter 6, Theorem 6.3).</li>
+<li><strong>[T2: Extensional and Intuitionistic Truth-Value Classifier (Subobject Classifier)] <span class="math inline">(\Omega, \top : \mathbf{1} \rightarrowtail \Omega)</span></strong>: The subobject classifier in the <span class="math inline">0</span>-truncated layer <span class="math inline">\mathbf{Con}_{\mathrm{geom}} \simeq \tau_{\le 0}\mathbf{Con}_\infty</span>, which forms a complete Heyting algebra. By Chapter 5, Theorem 5.9 and Chapter 10, Theorem 10.1, the excluded-middle subobject is double-negation dense (<span class="math inline">\neg\neg\mathrm{Dec}(\varphi) = 1_X</span>) and non-zero (<span class="math inline">\mathrm{Dec}(\varphi) \neq 0_X</span>), and logical negation <span class="math inline">\neg : \Omega \to \Omega</span> has no fixed points over non-empty contexts.</li>
+<li><strong>[T3: Internal Strong Self-Determinationality and Level-Coherent Critique] <span class="math inline">(A, \Phi_A / \Psi_A),\; k_i,\; k_{\mathrm{lim}}</span></strong>: Strongly self-determining objects existing inside the cumulative hierarchy of univalent universes <span class="math inline">\{\mathcal{U}_i\}</span> (Definition 7.9, Proposition 7.10), the limit core <span class="math inline">k_{\mathrm{lim}}</span> of a finite self-determining diagram (Theorem 7.14), and level-coherent families of critique operators <span class="math inline">\mathbf{K}</span> (Definition 7.6, Theorem 7.7). All of these <strong>exist as internal objects</strong> of <span class="math inline">\mathbf{Con}_\infty</span> and realise self-satisfaction, fixed-point equivalence, and self-critique under size-level coherence.</li>
+<li><strong>[T4: Regulative Limit Truth in the Pro-Boundary (Terminal Coalgebra in the Pro-Boundary)] <span class="math inline">\mathrm{Verity} := \mathbb{T}_\infty \in \partial\mathbf{Th}</span></strong>: The limit object <span class="math inline">\mathrm{Verity} := \mathbb{T}_\infty = \varprojlim_{n &lt; \omega} i_{\mathrm{Th}}(\mathrm{GTC}_0^n(1_{\mathrm{Th}}))</span>, defined in Chapter 9, Theorem 9.7 as the terminal coalgebra of the self-reflective extension functor <span class="math inline">\mathrm{GTC}</span> in the Pro-category of arithmetic theories <span class="math inline">\mathbf{Th}_\infty := \mathbf{Pro}_{\mathbb{V}_{\kappa_{\mathrm{site}}}}(\mathbf{Th}_{\mathrm{arith}})</span>.</li>
+</ol>
+</section>
+<section id="proposition-7.17-distinction-between-intra-universe-existence-of-internal-strong-self-determinationality-t3-and-boundary-unreachability-of-external-limit-truth-t4" class="level3">
+<h3 class="anchored" data-anchor-id="proposition-7.17-distinction-between-intra-universe-existence-of-internal-strong-self-determinationality-t3-and-boundary-unreachability-of-external-limit-truth-t4">Proposition 7.17 (Distinction between Intra-Universe Existence of Internal Strong Self-Determinationality [T3] and Boundary Unreachability of External Limit Truth [T4])</h3>
+<p>Among the four levels of truth in Definition 7.16, the following structural contrast holds in particular between T3 and T4: 1. <strong>Intra-Universe Existence of T3</strong>: Strongly self-determining objects <span class="math inline">(A, \Phi_A / \Psi_A)</span>, the limit core <span class="math inline">k_{\mathrm{lim}} : \mathcal{U}_i</span>, and the concept of critique <span class="math inline">k_i : \mathcal{U}_{i+1}</span> exist as objects and global elements internal to the universes under the Foundational Axiom (<span class="math inline">\mathbf{Con}_\infty</span> and <span class="math inline">\{\mathcal{U}_i\}</span>) (Theorem 7.5, Proposition 7.10, Theorem 7.14). 2. <strong>Externality and Unreachability of T4 from the Category of Finitely Presented Theories</strong>: By contrast, <span class="math inline">\mathrm{Verity} = \mathbb{T}_\infty</span> of type T4 does not exist inside the small category <span class="math inline">\mathbf{Th}_{\mathrm{arith}}</span> of finitely presented arithmetic theories; by Chapter 9, Theorem 9.8, it belongs to the complement class of the essential image (the limit boundary) of the constant Pro-embedding <span class="math inline">i_{\mathrm{Th}} : \mathbf{Th}_{\mathrm{arith}} \hookrightarrow \mathbf{Th}_\infty</span>: <span class="math display">\mathrm{Verity} \;\in\; \partial\mathbf{Th} \;=\; \mathrm{Ob}(\mathbf{Th}_\infty) \setminus \mathrm{EssIm}(i_{\mathrm{Th}})</span> (i.e., for every <span class="math inline">\mathbb{T} \in \mathrm{Ob}(\mathbf{Th}_{\mathrm{arith}})</span>, <span class="math inline">\mathrm{Iso}_{\mathbf{Th}_\infty}(i_{\mathrm{Th}}(\mathbb{T}), \mathrm{Verity}) = \varnothing</span>).</p>
+<p><strong>Proof</strong>: (1) follows from Theorem 7.5, Theorem 7.7, Proposition 7.10, and Theorem 7.14. (2) is proved in Chapter 9, Theorem 9.7 and Theorem 9.8. <span class="math inline">\square</span></p>
+<blockquote class="blockquote">
+<p><strong>Remark 7.17-A (Mutual Independence of the Four Types of Truth)</strong> The four types in Definition 7.16 are mutually irreducible. T1 is a local structure dependent on a context <span class="math inline">X</span>, T2 is the proposition classifier of the <span class="math inline">0</span>-truncated layer <span class="math inline">\mathbf{Con}_{\mathrm{geom}}</span>, T3 consists of non-trivial higher objects and action spaces internal to the cumulative hierarchy of univalent universes <span class="math inline">\{\mathcal{U}_i\}</span>, and T4 is a limit boundary object in the Pro-completion of arithmetic theories; each belongs to a distinct categorical domain of construction.</p>
+</blockquote>
+<blockquote class="blockquote">
+<p><strong>Remark 7.17-B (Classification of the Four Types of Truth [T1–T4] and Separation of Structural Roles)</strong> The four types in Definition 7.16 and Proposition 7.17 provide a framework that separates the different dimensions of conceptual roles associated with “truth” without conflating them: namely, contextual local terminal truth as self-evident validity within a specific context (T1: <span class="math inline">\mathbf{1}_{/X}</span>), extensional truth values as a constructive and intuitionistic proposition classifier (T2: <span class="math inline">\Omega</span>), reflective and self-determining structures as Strong Self-Determinationality and critique structures existing inside the universes (T3: <span class="math inline">k_i, k_{\mathrm{lim}}</span>), and limit truth situated outside finitely presented theories and analogous to a Kantian regulative ideal that orients inquiry (T4: <span class="math inline">\mathrm{Verity} \in \partial\mathbf{Th}</span>). This suggests a way of disentangling the various moments discussed in traditional theories of truth—contextual coherence and pragmatics (T1), constructive verification conditions (T2), self-referential reflection (T3), and regulative ideals (T4)—without conflating them into a single concept. In particular, distinguishing between T3 (structures existing within the universes) and T4 (an unattained point on the boundary) makes the validity of self-critique compatible with the avoidance of Tarski-type paradoxes.</p>
+</blockquote>
+
+
+</section>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const toggle = window.document.createElement('button');
+      toggle.type = "button";
+      toggle.setAttribute("role", "switch");
+      toggle.setAttribute("aria-checked", "false");
+      toggle.classList.add('top-right');
+      toggle.classList.add('quarto-color-scheme-toggle');
+      toggle.setAttribute("aria-label", "Toggle dark mode");
+      toggle.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      toggle.appendChild(i);
+      // Put the toggle in a landmark of its own, so that landmark navigation
+      // can reach it.
+      //
+      // The container is always a fresh direct child of body, and the toggle is
+      // never moved into page furniture that the theme or the author controls.
+      // The toggle is positioned against the page, so any ancestor that
+      // establishes a containing block captures it: a positioned element or a
+      // grid for position: absolute, and transform, filter, will-change or
+      // contain for position: fixed. A direct child of body has none of these
+      // to inherit, and the shift when one appears is silent and visual.
+      //
+      // ARIA says a document should have at most one banner, and axe reports a
+      // duplicate whether or not the banners carry distinct labels. So use a
+      // header when the page has no banner yet, and a named region otherwise.
+      //
+      // A header is a banner wherever it sits, unless it is inside sectioning
+      // content, so this cannot just look at the children of body: a custom
+      // page layout wraps the title block header in a plain div. An explicit
+      // role="banner" always counts.
+      const sectioning = 'article, aside, main, nav, section, [role="article"], [role="complementary"], [role="main"], [role="navigation"], [role="region"]';
+      const hasBanner = Array.from(
+        window.document.querySelectorAll('header:not([role]), [role="banner"]')
+      ).some(function(el) {
+        return el.hasAttribute("role") || el.closest(sectioning) === null;
+      });
+      const container = window.document.createElement(hasBanner ? "div" : "header");
+      if (hasBanner) {
+        container.setAttribute("role", "region");
+        container.setAttribute("aria-label", "Toggle dark mode");
+      }
+      container.classList.add('quarto-color-scheme-toggle-container');
+      container.appendChild(toggle);
+      window.document.body.appendChild(container);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<nav class="page-navigation" aria-label="Page">
+  <div class="nav-page nav-page-previous">
+      <a href="../chapters/ch06.html" class="pagination-link" aria-label="Chapter 6: Critique Functors, State-Transition Coalgebras, and the Adjoint Structure of Meaning">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-title">Chapter 6: Critique Functors, State-Transition Coalgebras, and the Adjoint Structure of Meaning</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../chapters/ch08.html" class="pagination-link" aria-label="Chapter 8: Classifying Toposes, Topology of Theory Space, and Non-Abelian Cohomological Obstructions">
+        <span class="nav-page-text"><span class="chapter-title">Chapter 8: Classifying Toposes, Topology of Theory Space, and Non-Abelian Cohomological Obstructions</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

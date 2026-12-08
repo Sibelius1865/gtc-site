@@ -1,0 +1,1426 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Chapter 11: Applications of General Theory of Concepts — Faithful Subsumption of Categorical Semantics and Formal Epistemology – General Theory of Concepts (GTC)</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../chapters/ch12.html" rel="next">
+<link href="../chapters/ch10.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-c7249dc762bf9f52c62fb7509736123d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-9d0e0275c4d2d0170959c1642496b436.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-c7249dc762bf9f52c62fb7509736123d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+  <script>window.backupDefine = window.define; window.define = undefined;</script><script src="https://cdn.jsdelivr.net/npm/katex@latest/dist/katex.min.js"></script>
+  <script>document.addEventListener("DOMContentLoaded", function () {
+ var mathElements = document.getElementsByClassName("math");
+ var macros = [];
+ for (var i = 0; i < mathElements.length; i++) {
+  var texText = mathElements[i].firstChild;
+  if (mathElements[i].tagName == "SPAN") {
+   katex.render(texText.data, mathElements[i], {
+    displayMode: mathElements[i].classList.contains('display'),
+    throwOnError: false,
+    macros: macros,
+    fleqn: false
+   });
+}}});
+  </script>
+  <script>window.define = window.backupDefine; window.backupDefine = undefined;</script><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@latest/dist/katex.min.css">
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="../_build_meta.css">
+<link rel="stylesheet" href="../styles.css">
+</head>
+
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          toggle.setAttribute("aria-checked", alternate ? "true" : "false");
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+    }
+    // Hack to workaround the fact that safari doesn't
+    // properly recolor the scrollbar when toggling (#1455).
+    // Not run on load: stylesheets are set before first paint there, and
+    // scrolling would undo the scroll to a URL fragment (#14973).
+    // The one pixel nudge keeps the reader where they were.
+    const refreshSafariScrollbar = () => {
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        const scrollY = window.scrollY;
+        window.scrollTo(0, scrollY > 0 ? scrollY - 1 : 1);
+        setTimeout(() => {
+          window.scrollTo(0, scrollY);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      refreshSafariScrollbar();
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/ch00.html">Main Text (Chapters 0–12)</a></li><li class="breadcrumb-item"><a href="../chapters/ch11.html"><span class="chapter-title">Chapter 11: Applications of General Theory of Concepts — Faithful Subsumption of Categorical Semantics and Formal Epistemology</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Site">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">General Theory of Concepts (GTC)</a> 
+        <div class="sidebar-tools-main tools-wide">
+    <a href="../../jp/index.html" title="日本語版 (Japanese)" class="quarto-navigation-tool px-1" aria-label="日本語版 (Japanese)"><i class="bi bi-translate"></i></a>
+    <a href="https://github.com/Sibelius1865/gtc" title="Source Code" class="quarto-navigation-tool px-1" aria-label="Source Code"><i class="bi bi-github"></i></a>
+  <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode" aria-label="Toggle dark mode"><i class="bi"></i></button>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Overview</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">Main Text (Chapters 0–12)</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch00.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Chapter 0: Introduction — Philosophical Principles, Foundational Axiom, and Deductive System</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch01.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Chapter 1: Axiomatic Foundations of the Category of Concepts <span class="math inline">\mathbf{Con}</span> and Its Topos Structure</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch02.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Chapter 2: Contexts, Fibrations, and the Duality of Intension and Extension</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch03.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Chapter 3: Genus–Species Definition, Predication, Categorification of Essence, and the Cantor Obstruction</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch04.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Chapter 4: Duality of Quality and Quantity — Nerve–Realisation Adjunction and Isbell Duality</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch05.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Chapter 5: Internal Logic, Kripke–Joyal Semantics, and Excluded-Middle Subobjects</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch06.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Chapter 6: Critique Functors, State-Transition Coalgebras, and the Adjoint Structure of Meaning</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch07.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Chapter 7: The Concept of Concept, the Concept of Critique <span class="math inline">k</span>, Strong Self-Determinationality, and Four Types of Truth</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch08.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Chapter 8: Classifying Toposes, Topology of Theory Space, and Non-Abelian Cohomological Obstructions</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch09.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Chapter 9: Univalent Higher Topos, the Self-Reflective Functor <span class="math inline">\mathrm{GTC}</span>, and the Terminal Coalgebra <span class="math inline">\mathrm{Verity}</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch10.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Chapter 10: Fourfold Separation of Logical Paradoxes, Standard Models, and Effective Descent Theory</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch11.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">Chapter 11: Applications of General Theory of Concepts — Faithful Subsumption of Categorical Semantics and Formal Epistemology</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch12.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Chapter 12: Conclusion — Axiomatic Synthesis, Incompleteness Boundaries, and Open Problems</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">Appendices &amp; Bibliography</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch13.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Appendix: Axiomatic Glossary of the General Theory of Concepts (GTC)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch14.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">References &amp; Bibliography</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">Ledger &amp; Verification Dashboard</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../ledger_view.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Theorem Ledger &amp; Dependency Graph (Theorem Ledger &amp; DAG)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../verification.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Formal &amp; Empirical Verification</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#faithful-subsumption-of-standard-categorical-semantics-montague-intensional-logic-and-inferentialism" id="toc-faithful-subsumption-of-standard-categorical-semantics-montague-intensional-logic-and-inferentialism" class="nav-link active" data-scroll-target="#faithful-subsumption-of-standard-categorical-semantics-montague-intensional-logic-and-inferentialism">11.1 Faithful Subsumption of Standard Categorical Semantics, Montague Intensional Logic, and Inferentialism</a>
+  <ul class="collapse">
+  <li><a href="#theorem-11.1-subsumption-of-lambekscott-higher-order-semantics-montague-intensional-semantics-lawvere-hyperdoctrines-inferentialism-and-modern-dependent-type-theoretical-semantics" id="toc-theorem-11.1-subsumption-of-lambekscott-higher-order-semantics-montague-intensional-semantics-lawvere-hyperdoctrines-inferentialism-and-modern-dependent-type-theoretical-semantics" class="nav-link" data-scroll-target="#theorem-11.1-subsumption-of-lambekscott-higher-order-semantics-montague-intensional-semantics-lawvere-hyperdoctrines-inferentialism-and-modern-dependent-type-theoretical-semantics">Theorem 11.1 (Subsumption of Lambek–Scott Higher-Order Semantics, Montague Intensional Semantics, Lawvere Hyperdoctrines, Inferentialism, and Modern Dependent Type-Theoretical Semantics)</a></li>
+  </ul></li>
+  <li><a href="#macro-regime-local-specialisation-preorders-and-meso-regime-gauges-maslov-dequantisation-and-spohn-ranking" id="toc-macro-regime-local-specialisation-preorders-and-meso-regime-gauges-maslov-dequantisation-and-spohn-ranking" class="nav-link" data-scroll-target="#macro-regime-local-specialisation-preorders-and-meso-regime-gauges-maslov-dequantisation-and-spohn-ranking">11.2 Macro-Regime Local Specialisation Preorders and Meso-Regime Gauges (Maslov Dequantisation and Spohn Ranking)</a>
+  <ul class="collapse">
+  <li><a href="#proposition-11.2-hierarchical-coherence-between-macro-regime-local-specialisation-preorders-and-meso-regime-probabilitytropical-information-gauges" id="toc-proposition-11.2-hierarchical-coherence-between-macro-regime-local-specialisation-preorders-and-meso-regime-probabilitytropical-information-gauges" class="nav-link" data-scroll-target="#proposition-11.2-hierarchical-coherence-between-macro-regime-local-specialisation-preorders-and-meso-regime-probabilitytropical-information-gauges">Proposition 11.2 (Hierarchical Coherence between Macro-Regime Local Specialisation Preorders and Meso-Regime Probability/Tropical Information Gauges)</a></li>
+  </ul></li>
+  <li><a href="#semantic-galois-connection-agm-belief-revision-del-public-announcement-common-knowledge-and-avoidance-of-fitchs-paradox" id="toc-semantic-galois-connection-agm-belief-revision-del-public-announcement-common-knowledge-and-avoidance-of-fitchs-paradox" class="nav-link" data-scroll-target="#semantic-galois-connection-agm-belief-revision-del-public-announcement-common-knowledge-and-avoidance-of-fitchs-paradox">11.3 Semantic Galois Connection, AGM Belief Revision, DEL Public Announcement, Common Knowledge, and Avoidance of Fitch’s Paradox</a>
+  <ul class="collapse">
+  <li><a href="#definition-11.3-semantic-galois-connection-mathrmth-dashv-mathrmmod-evidence-restriction-comonad-mathcalc_e-and-evidence-implication-monad-mathcalm_e" id="toc-definition-11.3-semantic-galois-connection-mathrmth-dashv-mathrmmod-evidence-restriction-comonad-mathcalc_e-and-evidence-implication-monad-mathcalm_e" class="nav-link" data-scroll-target="#definition-11.3-semantic-galois-connection-mathrmth-dashv-mathrmmod-evidence-restriction-comonad-mathcalc_e-and-evidence-implication-monad-mathcalm_e">Definition 11.3 (Semantic Galois Connection <span class="math inline">\mathrm{Th} \dashv \mathrm{Mod}</span>, Evidence Restriction Comonad <span class="math inline">\mathcal{C}_E</span>, and Evidence Implication Monad <span class="math inline">\mathcal{M}_E</span>)</a></li>
+  <li><a href="#theorem-11.4-open-subtopos-sheafification-of-del-public-announcements-and-proof-of-agm-belief-revision-postulates-k1k8-via-grove-spheres" id="toc-theorem-11.4-open-subtopos-sheafification-of-del-public-announcements-and-proof-of-agm-belief-revision-postulates-k1k8-via-grove-spheres" class="nav-link" data-scroll-target="#theorem-11.4-open-subtopos-sheafification-of-del-public-announcements-and-proof-of-agm-belief-revision-postulates-k1k8-via-grove-spheres">Theorem 11.4 (Open Subtopos Sheafification of DEL Public Announcements and Proof of AGM Belief Revision Postulates K*1–K*8 via Grove Spheres)</a></li>
+  <li><a href="#theorem-11.5-terminal-coalgebra-representation-of-common-knowledge-intuitionistic-avoidance-of-fitchs-knowability-paradox-and-the-mathbf3-mathbfset-countermodel" id="toc-theorem-11.5-terminal-coalgebra-representation-of-common-knowledge-intuitionistic-avoidance-of-fitchs-knowability-paradox-and-the-mathbf3-mathbfset-countermodel" class="nav-link" data-scroll-target="#theorem-11.5-terminal-coalgebra-representation-of-common-knowledge-intuitionistic-avoidance-of-fitchs-knowability-paradox-and-the-mathbf3-mathbfset-countermodel">Theorem 11.5 (Terminal Coalgebra Representation of Common Knowledge, Intuitionistic Avoidance of Fitch’s Knowability Paradox, and the <span class="math inline">[\mathbf{3}, \mathbf{Set}]</span> Countermodel)</a></li>
+  </ul></li>
+  <li><a href="#canonical-map-from-the-isbell-envelope-to-kantorovich-feasible-pairs-and-bayesianjeffrey-updating-via-the-giry-monad-and-kl-information-projection" id="toc-canonical-map-from-the-isbell-envelope-to-kantorovich-feasible-pairs-and-bayesianjeffrey-updating-via-the-giry-monad-and-kl-information-projection" class="nav-link" data-scroll-target="#canonical-map-from-the-isbell-envelope-to-kantorovich-feasible-pairs-and-bayesianjeffrey-updating-via-the-giry-monad-and-kl-information-projection">11.4 Canonical Map from the Isbell Envelope to Kantorovich Feasible Pairs, and Bayesian/Jeffrey Updating via the Giry Monad and KL Information Projection</a>
+  <ul class="collapse">
+  <li><a href="#lemma-11.6-relationship-between-barmathbbr_-enriched-isbell-duality-and-kantorovichrubinstein-duality-via-the-space-of-1-lipschitz-functions" id="toc-lemma-11.6-relationship-between-barmathbbr_-enriched-isbell-duality-and-kantorovichrubinstein-duality-via-the-space-of-1-lipschitz-functions" class="nav-link" data-scroll-target="#lemma-11.6-relationship-between-barmathbbr_-enriched-isbell-duality-and-kantorovichrubinstein-duality-via-the-space-of-1-lipschitz-functions">Lemma 11.6 (Relationship between <span class="math inline">\bar{\mathbb{R}}_+</span>-Enriched Isbell Duality and Kantorovich–Rubinstein Duality via the Space of 1-Lipschitz Functions)</a></li>
+  <li><a href="#theorem-11.7-derivation-of-bayesian-updating-and-jeffrey-updating-via-the-giry-monad-and-kl-information-projection-on-standard-borel-spaces-mathbfmeas" id="toc-theorem-11.7-derivation-of-bayesian-updating-and-jeffrey-updating-via-the-giry-monad-and-kl-information-projection-on-standard-borel-spaces-mathbfmeas" class="nav-link" data-scroll-target="#theorem-11.7-derivation-of-bayesian-updating-and-jeffrey-updating-via-the-giry-monad-and-kl-information-projection-on-standard-borel-spaces-mathbfmeas">Theorem 11.7 (Derivation of Bayesian Updating and Jeffrey Updating via the Giry Monad and KL Information Projection on Standard Borel Spaces <span class="math inline">\mathbf{Meas}</span>)</a></li>
+  </ul></li>
+  <li><a href="#adjoint-duality-and-context-update-dynamics-in-speech-act-theory-and-pragmatics" id="toc-adjoint-duality-and-context-update-dynamics-in-speech-act-theory-and-pragmatics" class="nav-link" data-scroll-target="#adjoint-duality-and-context-update-dynamics-in-speech-act-theory-and-pragmatics">11.5 Adjoint Duality and Context-Update Dynamics in Speech Act Theory and Pragmatics</a>
+  <ul class="collapse">
+  <li><a href="#proposition-11.8-adjoint-polarity-classification-of-illocutionary-forces-and-context-update-operators" id="toc-proposition-11.8-adjoint-polarity-classification-of-illocutionary-forces-and-context-update-operators" class="nav-link" data-scroll-target="#proposition-11.8-adjoint-polarity-classification-of-illocutionary-forces-and-context-update-operators">Proposition 11.8 (Adjoint Polarity Classification of Illocutionary Forces and Context-Update Operators)</a></li>
+  <li><a href="#table-11.1-categorical-formulation-of-the-four-types-of-illocutionary-forces-and-pragmatic-phenomena" id="toc-table-11.1-categorical-formulation-of-the-four-types-of-illocutionary-forces-and-pragmatic-phenomena" class="nav-link" data-scroll-target="#table-11.1-categorical-formulation-of-the-four-types-of-illocutionary-forces-and-pragmatic-phenomena">Table 11.1: Categorical Formulation of the Four Types of Illocutionary Forces and Pragmatic Phenomena</a></li>
+  </ul></li>
+  <li><a href="#interdisciplinary-scope-as-diagnostic-representation-theory-distinguishing-formal-necessities-conceptual-phenomena-from-domain-specific-residues" id="toc-interdisciplinary-scope-as-diagnostic-representation-theory-distinguishing-formal-necessities-conceptual-phenomena-from-domain-specific-residues" class="nav-link" data-scroll-target="#interdisciplinary-scope-as-diagnostic-representation-theory-distinguishing-formal-necessities-conceptual-phenomena-from-domain-specific-residues">11.6 Interdisciplinary Scope as Diagnostic Representation Theory — Distinguishing Formal Necessities (Conceptual Phenomena) from Domain-Specific Residues</a>
+  <ul class="collapse">
+  <li><a href="#proposition-11.9-diagnostic-separation-of-formal-necessities-conceptual-phenomena-and-domain-specific-residues-for-interpreted-domain-theories" id="toc-proposition-11.9-diagnostic-separation-of-formal-necessities-conceptual-phenomena-and-domain-specific-residues-for-interpreted-domain-theories" class="nav-link" data-scroll-target="#proposition-11.9-diagnostic-separation-of-formal-necessities-conceptual-phenomena-and-domain-specific-residues-for-interpreted-domain-theories">Proposition 11.9 (Diagnostic Separation of Formal Necessities [Conceptual Phenomena] and Domain-Specific Residues for Interpreted Domain Theories)</a></li>
+  <li><a href="#table-11.2-distinction-between-formal-necessities-conceptual-phenomena-and-domain-specific-residues-across-representative-interdisciplinary-domains" id="toc-table-11.2-distinction-between-formal-necessities-conceptual-phenomena-and-domain-specific-residues-across-representative-interdisciplinary-domains" class="nav-link" data-scroll-target="#table-11.2-distinction-between-formal-necessities-conceptual-phenomena-and-domain-specific-residues-across-representative-interdisciplinary-domains">Table 11.2: Distinction between Formal Necessities (Conceptual Phenomena) and Domain-Specific Residues across Representative Interdisciplinary Domains</a></li>
+  </ul></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/ch00.html">Main Text (Chapters 0–12)</a></li><li class="breadcrumb-item"><a href="../chapters/ch11.html"><span class="chapter-title">Chapter 11: Applications of General Theory of Concepts — Faithful Subsumption of Categorical Semantics and Formal Epistemology</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-title">Chapter 11: Applications of General Theory of Concepts — Faithful Subsumption of Categorical Semantics and Formal Epistemology</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>In this chapter, we show that the fundamental adjoint triple <span class="math inline">K_E^\exists \dashv F_E \dashv K_E^\forall</span> (<span class="math inline">\Sigma_{i_E} \dashv i_E^* \dashv \Pi_{i_E}</span>) and the Lawvere–Tierney sheafification mechanism <span class="math inline">\mathbf{a}_j \dashv i_j</span>, derived from the Foundational Axiom of Chapter 0 (Axiom 0.1), can formulate and subsume major systems of formal semantics and formal epistemology as specialisations of a single categorical framework by equipping a specific epistemic context <span class="math inline">W \in \mathrm{Ob}(\mathbf{Con}_{\mathrm{geom}})</span> with a local epistemological gauge (a Grove system of spheres <span class="math inline">\mathcal{S}_K</span>, a distance cost <span class="math inline">d</span>, or a prior probability measure <span class="math inline">P</span> of the internal Giry monad <span class="math inline">\mathcal{G}</span>).</p>
+<p>Specifically, we establish in sequence: (1) subsumption of Lambek–Scott categorical semantics, Montague intensional semantics, hyperdoctrines, Brandom’s inferentialist semantics, Modern Type-Theoretical Semantics (MTT-Semantics), and higher type-theoretical semantics (Section 11.1, Theorem 11.1); (2) two-regime coherence between macro-regime local specialisation preorders and meso-regime metric gauges, together with Spohn ranking via Maslov dequantisation (Section 11.2, Proposition 11.2); (3) the semantic Galois connection <span class="math inline">\mathrm{Th} \dashv \mathrm{Mod}</span>, AGM belief revision on the Booleanised topos, and public announcements in Dynamic Epistemic Logic (DEL) (Section 11.3, Definition 11.3 and Theorem 11.4); (4) the terminal coalgebra of common knowledge and a topos model of the Fitch limit in constructive knowability (Section 11.3, Theorem 11.5); (5) the Kantorovich–Rubinstein dual upper-bound formula, and the unification of generalised Bayesian updating and Jeffrey updating on the Giry monad (Section 11.4, Lemma 11.6 and Theorem 11.7); and (6) the formulation of speech act theory and pragmatics via the fundamental adjoint triple and state-transition coalgebras (Section 11.5, Proposition 11.8).</p>
+<hr>
+<section id="faithful-subsumption-of-standard-categorical-semantics-montague-intensional-logic-and-inferentialism" class="level2">
+<h2 class="anchored" data-anchor-id="faithful-subsumption-of-standard-categorical-semantics-montague-intensional-logic-and-inferentialism">11.1 Faithful Subsumption of Standard Categorical Semantics, Montague Intensional Logic, and Inferentialism</h2>
+<section id="theorem-11.1-subsumption-of-lambekscott-higher-order-semantics-montague-intensional-semantics-lawvere-hyperdoctrines-inferentialism-and-modern-dependent-type-theoretical-semantics" class="level3">
+<h3 class="anchored" data-anchor-id="theorem-11.1-subsumption-of-lambekscott-higher-order-semantics-montague-intensional-semantics-lawvere-hyperdoctrines-inferentialism-and-modern-dependent-type-theoretical-semantics">Theorem 11.1 (Subsumption of Lambek–Scott Higher-Order Semantics, Montague Intensional Semantics, Lawvere Hyperdoctrines, Inferentialism, and Modern Dependent Type-Theoretical Semantics)</h3>
+<p>The extensional/geometric concept topos <span class="math inline">\mathbf{Con} = \mathbf{Con}_{\mathrm{geom}} \simeq \mathrm{Sh}(\mathcal{C}, J)</span> (and its slice topos <span class="math inline">\mathbf{Con}/W</span>) subsumes the following five standard semantic systems as internal structures:</p>
+<ol type="1">
+<li><p><strong>Lambek–Scott Higher-Order Intuitionistic Type-Theoretical Semantics (Lambek–Scott 1986)</strong>: By Axiom 1.7 (G1–G4) and Axiom 1.1(5), <span class="math inline">\mathbf{Con}</span> is an elementary topos with a natural numbers object <span class="math inline">N</span>, and therefore provides a sound and complete Curry–Howard–Lambek internal-language semantics for the simply typed lambda calculus (<span class="math inline">\mathbf{1}, \times, \Rightarrow</span>) and intuitionistic higher-order predicate logic (<span class="math inline">\Omega, \mathcal{P}(A) = \Omega^A, N</span>).</p></li>
+<li><p><strong>Montague Possible-Worlds Intensional Semantics (Montague 1973; Gallin 1975)</strong>: Fixing a possible-worlds (context) object <span class="math inline">W \in \mathrm{Ob}(\mathbf{Con})</span> and a domain-of-individuals object <span class="math inline">E \in \mathrm{Ob}(\mathbf{Con})</span>, objects of the slice topos <span class="math inline">\mathbf{Con}/W</span> (or exponential objects <span class="math inline">A^W = \Box_W(A)</span> in the global category) give a standard model of Montague’s two-sorted intensional type theory <span class="math inline">\mathsf{TY}_2</span>:</p>
+<ul>
+<li>Individual Concept: <span class="math inline">E^W \in \mathrm{Ob}(\mathbf{Con})</span> (the space of global sections <span class="math inline">K_W^{\forall} F_W(E)</span> of the slice object <span class="math inline">F_W(E) = (E \times W \to W)</span>).</li>
+<li>Proposition (Intension): <span class="math inline">\Omega^W \in \mathrm{Ob}(\mathbf{Con})</span> (the space of characteristic morphisms corresponding to the subobject lattice <span class="math inline">\mathrm{Sub}(W)</span>).</li>
+<li>Unary Predicate Intension (Property): <span class="math inline">(\Omega^E)^W \cong \Omega^{E \times W} = \Omega^{K_W^{\exists} F_W(E)}</span>. Here, the Fregean determination from sense (<em>Sinn</em> / intension) to reference (<em>Bedeutung</em> / extension) is represented as the evaluation morphism <span class="math inline">\mathrm{ev}_w: A^W \times 1 \to A</span> at a specific context point <span class="math inline">w: 1 \to W</span> (that is, pullback <span class="math inline">w^*: \mathbf{Con}/W \to \mathbf{Con}</span> along the point <span class="math inline">w</span>).</li>
+</ul></li>
+<li><p><strong>Lawvere Hyperdoctrine Semantics (Lawvere 1969, 1970)</strong>: By Fact 2.3 and Fact 2.5 of Chapter 2, the contravariant subobject functor <span class="math inline">\mathrm{Sub}(-): \mathbf{Con}^{\mathrm{op}} \to \mathbf{cHA}</span> (to the category of complete Heyting algebras) forms a standard <strong>intuitionistic First-Order Hyperdoctrine</strong>, satisfying the adjoint triple <span class="math inline">\exists_f \dashv f^* \dashv \forall_f</span>, the Beck–Chevalley condition, and Frobenius reciprocity <span class="math inline">\exists_f(P \land f^*Q) = \exists_f(P) \land Q</span> for any morphism <span class="math inline">f: X \to Y</span>.</p></li>
+<li><p><strong>Material Inference and Material Incompatibility in Brandom’s Inferentialist Semantics (Brandom 1994)</strong>: In the subobject lattice <span class="math inline">\mathrm{Sub}(U)</span> of any context <span class="math inline">U \in \mathrm{Ob}(\mathbf{Con})</span>, the order relation <span class="math inline">P \le Q</span> (an inclusion monomorphism <span class="math inline">P \hookrightarrow Q</span>) yields the “Material Inference” relation relativised to the context <span class="math inline">U</span>, and the intuitionistic pseudocomplement <span class="math inline">\neg_U P = \max\{Q \in \mathrm{Sub}(U) \mid Q \times_U P \cong 0\}</span> of Proposition 5.4 in Chapter 5 yields the “largest conceptual region Materially Incompatible with <span class="math inline">P</span>.”</p></li>
+<li><p><strong>Modern Dependent Type-Theoretical Natural Language Semantics (MTT-Semantics: Luo 2012) and Higher Univalent Type-Theoretical Semantics</strong>: The local Cartesian closedness of <span class="math inline">\mathbf{Con}_{\mathrm{geom}}</span> (Chapter 2, Fact 2.3: the fundamental adjoint triple <span class="math inline">\Sigma_f \dashv f^* \dashv \Pi_f</span> along any determination morphism <span class="math inline">f: X \to Y</span>) provides a categorical model of Modern Type Theories (MTT) semantics, which treats common nouns as sorts (types <span class="math inline">X, Y</span>) and composes adjectival modification, context-dependent anaphora, and coercive subtyping via dependent sums <span class="math inline">\Sigma_f</span> (donkey anaphora and existential modification) and dependent products <span class="math inline">\Pi_f</span> (universal quantification). Furthermore, via the <span class="math inline">(\infty, 1)</span>-topos <span class="math inline">\mathbf{Con}_\infty</span> of the Foundational Axiom (Axiom 0.1) and the <span class="math inline">0</span>-truncation reflective adjunction <span class="math inline">\tau_{\le 0} \dashv i_0</span> (Chapter 0, Theorem 0.1(2)), the truth-conditional semantics of the extensional model space <span class="math inline">\mathbf{Con}_{\mathrm{geom}}</span> and the univalent type-theoretical semantics retaining higher identity paths (senses / proof paths) are coherently integrated within a single conceptual universe.</p></li>
+</ol>
+<p><strong>Proof</strong>: (1) follows immediately from Lambek–Scott (1986), Part II; (2) from the exponential law <span class="math inline">(A^B)^C \cong A^{B \times C}</span> in a Cartesian closed category and <span class="math inline">K_W^{\exists} F_W(E) = E \times W, \, K_W^{\forall} F_W(A) \cong A^W</span> in Theorem 6.2 of Chapter 6; (3) from Fact 2.3 and Fact 2.5 of Chapter 2; and (4) from Proposition 5.4 of Chapter 5. (5) follows from the Seely–Clairambault–Dybjer categorical equivalence between locally Cartesian closed categories (LCCCs) and extensional Martin-Löf dependent type theory (<span class="math inline">\Sigma, \Pi, \mathrm{Id}</span>), whereby the slice structure of <span class="math inline">\mathbf{Con}_{\mathrm{geom}}</span> soundly interprets the type-formation rules of MTT-semantics (note that the universe hierarchy of MTT originates not from <span class="math inline">\mathbf{Con}_{\mathrm{geom}}</span> alone, but from the <span class="math inline">0</span>-truncated universes <span class="math inline">\mathcal{U}_i^{\le 0}</span> of <span class="math inline">\tau_{\le 0}\mathbf{Con}_\infty</span>), together with the <span class="math inline">0</span>-truncation reflective adjunction <span class="math inline">\tau_{\le 0} \dashv i_0</span> of Theorem 0.1(2) in Chapter 0, which coherently connects the higher type semantics of <span class="math inline">\mathbf{Con}_\infty</span> with the extensional semantics of <span class="math inline">\mathbf{Con}_{\mathrm{geom}}</span>. <span class="math inline">\square</span></p>
+<blockquote class="blockquote">
+<p><strong>Remark 11.1-A (Curry–Howard–Lambek and Higher-Order Language)</strong> Because the topos <span class="math inline">\mathbf{Con}</span> is an elementary topos, soundness and completeness of higher-order intuitionistic logic hold at the internal-language level. However, this internal logic is in general non-Boolean (intuitionistic), and neither the law of excluded middle <span class="math inline">P \lor \neg P = 1</span> nor the axiom of choice is guaranteed globally. One must avoid importing external classical logical inferences unconditionally into the internal language.</p>
+</blockquote>
+<blockquote class="blockquote">
+<p><strong>Remark 11.1-B (Fregean Sense and Reference, Inferentialism, and the Equivalence of Correspondence and Coherence Theories)</strong> Frege’s “determination from sense to reference” corresponds to the functorial operation of pullback <span class="math inline">w^*</span> along a specific evaluation point <span class="math inline">w: 1 \to W</span>. Furthermore, in Brandom’s inferentialism, the “determination of concepts through inferential relations (inclusion) and incompatibility (pseudocomplements)” is represented by the Heyting algebra structure formed by the local subobject lattice <span class="math inline">\mathrm{Sub}(U)</span> of the topos. Here, by the fundamental isomorphism <span class="math inline">\mathrm{Sub}(U) \cong \mathrm{Hom}_{\mathbf{Con}}(U, \Omega)</span> of an elementary topos and the soundness and completeness of the internal language (Theorem 11.1(1)), extensional satisfaction—which assigns truth values to propositions over a specific context <span class="math inline">U</span> (the correspondence-theoretic aspect)—and inferential inclusion, incompatibility within <span class="math inline">\mathrm{Sub}(U)</span>, and gluing coherence over coverings (the inferentialist and coherence-theoretic aspect) correspond one-to-one as two faces of the same structure.</p>
+</blockquote>
+<hr>
+</section>
+</section>
+<section id="macro-regime-local-specialisation-preorders-and-meso-regime-gauges-maslov-dequantisation-and-spohn-ranking" class="level2">
+<h2 class="anchored" data-anchor-id="macro-regime-local-specialisation-preorders-and-meso-regime-gauges-maslov-dequantisation-and-spohn-ranking">11.2 Macro-Regime Local Specialisation Preorders and Meso-Regime Gauges (Maslov Dequantisation and Spohn Ranking)</h2>
+<section id="proposition-11.2-hierarchical-coherence-between-macro-regime-local-specialisation-preorders-and-meso-regime-probabilitytropical-information-gauges" class="level3">
+<h3 class="anchored" data-anchor-id="proposition-11.2-hierarchical-coherence-between-macro-regime-local-specialisation-preorders-and-meso-regime-probabilitytropical-information-gauges">Proposition 11.2 (Hierarchical Coherence between Macro-Regime Local Specialisation Preorders and Meso-Regime Probability/Tropical Information Gauges)</h3>
+<p>Under the slice adjoint triple induced by an epistemic context object <span class="math inline">W \in \mathrm{Ob}(\mathbf{Con})</span> and its evidence subobject <span class="math inline">i_E: E \rightarrowtail W</span>, <span class="math display">
+K_E^{\exists} := \Sigma_{i_E} \;\dashv\; F_E := i_E^* \;\dashv\; K_E^{\forall} := \Pi_{i_E} \;:\; \mathbf{Con}/E \;\stackrel{\longrightarrow}{\longleftarrow}\; \mathbf{Con}/W
+</span> qualitative epistemology (order and topology) and quantitative epistemology (probability, information, and ranking) are coherently connected across the following three levels:</p>
+<ol type="1">
+<li><p><strong>Macro-Regime (Contextual Interpretation Topology and Local Specialisation Preorder)</strong>: By Proposition 5.11 of Chapter 5 and Definition 8.6 of Chapter 8, without assuming any real-valued metric, the local specialisation preorder <span class="math inline">\mathbb{T}_1 \le_W \mathbb{T}_2 \iff [\![\mathbb{T}_1]\!]_W \le [\![\mathbb{T}_2]\!]_W</span> is determined topologically solely from the Kripke–Joyal forcing relation over an evidence family <span class="math inline">\mathcal{U}_W \subseteq \mathrm{Sub}(W)</span>.</p></li>
+<li><p><strong>Meso-Regime (Information Divergence on Probability Measures and Lawvere Metric Gauges)</strong>: In the space of probability measures <span class="math inline">\mathcal{G}(W)</span> on a measurable world space <span class="math inline">(W, \Sigma_W)</span>, the Kullback–Leibler divergence <span class="math inline">D_{\mathrm{KL}}(Q \parallel P) \in [0, \infty]</span> (an asymmetric directed divergence) and the <span class="math inline">1</span>-Wasserstein distance <span class="math inline">W_1(Q, P) \in [0, \infty]</span> (a symmetric metric) provide meso-regime local evaluation gauges on the context <span class="math inline">W</span> in the sense of Proposition 4.8 and Definition 4.9 of Chapter 4.</p></li>
+<li><p><strong>Tropical Limit (Derivation of Spohn’s Disbelief Ranking Function via Maslov Dequantisation: Spohn 1988; Litvinov 2007)</strong>: The logarithmic transformation <span class="math inline">\Phi_\varepsilon(p) := -\varepsilon \ln p \in [0, \infty]</span> with a small parameter <span class="math inline">\varepsilon &gt; 0</span> on the positive real probability semiring <span class="math inline">(\mathbb{R}_{\ge 0}, +, \times, 0, 1)</span>, in the <strong>Maslov dequantisation limit (Tropical Limit)</strong> as <span class="math inline">\varepsilon \downarrow 0</span>, <span class="math display">
+\lim_{\varepsilon \downarrow 0} \left( -\varepsilon \ln\left( e^{-a/\varepsilon} + e^{-b/\varepsilon} \right) \right) \;=\; \min(a, b), \qquad \Phi_\varepsilon(p \cdot q) \;=\; \Phi_\varepsilon(p) + \Phi_\varepsilon(q)
+</span> continuously deforms addition <span class="math inline">+</span> into <span class="math inline">\min</span> (the coproduct <span class="math inline">\inf</span> in <span class="math inline">\bar{\mathbb{R}}_+</span> of Definition 4.1) and multiplication <span class="math inline">\times</span> into <span class="math inline">+</span> (the monoidal product <span class="math inline">\otimes</span> of <span class="math inline">\bar{\mathbb{R}}_+</span>), deriving Lawvere’s tropical semiring <span class="math inline">\bar{\mathbb{R}}_+ = ([0, \infty], \ge, +, 0)</span>. Under this tropical limit, monotonicity and subadditivity of a probability measure <span class="math inline">\max(P(A), P(B)) \le P(A \cup B) \le P(A) + P(B)</span> for general <span class="math inline">A, B</span>, together with Bayesian conditioning <span class="math inline">P(A \mid E) = P(A \cap E) / P(E)</span>, pass to the axioms of <strong>Spohn’s disbelief ranking function (Ordinal Conditional Function) <span class="math inline">\kappa: \mathrm{Sub}(W) \to [0, \infty]</span></strong>, <span class="math display">
+\kappa(1_W) = 0, \qquad \kappa(0_W) = \infty, \qquad \kappa(A \cup B) = \min\left(\kappa(A), \, \kappa(B)\right)
+</span> and <strong>Spohn’s conditional ranking update rule</strong>, <span class="math display">
+\kappa(A \mid E) \;=\; \kappa(A \cap E) - \kappa(E) \qquad (\kappa(E) &lt; \infty)
+</span> Furthermore, the sublevel sets <span class="math inline">U_\alpha := \{w \in W \mid \kappa(\{w\}) \le \alpha\}</span> of <span class="math inline">\kappa</span> form a nested system of spheres, and when the range of <span class="math inline">\kappa</span> is well-ordered (or finite), they generate a Grove system of spheres satisfying condition (S4) (existence of a minimal consistent sphere) of Theorem 11.4.</p></li>
+</ol>
+<p><strong>Proof</strong>: (1) and (2) follow from the definitions in Chapters 4, 5, and 8. (3) For any <span class="math inline">a, b \in [0, \infty)</span>, setting <span class="math inline">m := \min(a, b)</span>, we have <span class="math inline">e^{-m/\varepsilon} \le e^{-a/\varepsilon} + e^{-b/\varepsilon} \le 2 e^{-m/\varepsilon}</span>. Applying <span class="math inline">-\varepsilon \ln</span> to both sides yields <span class="math inline">m - \varepsilon \ln 2 \le -\varepsilon \ln(e^{-a/\varepsilon} + e^{-b/\varepsilon}) \le m</span>, which converges uniformly to <span class="math inline">\min(a, b)</span> as <span class="math inline">\varepsilon \downarrow 0</span>. Applying this to a probability measure <span class="math inline">P_\varepsilon(A) \sim e^{-\kappa(A)/\varepsilon}</span>, the squeeze inequality <span class="math inline">\max(P_\varepsilon(A), P_\varepsilon(B)) \le P_\varepsilon(A \cup B) \le P_\varepsilon(A) + P_\varepsilon(B)</span> for general <span class="math inline">A, B</span> yields <span class="math inline">\kappa(A \cup B) = \min(\kappa(A), \kappa(B))</span>, and the quotient <span class="math inline">P_\varepsilon(A \cap E)/P_\varepsilon(E)</span> yields the difference <span class="math inline">\kappa(A \cap E) - \kappa(E)</span>. <span class="math inline">\square</span></p>
+<blockquote class="blockquote">
+<p><strong>Remark 11.2-A (Reversibility and Information Reduction in the Dequantisation Limit)</strong> Maslov dequantisation (<span class="math inline">\varepsilon \downarrow 0</span>) is an asymptotic analysis that irreversibly contracts fine-grained probabilistic fluctuations (quantity) to extract a well-ordered ranking structure of disbelief (quality). Through this limiting transition, the algebraic structure of probability theory agrees geometrically with the additive monoidal closed structure of Lawvere’s enriching base <span class="math inline">\bar{\mathbb{R}}_+</span>.</p>
+</blockquote>
+<blockquote class="blockquote">
+<p><strong>Remark 11.2-B (Concept-Theoretic Transition from Probability to Belief Rankings)</strong> The conceptual degrees of belief of humans and epistemic agents are often operated not as continuous probability values, but rather as discrete, hierarchical belief rankings indicating “which propositions are more implausible / unacceptable.” The Maslov dequantisation of Proposition 11.2(3) shows that quantitative probabilities and qualitative belief orderings are not separate structures, but are connected through a limiting operation.</p>
+</blockquote>
+<hr>
+</section>
+</section>
+<section id="semantic-galois-connection-agm-belief-revision-del-public-announcement-common-knowledge-and-avoidance-of-fitchs-paradox" class="level2">
+<h2 class="anchored" data-anchor-id="semantic-galois-connection-agm-belief-revision-del-public-announcement-common-knowledge-and-avoidance-of-fitchs-paradox">11.3 Semantic Galois Connection, AGM Belief Revision, DEL Public Announcement, Common Knowledge, and Avoidance of Fitch’s Paradox</h2>
+<p>In this section, we: (1) explicitly state the Galois connection <span class="math inline">\mathrm{Th} \dashv \mathrm{Mod}</span> between syntactic belief sets and semantic model subobjects, along with the Boolean subalgebra property (B2) on the Booleanised topos <span class="math inline">\mathcal{E}_{\neg\neg}</span> and the strong completeness assumption (B3); (2) use the <strong>evidence restriction comonad <span class="math inline">\mathcal{C}_E = \Sigma_{i_E} i_E^*</span></strong> and the <strong>evidence implication monad <span class="math inline">\mathcal{M}_E = \Pi_{i_E} i_E^*</span></strong> induced by an evidence inclusion <span class="math inline">i_E: E \rightarrowtail W</span>; (3) prove the AGM belief revision postulates K*1–K*8 under a Grove system of spheres (existence of a minimal consistent sphere) supplied as an external parameter; and (4) present the intuitionistic avoidance of Fitch’s knowability paradox together with a countermodel on <span class="math inline">\mathrm{Sub}(1)</span> in the covariant functor topos <span class="math inline">[\mathbf{3}, \mathbf{Set}]</span>.</p>
+<section id="definition-11.3-semantic-galois-connection-mathrmth-dashv-mathrmmod-evidence-restriction-comonad-mathcalc_e-and-evidence-implication-monad-mathcalm_e" class="level3">
+<h3 class="anchored" data-anchor-id="definition-11.3-semantic-galois-connection-mathrmth-dashv-mathrmmod-evidence-restriction-comonad-mathcalc_e-and-evidence-implication-monad-mathcalm_e">Definition 11.3 (Semantic Galois Connection <span class="math inline">\mathrm{Th} \dashv \mathrm{Mod}</span>, Evidence Restriction Comonad <span class="math inline">\mathcal{C}_E</span>, and Evidence Implication Monad <span class="math inline">\mathcal{M}_E</span>)</h3>
+<p>Let <span class="math inline">\mathcal{P}(\mathcal{L})</span> denote the powerset lattice (ordered by inclusion <span class="math inline">\subseteq</span>) of formulas (theories / belief sets) of a propositional language <span class="math inline">\mathcal{L}</span>, and let <span class="math inline">\mathrm{Sub}(W)</span> denote the subobject lattice (complete Heyting algebra) of an epistemic context object <span class="math inline">W \in \mathrm{Ob}(\mathbf{Con})</span>. Given an interpretation <span class="math inline">[\![\varphi]\!]_W \in \mathrm{Sub}(W)</span> on <span class="math inline">W</span> for each proposition <span class="math inline">\varphi \in \mathcal{L}</span>:</p>
+<ol type="1">
+<li><p><strong>Semantic Galois Connection (<span class="math inline">\mathrm{Th} \dashv \mathrm{Mod}</span>)</strong>: Defining the <strong>valid-theory functor</strong> <span class="math inline">\mathrm{Th}: \mathrm{Sub}(W) \to \mathcal{P}(\mathcal{L})^{\mathrm{op}}</span> and the <strong>model-subobject functor</strong> <span class="math inline">\mathrm{Mod}: \mathcal{P}(\mathcal{L})^{\mathrm{op}} \to \mathrm{Sub}(W)</span> by <span class="math display">
+\mathrm{Th}(K) \;:=\; \left\{ \varphi \in \mathcal{L} \;\middle|\; K \le [\![\varphi]\!]_W \right\} \;\in\; \mathcal{P}(\mathcal{L}), \qquad \mathrm{Mod}(T) \;:=\; \bigwedge_{\varphi \in T} [\![\varphi]\!]_W \;\in\; \mathrm{Sub}(W)
+</span> the following adjoint relation (Galois connection <span class="math inline">\mathrm{Th} \dashv \mathrm{Mod}</span>) holds for all <span class="math inline">K \in \mathrm{Sub}(W)</span> and <span class="math inline">T \in \mathcal{P}(\mathcal{L})</span>: <span class="math display">
+\mathrm{Th}(K) \;\supseteq\; T \quad\text{in } \mathcal{P}(\mathcal{L})^{\mathrm{op}} \;\Longleftrightarrow\; K \;\le\; \mathrm{Mod}(T) \quad\text{in } \mathrm{Sub}(W)
+</span> (that is, <span class="math inline">T \subseteq \mathrm{Th}(K) \iff K \le \mathrm{Mod}(T)</span>). We always have <span class="math inline">T \subseteq \mathrm{Cn}(T) \subseteq \mathrm{Th}(\mathrm{Mod}(T))</span> and <span class="math inline">K \le \mathrm{Mod}(\mathrm{Th}(K))</span>. In particular, when the interpretation <span class="math inline">[\![-]\!]_W</span> is <strong>semantically sound and complete</strong> with respect to the deductive closure operator <span class="math inline">\mathrm{Cn}</span> of the logical system, and <span class="math inline">K</span> is propositionally definable (or a clopen subobject in the Stone dual space), the Galois closure coincides with deductive closure: <span class="math display">
+\mathrm{Th}(\mathrm{Mod}(T)) \;=\; \mathrm{Cn}(T), \qquad \mathrm{Mod}(\mathrm{Th}(K)) \;=\; K
+</span></p></li>
+<li><p><strong>Comonad <span class="math inline">\mathcal{C}_E</span> and Monad <span class="math inline">\mathcal{M}_E</span> Induced by an Evidence Subobject <span class="math inline">i_E: E \rightarrowtail W</span></strong>: The adjoint triple <span class="math inline">K_E^{\exists} = \Sigma_{i_E} \dashv F_E = i_E^* \dashv K_E^{\forall} = \Pi_{i_E}: \mathbf{Con}/E \rightleftarrows \mathbf{Con}/W</span> (Chapter 5, Definition 5.1(1)) along the subobject <span class="math inline">i_E: E := [\![e]\!]_W \rightarrowtail W</span> determined by an evidence proposition <span class="math inline">e \in \mathcal{L}</span> induces the following pair on <span class="math inline">\mathrm{Sub}(W)</span>:</p>
+<ul>
+<li><strong>Evidence Restriction Comonad (Interior Operator / Belief Expansion Operator) <span class="math inline">\mathcal{C}_E</span></strong>: <span class="math display">
+\mathcal{C}_E(K) \;:=\; \exists_{i_E}\left(i_E^*(K)\right) \;=\; K \land E \;\le\; K \qquad (K \in \mathrm{Sub}(W))
+</span></li>
+<li><strong>Evidence Implication Monad (Open Lawvere–Tierney Closure Operator / Public Announcement Modality) <span class="math inline">\mathcal{M}_E</span></strong>: <span class="math display">
+\mathcal{M}_E(P) \;:=\; \forall_{i_E}\left(i_E^*(P)\right) \;=\; j_E^{\mathrm{open}}(P) \;=\; (E \Rightarrow P) \;\ge\; P \qquad (P \in \mathrm{Sub}(W))
+</span> These satisfy the adjunction <span class="math inline">\mathcal{C}_E \dashv \mathcal{M}_E</span> (that is, <span class="math inline">K \land E \le P \iff K \le (E \Rightarrow P)</span>) for all <span class="math inline">K, P \in \mathrm{Sub}(W)</span>.</li>
+</ul></li>
+</ol>
+</section>
+<section id="theorem-11.4-open-subtopos-sheafification-of-del-public-announcements-and-proof-of-agm-belief-revision-postulates-k1k8-via-grove-spheres" class="level3">
+<h3 class="anchored" data-anchor-id="theorem-11.4-open-subtopos-sheafification-of-del-public-announcements-and-proof-of-agm-belief-revision-postulates-k1k8-via-grove-spheres">Theorem 11.4 (Open Subtopos Sheafification of DEL Public Announcements and Proof of AGM Belief Revision Postulates K*1–K*8 via Grove Spheres)</h3>
+<p>Under the setting of Definition 11.3, public announcements in Dynamic Epistemic Logic (DEL) and AGM belief revision theory (Alchourrón–Gärdenfors–Makinson 1985; Grove 1988) are categorically unified and proved as follows:</p>
+<ol type="1">
+<li><p><strong>Coincidence of the DEL Public Announcement Operator <span class="math inline">[!e]</span> with Open Lawvere–Tierney Sheafification (Arbitrary Heyting Topos)</strong>: Restricting the world space from <span class="math inline">W</span> to <span class="math inline">E</span> by a public announcement of evidence <span class="math inline">E = [\![e]\!]_W \rightarrowtail W</span> coincides with the sheafification functor <span class="math inline">F_E = i_E^*: \mathbf{Con}/W \to \mathrm{Sh}_{j_E^{\mathrm{open}}}(\mathbf{Con}/W) \simeq \mathbf{Con}/E</span> into the open subtopos determined by the open Lawvere–Tierney topology <span class="math inline">j_E^{\mathrm{open}} = \mathcal{M}_E = (E \Rightarrow -)</span>. Moreover, the public announcement modal formula <span class="math inline">[\![[!e]\varphi]\!]_W</span> pulled back to the original space <span class="math inline">\mathrm{Sub}(W)</span> has the following dual representation via the evidence implication monad <span class="math inline">\mathcal{M}_E</span> and the evidence restriction comonad <span class="math inline">\mathcal{C}_E</span>: <span class="math display">
+K \;\le\; \mathcal{M}_E([\![\varphi]\!]_W) = (E \Rightarrow [\![\varphi]\!]_W) \;\Longleftrightarrow\; \mathcal{C}_E(K) = K \land E \;\le\; [\![\varphi]\!]_W \;\Longleftrightarrow\; \varphi \;\in\; \mathrm{Th}\left(\mathcal{C}_E(\mathrm{Mod}(T))\right)
+</span> In particular, under semantic completeness <span class="math inline">\mathrm{Th}(\mathrm{Mod}(T')) = \mathrm{Cn}(T')</span>, the evidence restriction comonad <span class="math inline">\mathcal{C}_E</span> realises syntactic <strong>AGM belief expansion</strong> <span class="math inline">T + e := \mathrm{Cn}(T \cup \{e\})</span>: <span class="math display">
+\mathrm{Th}\left(\mathcal{C}_E(\mathrm{Mod}(T))\right) \;=\; \mathrm{Th}\left(\mathrm{Mod}(T) \land [\![e]\!]_W\right) \;=\; \mathrm{Th}\left(\mathrm{Mod}(T \cup \{e\})\right) \;=\; \mathrm{Cn}(T \cup \{e\}) \;=\; T + e
+</span></p></li>
+<li><p><strong>Boolean Subalgebra Property (B2) and Strong Completeness Assumption (B3) on the Booleanised Topos <span class="math inline">\mathcal{E}_{\neg\neg}</span>, and AGM Belief Revision <span class="math inline">T * e</span> via Grove Spheres (K*1–K*8)</strong>: Consider the subobject lattice <span class="math inline">\mathcal{B}_W := \mathrm{Sub}_{\mathcal{E}_{\neg\neg}}(1)</span> of the Booleanised topos <span class="math inline">\mathcal{E}_{\neg\neg} := \mathrm{Sh}_{j_{\neg\neg}}(\mathbf{Con}/W)</span> under the double-negation topology <span class="math inline">j_{\neg\neg}</span>. Suppose the following assumptions (B1)–(B3) hold:</p>
+<ul>
+<li><strong>(B1: Sound Interpretation)</strong>: An interpretation <span class="math inline">[\![\varphi]\!]_W \in \mathcal{B}_W</span> is given for each proposition <span class="math inline">\varphi \in \mathcal{L}</span> and is sound with respect to deductive closure <span class="math inline">\mathrm{Cn}</span> (<span class="math inline">\varphi \in \mathrm{Cn}(T) \implies \mathrm{Mod}(T) \le [\![\varphi]\!]_W</span>).</li>
+<li><strong>(B2: Boolean Subalgebra Property on the Booleanised Topos <span class="math inline">\mathcal{E}_{\neg\neg}</span>)</strong>: <span class="math inline">\mathcal{B}_W = \mathrm{Sub}_{\mathcal{E}_{\neg\neg}}(1)</span> forms a complete Boolean algebra, and the interpretation map <span class="math inline">[\![-]\!]_W: \mathcal{L} \to \mathcal{B}_W</span> maps the logical connectives (<span class="math inline">\land, \lor, \neg, \to</span>) to Boolean operations (yielding a Boolean-valued model for every consistent theory of classical logic).</li>
+<li><strong>(B3: Strong Completeness Assumption)</strong>: For every theory <span class="math inline">T \subseteq \mathcal{L}</span>, <span class="math inline">\mathrm{Th}(\mathrm{Mod}(T)) = \mathrm{Cn}(T)</span> holds; in particular, if <span class="math inline">e</span> is consistent (<span class="math inline">\neg e \notin \mathrm{Cn}(\emptyset)</span>), then <span class="math inline">[\![e]\!]_W &gt; 0_W</span> (for example, when <span class="math inline">\mathcal{B}_W</span> provides the Stone completion / complete Boolean algebra embedding of the Lindenbaum–Tarski Boolean algebra of <span class="math inline">\mathcal{L}</span>). For the current belief set <span class="math inline">T = \mathrm{Cn}(T)</span> (with model core <span class="math inline">K := \mathrm{Mod}(T) \in \mathcal{B}_W</span>), suppose that as an <strong>external parameter (additional structural data)</strong> we are given a nested family of subobjects <span class="math inline">\mathcal{S}_K = \{U_\alpha\}_{\alpha \in \Lambda}</span> in <span class="math inline">\mathcal{B}_W</span> (where <span class="math inline">(\Lambda, \le)</span> is a totally ordered index set with least element <span class="math inline">0 \in \Lambda</span>) satisfying the following five conditions (<strong>Grove’s System-of-Spheres Axioms</strong>: Grove 1988):</li>
+<li><strong>(S0: Galois Closure / Definability)</strong>: For all <span class="math inline">\alpha \in \Lambda</span>, <span class="math inline">\mathrm{Mod}(\mathrm{Th}(U_\alpha)) = U_\alpha</span> (corresponding to the closed-set condition on Stone space in Grove 1988).</li>
+<li><strong>(S1: Central Core)</strong>: The minimal sphere coincides with the current belief model core: <span class="math inline">U_0 = K</span> (when <span class="math inline">K = 0_W</span>, <span class="math inline">U_0</span> is taken to be the minimal non-empty sphere).</li>
+<li><strong>(S2: Nested Monotonicity)</strong>: <span class="math inline">\alpha \le \beta \implies U_\alpha \le U_\beta</span> in <span class="math inline">\mathcal{B}_W</span>.</li>
+<li><strong>(S3: Global Covering)</strong>: <span class="math inline">\bigvee_{\alpha \in \Lambda} U_\alpha = 1_W</span>.</li>
+<li><strong>(S4: Existence of a Minimal Consistent Sphere / Well-Foundedness)</strong>: For any non-empty evidence <span class="math inline">E = [\![e]\!]_W &gt; 0_W</span> (i.e., <span class="math inline">\neg e \notin \mathrm{Cn}(\emptyset)</span>), there exists a least index <span class="math inline">\alpha_{\min}(E) := \min\{\alpha \in \Lambda \mid U_\alpha \land E &gt; 0_W\} \in \Lambda</span> satisfying <span class="math inline">\mathcal{C}_E(U_\alpha) = U_\alpha \land E &gt; 0_W</span>.</li>
+</ul>
+<p>Then define the semantic revision operator <span class="math inline">K *_S E \in \mathcal{B}_W</span> and the syntactic <strong>AGM belief revision operator <span class="math inline">T * e \subseteq \mathcal{L}</span></strong> by evidence <span class="math inline">e \in \mathcal{L}</span> (<span class="math inline">E = [\![e]\!]_W</span>) as the <strong>application of the evidence restriction comonad <span class="math inline">\mathcal{C}_E</span></strong> to the minimal consistent sphere <span class="math inline">U_{\alpha_{\min}(E)}</span>: <span class="math display">
+K *_S E \;:=\; \begin{cases} \mathcal{C}_E\left(U_{\alpha_{\min}(E)}\right) = U_{\alpha_{\min}(E)} \land E &amp; (\text{if } E &gt; 0_W) \\ 0_W &amp; (\text{if } E = 0_W) \end{cases}, \qquad T * e \;:=\; \mathrm{Th}\left(K *_S [\![e]\!]_W\right)
+</span> Then <span class="math inline">T * e</span> satisfies <strong>all eight AGM belief revision postulates (K*1–K*8)</strong>:</p>
+<ul>
+<li><strong>(K*1: Closure)</strong>: <span class="math inline">T * e = \mathrm{Cn}(T * e)</span>.</li>
+<li><strong>(K*2: Success)</strong>: <span class="math inline">e \in T * e</span>.</li>
+<li><strong>(K*3: Inclusion / Subexpansion)</strong>: <span class="math inline">T * e \subseteq T + e</span>.</li>
+<li><strong>(K*4: Vacuity)</strong>: If <span class="math inline">\neg e \notin T</span>, then <span class="math inline">T + e \subseteq T * e</span> (hence <span class="math inline">T * e = T + e</span>).</li>
+<li><strong>(K*5: Consistency)</strong>: If <span class="math inline">e</span> is logically consistent (<span class="math inline">[\![e]\!]_W &gt; 0_W</span>), then <span class="math inline">T * e</span> is also consistent (<span class="math inline">T * e \neq \mathcal{L}</span>).</li>
+<li><strong>(K*6: Extensionality)</strong>: If <span class="math inline">\vdash e_1 \leftrightarrow e_2</span>, then <span class="math inline">T * e_1 = T * e_2</span>.</li>
+<li><strong>(K*7: Superexpansion)</strong>: <span class="math inline">T * (e_1 \land e_2) \subseteq (T * e_1) + e_2</span>.</li>
+<li><strong>(K*8: Subexpansion for Conjunction)</strong>: If <span class="math inline">\neg e_2 \notin T * e_1</span>, then <span class="math inline">(T * e_1) + e_2 \subseteq T * (e_1 \land e_2)</span>.</li>
+</ul></li>
+</ol>
+<p><strong>Proof</strong>: (1) follows immediately from Proposition 5.8(1) and Definition 11.3(1)–(2). (2) We verify each postulate K*1–K*8 in turn (setting <span class="math inline">E = [\![e]\!]_W, \, E_1 = [\![e_1]\!]_W, \, E_2 = [\![e_2]\!]_W \in \mathcal{B}_W</span>): * <strong>K*1</strong>: For any <span class="math inline">X \in \mathcal{B}_W</span>, <span class="math inline">\mathrm{Th}(X)</span> is closed under deduction, so <span class="math inline">\mathrm{Cn}(T * e) = T * e</span>. * <strong>K*2</strong>: When <span class="math inline">E &gt; 0_W</span>, <span class="math inline">K *_S E = U_{\alpha_{\min}(E)} \land E \le E = [\![e]\!]_W</span>, and when <span class="math inline">E = 0_W</span>, <span class="math inline">0_W \le E</span>; hence by Definition 11.3(1), <span class="math inline">e \in \mathrm{Th}(K *_S E) = T * e</span> always holds. * <strong>K*3, K*4</strong>: <span class="math inline">\neg e \notin T \iff K \not\le \neg E \iff K \land E &gt; 0_W</span> (by the properties of the Boolean algebra <span class="math inline">\mathcal{B}_W</span>). If <span class="math inline">K \land E &gt; 0_W</span> (<span class="math inline">\neg e \notin T</span>), then by (S1) <span class="math inline">U_0 = K</span>, the minimal consistent index is <span class="math inline">\alpha_{\min}(E) = 0</span>, and <span class="math inline">K *_S E = U_0 \land E = K \land E = \mathcal{C}_E(K)</span>. Hence by (1), <span class="math inline">T * e = \mathrm{Th}(K \land E) = T + e</span>, so K*3 and K*4 hold simultaneously. On the other hand, if <span class="math inline">K \land E = 0_W</span> (<span class="math inline">\neg e \in T</span>), then <span class="math inline">T + e = \mathcal{L}</span>, so <span class="math inline">T * e \subseteq \mathcal{L} = T + e</span> (K*3) holds trivially. * <strong>K*5</strong>: If <span class="math inline">e</span> is consistent, then by completeness <span class="math inline">E = [\![e]\!]_W &gt; 0_W</span>, and by (S4) <span class="math inline">K *_S E = U_{\alpha_{\min}(E)} \land E &gt; 0_W</span>, whence <span class="math inline">\bot \notin \mathrm{Th}(K *_S E) = T * e</span>. * <strong>K*6</strong>: If <span class="math inline">\vdash e_1 \leftrightarrow e_2</span>, then <span class="math inline">E_1 = [\![e_1]\!]_W = [\![e_2]\!]_W = E_2</span>, and since <span class="math inline">K *_S E_1</span> depends only on <span class="math inline">E_1</span>, we have <span class="math inline">T * e_1 = T * e_2</span>. * <strong>K*7, K*8</strong>: First, by (S0), <span class="math inline">K *_S E_1</span> is Galois-closed for every <span class="math inline">E_1 = [\![e_1]\!]_W</span>. Indeed, when <span class="math inline">E_1 &gt; 0_W</span>, <span class="math inline">K *_S E_1 = U_{\alpha_1} \land E_1 = \mathrm{Mod}(\mathrm{Th}(U_{\alpha_1})) \land \mathrm{Mod}(\{e_1\}) = \mathrm{Mod}(\mathrm{Th}(U_{\alpha_1}) \cup \{e_1\})</span>, and when <span class="math inline">E_1 = 0_W</span>, <span class="math inline">K *_S 0_W = 0_W = \mathrm{Mod}(\mathcal{L})</span>; thus by the Galois-connection identity <span class="math inline">\mathrm{Mod} \circ \mathrm{Th} \circ \mathrm{Mod} = \mathrm{Mod}</span>, <span class="math display">
+  \mathrm{Mod}(T * e_1) \;=\; \mathrm{Mod}\left(\mathrm{Th}(K *_S E_1)\right) \;=\; K *_S E_1
+  </span> holds, and by (1) we obtain <span class="math inline">(T * e_1) + e_2 = \mathrm{Th}(\mathrm{Mod}(T * e_1) \land E_2) = \mathrm{Th}((K *_S E_1) \land E_2)</span>. When <span class="math inline">E_1 \land E_2 = 0_W</span>, since <span class="math inline">(K *_S E_1) \land E_2 \le E_1 \land E_2 = 0_W</span>, we have <span class="math inline">(T * e_1) + e_2 = \mathrm{Th}(0_W) = \mathcal{L}</span>, so K*7 holds trivially (and the premise <span class="math inline">\neg e_2 \notin T * e_1</span> of K*8 also fails). Next, suppose <span class="math inline">E_1 \land E_2 &gt; 0_W</span>, and set <span class="math inline">\alpha_1 := \alpha_{\min}(E_1), \, \alpha_{12} := \alpha_{\min}(E_1 \land E_2)</span>. Since <span class="math inline">U_{\alpha_{12}} \land E_1 \ge U_{\alpha_{12}} \land E_1 \land E_2 &gt; 0_W</span>, minimality of <span class="math inline">\alpha_1</span> gives <span class="math inline">\alpha_1 \le \alpha_{12}</span>, and hence <span class="math inline">U_{\alpha_1} \le U_{\alpha_{12}}</span> by (S2). Therefore <span class="math inline">(K *_S E_1) \land E_2 = U_{\alpha_1} \land E_1 \land E_2 \le U_{\alpha_{12}} \land E_1 \land E_2 = K *_S (E_1 \land E_2)</span>. Applying the contravariant functor <span class="math inline">\mathrm{Th}</span> reverses the inclusion, giving <span class="math display">
+  T * (e_1 \land e_2) \;=\; \mathrm{Th}\left(K *_S (E_1 \land E_2)\right) \;\subseteq\; \mathrm{Th}\left((K *_S E_1) \land E_2\right) \;=\; (T * e_1) + e_2
+  </span> so <strong>K*7</strong> holds. Furthermore, when the hypothesis <span class="math inline">\neg e_2 \notin T * e_1</span> of K*8 holds, by <span class="math inline">\mathrm{Mod}(T * e_1) = K *_S E_1</span> and the properties of the Boolean algebra <span class="math inline">\mathcal{B}_W</span>, we have <span class="math inline">(K *_S E_1) \land E_2 = U_{\alpha_1} \land (E_1 \land E_2) &gt; 0_W</span>, whence minimality of <span class="math inline">\alpha_{12}</span> yields <span class="math inline">\alpha_{12} \le \alpha_1</span>, and antisymmetry gives <span class="math inline">\alpha_1 = \alpha_{12}</span>, i.e., <span class="math inline">U_{\alpha_1} = U_{\alpha_{12}}</span>. Consequently <span class="math inline">(K *_S E_1) \land E_2 = K *_S (E_1 \land E_2)</span>, and applying <span class="math inline">\mathrm{Th}</span> to both sides yields <span class="math inline">(T * e_1) + e_2 = T * (e_1 \land e_2)</span> (<strong>K*8</strong>). <span class="math inline">\square</span></p>
+</section>
+<section id="theorem-11.5-terminal-coalgebra-representation-of-common-knowledge-intuitionistic-avoidance-of-fitchs-knowability-paradox-and-the-mathbf3-mathbfset-countermodel" class="level3">
+<h3 class="anchored" data-anchor-id="theorem-11.5-terminal-coalgebra-representation-of-common-knowledge-intuitionistic-avoidance-of-fitchs-knowability-paradox-and-the-mathbf3-mathbfset-countermodel">Theorem 11.5 (Terminal Coalgebra Representation of Common Knowledge, Intuitionistic Avoidance of Fitch’s Knowability Paradox, and the <span class="math inline">[\mathbf{3}, \mathbf{Set}]</span> Countermodel)</h3>
+<p>For epistemic modal operators on the subobject lattice (complete Heyting algebra) <span class="math inline">\mathrm{Sub}(W)</span> of a context object <span class="math inline">W \in \mathrm{Ob}(\mathbf{Con})</span>, the following two theorems hold:</p>
+<ol type="1">
+<li><p><strong>Terminal Coalgebra Representation of Common Knowledge</strong>: When each epistemic operator <span class="math inline">K_i: \mathrm{Sub}(W) \to \mathrm{Sub}(W)</span> (the S4 interior comonad of Chapter 5, Proposition 5.8(2)) for a finite or infinite set of agents <span class="math inline">\mathcal{I}</span> preserves small infima (arbitrary meets <span class="math inline">\bigwedge</span>), set the everybody-knows operator <span class="math inline">E_{\mathcal{I}}(X) := \bigwedge_{i \in \mathcal{I}} K_i(X)</span>. For any proposition <span class="math inline">A \in \mathrm{Sub}(W)</span>, the monotone endofunctor on the poset category <span class="math inline">\mathrm{Sub}(W)</span>, <span class="math display">
+F_A^{\mathrm{CK}}(X) \;:=\; A \land \bigwedge_{i \in \mathcal{I}} K_i(X) \;=\; A \land E_{\mathcal{I}}(X) \;:\; \mathrm{Sub}(W) \longrightarrow \mathrm{Sub}(W)
+</span> preserves all <strong>infima of non-empty families</strong> (in particular, <span class="math inline">\omega^{\mathrm{op}}</span>-inverse chains), and therefore its terminal coalgebra (greatest fixed point) is uniquely given as the <span class="math inline">\omega^{\mathrm{op}}</span>-inverse chain limit from the terminal object <span class="math inline">1_W</span> (Knaster–Tarski greatest fixed point): <span class="math display">
+\mathrm{CK}_{\mathcal{I}}(A) \;=\; \nu F_A^{\mathrm{CK}} \;=\; \bigwedge_{n &lt; \omega} \left(F_A^{\mathrm{CK}}\right)^n(1_W) \;=\; \bigwedge_{n = 0}^{\infty} E_{\mathcal{I}}^n(A)
+</span></p></li>
+<li><p><strong>Internal Double-Negation Knowability Principle and Separation from Omniscience (the <span class="math inline">[\mathbf{3}, \mathbf{Set}]</span> Countermodel)</strong>: For an epistemic operator <span class="math inline">K: \mathrm{Sub}(W) \to \mathrm{Sub}(W)</span> satisfying factivity (axiom T: <span class="math inline">K(Q) \le Q</span>) and conjunction preservation (<span class="math inline">K(P \land Q) = K(P) \land K(Q)</span>):</p>
+<ul>
+<li><strong>(a) Unknowability of Unknown Truths</strong>: For any proposition <span class="math inline">P \in \mathrm{Sub}(W)</span>, for <span class="math inline">Q := P \land \neg K(P)</span>, factivity <span class="math inline">K(\neg K(P)) \le \neg K(P)</span> gives <span class="math display">
+K(Q) \;=\; K(P) \land K(\neg K(P)) \;\le\; K(P) \land \neg K(P) \;=\; 0_W
+</span> and therefore <span class="math inline">K(Q) = 0_W</span>.</li>
+<li><strong>(b) Consequence of the Internal Double-Negation Knowability Principle</strong>: Assuming internal double-negation knowability <span class="math inline">Q \le \neg\neg K(Q)</span> (holding for all <span class="math inline">Q \in \mathrm{Sub}(W)</span>), <span class="math inline">K(Q) = 0_W</span> from (a) above implies <span class="math inline">P \land \neg K(P) = Q \le \neg\neg 0_W = 0_W</span>, and hence by the adjunction in a complete Heyting algebra, <span class="math display">
+P \;\le\; \left(\neg K(P) \Rightarrow 0_W\right) \;=\; \neg\neg K(P)
+</span> is derived (Williamson 1988).</li>
+<li><strong>(c) Failure of Omniscience <span class="math inline">P \le K(P)</span> and the <span class="math inline">[\mathbf{3}, \mathbf{Set}]</span> Countermodel</strong>: Consider the normal S4 operator on the <span class="math inline">4</span>-element chain <span class="math inline">\mathrm{Sub}(1) = \{0 &lt; U_2 &lt; U_1 &lt; 1\}</span> (where <span class="math inline">U_2 = \{t_2\}, \, U_1 = \{t_1, t_2\}, \, 1 = \{t_0, t_1, t_2\}</span>) in the non-Boolean topos <span class="math inline">[\mathbf{3}, \mathbf{Set}]</span> defined by <span class="math display">K(1) = 1, \qquad K(U_1) = K(U_2) = U_2, \qquad K(0) = 0</span> Then <span class="math inline">K</span> satisfies all of factivity, conjunction preservation (as well as <span class="math inline">K(1)=1</span> and idempotence <span class="math inline">K(K(X))=K(X)</span>), and every proposition <span class="math inline">Q \in \mathrm{Sub}(1)</span> satisfies <span class="math inline">Q \le \neg\neg K(Q)</span> (if <span class="math inline">Q = 0</span> then <span class="math inline">0 \le 0</span>; if <span class="math inline">Q &gt; 0</span> then <span class="math inline">K(Q) \ge U_2 &gt; 0</span>, so <span class="math inline">\neg\neg K(Q) = 1 \ge Q</span>), whereas <span class="math inline">K(U_1) = U_2 &lt; U_1</span>, so omniscience <span class="math inline">P \le K(P)</span> does not hold. <span class="math inline">\square</span></li>
+</ul></li>
+</ol>
+<blockquote class="blockquote">
+<p><strong>Remark 11.5-A (Stone Space Property and Double-Negation Density)</strong> The validity of AGM revision in Theorem 11.4(2) requires reduction to a Boolean algebra (the double-negation topology <span class="math inline">j_{\neg\neg}</span>) together with the minimal-consistent-sphere existence condition (well-foundedness) of the Grove system of spheres <span class="math inline">\mathcal{S}_K</span> supplied as an external parameter. By contrast, the avoidance of Fitch’s paradox in Theorem 11.5 is obtained from the truth-value divergence of double negation (<span class="math inline">\neg\neg K(P) &gt; K(P)</span>) in the Heyting internal logic of the topos.</p>
+</blockquote>
+<blockquote class="blockquote">
+<p><strong>Remark 11.5-B (Dynamic Belief Revision and the Intuitionistic Reconciliation of Knowability)</strong> Under classical logic, the derivation of the consequence “if every truth is knowable, then every truth is already known” (Fitch’s paradox) relies on double-negation elimination (the law of excluded middle) in classical logic. In a constructive topos, internal double-negation knowability means only that “refutation is impossible (<span class="math inline">\neg\neg K(P)</span>)” and does not force verification to be already completed (<span class="math inline">K(P)</span>). Therefore, the existence of unverified truths and double-negation knowability coexist without contradiction.</p>
+</blockquote>
+<hr>
+</section>
+</section>
+<section id="canonical-map-from-the-isbell-envelope-to-kantorovich-feasible-pairs-and-bayesianjeffrey-updating-via-the-giry-monad-and-kl-information-projection" class="level2">
+<h2 class="anchored" data-anchor-id="canonical-map-from-the-isbell-envelope-to-kantorovich-feasible-pairs-and-bayesianjeffrey-updating-via-the-giry-monad-and-kl-information-projection">11.4 Canonical Map from the Isbell Envelope to Kantorovich Feasible Pairs, and Bayesian/Jeffrey Updating via the Giry Monad and KL Information Projection</h2>
+<p>In this section, we: (1) refrain from directly identifying the general <span class="math inline">\bar{\mathbb{R}}_+</span>-enriched Isbell envelope (<span class="math inline">\varphi(x) + \psi(y) \ge d_X(x, y)</span>) with Kantorovich–Rubinstein duality, and instead formulate an independent lemma constructing Kantorovich potential pairs from Isbell conjugate potential pairs via generalised Kantorovich dual constraints and <span class="math inline">1</span>-Lipschitz functions (Lemma 11.6); and (2) fix the setting of the Giry monad to the category <span class="math inline">\mathbf{Meas}</span> of standard Borel spaces, proving Bayesian updating and Jeffrey updating under the inheritance of absolute continuity (<span class="math inline">Q \ll P</span> and <span class="math inline">Q(E)=1 \implies Q \ll P_E</span>) and the assumption of a countable measurable partition (Theorem 11.7).</p>
+<section id="lemma-11.6-relationship-between-barmathbbr_-enriched-isbell-duality-and-kantorovichrubinstein-duality-via-the-space-of-1-lipschitz-functions" class="level3">
+<h3 class="anchored" data-anchor-id="lemma-11.6-relationship-between-barmathbbr_-enriched-isbell-duality-and-kantorovichrubinstein-duality-via-the-space-of-1-lipschitz-functions">Lemma 11.6 (Relationship between <span class="math inline">\bar{\mathbb{R}}_+</span>-Enriched Isbell Duality and Kantorovich–Rubinstein Duality via the Space of 1-Lipschitz Functions)</h3>
+<ol type="1">
+<li><p><strong>Isbell Conjugate Pairs and Difference Constraints in a General Lawvere Metric Space</strong>: An Isbell conjugate pair <span class="math inline">(\varphi, \psi)</span> (<span class="math inline">\varphi, \psi: W \to [0, \infty]</span>) in <span class="math inline">(W, d)</span> satisfies the superadditive constraint <span class="math inline">\varphi(x) + \psi(y) \ge d(x, y)</span> of Proposition 4.4 in Chapter 4. Precisely when both <span class="math inline">\varphi</span> and <span class="math inline">\psi</span> take finite values in <span class="math inline">[0, \infty)</span>, the real-valued function pair <span class="math inline">u(x) := -\varphi(x), \, v(y) := \psi(y)</span> yields the difference constraint <span class="math display">v(y) - u(x) \;\ge\; d(x, y) \qquad (\forall x, y \in W)</span> (when extended non-negative real values are permitted, the original superadditive constraint <span class="math inline">\varphi(x) + \psi(y) \ge d(x, y)</span> is retained as is).</p></li>
+<li><p><strong>Finite-Valued Isbell Components and KR Duality in a Symmetric Polish Metric Space</strong>: For a non-empty symmetric Polish metric space <span class="math inline">(W, d)</span> (finite-valued metric, basepoint <span class="math inline">x_0 \in W</span>) and the space of Borel probability measures with finite first moment <span class="math inline">\mathcal{P}_1(W) := \{\mu \in \mathcal{P}(W) \mid \int_W d(w, x_0)\, d\mu(w) &lt; \infty\}</span>:</p>
+<ul>
+<li><strong>(a)</strong> An Isbell fixed point <span class="math inline">(\varphi, \psi) \in \mathrm{Ob}(\mathcal{I}(W))</span> satisfies <span class="math inline">\varphi = \mathrm{Spec}(\psi), \, \psi = \mathcal{O}(\varphi)</span>. Every element <span class="math inline">\varphi(x) = \sup_{y \in W} \max(0, d(x, y) - \psi(y))</span> of the space <span class="math inline">\mathcal{I}_{\mathrm{fin}}(W)</span> of finite-valued first components is a non-negative <span class="math inline">1</span>-Lipschitz function, so <span class="math inline">\mathcal{I}_{\mathrm{fin}}(W) \subseteq \mathrm{Lip}_1(W, [0, \infty))</span>.</li>
+<li><strong>(b)</strong> The image <span class="math inline">\Theta_{x_0}(\mathcal{I}_{\mathrm{fin}}(W))</span> of the basepoint-normalisation map <span class="math inline">\Theta_{x_0}: \mathcal{I}_{\mathrm{fin}}(W) \to \mathrm{Lip}_{1, x_0}(W, \mathbb{R}), \, \Theta_{x_0}(\varphi)(x) := \varphi(x) - \varphi(x_0)</span> (where <span class="math inline">\mathrm{Lip}_{1, x_0}(W, \mathbb{R}) := \{f: W \to \mathbb{R} \mid \forall x, y.\, |f(x) - f(y)| \le d(x, y) \land f(x_0) = 0\}</span>) is a subset of the basepoint-normalised <span class="math inline">1</span>-Lipschitz functions that are bounded below. On an unbounded space, <span class="math inline">f(x) := -d(x, x_0) \in \mathrm{Lip}_{1, x_0}(W, \mathbb{R})</span> is unbounded below, so <span class="math inline">\Theta_{x_0}</span> is not surjective in general.</li>
+<li><strong>(c)</strong> For any pair of probability measures <span class="math inline">P, Q \in \mathcal{P}_1(W)</span>, by the Kantorovich–Rubinstein duality theorem (Villani, <em>Optimal Transport: Old and New</em>, 2009, Theorem 5.10 &amp; Particular Case 5.16) and the inclusion <span class="math inline">\Theta_{x_0}(\mathcal{I}_{\mathrm{fin}}(W)) \subseteq \mathrm{Lip}_{1, x_0}(W, \mathbb{R})</span>, <span class="math display">W_1(P, Q) \;=\; \sup_{f \in \mathrm{Lip}_{1, x_0}(W, \mathbb{R})} \left(\int_W f\, dP - \int_W f\, dQ\right) \;\ge\; \sup_{\varphi \in \mathcal{I}_{\mathrm{fin}}(W)} \left(\int_W \Theta_{x_0}(\varphi)\, dP - \int_W \Theta_{x_0}(\varphi)\, dQ\right)</span> holds; thus the supremum restricted to the image of finite-valued Isbell components gives a lower bound for <span class="math inline">W_1(P, Q)</span> (since it does not cover the full potential space in general, equality is not guaranteed).</li>
+</ul></li>
+</ol>
+<p><strong>Proof</strong>: (1) When <span class="math inline">\varphi, \psi</span> take finite values in <span class="math inline">[0, \infty)</span>, transposing <span class="math inline">\varphi(x)</span> in <span class="math inline">\varphi(x) + \psi(y) \ge d(x, y)</span> immediately yields <span class="math inline">v(y) - u(x) = \psi(y) + \varphi(x) \ge d(x, y)</span> (when <span class="math inline">\infty</span> is allowed, we keep the superadditive constraint to avoid <span class="math inline">\infty - \infty</span>). (2) <strong>(a)</strong> For each <span class="math inline">y \in W</span>, <span class="math inline">x \mapsto \max(0, d(x, y) - \psi(y))</span> is a non-negative <span class="math inline">1</span>-Lipschitz function, and the pointwise supremum preserves non-negative <span class="math inline">1</span>-Lipschitzness whenever it is finite-valued, so <span class="math inline">\mathcal{I}_{\mathrm{fin}}(W) \subseteq \mathrm{Lip}_1(W, [0, \infty))</span>. <strong>(b)</strong> For any <span class="math inline">\varphi \in \mathcal{I}_{\mathrm{fin}}(W)</span>, <span class="math inline">\varphi \ge 0</span> implies <span class="math inline">\Theta_{x_0}(\varphi)(x) = \varphi(x) - \varphi(x_0) \ge -\varphi(x_0)</span> (bounded below), and <span class="math inline">|\Theta_{x_0}(\varphi)(x) - \Theta_{x_0}(\varphi)(y)| = |\varphi(x) - \varphi(y)| \le d(x, y)</span> with <span class="math inline">\Theta_{x_0}(\varphi)(x_0) = 0</span>. Conversely, on an unbounded space, <span class="math inline">f(x) := -d(x, x_0) \in \mathrm{Lip}_{1, x_0}(W, \mathbb{R})</span> is unbounded below and therefore does not lie in the image. <strong>(c)</strong> Since <span class="math inline">f \in \mathrm{Lip}_{1, x_0}(W, \mathbb{R})</span> satisfies <span class="math inline">|f(x)| \le d(x, x_0)</span>, it is <span class="math inline">L^1</span>-integrable with respect to <span class="math inline">P, Q \in \mathcal{P}_1(W)</span>; the desired inequality then follows from the equality <span class="math inline">W_1(P, Q) = \sup_{f \in \mathrm{Lip}_{1, x_0}(W, \mathbb{R})} (\int_W f\, dP - \int_W f\, dQ)</span> of Villani (2009, Theorem 5.10 &amp; Particular Case 5.16) together with the inclusion <span class="math inline">\Theta_{x_0}(\mathcal{I}_{\mathrm{fin}}(W)) \subseteq \mathrm{Lip}_{1, x_0}(W, \mathbb{R})</span>. <span class="math inline">\square</span></p>
+</section>
+<section id="theorem-11.7-derivation-of-bayesian-updating-and-jeffrey-updating-via-the-giry-monad-and-kl-information-projection-on-standard-borel-spaces-mathbfmeas" class="level3">
+<h3 class="anchored" data-anchor-id="theorem-11.7-derivation-of-bayesian-updating-and-jeffrey-updating-via-the-giry-monad-and-kl-information-projection-on-standard-borel-spaces-mathbfmeas">Theorem 11.7 (Derivation of Bayesian Updating and Jeffrey Updating via the Giry Monad and KL Information Projection on Standard Borel Spaces <span class="math inline">\mathbf{Meas}</span>)</h3>
+<p>Consider the <strong>Giry probability monad</strong> <span class="math inline">(\mathcal{G}, \delta, \mu^{\mathcal{G}})</span> (Giry 1982) defined on the category <span class="math inline">\mathbf{Meas}</span> of measurable spaces and measurable maps (in particular, standard Borel spaces), where <span class="math inline">\mathcal{G}(W)</span> is the space of all probability measures on a measurable space <span class="math inline">(W, \Sigma_W)</span>, the unit <span class="math inline">\delta_W: W \to \mathcal{G}(W)</span> is the Dirac measure <span class="math inline">w \mapsto \delta_w</span>, and the multiplication <span class="math inline">\mu_W^{\mathcal{G}}: \mathcal{G}(\mathcal{G}(W)) \to \mathcal{G}(W)</span> is the integral average <span class="math inline">\mu_W^{\mathcal{G}}(\Phi)(A) := \int_{\mathcal{G}(W)} Q(A)\, d\Phi(Q)</span>. For a prior probability measure <span class="math inline">P \in \mathcal{G}(W)</span>, the following two probabilistic belief-updating theorems hold:</p>
+<ol type="1">
+<li><p><strong>Normalisation of the Evidence Restriction Comonad <span class="math inline">\mathcal{C}_E</span> and Unique Derivation of Bayesian Conditioning via KL Information Projection</strong>: Suppose a measurable evidence event <span class="math inline">E \in \Sigma_W</span> has positive prior probability <span class="math inline">P(E) &gt; 0</span>. Define the probability measure <span class="math inline">P_E</span> obtained by normalising the restricted measure <span class="math inline">P(\mathcal{C}_E(A)) = P(A \cap E)</span>—applying the evidence restriction comonad <span class="math inline">\mathcal{C}_E(A) = A \cap E</span> of Chapter 5, Definition 5.1 and Chapter 11, Definition 11.3 to <span class="math inline">P</span>—by the restricted mass of the whole space <span class="math inline">P(\mathcal{C}_E(W)) = P(E) &gt; 0</span>: <span class="math display">
+P_E(A) \;:=\; \frac{P(\mathcal{C}_E(A))}{P(\mathcal{C}_E(W))} \;=\; \frac{P(A \cap E)}{P(E)} \;=\; P(A \mid E) \qquad (A \in \Sigma_W)
+</span> Let <span class="math inline">\mathcal{G}_E(W) := \{Q \in \mathcal{G}(W) \mid Q(E) = 1 \text{ and } Q \ll P\}</span> be the convex set of all probability measures that satisfy the evidence <span class="math inline">E</span> with probability <span class="math inline">1</span> and are absolutely continuous with respect to the prior <span class="math inline">P</span> (<span class="math inline">Q \ll P</span>). Then every <span class="math inline">Q \in \mathcal{G}_E(W)</span> is also absolutely continuous with respect to <span class="math inline">P_E</span> (<span class="math inline">Q \ll P_E</span>), and the following Pythagorean decomposition identity holds for the Kullback–Leibler divergence <span class="math inline">D_{\mathrm{KL}}(Q \parallel P) := \int_W \ln\left(\frac{dQ}{dP}\right) dQ \in [0, \infty]</span>: <span class="math display">
+D_{\mathrm{KL}}(Q \parallel P) \;=\; D_{\mathrm{KL}}(Q \parallel P_E) \;-\; \ln P(E) \qquad (\forall Q \in \mathcal{G}_E(W))
+</span> Therefore, by Gibbs’s inequality (<span class="math inline">D_{\mathrm{KL}}(Q \parallel P_E) \ge 0</span>, with equality if and only if <span class="math inline">Q = P_E</span>), the Bayesian posterior distribution <span class="math inline">P_E = P(- \mid E)</span> is derived as the <strong>unique information-geometric projection (I-Projection: Csiszár 1975)</strong> minimising the KL divergence (meso-regime update cost) from the prior <span class="math inline">P</span> under the evidence constraint <span class="math inline">\mathcal{G}_E(W)</span>: <span class="math display">
+P_E \;=\; \underset{Q \in \mathcal{G}_E(W)}{\mathrm{arg\,min}}\; D_{\mathrm{KL}}(Q \parallel P), \qquad \min_{Q \in \mathcal{G}_E(W)} D_{\mathrm{KL}}(Q \parallel P) \;=\; -\ln P(E) \;&gt;\; 0 \quad (\text{for } P(E) &lt; 1)
+</span></p></li>
+<li><p><strong>Derivation of Jeffrey Conditioning (Soft Evidence Update) via Giry Monad Multiplication <span class="math inline">\mu_W^{\mathcal{G}}</span> and KL Projection</strong>: Given a finite or countable measurable partition <span class="math inline">\{E_k\}_{k \in K}</span> of <span class="math inline">W</span> (<span class="math inline">\bigsqcup_{k \in K} E_k = W, \; P(E_k) &gt; 0</span> for all <span class="math inline">k \in K</span>), suppose a new marginal probability distribution <span class="math inline">q = (q_k)_{k \in K} \in \mathcal{G}(K)</span> (<span class="math inline">\sum_{k \in K} q_k = 1, \; q_k \ge 0</span>, and <span class="math inline">\sum_{k \in K} q_k \ln(q_k / P(E_k)) &lt; \infty</span>) is provided as soft evidence. Define the Kleisli morphism (Markov kernel) <span class="math inline">\kappa_P: K \to \mathcal{G}(W)</span> from the index set <span class="math inline">K</span> to <span class="math inline">\mathcal{G}(W)</span> by <span class="math inline">k \mapsto P_{E_k} = P(- \mid E_k)</span>. Applying the Kleisli extension <span class="math inline">\mu_W^{\mathcal{G}} \circ \mathcal{G}(\kappa_P): \mathcal{G}(K) \to \mathcal{G}(W)</span> of the Giry monad to the distribution <span class="math inline">q \in \mathcal{G}(K)</span> yields <strong>Jeffrey’s probability updating formula (Jeffrey 1965)</strong>: <span class="math display">
+P_q^{\mathrm{Jef}}(A) \;:=\; \left(\mu_W^{\mathcal{G}} \circ \mathcal{G}(\kappa_P)\right)(q)(A) \;=\; \sum_{k \in K} q_k \, P(A \mid E_k) \qquad (A \in \Sigma_W)
+</span> (where terms with <span class="math inline">q_k = 0</span> are taken as <span class="math inline">0</span>, and below we sum over <span class="math inline">K_+ := \{k \in K \mid q_k &gt; 0\}</span>). This <span class="math inline">P_q^{\mathrm{Jef}}</span> is the unique measure minimising the KL divergence <span class="math inline">D_{\mathrm{KL}}(Q \parallel P)</span> over the marginal-constraint set <span class="math inline">\mathcal{G}_q(W) := \{Q \in \mathcal{G}(W) \mid Q \ll P \text{ and } \forall k \in K, \, Q(E_k) = q_k\}</span>: <span class="math display">
+D_{\mathrm{KL}}(Q \parallel P) \;=\; D_{\mathrm{KL}}\left(Q \parallel P_q^{\mathrm{Jef}}\right) \;+\; \sum_{k \in K_+} q_k \ln\frac{q_k}{P(E_k)}, \qquad P_q^{\mathrm{Jef}} \;=\; \underset{Q \in \mathcal{G}_q(W)}{\mathrm{arg\,min}}\; D_{\mathrm{KL}}(Q \parallel P)
+</span></p></li>
+</ol>
+<p><strong>Proof</strong>: 1. <strong>(Verification of absolute continuity <span class="math inline">Q \ll P_E</span>)</strong>: Let <span class="math inline">Q \in \mathcal{G}_E(W)</span> and suppose <span class="math inline">P_E(A) = 0</span> for some <span class="math inline">A \in \Sigma_W</span>. Since <span class="math inline">P_E(A) = P(A \cap E)/P(E) = 0</span> and <span class="math inline">P(E) &gt; 0</span>, we have <span class="math inline">P(A \cap E) = 0</span>. By the assumption <span class="math inline">Q \ll P</span>, we get <span class="math inline">Q(A \cap E) = 0</span>; moreover, since <span class="math inline">Q(E) = 1</span>, i.e., <span class="math inline">Q(W \setminus E) = 0</span>, we have <span class="math inline">Q(A) = Q(A \cap E) + Q(A \setminus E) = 0 + 0 = 0</span>. Hence <span class="math inline">Q \ll P_E</span>. <strong>(KL decomposition)</strong>: On <span class="math inline">E</span> we have <span class="math inline">\frac{dP_E}{dP} = \frac{1}{P(E)}</span>, so by the chain rule for Radon–Nikodym derivatives, <span class="math inline">\frac{dQ}{dP} = \frac{dQ}{dP_E} \frac{dP_E}{dP} = \frac{1}{P(E)} \frac{dQ}{dP_E}</span> holds <span class="math inline">Q</span>-almost everywhere (on <span class="math inline">E</span>, since <span class="math inline">Q(E)=1</span>). Therefore, <span class="math display">
+   D_{\mathrm{KL}}(Q \parallel P) = \int_E \ln\left(\frac{1}{P(E)} \frac{dQ}{dP_E}\right) dQ = \int_E \ln\left(\frac{dQ}{dP_E}\right) dQ - \ln P(E) \int_E dQ = D_{\mathrm{KL}}(Q \parallel P_E) - \ln P(E)
+   </span> and uniqueness of the minimizer follows from <span class="math inline">D_{\mathrm{KL}}(Q \parallel P_E) \ge 0</span> (with equality only when <span class="math inline">Q = P_E</span>). 2. <strong>(Verification of absolute continuity <span class="math inline">Q \ll P_q^{\mathrm{Jef}}</span>)</strong>: For any <span class="math inline">Q \in \mathcal{G}_q(W)</span> and <span class="math inline">A \in \Sigma_W</span>, suppose <span class="math inline">P_q^{\mathrm{Jef}}(A) = \sum_{k \in K_+} q_k \frac{P(A \cap E_k)}{P(E_k)} = 0</span>. Since <span class="math inline">q_k &gt; 0</span> and <span class="math inline">P(E_k) &gt; 0</span> for every <span class="math inline">k \in K_+</span>, we have <span class="math inline">P(A \cap E_k) = 0</span> for all <span class="math inline">k \in K_+</span>, and hence <span class="math inline">Q(A \cap E_k) = 0</span> by <span class="math inline">Q \ll P</span>. For <span class="math inline">k \notin K_+</span>, <span class="math inline">Q(E_k) = q_k = 0</span> implies <span class="math inline">Q(A \cap E_k) = 0</span>; by countable additivity, <span class="math inline">Q(A) = \sum_{k \in K} Q(A \cap E_k) = 0</span>, so <span class="math inline">Q \ll P_q^{\mathrm{Jef}}</span>. <strong>(Radon–Nikodym chain rule and absolute convergence / decomposition for countable partitions)</strong>: On each <span class="math inline">E_k</span> (<span class="math inline">k \in K_+</span>), <span class="math inline">\frac{dP_q^{\mathrm{Jef}}}{dP} = \frac{q_k}{P(E_k)} &gt; 0</span>, so by the chain rule, <span class="math inline">\frac{dQ}{dP} = \frac{q_k}{P(E_k)} \frac{dQ}{dP_q^{\mathrm{Jef}}}</span> holds <span class="math inline">Q</span>-almost everywhere on <span class="math inline">E_k</span>. Applying Gibbs’s pointwise inequality <span class="math inline">t \ln t - t + 1 \ge 0</span> (<span class="math inline">t &gt; 0</span>, with <span class="math inline">0 \ln 0 := 0</span>) to <span class="math inline">t_k := \frac{q_k}{P(E_k)}</span> gives <span class="math inline">b_k := q_k \ln\frac{q_k}{P(E_k)} \ge q_k - P(E_k)</span>, so the negative part satisfies <span class="math inline">b_k^- := \max(0, -b_k) \le P(E_k)</span>, yielding <span class="math inline">\sum_{k \in K_+} b_k^- \le \sum_{k \in K_+} P(E_k) \le 1 &lt; \infty</span>. Combined with the assumption <span class="math inline">\sum_{k \in K_+} b_k &lt; \infty</span>, the series <span class="math inline">\sum_{k \in K_+} b_k</span> converges absolutely (to a finite value). Similarly, applying the pointwise inequality to <span class="math inline">f := \frac{dQ}{dP_q^{\mathrm{Jef}}}</span> (and <span class="math inline">g := \frac{dQ}{dP}</span>) yields <span class="math inline">\int_W (\ln f)^- dQ = \int_W (f \ln f)^- dP_q^{\mathrm{Jef}} \le 1 &lt; \infty</span> (<span class="math inline">\int_W (\ln g)^- dQ \le 1 &lt; \infty</span>), and for each <span class="math inline">k \in K_+</span>, <span class="math inline">a_k := \int_{E_k} \ln f \, dQ \ge \int_{E_k} (f - 1) \, dP_q^{\mathrm{Jef}} = Q(E_k) - P_q^{\mathrm{Jef}}(E_k) = 0</span>. Consequently, even for a countably infinite partition <span class="math inline">K</span>, no <span class="math inline">\infty - \infty</span> occurs, and splitting the sum and integral over the whole space <span class="math inline">W = \bigsqcup_{k \in K} E_k</span> is justified (for <span class="math inline">k \notin K_+</span>, <span class="math inline">Q(E_k) = 0</span> so the contribution is <span class="math inline">0</span>): <span class="math display">
+   D_{\mathrm{KL}}(Q \parallel P) = \sum_{k \in K_+} \int_{E_k} \ln\left(\frac{q_k}{P(E_k)} \frac{dQ}{dP_q^{\mathrm{Jef}}}\right) dQ = \sum_{k \in K_+} (a_k + b_k) = D_{\mathrm{KL}}\left(Q \parallel P_q^{\mathrm{Jef}}\right) + \sum_{k \in K_+} q_k \ln\frac{q_k}{P(E_k)}
+   </span> Hence, by <span class="math inline">D_{\mathrm{KL}}(Q \parallel P_q^{\mathrm{Jef}}) \ge 0</span> (with equality only when <span class="math inline">Q = P_q^{\mathrm{Jef}}</span>), the divergence is uniquely minimised at <span class="math inline">Q = P_q^{\mathrm{Jef}}</span>. <span class="math inline">\square</span></p>
+<blockquote class="blockquote">
+<p><strong>Remark 11.7-A (External <span class="math inline">\mathbf{Meas}</span> and Internal Probability Theory in a Topos)</strong> The Giry monad <span class="math inline">\mathcal{G}</span> and the Radon–Nikodym theorem in Theorem 11.7 are formulated on the category <span class="math inline">\mathbf{Meas}</span> of standard Borel spaces. Directly internalising measure theory and the Giry monad inside a general Grothendieck topos <span class="math inline">\mathbf{Con}</span> requires either internal measures on internal locale representations of locally compact spaces (Vickers 2008; Jackson 2006) or conditional independence structures on presheaf toposes indexed by sample spaces (Simpson 2017; Markov categories of Fritz 2020), which connects to the open problems in Chapter 12.</p>
+</blockquote>
+<blockquote class="blockquote">
+<p><strong>Remark 11.7-B (Comparison of Probabilistic Learning and Ordinal Revision)</strong> Theorem 11.7 shows that Bayesian updating and Jeffrey updating are characterised as the unique I-projection minimising the KL divergence (information-geometric cost) from the prior distribution under new evidence constraints. On the other hand, qualitative AGM belief revision (Theorem 11.4(2)) is defined via ordinal minimal-sphere selection on an externally supplied Grove system of spheres, and Lemma 11.6 shows that the finite-valued <span class="math inline">\bar{\mathbb{R}}_+</span>-enriched Isbell components provide a lower bound for the <span class="math inline">1</span>-Wasserstein distance <span class="math inline">W_1</span>; thus, the two formulate evidence-based updating along distinct structural dimensions.</p>
+</blockquote>
+<hr>
+</section>
+</section>
+<section id="adjoint-duality-and-context-update-dynamics-in-speech-act-theory-and-pragmatics" class="level2">
+<h2 class="anchored" data-anchor-id="adjoint-duality-and-context-update-dynamics-in-speech-act-theory-and-pragmatics">11.5 Adjoint Duality and Context-Update Dynamics in Speech Act Theory and Pragmatics</h2>
+<p>In addition to the semantics (Section 11.1) and formal epistemology (Sections 11.2–11.4) treated above, speech acts and pragmatics in natural language—that is, propositional evaluation inside the shared-context slice category <span class="math inline">\mathbf{Con}/X</span> on which a local world representation <span class="math inline">\bar{\mathbb{W}}_X</span> unfolds, together with the dynamic rewriting of the base context <span class="math inline">X</span> itself through utterance—are formulated as direct consequences of the decontextualisation adjoint triple <span class="math inline">K_X^{\exists} \dashv F_X \dashv K_X^{\forall}</span> and state-transition coalgebras of Chapter 6, and the Strong Self-Determinationality structure of Chapter 7.</p>
+<section id="proposition-11.8-adjoint-polarity-classification-of-illocutionary-forces-and-context-update-operators" class="level3">
+<h3 class="anchored" data-anchor-id="proposition-11.8-adjoint-polarity-classification-of-illocutionary-forces-and-context-update-operators">Proposition 11.8 (Adjoint Polarity Classification of Illocutionary Forces and Context-Update Operators)</h3>
+<p>In the slice topos <span class="math inline">\mathbf{Con}/X</span> over a shared-context object <span class="math inline">X \in \mathrm{Ob}(\mathbf{Con})</span> (and the local world representation <span class="math inline">\bar{\mathbb{W}}_X</span> over it), the fundamental adjoint triple along the unique morphism <span class="math inline">!_X: X \to 1_{\mathbf{Con}}</span>, <span class="math display">K_X^{\exists} := \Sigma_{!_X} \;\dashv\; F_X := {!_X}^* \;\dashv\; K_X^{\forall} := \Pi_{!_X} \;:\; \mathbf{Con}/X \;\stackrel{\longrightarrow}{\longleftarrow}\; \mathbf{Con}</span> together with the induced product comonad <span class="math inline">T_X(A) := K_X^{\exists} F_X(A) = A \times X</span> and exponential monad <span class="math inline">\Box_X(A) := K_X^{\forall} F_X(A) = A^X</span> (Chapter 6, Theorem 6.5: <span class="math inline">T_X \dashv \Box_X</span>), formulate the four basic adjustment operations between linguistic expression and world state (context base <span class="math inline">X</span>)—Searle’s “Direction of Fit”—via the following correspondence:</p>
+<ol type="1">
+<li><strong>Assertive Operations (Assertives / Words <span class="math inline">\to</span> World)</strong>: Keeping the preexisting context base <span class="math inline">X</span> fixed, the right adjoint <span class="math inline">K_X^{\forall} = \Pi_{!_X}</span> (the global sections functor <span class="math inline">\Gamma_X</span> and exponential monad <span class="math inline">\Box_X(A) = A^X</span>) extracts sections coherent across all fibres of context <span class="math inline">X</span>, and the evaluation morphism <span class="math inline">\mathrm{ev}_X: A^X \times X \to A</span> determines the validity of local propositions. Furthermore, as transmission of new information to the hearer (public announcement), it acts as a base change narrowing (model-restricting) the shared context from <span class="math inline">X</span> to a subcontext <span class="math inline">E</span> via the pullback functor <span class="math inline">F_E = i_E^*: \mathbf{Con}/X \to \mathbf{Con}/E</span> along the extensional monomorphism <span class="math inline">i_E: E \rightarrowtail X</span> of the proposition (Theorem 11.4).</li>
+<li><strong>Directive Operations (Directives / World <span class="math inline">\to</span> Words)</strong>: Via the left adjoint <span class="math inline">K_X^{\exists} = \Sigma_{!_X}</span> and the product comonad <span class="math inline">T_X(A) = A \times X</span>, a requirement object <span class="math inline">A</span> posited by the speaker is adjoined/pushed onto the existing context <span class="math inline">X</span>, extending and transitioning the base of the shared context itself into a new composite context slice <span class="math inline">\mathbf{Con}/(A \times X)</span>. Within this new slice, the requirement <span class="math inline">A</span> is incorporated as a direct-product factor of the local terminal object <span class="math inline">1_{\mathbf{Con}/(A \times X)}</span>.</li>
+<li><strong>Commissive Operations (Commissives / Self-Binding State Transitions)</strong>: In a deterministic state-transition coalgebra <span class="math inline">\alpha = \langle \tau, \pi \rangle: S \to S \times X</span> of Section 6.4 (Definition 6.6 and Theorem 6.7)—or its Cartesian-closed transpose <span class="math inline">\hat{\alpha}: S \to S^X</span> on the state monad <span class="math inline">(A \times X)^X</span>—this operation fixes, on the speaker’s internal state space <span class="math inline">S</span>, the next-state transition and output action upon receiving any future contextual input <span class="math inline">x \in X</span> to a specific rule, thereby constraining the unfolding trajectory into the terminal coalgebra stream <span class="math inline">\mathrm{unfold}_\alpha: S \to X^N</span>.</li>
+<li><strong>Declarative / Performative Operations (Declarations / Bidirectional Simultaneous Fit: Double Fit)</strong>: In an institutional context or a higher univalent universe <span class="math inline">\mathcal{U}_i</span>, this operation constructs a strongly self-determining object satisfying the functorial fixed-point equivalence (Chapter 6, Proposition 6.10; Chapter 7, Definition 7.9(2)) <span class="math display">p_A \;:\; \Psi_A(A) \;\xrightarrow{\;\sim\;}\; A</span> (together with predicative self-satisfaction <span class="math inline">\Phi_A(A) = \top</span>) for a non-trivial context-transforming / modal endofunctor <span class="math inline">\Psi_A : \mathcal{U}_i \to \mathcal{U}_i</span>. Under this fixed-point equivalence, the execution of the speech act itself simultaneously brings about the new institutional context and the validity of the proposition.</li>
+</ol>
+<p><strong>Proof</strong>: (1)–(3) follow immediately from the adjoint triple <span class="math inline">\Sigma_{!_X} \dashv {!_X}^* \dashv \Pi_{!_X}</span> of Chapter 2, Fact 2.3, the adjunction <span class="math inline">T_X \dashv \Box_X</span> of Chapter 6, Theorem 6.5, the terminal coalgebra unfolding <span class="math inline">\nu T_X \cong X^N</span> of Chapter 6, Theorem 6.7, and the universality of the open subtopos pullback <span class="math inline">i_E^*</span> in Section 11.3, Theorem 11.4. (4) is constructed by Chapter 6, Proposition 6.10 and Chapter 7, Definition 7.9 and Proposition 7.10 (non-trivial existence of strongly self-determining objects). <span class="math inline">\square</span></p>
+</section>
+<section id="table-11.1-categorical-formulation-of-the-four-types-of-illocutionary-forces-and-pragmatic-phenomena" class="level3">
+<h3 class="anchored" data-anchor-id="table-11.1-categorical-formulation-of-the-four-types-of-illocutionary-forces-and-pragmatic-phenomena">Table 11.1: Categorical Formulation of the Four Types of Illocutionary Forces and Pragmatic Phenomena</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Pragmatic Category / Phenomenon</th>
+<th style="text-align: left;">Direction of Fit / Structural Feature</th>
+<th style="text-align: left;">Mathematical Model in the General Theory of Concepts (GTC)</th>
+<th style="text-align: left;">Core Operative Functors &amp; Theorems</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>1. Assertives</strong></td>
+<td style="text-align: left;">Words <span class="math inline">\to</span> World</td>
+<td style="text-align: left;">Right adjoint <span class="math inline">K_X^{\forall} = \Pi_{!_X}</span> (exponential monad <span class="math inline">\Box_X</span>) and public announcement restriction <span class="math inline">i_E^*: \mathbf{Con}/X \to \mathbf{Con}/E</span></td>
+<td style="text-align: left;">Prop. 11.8(1), Thm. 11.4</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>2. Directives</strong></td>
+<td style="text-align: left;">World <span class="math inline">\to</span> Words</td>
+<td style="text-align: left;">Extension to a new slice <span class="math inline">\mathbf{Con}/(A \times X)</span> via left adjoint <span class="math inline">K_X^{\exists} = \Sigma_{!_X}</span> (product comonad <span class="math inline">T_X</span>)</td>
+<td style="text-align: left;">Prop. 11.8(2), Thm. 6.2</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>3. Commissives</strong></td>
+<td style="text-align: left;">World <span class="math inline">\to</span> Words (Self-binding)</td>
+<td style="text-align: left;">State-transition coalgebra <span class="math inline">\alpha: S \to S \times X</span> and infinite stream unfolding <span class="math inline">\mathrm{unfold}_\alpha: S \to X^N</span></td>
+<td style="text-align: left;">Prop. 11.8(3), Thm. 6.7</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>4. Declarations</strong></td>
+<td style="text-align: left;">Bidirectional simultaneous fit (Performative act)</td>
+<td style="text-align: left;">Strong Self-Determinationality and functorial fixed-point equivalence <span class="math inline">p_A : \Psi_A(A) \xrightarrow{\sim} A</span></td>
+<td style="text-align: left;">Prop. 11.8(4), Prop. 6.10, Def. 7.9</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>5. Presupposition &amp; Implicature</strong></td>
+<td style="text-align: left;">Background transparency and conditional inference</td>
+<td style="text-align: left;">Collapse to the slice local terminal object <span class="math inline">F_X(X) \cong 1_{\mathbf{Con}/X}</span> and open Lawvere–Tierney closure monad <span class="math inline">j_E(Q) = (E \Rightarrow Q)</span></td>
+<td style="text-align: left;">Thm. 5.7, Prop. 5.8(1), Thm. 6.3</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>6. Indirect Speech Acts</strong></td>
+<td style="text-align: left;">Translation from literal assertion to action request</td>
+<td style="text-align: left;">Adjoint transposition along a context-translation morphism <span class="math inline">f: X_{\mathrm{lit}} \to Y_{\mathrm{act}}</span>, <span class="math inline">\mathrm{Hom}_{\mathbf{Con}/Y}(\Sigma_f P, Q) \cong \mathrm{Hom}_{\mathbf{Con}/X}(P, f^* Q)</span></td>
+<td style="text-align: left;">Chapter 2, Fact 2.3</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>7. Double Bind (Contradictory Constraint)</strong></td>
+<td style="text-align: left;">Undecidability from mutually exclusive norms and meta-escape</td>
+<td style="text-align: left;">Mutually exclusive demands <span class="math inline">P_1 \cap P_2 = 0_X</span> inside a binding context <span class="math inline">X</span> (non-Boolean undecidability <span class="math inline">\mathrm{Dec} &lt; 1_X</span>) and <strong>objectification/escape from the binding context <span class="math inline">X</span> itself via the extensional critique functor <span class="math inline">K_X^{\exists}</span></strong></td>
+<td style="text-align: left;">Thm. 5.9, Thm. 6.3, Thm. 10.1</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>8. Misunderstanding &amp; Repair</strong></td>
+<td style="text-align: left;">Mediation and gluing of discrepancies between distinct contexts</td>
+<td style="text-align: left;">Global gluing and Kan-extension mediation via the descent monad <span class="math inline">\mathbb{M}_p = p^* \Sigma_p</span> and sheafification functor <span class="math inline">\mathbf{a}</span> along an effective epimorphic cover <span class="math inline">p: \coprod X_i \twoheadrightarrow Y</span></td>
+<td style="text-align: left;">Prop. 1.15, Thm. 10.7, Prop. 10.8</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>9. Deception</strong></td>
+<td style="text-align: left;">Intentional divergence between private knowledge and public announcement</td>
+<td style="text-align: left;">Discrepancy between evaluation in the speaker’s private slice (<span class="math inline">\chi \circ s = \bot</span>) and a false public announcement pullback <span class="math inline">i_{E_{\mathrm{false}}}^*: \mathbf{Con}/W \to \mathbf{Con}/E_{\mathrm{false}}</span> presented to the hearer</td>
+<td style="text-align: left;">Thm. 11.4, Thm. 10.7</td>
+</tr>
+</tbody>
+</table>
+<blockquote class="blockquote">
+<p><strong>Remark 11.8-B (“Context-Reflexivity” of Speech Acts and Critical Relativisation of Double Bind)</strong> 1. <strong>Speech Acts as Context Modifications of Local World Representations and “Context-Reflexivity”</strong>: As Proposition 11.8 shows, a speech act can be described not merely as an operation that checks the static truth or falsity of a proposition inside the slice category <span class="math inline">\mathbf{Con}/X</span>, but as a “context-reflexive operation that dynamically modifies the context base <span class="math inline">X</span> itself supporting the local world representation <span class="math inline">\bar{\mathbb{W}}_X</span> via restriction (<span class="math inline">i_E^*</span>), extension (<span class="math inline">A \times X</span>), or fixed-point equivalence.” That is, while taking the current context <span class="math inline">X</span> as the local terminal object <span class="math inline">1_{\mathbf{Con}/X} = \mathrm{id}_X</span> (pragmatic presupposition), the speaker’s process whereby an utterance rewrites context <span class="math inline">X</span> into the next context <span class="math inline">X'</span> can be represented via a state monad / coalgebra. 2. <strong>Formal Model of Metacommunicative Relativisation for “Double Bind”</strong>: A double bind (a situation in which a self-contradictory injunction such as “be spontaneous” is imposed inside an inescapable relationship <span class="math inline">X</span>) is formally modelled as in Table 11.1(7). As long as the recipient remains inside the slice category <span class="math inline">\mathbf{Con}/X</span> of the binding context <span class="math inline">X</span> and continues to accept the context <span class="math inline">X</span> as the local terminal object <span class="math inline">1_{\mathbf{Con}/X}</span>, undecidability (<span class="math inline">\mathrm{Dec}(p) &lt; 1_X</span>, or internal inconsistency due to the non-existence of a negation fixed point) arises between mutually exclusive norms. In response to this situation, stepping outside the slice and applying the extensional critique functor <span class="math inline">K_X^{\exists} = \Sigma_{!_X}: \mathbf{Con}/X \to \mathbf{Con}</span> corresponds to a formal model of metacommunication. By Theorem 6.3 (non-preservation of terminal objects, <span class="math inline">K_X^{\exists}(1_{\mathbf{Con}/X}) = X \not\cong 1_{\mathbf{Con}}</span>), the presupposed binding relationship <span class="math inline">X</span> itself is relativised (objectified) into an object of the global category, and by further recontextualising it into a higher context <span class="math inline">Y</span> via the purposive critique <span class="math inline">\Sigma_f: \mathbf{Con}/X \to \mathbf{Con}/Y</span> of Proposition 6.2b, the presupposition of the double bind can be relativised and reframed.</p>
+</blockquote>
+<hr>
+</section>
+</section>
+<section id="interdisciplinary-scope-as-diagnostic-representation-theory-distinguishing-formal-necessities-conceptual-phenomena-from-domain-specific-residues" class="level2">
+<h2 class="anchored" data-anchor-id="interdisciplinary-scope-as-diagnostic-representation-theory-distinguishing-formal-necessities-conceptual-phenomena-from-domain-specific-residues">11.6 Interdisciplinary Scope as Diagnostic Representation Theory — Distinguishing Formal Necessities (Conceptual Phenomena) from Domain-Specific Residues</h2>
+<p>In Sections 11.1–11.5, we formulated the internal structures of mathematical logic, formal epistemology, and pragmatics via the adjunction, sheafification, and monad structures of the General Theory of Concepts (GTC). In this section, as a consequence of the <strong>model relativity</strong> of the Foundational Axiom (Axiom 0.1) (Chapter 12, Theorem 12.3(1)), we formulate the boundary conditions when applying GTC to specific domains such as consciousness science, biology, foundations of physics, AI safety, and normative sciences.</p>
+<section id="proposition-11.9-diagnostic-separation-of-formal-necessities-conceptual-phenomena-and-domain-specific-residues-for-interpreted-domain-theories" class="level3">
+<h3 class="anchored" data-anchor-id="proposition-11.9-diagnostic-separation-of-formal-necessities-conceptual-phenomena-and-domain-specific-residues-for-interpreted-domain-theories">Proposition 11.9 (Diagnostic Separation of Formal Necessities [Conceptual Phenomena] and Domain-Specific Residues for Interpreted Domain Theories)</h3>
+<p>When an interpreted theory <span class="math inline">\mathcal{T}_D = (\mathbb{T}_D, \mathcal{S}_D, M_D)</span> (Chapter 2, Definition 2.9b) in any empirical or normative domain <span class="math inline">D</span> is represented in a <span class="math inline">0</span>-truncated sheaf topos <span class="math inline">\mathbf{Con}_{\mathrm{geom}} \simeq \mathrm{Sh}(\mathcal{C}_D, J_D)</span> that models Axiom 0.1 (together, where needed, with a local <span class="math inline">\bar{\mathbb{R}}_+</span>-metric gauge and the completion <span class="math inline">\widehat{\mathcal{S}}_{D,0}</span> of a small subcategory), its theoretical behaviour separates exclusively into the following two components:</p>
+<ol type="1">
+<li><strong>Formal Invariants Deduced from Axiom 0.1 (Conceptual Phenomena)</strong>: Structural phenomena that do not depend on the specific choice of base site <span class="math inline">(\mathcal{C}_D, J_D)</span> and arise necessarily from the Foundational Axiom alone. Specifically: (a) undecided subobjects in non-Boolean contexts (<span class="math inline">0_X &lt; \mathrm{Dec}(\varphi) &lt; 1_X</span>: Chapter 5, Theorem 5.9); (b) gluing obstructions from local sections to global sections (<span class="math inline">H^2, \check{H}^1</span>: Chapter 8, Proposition 8.9); (c) the non-contractible gap between finitely presented constructions (initial algebras <span class="math inline">\mu F</span> / internal objects) and completion boundaries (<span class="math inline">\partial_{\mathrm{Pro}}\mathcal{S}_{D,0} / \partial_{\mathrm{Ind}}\mathcal{S}_{D,0}</span> / terminal coalgebras <span class="math inline">\nu F</span>) (Chapter 2, Proposition 2.12; Chapter 8, Definition 8.10; Chapter 9, Theorem 9.8); (d) local internal objectification via contextual restriction <span class="math inline">F_X</span> versus presupposition exposure and re-relativisation via the extensional critique functor <span class="math inline">K_X^{\exists}</span> and slice monad <span class="math inline">\mathbb{M}_{!_X}</span> (Chapter 6, Theorem 6.3 and Theorem 6.5(3); Chapter 8, Proposition 8.11); and (e) the fact that a local <span class="math inline">\bar{\mathbb{R}}_+</span>-metric gauge is an epistemic measure dependent on change of enriching base (Chapter 4, Proposition 4.2) rather than a context-independent absolute entity.</li>
+<li><strong>Domain-Specific Residues Undeducible from Axiom 0.1 (Substantive / Empirical Choices)</strong>: Substantive data that are not uniquely determined by the axiom system because mutually non-equivalent small sites <span class="math inline">(\mathcal{C}_D, J_D)</span> all form models of Axiom 0.1 (Chapter 12, Theorem 12.3(1)). Specifically, the domain-specific questions of: (i) which base site <span class="math inline">(\mathcal{C}_D, J_D)</span> and initial context <span class="math inline">X_D</span> to adopt; (ii) which observables, loss functions, or distance metrics to select as local metric gauges; and (iii) into which higher context <span class="math inline">Y_D</span> to perform purposive recontextualisation <span class="math inline">\mathcal{R}_{X_D \to Y_D}</span> after decontextualisation.</li>
+</ol>
+<p><strong>Proof</strong>: Items (a)–(e) of (1) hold in any non-degenerate model of Axiom 0.1 (and any locally gauged extension thereof), independently of the details of the site <span class="math inline">(\mathcal{C}_D, J_D)</span>, by Chapter 2, Proposition 2.12; Chapter 4, Proposition 4.2; Chapter 5, Theorem 5.9; Chapter 6, Theorem 6.3 and Theorem 6.5(3); Chapter 8, Proposition 8.9, Definition 8.10, and Proposition 8.11; and Chapter 9, Theorem 9.8, respectively. (2) follows immediately from the model relativity in Chapter 10, Proposition 10.5 and Chapter 12, Theorem 12.3(1) (that multiple non-equivalent sites satisfy Axiom 0.1). <span class="math inline">\square</span></p>
+</section>
+<section id="table-11.2-distinction-between-formal-necessities-conceptual-phenomena-and-domain-specific-residues-across-representative-interdisciplinary-domains" class="level3">
+<h3 class="anchored" data-anchor-id="table-11.2-distinction-between-formal-necessities-conceptual-phenomena-and-domain-specific-residues-across-representative-interdisciplinary-domains">Table 11.2: Distinction between Formal Necessities (Conceptual Phenomena) and Domain-Specific Residues across Representative Interdisciplinary Domains</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Application Domain / Theme</th>
+<th style="text-align: left;">Formal Necessities Separated as Conceptual Phenomena (Prop. 11.9(1))</th>
+<th style="text-align: left;">Substantive Domain-Specific Questions Isolated (Prop. 11.9(2))</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>1. Consciousness Science &amp; Integrated Information Theory (IIT)</strong><br>(Boundary nature of “consciousness” and integrated information <span class="math inline">\Phi</span>)</td>
+<td style="text-align: left;"><span class="math inline">\mathbf{Pro}</span>-limit character in the physical-measurement domain <span class="math inline">\mathcal{S}_{\mathrm{phys}}</span>, <span class="math inline">\mathbf{Ind}</span>-colimit character in the phenomenological domain <span class="math inline">\mathcal{S}_{\mathrm{phen}}</span>, and finite non-constructibility in the computational domain (Def. 8.10). Integrated information <span class="math inline">\Phi</span> over the causal-network context <span class="math inline">F_{X_{\mathrm{causal}}}</span> is an <strong>epistemic local <span class="math inline">\bar{\mathbb{R}}_+</span>-gauge</strong>; reifying it into an absolute internal object without decontextualisation <span class="math inline">K_X^{\exists}</span> generates category errors (such as the inactive grid problem).</td>
+<td style="text-align: left;">Why is the degree of physical causal integration <span class="math inline">\Phi</span> (and its exclusion boundary) the empirically valid base site <span class="math inline">(\mathcal{C}_D, J_D)</span> and local gauge that separates the presence and quality of subjective experience?</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>2. Biology, Evolutionary Theory &amp; Artificial Life</strong><br>(Boundary cases of “life” and “individuality”)</td>
+<td style="text-align: left;">The structure whereby a notion can be internally defined by restriction <span class="math inline">F_X</span> to a specific context (metabolism, heredity, etc.) yet is pushed back onto boundary objects <span class="math inline">\partial\mathcal{S}_0</span> under decontextualisation <span class="math inline">K_X^{\exists}</span> for borderline cases (viruses, symbionts, ALife). The change-of-base gap between continuous metrics (<span class="math inline">\bar{\mathbb{R}}_+</span>) and discrete classification (<span class="math inline">\mathbf{2}, \Omega</span>) (Chapter 4, Prop. 4.2).</td>
+<td style="text-align: left;">Which physical, chemical, or ecological scale of base site <span class="math inline">(\mathcal{C}_D, J_D)</span> yields the highest empirical predictive power as the unit of self-maintenance and Darwinian evolution?</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>3. Foundations of Physics &amp; Philosophy of Science</strong><br>(Quantum contextuality, emergence, inter-theoretic translation)</td>
+<td style="text-align: left;">Sheaf-theoretic obstructions whereby coherent results per local measurement basis fail to glue into a single global reality (non-Abelian cohomological obstructions <span class="math inline">H^2, \check{H}^1</span>: Prop. 8.9). Higher emergence via homotopy pushouts (Chapter 3, Prop. 3.3) and inter-theoretic translation adjunctions <span class="math inline">F_! \dashv F^* \dashv F_*</span> (Chapter 2, Prop. 2.10).</td>
+<td style="text-align: left;">Setting aside excessive subjectivist speculation, why does physical space obey specific non-commutative operator algebras, Hilbert-space metrics, and symmetry groups?</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>4. AI Safety, Formal Verification &amp; Representation Learning</strong><br>(Specification–value gap and generalisation)</td>
+<td style="text-align: left;">The non-contractible gap between finitely presented specifications (initial algebras <span class="math inline">\mu F</span>) and regulative limits (terminal coalgebras <span class="math inline">\nu F</span> / boundaries <span class="math inline">\partial\mathcal{S}_0</span>) (structural necessity of specification loopholes and Reward Hacking). The adjunction between local task adaptation (<span class="math inline">F_X</span>) and decontextualised generalisation (<span class="math inline">K_X^{\exists}</span>), and isolation of undecided regions (<span class="math inline">\mathrm{Dec} &lt; 1_X</span>).</td>
+<td style="text-align: left;">In a given target task domain, which architectural inductive biases and loss functions (local gauges) yield the best empirical approximation within finite computational resources?</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>5. Philosophy of Law &amp; Normative Ethics</strong><br>(Dynamics of legal interpretation and norm updating)</td>
+<td style="text-align: left;">The back-and-forth movement between local internal determination in individual rulings (<span class="math inline">\mathbf{Con}/X</span>), critical exposure and decontextualisation of presuppositions accompanying social change (<span class="math inline">K_X^{\exists}</span>), and higher-order recontextualisation (<span class="math inline">\mathcal{R}_{X \to Y}</span>). Adjoint polarity of speech acts (Prop. 11.8).</td>
+<td style="text-align: left;">Given that absolute natural law is not uniquely deduced from formal axioms, which rights and values does a concrete historical community undertake as its base context <span class="math inline">X</span>?</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>6. Psychiatry &amp; Clinical Cognition</strong><br>(Operational diagnostic criteria and spectra)</td>
+<td style="text-align: left;">Local internal objectification via contextual restriction <span class="math inline">F_X</span> through operational diagnostic criteria (such as the DSM), and exposure of borderline cases and continuous spectra (<span class="math inline">\bar{\mathbb{R}}_+</span>) via decontextualisation <span class="math inline">K_X^{\exists}</span>. Hierarchical structure of self-objectification (Chapter 7).</td>
+<td style="text-align: left;">Positioning diagnostic categories not as substances but as local gauges for clinical intervention, which therapeutic interventions empirically alleviate the patient’s distress?</td>
+</tr>
+</tbody>
+</table>
+<blockquote class="blockquote">
+<p><strong>Remark 11.9-A (Mathematical Note: Separation of Diagnostic Application and Empirical Claims)</strong> None of the entries in Table 11.2 deduces empirical propositions or normative conclusions in biology, physics, neuroscience, clinical medicine, or related fields from the axiom system of the General Theory of Concepts (GTC). What Proposition 11.9 guarantees is solely the diagnostic utility that, when any domain theory is represented as an interpreted theory <span class="math inline">\mathcal{T}_D = (\mathbb{T}_D, \mathcal{S}_D, M_D)</span>, <strong>one can avoid the category error of mistaking formal necessities of conceptual operations in general (boundary fluctuations of definitions, contextual relativity of local gauges, and the gap between finite constructions and limit boundaries) for properties of a specific object or defects unique to a theory, thereby isolating the substantive questions that each discipline must verify empirically or substantively</strong>.</p>
+</blockquote>
+<blockquote class="blockquote">
+<p><strong>Remark 11.9-B (Illustrative Note: Positioning of the Local Gauge in Integrated Information Theory [IIT])</strong> Taking Integrated Information Theory (IIT) in consciousness science as an example, by the diagnostic separation of Proposition 11.9, integrated information <span class="math inline">\Phi</span> is positioned as a local <span class="math inline">\bar{\mathbb{R}}_+</span>-metric gauge defined under the contextual restriction <span class="math inline">F_{X_{\mathrm{causal}}}</span> of a causal network. Note that IIT’s methodology itself, which articulates physical space from a phenomenological axiom system, has a structural point of contact with the perspective of the present system that determines a model space from syntax. On the other hand, <span class="math inline">\Phi</span> should not be identified with a context-independent absolute internal object; rather, the substantive questions of the validity of individual axioms such as integration and exclusion, and why a specific metric scale fits the description of subjective experience (Table 11.2, row 1, right column), are separated out as domain-specific problems to be verified empirically and theoretically outside the formal system.</p>
+</blockquote>
+
+
+</section>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const toggle = window.document.createElement('button');
+      toggle.type = "button";
+      toggle.setAttribute("role", "switch");
+      toggle.setAttribute("aria-checked", "false");
+      toggle.classList.add('top-right');
+      toggle.classList.add('quarto-color-scheme-toggle');
+      toggle.setAttribute("aria-label", "Toggle dark mode");
+      toggle.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      toggle.appendChild(i);
+      // Put the toggle in a landmark of its own, so that landmark navigation
+      // can reach it.
+      //
+      // The container is always a fresh direct child of body, and the toggle is
+      // never moved into page furniture that the theme or the author controls.
+      // The toggle is positioned against the page, so any ancestor that
+      // establishes a containing block captures it: a positioned element or a
+      // grid for position: absolute, and transform, filter, will-change or
+      // contain for position: fixed. A direct child of body has none of these
+      // to inherit, and the shift when one appears is silent and visual.
+      //
+      // ARIA says a document should have at most one banner, and axe reports a
+      // duplicate whether or not the banners carry distinct labels. So use a
+      // header when the page has no banner yet, and a named region otherwise.
+      //
+      // A header is a banner wherever it sits, unless it is inside sectioning
+      // content, so this cannot just look at the children of body: a custom
+      // page layout wraps the title block header in a plain div. An explicit
+      // role="banner" always counts.
+      const sectioning = 'article, aside, main, nav, section, [role="article"], [role="complementary"], [role="main"], [role="navigation"], [role="region"]';
+      const hasBanner = Array.from(
+        window.document.querySelectorAll('header:not([role]), [role="banner"]')
+      ).some(function(el) {
+        return el.hasAttribute("role") || el.closest(sectioning) === null;
+      });
+      const container = window.document.createElement(hasBanner ? "div" : "header");
+      if (hasBanner) {
+        container.setAttribute("role", "region");
+        container.setAttribute("aria-label", "Toggle dark mode");
+      }
+      container.classList.add('quarto-color-scheme-toggle-container');
+      container.appendChild(toggle);
+      window.document.body.appendChild(container);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<nav class="page-navigation" aria-label="Page">
+  <div class="nav-page nav-page-previous">
+      <a href="../chapters/ch10.html" class="pagination-link" aria-label="Chapter 10: Fourfold Separation of Logical Paradoxes, Standard Models, and Effective Descent Theory">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-title">Chapter 10: Fourfold Separation of Logical Paradoxes, Standard Models, and Effective Descent Theory</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../chapters/ch12.html" class="pagination-link" aria-label="Chapter 12: Conclusion — Axiomatic Synthesis, Incompleteness Boundaries, and Open Problems">
+        <span class="nav-page-text"><span class="chapter-title">Chapter 12: Conclusion — Axiomatic Synthesis, Incompleteness Boundaries, and Open Problems</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

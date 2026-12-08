@@ -1,0 +1,1265 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ja" xml:lang="ja"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>第10章：論理的パラドックスの4類型分離・標準モデルと有効降下理論 – 一般概念論（General Theory of Concepts; GTC）</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../chapters/ch11.html" rel="next">
+<link href="../chapters/ch09.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-c7249dc762bf9f52c62fb7509736123d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-9d0e0275c4d2d0170959c1642496b436.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-c7249dc762bf9f52c62fb7509736123d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "一致なし",
+    "search-matching-documents-text": "一致した文書",
+    "search-copy-link-title": "検索へのリンクをコピー",
+    "search-hide-matches-text": "追加の検索結果を非表示",
+    "search-more-match-text": "追加の検索結果",
+    "search-more-matches-text": "追加の検索結果",
+    "search-clear-button-title": "消去",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "取消",
+    "search-submit-button-title": "検索",
+    "search-label": "サーチ"
+  }
+}</script>
+
+  <script>window.backupDefine = window.define; window.define = undefined;</script><script src="https://cdn.jsdelivr.net/npm/katex@latest/dist/katex.min.js"></script>
+  <script>document.addEventListener("DOMContentLoaded", function () {
+ var mathElements = document.getElementsByClassName("math");
+ var macros = [];
+ for (var i = 0; i < mathElements.length; i++) {
+  var texText = mathElements[i].firstChild;
+  if (mathElements[i].tagName == "SPAN") {
+   katex.render(texText.data, mathElements[i], {
+    displayMode: mathElements[i].classList.contains('display'),
+    throwOnError: false,
+    macros: macros,
+    fleqn: false
+   });
+}}});
+  </script>
+  <script>window.define = window.backupDefine; window.backupDefine = undefined;</script><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@latest/dist/katex.min.css">
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="../_build_meta.css">
+<link rel="stylesheet" href="../styles.css">
+</head>
+
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">メインコンテンツにスキップ</a><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          toggle.setAttribute("aria-checked", alternate ? "true" : "false");
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+    }
+    // Hack to workaround the fact that safari doesn't
+    // properly recolor the scrollbar when toggling (#1455).
+    // Not run on load: stylesheets are set before first paint there, and
+    // scrolling would undo the scroll to a URL fragment (#14973).
+    // The one pixel nudge keeps the reader where they were.
+    const refreshSafariScrollbar = () => {
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        const scrollY = window.scrollY;
+        window.scrollTo(0, scrollY > 0 ? scrollY - 1 : 1);
+        setTimeout(() => {
+          window.scrollTo(0, scrollY);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      refreshSafariScrollbar();
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="ツールバー">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="サイドバーを切り替える" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="パンくずリスト"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/ch00.html">本編（第0章〜第12章）</a></li><li class="breadcrumb-item"><a href="../chapters/ch10.html"><span class="chapter-title">第10章：論理的パラドックスの4類型分離・標準モデルと有効降下理論</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="サーチ" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="ウェブサイト">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">一般概念論（General Theory of Concepts; GTC）</a> 
+        <div class="sidebar-tools-main tools-wide">
+    <a href="../../en/index.html" title="English Edition" class="quarto-navigation-tool px-1" aria-label="English Edition"><i class="bi bi-translate"></i></a>
+    <a href="https://github.com/Sibelius1865/gtc" title="ソースコード" class="quarto-navigation-tool px-1" aria-label="ソースコード"><i class="bi bi-github"></i></a>
+  <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="ダークモードの切り替え" aria-label="ダークモードの切り替え"><i class="bi"></i></button>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="サーチ"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">概要</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">本編（第0章〜第12章）</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch00.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">第0章：序論——哲学的基礎原理・基礎公理と演繹体系</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch01.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">第1章：概念の圏 <span class="math inline">\mathbf{Con}</span> の公理的基礎とトポス構造</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch02.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">第2章：文脈・ファイブレーションと内包・外延の双対性</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch03.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">第3章：類種的定義・述語化・本質の圏論化とCantor制約</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch04.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">第4章：質と量の双対性——Nerve–Realisation 随伴と Isbell 双対</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch05.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">第5章：内部論理・Kripke–Joyal意味論と排中律成立部分対象</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch06.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">第6章：批判関手・状態遷移余代数と意味の随伴構造</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch07.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">第7章：概念概念・批判概念 <span class="math inline">k</span>・強自己規定性と真理の4類型</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch08.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">第8章：分類トポス・理論空間の位相幾何学と非アーベルコホモロジー障害</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch09.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">第9章：単価高次トポス・自己反省関手 <span class="math inline">\mathrm{GTC}</span> と終余代数 <span class="math inline">\mathrm{Verity}</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch10.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">第10章：論理的パラドックスの4類型分離・標準モデルと有効降下理論</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch11.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">第11章：一般概念論の応用——圏論的意味論および形式認識論の忠実包摂</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch12.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">第12章：結論——一般概念論の公理的総括・不完全性境界と今後の課題</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">付録・文献表</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch13.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">付録：一般概念論（GTC）公理的用語辞書</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch14.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">参考文献・総合文献表（References &amp; Bibliography）</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">台帳・検証ダッシュボード</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../ledger_view.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">定理台帳・依存関係グラフ (Theorem Ledger &amp; DAG)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../verification.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">検証・実証状況 (Formal &amp; Empirical Verification)</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">目次</h2>
+   
+  <ul>
+  <li><a href="#命題自己言及liar-型の-2-段階分離と直観主義的非決定性部分射の切り分け" id="toc-命題自己言及liar-型の-2-段階分離と直観主義的非決定性部分射の切り分け" class="nav-link active" data-scroll-target="#命題自己言及liar-型の-2-段階分離と直観主義的非決定性部分射の切り分け">10.1 命題自己言及（Liar 型）の 2 段階分離と直観主義的非決定性・部分射の切り分け</a>
+  <ul class="collapse">
+  <li><a href="#定理-10.1外延的真理値対象-omega-における自己否定解の非存在と爆発の遮断" id="toc-定理-10.1外延的真理値対象-omega-における自己否定解の非存在と爆発の遮断" class="nav-link" data-scroll-target="#定理-10.1外延的真理値対象-omega-における自己否定解の非存在と爆発の遮断">定理 10.1（外延的真理値対象 <span class="math inline">\Omega</span> における自己否定解の非存在と爆発の遮断）</a></li>
+  <li><a href="#命題-10.2直観主義的非決定性と部分射分類子-widetildeomega-の役割限定" id="toc-命題-10.2直観主義的非決定性と部分射分類子-widetildeomega-の役割限定" class="nav-link" data-scroll-target="#命題-10.2直観主義的非決定性と部分射分類子-widetildeomega-の役割限定">命題 10.2（直観主義的非決定性と部分射分類子 <span class="math inline">\widetilde{\Omega}</span> の役割限定）</a></li>
+  <li><a href="#命題-10.3単価高次トポス-mathbfcon_infty-におけるブール否定対合の非自明-1-サイクル表現" id="toc-命題-10.3単価高次トポス-mathbfcon_infty-におけるブール否定対合の非自明-1-サイクル表現" class="nav-link" data-scroll-target="#命題-10.3単価高次トポス-mathbfcon_infty-におけるブール否定対合の非自明-1-サイクル表現">命題 10.3（単価高次トポス <span class="math inline">\mathbf{Con}_\infty</span> におけるブール否定対合の非自明 1-サイクル表現）</a></li>
+  </ul></li>
+  <li><a href="#基礎公理のもとでの自己言及普遍性パラドックスの-4-類型分離" id="toc-基礎公理のもとでの自己言及普遍性パラドックスの-4-類型分離" class="nav-link" data-scroll-target="#基礎公理のもとでの自己言及普遍性パラドックスの-4-類型分離">10.2 基礎公理のもとでの自己言及・普遍性パラドックスの 4 類型分離</a>
+  <ul class="collapse">
+  <li><a href="#定理-10.4自己言及普遍性パラドックスの-4-類型分離定理" id="toc-定理-10.4自己言及普遍性パラドックスの-4-類型分離定理" class="nav-link" data-scroll-target="#定理-10.4自己言及普遍性パラドックスの-4-類型分離定理">定理 10.4（自己言及・普遍性パラドックスの 4 類型分離定理）</a></li>
+  <li><a href="#表-10.1自己言及普遍性パラドックスおよび非決定性の-4-類型分離対照表" id="toc-表-10.1自己言及普遍性パラドックスおよび非決定性の-4-類型分離対照表" class="nav-link" data-scroll-target="#表-10.1自己言及普遍性パラドックスおよび非決定性の-4-類型分離対照表">表 10.1：自己言及・普遍性パラドックスおよび非決定性の 4 類型分離対照表</a></li>
+  <li><a href="#命題-10.4b矛盾許容論理-lp-の内部理論化と包摂図式に対応する静的-2-軸の分離" id="toc-命題-10.4b矛盾許容論理-lp-の内部理論化と包摂図式に対応する静的-2-軸の分離" class="nav-link" data-scroll-target="#命題-10.4b矛盾許容論理-lp-の内部理論化と包摂図式に対応する静的-2-軸の分離">命題 10.4b（矛盾許容論理 LP の内部理論化と包摂図式に対応する静的 2 軸の分離）</a></li>
+  </ul></li>
+  <li><a href="#標準モデルの存在と統合モデルの検証スコープ" id="toc-標準モデルの存在と統合モデルの検証スコープ" class="nav-link" data-scroll-target="#標準モデルの存在と統合モデルの検証スコープ">10.3 標準モデルの存在と統合モデルの検証スコープ</a>
+  <ul class="collapse">
+  <li><a href="#命題-10.5基礎公理および-pro-理論圏における標準モデルの存在" id="toc-命題-10.5基礎公理および-pro-理論圏における標準モデルの存在" class="nav-link" data-scroll-target="#命題-10.5基礎公理および-pro-理論圏における標準モデルの存在">命題 10.5（基礎公理および Pro-理論圏における標準モデルの存在）</a></li>
+  </ul></li>
+  <li><a href="#基本随伴トリプルによる文脈間調整機構と有効降下定理モナドコモナドの正準化" id="toc-基本随伴トリプルによる文脈間調整機構と有効降下定理モナドコモナドの正準化" class="nav-link" data-scroll-target="#基本随伴トリプルによる文脈間調整機構と有効降下定理モナドコモナドの正準化">10.4 基本随伴トリプルによる文脈間調整機構と有効降下定理（モナド・コモナドの正準化）</a>
+  <ul class="collapse">
+  <li><a href="#定義-10.6文脈遷移射-f-x-to-y-に沿う双方向比較射と降下モナド-mathbbm_f降下コモナド-mathbbg_f" id="toc-定義-10.6文脈遷移射-f-x-to-y-に沿う双方向比較射と降下モナド-mathbbm_f降下コモナド-mathbbg_f" class="nav-link" data-scroll-target="#定義-10.6文脈遷移射-f-x-to-y-に沿う双方向比較射と降下モナド-mathbbm_f降下コモナド-mathbbg_f">定義 10.6（文脈遷移射 <span class="math inline">f: X \to Y</span> に沿う双方向比較射と降下モナド <span class="math inline">\mathbb{M}_f</span>・降下コモナド <span class="math inline">\mathbb{G}_f</span>）</a></li>
+  <li><a href="#定理-10.7有効エピ射に沿う引き戻し関手-f-のモナド性コモナド性と有効降下定理bénabouroubaud-1970-joyaltierney-1984" id="toc-定理-10.7有効エピ射に沿う引き戻し関手-f-のモナド性コモナド性と有効降下定理bénabouroubaud-1970-joyaltierney-1984" class="nav-link" data-scroll-target="#定理-10.7有効エピ射に沿う引き戻し関手-f-のモナド性コモナド性と有効降下定理bénabouroubaud-1970-joyaltierney-1984">定理 10.7（有効エピ射に沿う引き戻し関手 <span class="math inline">f^*</span> のモナド性・コモナド性と有効降下定理：Bénabou–Roubaud 1970; Joyal–Tierney 1984）</a></li>
+  <li><a href="#命題-10.8直和被覆並置とkan拡張による異質文脈間の調停構造" id="toc-命題-10.8直和被覆並置とkan拡張による異質文脈間の調停構造" class="nav-link" data-scroll-target="#命題-10.8直和被覆並置とkan拡張による異質文脈間の調停構造">命題 10.8（直和被覆並置とKan拡張による異質文脈間の調停構造）</a></li>
+  </ul></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="パンくずリスト"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/ch00.html">本編（第0章〜第12章）</a></li><li class="breadcrumb-item"><a href="../chapters/ch10.html"><span class="chapter-title">第10章：論理的パラドックスの4類型分離・標準モデルと有効降下理論</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-title">第10章：論理的パラドックスの4類型分離・標準モデルと有効降下理論</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>本章では、第0章の基礎公理（公理 0.1）のもとで、自己言及および普遍性に起因する諸パラドックスが矛盾（爆発 <span class="math inline">0 \simeq 1</span>）を引き起こすことなく 4 類型（Liar 型・Russell–Girard 型・Tarski 型・直観主義的非決定性と部分射の切り分け）へ分離・処理されることを証明する（第10.1節・第10.2節）。さらに、メタ理論 <span class="math inline">\mathsf{ZFC} + \mathsf{LC}_{\mathrm{GTC}}</span> における各構成圏（<span class="math inline">\mathbf{Con}_\infty, \mathbf{Con}_{\mathrm{geom}}, \mathbf{Th}_\infty</span>）の標準モデルの存在と検証スコープを定式化し（第10.3節命題 10.5）、最後に基本随伴トリプル <span class="math inline">\Sigma_f \dashv f^* \dashv \Pi_f</span> が誘導する<strong>降下モナド</strong> <span class="math inline">\mathbb{M}_f := f^*\Sigma_f</span> と<strong>降下コモナド</strong> <span class="math inline">\mathbb{G}_f := f^*\Pi_f</span> の向きを正準化した上で、有効エピ射に沿う 2 つの独立した有効降下圏同値（<span class="math inline">\mathbf{Con}/Y \simeq \mathrm{Alg}(f^*\Sigma_f)</span> および <span class="math inline">\mathbf{Con}/Y \simeq \mathrm{CoAlg}(f^*\Pi_f)</span>）ならびに Kan 拡張による文脈調停構造を示す（第10.4節）。</p>
+<hr>
+<section id="命題自己言及liar-型の-2-段階分離と直観主義的非決定性部分射の切り分け" class="level2">
+<h2 class="anchored" data-anchor-id="命題自己言及liar-型の-2-段階分離と直観主義的非決定性部分射の切り分け">10.1 命題自己言及（Liar 型）の 2 段階分離と直観主義的非決定性・部分射の切り分け</h2>
+<p>第5章定理 5.9 および第7章補題 7.12 に基づき、嘘つき型自己言及（Liar-type Self-Reference）および直観主義的非決定性の構造的境界を、外延的真理値対象 <span class="math inline">\Omega</span>、部分射分類子 <span class="math inline">\widetilde{\Omega}</span>、および単価高次宇宙 <span class="math inline">\mathcal{U}_0</span> のレベルにおいて分離する。</p>
+<section id="定理-10.1外延的真理値対象-omega-における自己否定解の非存在と爆発の遮断" class="level3">
+<h3 class="anchored" data-anchor-id="定理-10.1外延的真理値対象-omega-における自己否定解の非存在と爆発の遮断">定理 10.1（外延的真理値対象 <span class="math inline">\Omega</span> における自己否定解の非存在と爆発の遮断）</h3>
+<p>基礎公理（公理 0.1）から導出される非退化な外延的 1-トポス <span class="math inline">\mathbf{Con}_{\mathrm{geom}} \simeq \tau_{\le 0}\mathbf{Con}_\infty</span>（<span class="math inline">0 \not\cong 1</span>）において、以下の 2 つが成立する：</p>
+<ol type="1">
+<li><p><strong>非空文脈上の自己否定不動点の非存在</strong>： いかなる非空な文脈対象 <span class="math inline">U \in \mathrm{Ob}(\mathbf{Con}_{\mathrm{geom}})</span>（<span class="math inline">U \not\cong 0</span>）上においても、論理的否定 <span class="math inline">\neg : \Omega \to \Omega</span> の不動点となる命題 <span class="math inline">p : U \to \Omega</span>（<span class="math inline">p = \neg \circ p</span>）は存在しない。より一般に、自己否定双条件が成立する部分対象は恒等的に始対象 <span class="math inline">0_U</span> に一致する： <span class="math display">
+[\![p \leftrightarrow \neg p]\!] \;=\; (P \Rightarrow \neg P) \land (\neg P \Rightarrow P) \;=\; \neg P \land \neg\neg P \;=\; 0_U
+</span></p></li>
+<li><p><strong>排中律成立部分対象の非零性</strong>： 任意の命題 <span class="math inline">p : U \to \Omega</span> に対し、排中律成立部分対象 <span class="math inline">\mathrm{Dec}(p) := [\![p \lor \neg p]\!]</span> は <span class="math inline">\neg\mathrm{Dec}(p) = 0_U</span> かつ <span class="math inline">\neg\neg\mathrm{Dec}(p) = 1_U</span> を満たし、非空文脈 <span class="math inline">U \not\cong 0</span> 上では常に <span class="math inline">\mathrm{Dec}(p) \neq 0_U</span> である。これにより、外延的命題論理の内部で矛盾 <span class="math inline">P \land \neg P = 1_U</span>（トポスの退化 <span class="math inline">0 \cong 1</span>）は生じない。</p></li>
+</ol>
+<p><strong>証明</strong>：第5章定理 5.9 による。Heyting 代数 <span class="math inline">\mathrm{Sub}(U)</span> において <span class="math inline">(P \Rightarrow \neg P) = \neg P</span> かつ <span class="math inline">(\neg P \Rightarrow P) = \neg\neg P</span> より <span class="math inline">[\![p \leftrightarrow \neg p]\!] = \neg P \land \neg\neg P = 0_U</span> である。また <span class="math inline">\neg(P \lor \neg P) = \neg P \land \neg\neg P = 0_U</span> より <span class="math inline">\neg\neg\mathrm{Dec}(p) = 1_U</span> であり、<span class="math inline">U \not\cong 0</span> のとき <span class="math inline">0_U \neq 1_U</span> ゆえ <span class="math inline">\mathrm{Dec}(p) \neq 0_U</span> となる。<span class="math inline">\square</span></p>
+</section>
+<section id="命題-10.2直観主義的非決定性と部分射分類子-widetildeomega-の役割限定" class="level3">
+<h3 class="anchored" data-anchor-id="命題-10.2直観主義的非決定性と部分射分類子-widetildeomega-の役割限定">命題 10.2（直観主義的非決定性と部分射分類子 <span class="math inline">\widetilde{\Omega}</span> の役割限定）</h3>
+<p>非退化な 1-トポス <span class="math inline">\mathbf{Con}_{\mathrm{geom}}</span> において、以下が成立する：</p>
+<ol type="1">
+<li><strong>非決定性と空決定領域の峻別</strong>： <span class="math inline">\mathbf{Con}_{\mathrm{geom}}</span> が非ブールであるとき、<span class="math inline">\mathrm{Dec}(p) \neq 1_U</span>（大域的排中律の不成立＝直観主義的非決定性）となる命題 <span class="math inline">p : U \to \Omega</span> が存在するが、定理 10.1(2) より非空文脈 <span class="math inline">U \not\cong 0</span> 上で <span class="math inline">\mathrm{Dec}(p) = 0_U</span> とはならない。</li>
+<li><strong>部分射分類子 <span class="math inline">\widetilde{\Omega}</span> の役割限定</strong>： 任意のモノ射 <span class="math inline">m : A \rightarrowtail U</span> と部分射 <span class="math inline">f : A \to \Omega</span> に対して定義域が部分的な命題を分類する部分射分類子 <span class="math inline">\widetilde{\Omega}</span> は、未定義領域上の部分定義性を表現する標準構造であり、<span class="math inline">p = \neg p</span> のような自己否定命題を無矛盾な真（<span class="math inline">\top</span>）として収容する装置ではない（部分射として <span class="math inline">A</span> 上で <span class="math inline">f = \neg \circ f</span> が成立すれば、定理 10.1(1) により定義域 <span class="math inline">A</span> 自体が始対象 <span class="math inline">0</span> に潰れる）。</li>
+</ol>
+<p><strong>証明</strong>：(1) は定理 10.1(2) より直接従う。(2) は部分射 <span class="math inline">f : A \to \Omega</span> に対する定理 10.1(1) の適用（<span class="math inline">A \not\cong 0</span> ならば <span class="math inline">f = \neg \circ f</span> は存在しないため、等式が成立すれば <span class="math inline">A \cong 0</span> が強制されること）による。<span class="math inline">\square</span></p>
+</section>
+<section id="命題-10.3単価高次トポス-mathbfcon_infty-におけるブール否定対合の非自明-1-サイクル表現" class="level3">
+<h3 class="anchored" data-anchor-id="命題-10.3単価高次トポス-mathbfcon_infty-におけるブール否定対合の非自明-1-サイクル表現">命題 10.3（単価高次トポス <span class="math inline">\mathbf{Con}_\infty</span> におけるブール否定対合の非自明 1-サイクル表現）</h3>
+<p>高次トポス <span class="math inline">\mathbf{Con}_\infty</span> の第 0 単価宇宙 <span class="math inline">\mathcal{U}_0</span> において、2 点離散型（ブール型）<span class="math inline">\mathbf{2} = \mathbf{1} + \mathbf{1} : \mathcal{U}_0</span> 上の否定対合射 <span class="math inline">\mathrm{not} : \mathbf{2} \xrightarrow{\sim} \mathbf{2}</span>（<span class="math inline">\mathrm{not}(\mathrm{inl}) = \mathrm{inr}, \, \mathrm{not}(\mathrm{inr}) = \mathrm{inl}, \, \mathrm{not} \circ \mathrm{not} \simeq \mathrm{id}_{\mathbf{2}}</span>）を考える。このとき：</p>
+<ol type="1">
+<li><p><strong>点レベルの不動点の空性</strong>： 型 <span class="math inline">\mathbf{2}</span> の要素レベルにおける不動点型 <span class="math inline">\mathrm{Fix}(\mathrm{not}) := \sum_{x: \mathbf{2}} \mathrm{Id}_{\mathbf{2}}(x, \mathrm{not}(x))</span> は空型 <span class="math inline">\mathbf{0}</span> とホモトピー同値である（<span class="math inline">\mathrm{Fix}(\mathrm{not}) \simeq \mathbf{0}</span>）。</p></li>
+<li><p><strong>宇宙レベルの非自明な 1-ループ（基本群の生成元）</strong>： 一方、単価公理 <span class="math inline">\mathrm{ua} : (\mathbf{2} \simeq \mathbf{2}) \xrightarrow{\sim} \mathrm{Id}_{\mathcal{U}_0}(\mathbf{2}, \mathbf{2})</span> を適用すると、自己同値射 <span class="math inline">\mathrm{not} : \mathbf{2} \xrightarrow{\sim} \mathbf{2}</span> は、単価宇宙 <span class="math inline">\mathcal{U}_0</span> における基点 <span class="math inline">\mathbf{2}</span> 上のループ空間 <span class="math inline">\Omega(\mathcal{U}_0, \mathbf{2}) := \mathrm{Id}_{\mathcal{U}_0}(\mathbf{2}, \mathbf{2})</span> の<strong>定数パス <span class="math inline">\mathrm{refl}_{\mathbf{2}}</span> とはホモトピックでない非自明な 1-サイクル</strong> <span class="math display">
+\gamma_{\mathrm{liar}} \;:=\; \mathrm{ua}(\mathrm{not}) \;\in\; \Omega(\mathcal{U}_0, \mathbf{2}) \;\simeq\; \mathrm{Aut}(\mathbf{2}) \;\cong\; \mathbb{Z}/2\mathbb{Z}
+</span> （<span class="math inline">\gamma_{\mathrm{liar}} \neq \mathrm{refl}_{\mathbf{2}}, \; \gamma_{\mathrm{liar}} \cdot \gamma_{\mathrm{liar}} = \mathrm{refl}_{\mathbf{2}}</span>）として表現される（<span class="math inline">\mathbf{2}</span> が <span class="math inline">0</span>-型であるため <span class="math inline">\Omega(\mathcal{U}_0, \mathbf{2})</span> も <span class="math inline">0</span>-型となり、<span class="math inline">\pi_1(\mathcal{U}_0, \mathbf{2}) := \|\Omega(\mathcal{U}_0, \mathbf{2})\|_0 \cong \mathbb{Z}/2\mathbb{Z}</span> と正準に同一視される。なお、<span class="math inline">\mathbf{Con}_\infty = \mathbf{Spc}</span> の例では、連結成分 <span class="math inline">\mathcal{U}_0^{(\mathbf{2})} \simeq B(\mathbb{Z}/2\mathbb{Z}) \simeq \mathbb{R}P^\infty</span> が実射影無限空間に対応する）。</p></li>
+</ol>
+<p><strong>証明</strong>： (1) 余積の互いに素性（公理 G6）により <span class="math inline">\mathrm{Id}_{\mathbf{2}}(\mathrm{inl}, \mathrm{inr}) \simeq \mathbf{0}</span> であるから <span class="math inline">\sum_{x:\mathbf{2}} \mathrm{Id}_{\mathbf{2}}(x, \mathrm{not}(x)) \simeq \mathbf{0} + \mathbf{0} \simeq \mathbf{0}</span>。 (2) 単価公理により <span class="math inline">\Omega(\mathcal{U}_0, \mathbf{2}) = \mathrm{Id}_{\mathcal{U}_0}(\mathbf{2}, \mathbf{2}) \simeq \mathrm{Eq}(\mathbf{2}, \mathbf{2}) \cong \mathbb{Z}/2\mathbb{Z}</span> であり、<span class="math inline">\mathrm{not} \neq \mathrm{id}_{\mathbf{2}}</span> が非自明な生成元 <span class="math inline">\gamma_{\mathrm{liar}}</span> に対応する（HoTT Book, Section 2.10, Chapter 8）。<span class="math inline">\square</span></p>
+<blockquote class="blockquote">
+<p><strong>備考 10.3-A（真理値・部分射・高次ホモトピーの分離）</strong> 定理 10.1〜命題 10.3 は、嘘つき型自己言及と直観主義的未決定性の構造的境界を明確に画定する。命題（<span class="math inline">(-1)</span>-切断型）の束 <span class="math inline">\mathrm{Sub}(U)</span> においては、<span class="math inline">[\![p \leftrightarrow \neg p]\!] = 0_U</span>（恒等的に偽）である一方 <span class="math inline">\mathrm{Dec}(p) \neq 0_U</span> であるため、「<span class="math inline">\mathrm{Dec}(p) = 0_U</span> や部分射分類子 <span class="math inline">\widetilde{\Omega}</span> によって <span class="math inline">p = \neg p</span> を収容する」という素朴な議論は成立しない。反転対合を無矛盾に幾何学化するには、<span class="math inline">(-1)</span>-切断の真理値ではなく、単価宇宙 <span class="math inline">\mathcal{U}_0</span> における <span class="math inline">0</span>-型 <span class="math inline">\mathbf{2}</span> の非自明な 1-ループ <span class="math inline">\gamma_{\mathrm{liar}} : \mathbf{2} =_{\mathcal{U}_0} \mathbf{2}</span> へと次元上昇させる必要がある。</p>
+</blockquote>
+<blockquote class="blockquote">
+<p><strong>備考 10.3-B（否定対合の高次幾何化と嘘つき型パラドックスとの類比）</strong> 「この文は偽である」のような自己否定の図式を、<span class="math inline">(-1)</span>-切断された真理値（<span class="math inline">\Omega</span>）の平面上に不動点 <span class="math inline">p \leftrightarrow \neg p</span> として配置すれば論理的不整合（<span class="math inline">[\![p \leftrightarrow \neg p]\!] = 0_U</span>）に帰着する。これに対し、単価宇宙 <span class="math inline">\mathcal{U}_0</span> 上のブール型 <span class="math inline">\mathbf{2}</span> の反転対合 <span class="math inline">\mathrm{not} : \mathbf{2} \xrightarrow{\sim} \mathbf{2}</span> は、非自明な位数 <span class="math inline">2</span> の <span class="math inline">1</span>-ループ <span class="math inline">\gamma_{\mathrm{liar}} = \mathrm{ua}(\mathrm{not}) \in \pi_1(\mathcal{U}_0, \mathbf{2}) \cong \mathbb{Z}/2\mathbb{Z}</span>（<span class="math inline">\gamma_{\mathrm{liar}}^2 = \mathrm{refl}_{\mathbf{2}}</span>）として無矛盾に表現される。これは自己言及文そのものの構文的定式化ではないが、真偽の反転を「静的命題の等置」ではなく「高次型宇宙における自己同値ループ」として扱う幾何学的類比を与える。</p>
+</blockquote>
+<hr>
+</section>
+</section>
+<section id="基礎公理のもとでの自己言及普遍性パラドックスの-4-類型分離" class="level2">
+<h2 class="anchored" data-anchor-id="基礎公理のもとでの自己言及普遍性パラドックスの-4-類型分離">10.2 基礎公理のもとでの自己言及・普遍性パラドックスの 4 類型分離</h2>
+<section id="定理-10.4自己言及普遍性パラドックスの-4-類型分離定理" class="level3">
+<h3 class="anchored" data-anchor-id="定理-10.4自己言及普遍性パラドックスの-4-類型分離定理">定理 10.4（自己言及・普遍性パラドックスの 4 類型分離定理）</h3>
+<p>第 0 章の基礎公理（公理 0.1：累積的単価宇宙階層 <span class="math inline">\{\mathcal{U}_i\}</span> を備えた非退化 <span class="math inline">(\infty, 1)</span>-トポス <span class="math inline">\mathbf{Con}_\infty</span>）および第 9 章の Pro-理論圏 <span class="math inline">\mathbf{Th}_\infty</span> のもとで、自己言及と普遍性に起因する諸パラドックスおよび非決定性は、以下の 4 類型へと分離・処理される：</p>
+<ol type="1">
+<li><p><strong>【Liar 型（命題の自己否定）の遮断と高次分離】</strong>： 定理 10.1 により、非退化トポスの内部論理では <span class="math inline">\neg : \Omega \to \Omega</span> は非空文脈上で不動点を持たず、<span class="math inline">p \leftrightarrow \neg p</span> を満たす命題は存在しない。したがって Lawvere 不動点定理の対偶により全射的コード化 <span class="math inline">A \twoheadrightarrow \Omega^A</span> の非存在自体が否定型として内部論理の定理となる。また高次宇宙 <span class="math inline">\mathcal{U}_0</span> 上では、否定対合は点ではなく非自明な 1-ループ <span class="math inline">\gamma_{\mathrm{liar}} \in \pi_1(\mathcal{U}_0, \mathbf{2}) \cong \mathbb{Z}/2\mathbb{Z}</span> として次元上昇することで矛盾を回避する（命題 10.3）。</p></li>
+<li><p><strong>【Russell–Girard 型（無制限内包・宇宙の自己所属）の遮断】</strong>：</p>
+<ul>
+<li>累積的単価宇宙階層 <span class="math inline">\mathcal{U}_0 \rightarrowtail \mathcal{U}_1 \rightarrowtail \mathcal{U}_2 \rightarrowtail \cdots</span>（<span class="math inline">\mathcal{U}_i : \mathcal{U}_{i+1}</span>）により、自己所属宇宙 <span class="math inline">\mathcal{U}_i : \mathcal{U}_i</span>（Girard–Hurkens 型パラドックス）は生じない。</li>
+<li>個別概念 <span class="math inline">X : \mathcal{U}_i</span> と述語・作用空間 <span class="math inline">[\mathcal{U}_i, \Omega], [\mathcal{U}_i, \mathcal{U}_i] : \mathcal{U}_{i+1}</span> の型分離、および第 7 章補題 7.12 の非自己指数性 <span class="math inline">\mathbf{C}_i \not\simeq [\mathbf{C}_i, \mathbf{C}_i]</span>・第 3 章命題 3.10 の Cantor 制約により、無制限内包 <span class="math inline">\{x \mid \neg(x \in x)\}</span> による爆発が回避される。</li>
+</ul></li>
+<li><p><strong>【Tarski 型（全域的真理述語の自己定義不可能性）の分離】</strong>： 第 7 章定義 7.16・命題 7.17 および第 9 章定理 9.7・定理 9.8 により、宇宙内部で実在する強自己規定構造・批判概念 <span class="math inline">k_i</span>（T3）と、Pro-理論圏 <span class="math inline">\mathbf{Th}_\infty := \mathbf{Pro}_{\mathbb{V}_{\kappa_{\mathrm{site}}}}(\mathbf{Th}_{\mathrm{arith}})</span> の極限境界に配置される終余代数 <span class="math inline">\mathrm{Verity} := \mathbb{T}_\infty \in \partial\mathbf{Th}</span>（T4）が分離される。いかなる有限拡張提示算術的理論 <span class="math inline">\mathbb{T} \in \mathrm{Ob}(\mathbf{Th}_{\mathrm{arith}})</span> に対しても <span class="math inline">\mathrm{Iso}_{\mathbf{Th}_\infty}(i_{\mathrm{Th}}(\mathbb{T}), \mathrm{Verity}) = \varnothing</span>（単価宇宙表現では系 9.8b より <span class="math inline">\mathrm{Id}_{\mathcal{U}_1}(i_{\mathrm{Th}}(\mathbb{T}), \mathrm{Verity}) \simeq \mathbf{0}</span>）であり、Tarski の定義不可能性定理と整合する。</p></li>
+<li><p><strong>【直観主義的非決定性と部分射の切り分け】</strong>： 命題 10.2 により、<span class="math inline">\mathbf{Con}_{\mathrm{geom}}</span> の直観主義内部論理における排中律の一般的不成立（<span class="math inline">\mathrm{Dec}(p) \neq 1_U</span>）と空決定領域（<span class="math inline">\mathrm{Dec}(p) = 0_U</span>）は区別され、部分射分類子 <span class="math inline">\widetilde{\Omega}</span> は部分定義性の記述に限定される。<span class="math inline">\square</span></p></li>
+</ol>
+</section>
+<section id="表-10.1自己言及普遍性パラドックスおよび非決定性の-4-類型分離対照表" class="level3">
+<h3 class="anchored" data-anchor-id="表-10.1自己言及普遍性パラドックスおよび非決定性の-4-類型分離対照表">表 10.1：自己言及・普遍性パラドックスおよび非決定性の 4 類型分離対照表</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">類型</th>
+<th style="text-align: left;">古典的発火条件・混同点</th>
+<th style="text-align: left;">本体系（<span class="math inline">\mathbf{Con}_\infty</span>）における処理機構</th>
+<th style="text-align: left;">根拠となる定理・命題</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>1. Liar 型</strong><br>（命題の自己否定）</td>
+<td style="text-align: left;">2値ブール論理における不動点 <span class="math inline">p \leftrightarrow \neg p</span> の要求</td>
+<td style="text-align: left;">① <span class="math inline">\Omega</span> 上での否定不動点非存在 <span class="math inline">[\![p \leftrightarrow \neg p]\!] = 0_U</span> と Lawvere の対偶<br>② 単価宇宙 <span class="math inline">\mathcal{U}_0</span> の 1-ループ <span class="math inline">\gamma_{\mathrm{liar}} \in \pi_1(\mathcal{U}_0, \mathbf{2}) \cong \mathbb{Z}/2\mathbb{Z}</span></td>
+<td style="text-align: left;">定理 5.9, 補題 7.12, 定理 10.1, 命題 10.3</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>2. Russell–Girard 型</strong><br>（無制限内包・宇宙の自己所属）</td>
+<td style="text-align: left;">全べき対象同型 <span class="math inline">A \cong \Omega^A</span>、自己所属宇宙 <span class="math inline">\mathcal{U} : \mathcal{U}</span></td>
+<td style="text-align: left;">① 累積的単価宇宙階層 <span class="math inline">\mathcal{U}_i : \mathcal{U}_{i+1}</span>（<span class="math inline">\mathcal{U}_i \notin \mathcal{U}_i</span>）<br>② 個別概念 <span class="math inline">X : \mathcal{U}_i</span> と述語・作用空間 <span class="math inline">[\mathcal{U}_i, \Omega], [\mathcal{U}_i, \mathcal{U}_i] : \mathcal{U}_{i+1}</span> の型分離と <span class="math inline">\mathbf{C}_i \not\simeq [\mathbf{C}_i, \mathbf{C}_i]</span></td>
+<td style="text-align: left;">公理 0.1, 命題 3.10, 補題 7.12, 定理 10.4(2)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>3. Tarski 型</strong><br>（全域的真理述語）</td>
+<td style="text-align: left;">有限理論 <span class="math inline">\mathbb{T}</span> 内部での自身の完全な真理述語の自己定義</td>
+<td style="text-align: left;">① 宇宙内部の批判概念 <span class="math inline">k_i</span>・強自己規定構造（T3）と外部極限真理 <span class="math inline">\mathrm{Verity} = \mathbb{T}_\infty</span>（T4）の分離<br>② 境界配置 <span class="math inline">\mathrm{Verity} \in \partial\mathbf{Th}</span> と <span class="math inline">\mathrm{Iso}_{\mathbf{Th}_\infty}(i_{\mathrm{Th}}(\mathbb{T}), \mathrm{Verity}) = \varnothing</span></td>
+<td style="text-align: left;">定義 7.16, 命題 7.17, 定理 9.7, 定理 9.8, 系 9.8b</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>4. 直観主義的非決定性と部分射</strong></td>
+<td style="text-align: left;"><span class="math inline">\mathrm{Dec}(p) \neq 1_U</span> と <span class="math inline">\mathrm{Dec}(p) = 0_U</span> の混同、<span class="math inline">\widetilde{\Omega}</span> による矛盾収容の誤認</td>
+<td style="text-align: left;">① <span class="math inline">\neg\neg\mathrm{Dec}(p) = 1_U</span> かつ非空文脈上で <span class="math inline">\mathrm{Dec}(p) \neq 0_U</span><br>② 部分射分類子 <span class="math inline">\widetilde{\Omega}</span> の役割を部分的定義域上の命題記述に限定</td>
+<td style="text-align: left;">定理 5.9, 定理 10.1(2), 命題 10.2</td>
+</tr>
+</tbody>
+</table>
+<blockquote class="blockquote">
+<p><strong>備考 10.4-B（パラドックスの分離と直観主義的開放性）</strong> 自己言及に伴う諸問題を単一の「未決定」として一括りに扱うのではなく、論理的矛盾（Liar 型）、サイズ背理（Russell–Girard 型）、意味論的未達性（Tarski 型）、および文脈的未決定性（直観主義的非決定性）の 4 類型へ分離することで、体系の無矛盾性を保ちつつ非決定性や未達性の構造を扱うことができる。</p>
+</blockquote>
+</section>
+<section id="命題-10.4b矛盾許容論理-lp-の内部理論化と包摂図式に対応する静的-2-軸の分離" class="level3">
+<h3 class="anchored" data-anchor-id="命題-10.4b矛盾許容論理-lp-の内部理論化と包摂図式に対応する静的-2-軸の分離">命題 10.4b（矛盾許容論理 LP の内部理論化と包摂図式に対応する静的 2 軸の分離）</h3>
+<p>基礎公理（公理 0.1）のもとで、矛盾許容論理（Logic of Paradox; LP：Priest 1979）および包摂図式（Inclosure Schema：Priest 2002）の構造は、本体系の無矛盾な基盤論理を変更することなく、以下の 3 点において表現・分離される：</p>
+<ol type="1">
+<li><strong>LP 構造および矛盾許容理論 <span class="math inline">\mathbb{T}_{\mathrm{LP}}</span> の忠実包摂（内部対象化）</strong>： 非退化な 1-トポス <span class="math inline">\mathbf{Con}_{\mathrm{geom}}</span>（有限余積と自然数対象 <span class="math inline">N</span> を備える）の内部において、3 値真理値対象 <span class="math inline">\Omega_{\mathrm{LP}} := \mathbf{1} + \mathbf{1} + \mathbf{1}</span>（真 <span class="math inline">t</span>・偽 <span class="math inline">f</span>・両立 <span class="math inline">i</span> の 3 値、Kleene 強 3 値演算、および指定値部分対象 <span class="math inline">D_{\mathrm{LP}} := \mathbf{1} + \mathbf{1} \rightarrowtail \Omega_{\mathrm{LP}}</span>）、不可能世界 <span class="math inline">W \setminus N</span> を備えた様相フレーム <span class="math inline">\langle W, N, R, v \rangle</span>、ならびに矛盾許容論理の構文体系 <span class="math inline">\mathbb{T}_{\mathrm{LP}}</span> は、基盤トポスの直観主義内部論理と射の合成（モーダス・ポネンス）を変更することなく、通常の内部構造・内部理論として無矛盾に構成される。</li>
+<li><strong>Liar 型遮断（定理 10.1）と双ハイティング境界（第5章命題 5.9b）の区別</strong>： <span class="math inline">\mathrm{Sub}(X)</span> におけるハイティング否定 <span class="math inline">\neg</span> の自己否定不動点の非存在（<span class="math inline">[\![p \leftrightarrow \neg p]\!] = 0_X</span>：定理 10.1(1)）と、双ハイティング文脈における余ハイティング否定 <span class="math inline">\sim</span> が生む境界 <span class="math inline">\partial A := A \land \sim A</span> の非空性（<span class="math inline">\partial A \neq 0_X</span>：第5章命題 5.9b）は、<span class="math inline">\neg A \le \sim A</span> を満たす相異なる 2 種の否定演算子に属するため論理的に抵触せず両立する。</li>
+<li><strong>包摂図式（閉包と超越）の無矛盾な展開としての静的 2 軸</strong>： 自己言及的全体化に伴う「閉包」と「超越」の 2 契機は、時間的遅延や外部ステップを用いることなく、以下の静的な 2 軸において階層・境界を分離することで無矛盾に成立している：
+<ul>
+<li><strong>軸 1（垂直の累積的宇宙階層：Russell–Girard 型）</strong>：第 <span class="math inline">i</span> 宇宙の総体 <span class="math inline">\mathbf{C}_i := \mathcal{U}_i : \mathcal{U}_{i+1}</span> と批判概念 <span class="math inline">k_i : \mathcal{U}_{i+1}</span> が下位宇宙に属さない（超越：<span class="math inline">\mathcal{U}_i \notin \mathcal{U}_i</span>、自己批判に上位作用 <span class="math inline">K_{i+1}^\exists</span> を要する）一方、累積埋め込み <span class="math inline">j_i : \mathcal{U}_i \rightarrowtail \mathcal{U}_{i+1}</span>・階層整合性 (Coh2)・強自己規定的対象の <span class="math inline">\mathbf{C}_i</span> への相互規定（閉包：第7章定理 7.7・命題 7.11）が同時に成立する。</li>
+<li><strong>軸 2（水平の Pro-理論圏境界：Tarski 型）</strong>：終余代数 <span class="math inline">\mathrm{Verity} := \mathbb{T}_\infty</span> が Pro-完備化圏の内部に属し不動点同型を満たす（閉包：<span class="math inline">\mathrm{Verity} \in \mathrm{Ob}(\mathbf{Th}_\infty)</span> かつ <span class="math inline">\mathrm{GTC}(\mathbb{T}_\infty) \simeq \mathbb{T}_\infty</span>）一方、有限提示理論圏の像の外部に隔離される（超越：<span class="math inline">\mathrm{Verity} \in \partial\mathbf{Th} := \mathrm{Ob}(\mathbf{Th}_\infty) \setminus \mathrm{EssIm}(i_{\mathrm{Th}})</span>：第9章定理 9.7・定理 9.8）。</li>
+</ul></li>
+</ol>
+<p><strong>証明</strong>： (1) トポス <span class="math inline">\mathbf{Con}_{\mathrm{geom}}</span> は有限余積・有限積および自然数対象 <span class="math inline">N</span> を持つため、有限離散対象 <span class="math inline">\Omega_{\mathrm{LP}} = \mathbf{1} + \mathbf{1} + \mathbf{1}</span> 上の任意の有限演算表（Kleene 強 3 値論理の否定・連言・選言）および可算構文対象（論理式と推論規則の帰納的定義）は <span class="math inline">\mathbf{Con}_{\mathrm{geom}}</span> 内部の対象と射として構成可能である。 (2) 定理 10.1(1) はハイティング否定 <span class="math inline">\neg A = (A \Rightarrow 0_X)</span> に関する定理であり、第5章命題 5.9b は余ハイティング否定 <span class="math inline">\sim A = (1_X \setminus A)</span> に関する定理である。<span class="math inline">\neg A \le \sim A</span> のもとで <span class="math inline">A \land \neg A = 0_X</span> と <span class="math inline">A \land \sim A \neq 0_X</span> は同時に成立し得る（例：第5章備考5.9b-A の <span class="math inline">\widehat{\mathbf{2}}</span> 上の部分対象 <span class="math inline">A_0</span>）。 (3) 軸 1 は公理 0.1、第7章定理 7.7、および命題 7.11 より、軸 2 は第9章定理 9.7 および定理 9.8 より直ちに従う。<span class="math inline">\square</span></p>
+<blockquote class="blockquote">
+<p><strong>備考 10.4b-A（平坦化射影と包含の非対称性）</strong> 命題 10.4b(3) の 2 つの静的軸において、階層差（<span class="math inline">i</span> と <span class="math inline">i+1</span>）または領域差（<span class="math inline">\mathrm{EssIm}(i_{\mathrm{Th}})</span> と <span class="math inline">\mathbf{Th}_\infty</span>）の区別を忘却し単一の記号 <span class="math inline">\Omega</span> へ押し潰す「平坦化射影（Flattened Projection）」を適用すると、 <span class="math display">\bigl(\mathrm{Verity} \in \mathbf{Th}_\infty\bigr) \;\land\; \bigl(\mathrm{Verity} \notin \mathrm{EssIm}(i_{\mathrm{Th}})\bigr) \;\longmapsto\; \delta(\Omega) \in \Omega \;\land\; \delta(\Omega) \notin \Omega</span> としてプリーストの包摂図式に対応する縮約表記が得られる。ここで両体系の関係は非対称である：GTC の階層・境界構造から平坦化射影によって包摂図式に対応する表記を得ることはできるが、逆に包摂図式の単一平面だけからは、GTC が保持する高次ホモトピーの非可縮なギャップ、モーダス・ポネンスを保つ射の合成、および始代数と終余代数の乖離（<span class="math inline">\mu F_A \not\cong \nu F_A</span>）を復元することはできない。</p>
+</blockquote>
+<blockquote class="blockquote">
+<p><strong>備考 10.4b-B（包摂図式との対比と境界アナログ）</strong> 本体系の観点からは、プリースト後期の包摂図式による記述は基盤論理を置き換えるものではなく、累積的宇宙階層（軸 1）と Pro-境界 <span class="math inline">\partial\mathbf{Th}</span>（軸 2）の区別を単一平面へ射影した表記（および内部理論 <span class="math inline">\mathbb{T}_{\mathrm{LP}}</span>）として対比・位置づけられる。また、<span class="math inline">\mathrm{Verity} \in \partial\mathbf{Th}</span>（完備化空間の極限でありつつ有限理論の内部に属さない境界点）という配置は、第5章命題 5.9b における余ハイティング境界 <span class="math inline">\partial A = A \land \sim A</span> の Pro-圏的アナログに相当する。</p>
+</blockquote>
+<hr>
+</section>
+</section>
+<section id="標準モデルの存在と統合モデルの検証スコープ" class="level2">
+<h2 class="anchored" data-anchor-id="標準モデルの存在と統合モデルの検証スコープ">10.3 標準モデルの存在と統合モデルの検証スコープ</h2>
+<section id="命題-10.5基礎公理および-pro-理論圏における標準モデルの存在" class="level3">
+<h3 class="anchored" data-anchor-id="命題-10.5基礎公理および-pro-理論圏における標準モデルの存在">命題 10.5（基礎公理および Pro-理論圏における標準モデルの存在）</h3>
+<p><span class="math inline">\mathsf{ZFC}</span> に大基数存在仮定 <span class="math inline">\mathsf{LC}_{\mathrm{GTC}}</span>（強到達不能基数の可算増加列 <span class="math inline">\kappa_{\mathrm{site}} &lt; \kappa_0^{\mathrm{univ}} &lt; \kappa_1^{\mathrm{univ}} &lt; \cdots</span> と、<span class="math inline">\sup_{i &lt; \omega} \kappa_i^{\mathrm{univ}} &lt; \lambda</span> を満たす強到達不能基数 <span class="math inline">\lambda</span>、および <span class="math inline">\omega \in \mathbb{V}_{\kappa_{\mathrm{site}}}</span> の存在；対応する外部 Grothendieck 宇宙階層を <span class="math inline">\mathbb{V}_{\kappa_{\mathrm{site}}} \in \mathbb{V}_{\kappa_0^{\mathrm{univ}}} \in \cdots \in \mathbb{V}_\lambda</span> とし、第 0 章・第 9 章の基準宇宙を <span class="math inline">\mathcal{U}_0^{\mathrm{ext}} := \mathbb{V}_{\kappa_{\mathrm{site}}}</span> とおく）を加えたメタ理論 <span class="math inline">\mathsf{ZFC} + \mathsf{LC}_{\mathrm{GTC}}</span> のもとで、第 0 章の基礎公理（公理 0.1）および第 9 章の Pro-理論圏は以下の無矛盾な標準モデルを持つ：</p>
+<ol type="1">
+<li><p><strong>単一基礎高次概念トポス <span class="math inline">\mathbf{Con}_\infty</span> の標準モデル</strong>： 非退化性の十分条件（少なくとも 1 つの対象 <span class="math inline">C \in \mathrm{Ob}(\mathcal{C})</span> において空篩 <span class="math inline">\varnothing \notin J(C)</span>）を満たす <span class="math inline">\mathbb{V}_{\kappa_{\mathrm{site}}}</span>-小サイト <span class="math inline">(\mathcal{C}, J)</span> 上の <span class="math inline">\mathbb{V}_\lambda</span>-空間値層 <span class="math inline">(\infty, 1)</span>-トポス <span class="math inline">\mathbf{Con}_\infty := \mathrm{Sh}_\infty^{\mathbb{V}_\lambda}(\mathcal{C}, J)</span> は非退化（<span class="math inline">\varnothing \not\simeq 1_{\mathbf{Con}_\infty}</span>）な <span class="math inline">(\infty, 1)</span>-トポスをなす。Lurie (2009, Definition 6.1.6.4 &amp; Theorem 6.1.6.8)、Kapulkin–Lumsdaine (2021)、および Shulman (2019) の高次トポスにおける単価宇宙構成により、各基数 <span class="math inline">\kappa_i^{\mathrm{univ}} &lt; \lambda</span> に対応する相対的 <span class="math inline">\kappa_i^{\mathrm{univ}}</span>-コンパクト射の分類対象 <span class="math inline">\mathcal{U}_i</span> が累積的単価宇宙階層 <span class="math inline">\mathcal{U}_0 \rightarrowtail \mathcal{U}_1 \rightarrowtail \cdots</span>（普遍族の引き戻し整合条件 <span class="math inline">\widetilde{\mathcal{U}}_i \simeq \mathcal{U}_i \times_{\mathcal{U}_{i+1}} \widetilde{\mathcal{U}}_{i+1}</span> 付き）をなし、部分対象分類子 <span class="math inline">\Omega \simeq \mathrm{Sub}_{\mathbf{Con}_\infty}(\mathbf{1})</span> は本質的に小（<span class="math inline">\Omega : \mathcal{U}_0</span>）である。</p></li>
+<li><p><strong>外延的 1-トポス階層 <span class="math inline">\mathbf{Con}_{\mathrm{geom}}</span> の導出モデル</strong>： 上記 <span class="math inline">\mathbf{Con}_\infty</span> の <span class="math inline">0</span>-切断反射部分圏 <span class="math inline">\tau_{\le 0}\mathbf{Con}_\infty \simeq \mathrm{Sh}_{\mathbb{V}_\lambda}(\mathcal{C}, J)</span> は非退化な Grothendieck 1-トポスをなし、第 1 章〜第 6 章・第 8 章・第 11 章の基礎舞台を与える（Mac Lane–Moerdijk 1992）。</p></li>
+<li><p><strong>Pro-理論圏 <span class="math inline">\mathbf{Th}_\infty</span> の標準モデル</strong>： <span class="math inline">\mathbb{V}_{\kappa_{\mathrm{site}}}</span>-小前順序圏 <span class="math inline">\mathbf{Th}_{\mathrm{arith}}</span> の Pro-完備化 <span class="math inline">\mathbf{Th}_\infty := \mathbf{Pro}_{\mathbb{V}_{\kappa_{\mathrm{site}}}}(\mathbf{Th}_{\mathrm{arith}})</span> は、SGA 4, Exposé I, §8.10.15 によりすべての <span class="math inline">\mathbb{V}_{\kappa_{\mathrm{site}}}</span>-小余フィルター極限を持ち、Proposition 8.7.3 の双対により自己反省関手 <span class="math inline">\mathrm{GTC} := \mathbf{Pro}_{\mathbb{V}_{\kappa_{\mathrm{site}}}}(\mathrm{GTC}_0)</span> が余フィルター極限を保存して終余代数 <span class="math inline">\mathrm{Verity} = \mathbb{T}_\infty \in \partial\mathbf{Th}</span> を構成する。</p></li>
+</ol>
+<p><strong>証明</strong>：(1) は Lurie (2009, Theorem 6.1.6.8)、Kapulkin–Lumsdaine (2021)、および Shulman (2019) による。(2) は <span class="math inline">(\infty, 1)</span>-トポスの <span class="math inline">0</span>-切断の標準性質（Lurie 2009, Section 6.4）による。(3) は第 9 章補題 9.6b および定理 9.7 による。<span class="math inline">\square</span></p>
+<blockquote class="blockquote">
+<p><strong>備考 10.5-A（単一高次トポスへの統合と機械検証スコープ）</strong> 基礎公理を単一の高次トポスへ統合したことにより、概念宇宙のトポス構造は単一の標準モデル <span class="math inline">\mathbf{Con}_\infty = \mathrm{Sh}_\infty^{\mathbb{V}_\lambda}(\mathcal{C}, J)</span>（およびその <span class="math inline">0</span>-切断 <span class="math inline">\mathbf{Con}_{\mathrm{geom}}</span>）へ一本化された。なお、第 4 章の計量ゲージ <span class="math inline">\bar{\mathbb{R}}_+</span> や第 11 章の Grove 球体系・Giry モナド測度構造を含む全追加ゲージを単一の証明支援系（Lean 4 / Cubical Agda 等）上で機械検証する作業は、本論文の範囲を超える今後の研究課題（第 12 章第 12.5 節）として位置づけられる。</p>
+</blockquote>
+<blockquote class="blockquote">
+<p><strong>備考 10.5-B（単一宇宙の自律性と探求の開かれ）</strong> 外延的包摂（<span class="math inline">\mathbf{Con}_{\mathrm{geom}}</span>）と高次の同一性・自己規定・批判構造（<span class="math inline">\mathbf{Con}_\infty</span>）が単一の標準モデル上で整合的に成立しつつ、算術的理論の無限反省極限（<span class="math inline">\mathrm{Verity} \in \partial\mathbf{Th}</span>）が有限把持の外部境界に留まることは、概念体系の無矛盾性と有限理論による未達性が同一のモデル上で両立することを示している。</p>
+</blockquote>
+<hr>
+</section>
+</section>
+<section id="基本随伴トリプルによる文脈間調整機構と有効降下定理モナドコモナドの正準化" class="level2">
+<h2 class="anchored" data-anchor-id="基本随伴トリプルによる文脈間調整機構と有効降下定理モナドコモナドの正準化">10.4 基本随伴トリプルによる文脈間調整機構と有効降下定理（モナド・コモナドの正準化）</h2>
+<p>基本随伴トリプル <span class="math inline">\Sigma_f \dashv f^* \dashv \Pi_f</span> から <span class="math inline">\mathbf{Con}/X</span> 上に誘導される<strong>降下モナド <span class="math inline">\mathbb{M}_f := f^*\Sigma_f</span></strong> と<strong>降下コモナド <span class="math inline">\mathbb{G}_f := f^*\Pi_f</span></strong> の向きを正準化し、有効エピ射 <span class="math inline">f: X \twoheadrightarrow Y</span> に沿う引き戻し関手 <span class="math inline">f^*</span> のモナド性およびコモナド性を、それぞれ独立したBeck条件に基づく圏同値として証明する。</p>
+<section id="定義-10.6文脈遷移射-f-x-to-y-に沿う双方向比較射と降下モナド-mathbbm_f降下コモナド-mathbbg_f" class="level3">
+<h3 class="anchored" data-anchor-id="定義-10.6文脈遷移射-f-x-to-y-に沿う双方向比較射と降下モナド-mathbbm_f降下コモナド-mathbbg_f">定義 10.6（文脈遷移射 <span class="math inline">f: X \to Y</span> に沿う双方向比較射と降下モナド <span class="math inline">\mathbb{M}_f</span>・降下コモナド <span class="math inline">\mathbb{G}_f</span>）</h3>
+<p>トポス <span class="math inline">\mathbf{Con}</span> における任意の文脈遷移射 <span class="math inline">f: X \to Y</span> と、第2章事実2.3の基本随伴トリプル <span class="math display">
+\Sigma_f \;\dashv\; f^* \;\dashv\; \Pi_f \;:\; \mathbf{Con}/X \;\stackrel{\longrightarrow}{\longleftarrow}\; \mathbf{Con}/Y
+</span> に対し、随伴の一般論（<span class="math inline">L \dashv R</span> のとき <span class="math inline">RL</span> は <span class="math inline">L</span> の定義域上のモナド、<span class="math inline">LR</span> は <span class="math inline">L</span> の余定義域上のコモナド）に従い、以下の双方向調整構造を定義する：</p>
+<ol type="1">
+<li><p><strong>上位文脈 <span class="math inline">\mathbf{Con}/Y</span> 上の外延・内包比較自然変換</strong>： 任意の上位概念 <span class="math inline">B \in \mathrm{Ob}(\mathbf{Con}/Y)</span> を <span class="math inline">f^*</span> で <span class="math inline">X</span> 上へ引き戻した後、左随伴 <span class="math inline">\Sigma_f</span> で外延的に押し出した対象 <span class="math inline">\Sigma_f f^* B</span> と、右随伴 <span class="math inline">\Pi_f</span> で内包的に大域化した対象 <span class="math inline">\Pi_f f^* B</span> の間には、<span class="math inline">\Sigma_f \dashv f^*</span> の余単位 <span class="math inline">\varepsilon_B^{\Sigma}: \Sigma_f f^* B \to B</span> と <span class="math inline">f^* \dashv \Pi_f</span> の単位 <span class="math inline">\eta_B^{\Pi}: B \to \Pi_f f^* B</span> を合成した<strong>正準比較系列</strong>が存在する： <span class="math display">
+\Sigma_f f^* B \;\xrightarrow{\;\varepsilon_B^{\Sigma}\;}\; B \;\xrightarrow{\;\eta_B^{\Pi}\;}\; \Pi_f f^* B \qquad \text{in } \mathbf{Con}/Y
+</span></p></li>
+<li><p><strong>下位文脈 <span class="math inline">\mathbf{Con}/X</span> 上の降下モナド <span class="math inline">\mathbb{M}_f</span> と降下コモナド <span class="math inline">\mathbb{G}_f</span></strong>：</p>
+<ul>
+<li><strong>降下モナド（Descent Monad）<span class="math inline">\mathbb{M}_f</span></strong>：随伴 <span class="math inline">\Sigma_f \dashv f^*</span>（左随伴 <span class="math inline">L = \Sigma_f: \mathbf{Con}/X \to \mathbf{Con}/Y</span>、右随伴 <span class="math inline">R = f^*: \mathbf{Con}/Y \to \mathbf{Con}/X</span>）の合成 <span class="math inline">RL</span> として、<span class="math inline">\mathbf{Con}/X</span> 上に誘導される<strong>モナド</strong> <span class="math display">
+\mathbb{M}_f \;:=\; f^* \circ \Sigma_f \;:\; \mathbf{Con}/X \longrightarrow \mathbf{Con}/X
+</span> （単位は <span class="math inline">\eta^{\mathbb{M}}: \mathrm{Id}_{\mathbf{Con}/X} \Rightarrow f^*\Sigma_f</span>、乗法は <span class="math inline">\mu^{\mathbb{M}} := f^*\varepsilon^{\Sigma}\Sigma_f: f^*\Sigma_f f^*\Sigma_f \Rightarrow f^*\Sigma_f</span>）。そのEilenberg–Moore代数圏を <span class="math inline">\mathrm{Alg}(\mathbb{M}_f) = \mathrm{Alg}(f^*\Sigma_f)</span> と記す。</li>
+<li><strong>降下コモナド（Descent Comonad）<span class="math inline">\mathbb{G}_f</span></strong>：随伴 <span class="math inline">f^* \dashv \Pi_f</span>（左随伴 <span class="math inline">L' = f^*: \mathbf{Con}/Y \to \mathbf{Con}/X</span>、右随伴 <span class="math inline">R' = \Pi_f: \mathbf{Con}/X \to \mathbf{Con}/Y</span>）の合成 <span class="math inline">L'R'</span> として、<span class="math inline">\mathbf{Con}/X</span> 上に誘導される<strong>コモナド</strong> <span class="math display">
+\mathbb{G}_f \;:=\; f^* \circ \Pi_f \;:\; \mathbf{Con}/X \longrightarrow \mathbf{Con}/X
+</span> （余単位は <span class="math inline">\varepsilon^{\mathbb{G}}: f^*\Pi_f \Rightarrow \mathrm{Id}_{\mathbf{Con}/X}</span>、余乗法は <span class="math inline">\delta^{\mathbb{G}} := f^*\eta^{\Pi}\Pi_f: f^*\Pi_f \Rightarrow f^*\Pi_f f^*\Pi_f</span>）。そのEilenberg–Moore余代数圏を <span class="math inline">\mathrm{CoAlg}(\mathbb{G}_f) = \mathrm{CoAlg}(f^*\Pi_f)</span> と記す。</li>
+</ul></li>
+</ol>
+</section>
+<section id="定理-10.7有効エピ射に沿う引き戻し関手-f-のモナド性コモナド性と有効降下定理bénabouroubaud-1970-joyaltierney-1984" class="level3">
+<h3 class="anchored" data-anchor-id="定理-10.7有効エピ射に沿う引き戻し関手-f-のモナド性コモナド性と有効降下定理bénabouroubaud-1970-joyaltierney-1984">定理 10.7（有効エピ射に沿う引き戻し関手 <span class="math inline">f^*</span> のモナド性・コモナド性と有効降下定理：Bénabou–Roubaud 1970; Joyal–Tierney 1984）</h3>
+<p>トポス <span class="math inline">\mathbf{Con}</span> における射 <span class="math inline">f: X \twoheadrightarrow Y</span> が<strong>有効エピ射（Effective Epimorphism / 正則エピ射）</strong>であるとする（すなわち <span class="math inline">f</span> が自身の核対 <span class="math inline">X \times_Y X \underset{p_2}{\overset{p_1}{\rightrightarrows}} X</span> のコイコライザーであるとする）。このとき、引き戻し関手 <span class="math inline">f^*: \mathbf{Con}/Y \to \mathbf{Con}/X</span> に関して以下の3つの基本性質が成立する：</p>
+<ol type="1">
+<li><p><strong>引き戻し関手 <span class="math inline">f^*</span> の忠実性・保守性（Conservativity）</strong>： <span class="math inline">f: X \twoheadrightarrow Y</span> が有効エピ射であるとき、<span class="math inline">f^*: \mathbf{Con}/Y \to \mathbf{Con}/X</span> は忠実（Faithful）かつ<strong>保守的（Conservative：<span class="math inline">\mathbf{Con}/X</span> における同型射を <span class="math inline">\mathbf{Con}/Y</span> の同型射へと反映する）</strong>であり、定義10.6(1)の余単位 <span class="math inline">\varepsilon_B^{\Sigma}: \Sigma_f f^* B \twoheadrightarrow B</span> はすべての <span class="math inline">B</span> に対して有効エピ射、単位 <span class="math inline">\eta_B^{\Pi}: B \rightarrowtail \Pi_f f^* B</span> はすべての <span class="math inline">B</span> に対してモノ射となる。</p></li>
+<li><p><strong>モナド <span class="math inline">\mathbb{M}_f = f^*\Sigma_f</span> に関するモナド性（有効降下の代数表現）</strong>： 引き戻し関手 <span class="math inline">f^*: \mathbf{Con}/Y \to \mathbf{Con}/X</span> は右随伴 <span class="math inline">\Pi_f</span> を持つため<strong>すべての小余極限を保存し</strong>、かつ(1)により保守的である。したがって、粗いBeckのモナド性定理（Crude Monadicity Theorem）の仮定をすべて満たし、モナド比較関手 <span class="math display">
+\Phi_{\mathbb{M}} \;:\; \mathbf{Con}/Y \;\xrightarrow{\;\simeq\;}\; \mathrm{Alg}(\mathbb{M}_f) \;=\; \mathrm{Alg}\left(f^*\Sigma_f\right), \qquad B \longmapsto \left( f^*B, \; f^*\varepsilon_B^{\Sigma}: f^*\Sigma_f f^*B \to f^*B \right)
+</span> は<strong>圏同値</strong>を与える。さらに、核対図式 <span class="math inline">X \times_Y X \underset{p_2}{\overset{p_1}{\rightrightarrows}} X \xrightarrow{f} Y</span> に対するBeck–Chevalley同型 <span class="math inline">f^*\Sigma_f \cong \Sigma_{p_2} p_1^*</span> により、<span class="math inline">\mathbb{M}_f</span>-代数 <span class="math inline">(A, \alpha: f^*\Sigma_f A \to A)</span> を与えることは、対象 <span class="math inline">A \in \mathrm{Ob}(\mathbf{Con}/X)</span> と核対上の同型射 <span class="math inline">\theta: p_1^* A \xrightarrow{\sim} p_2^* A</span>（1-コサイクル貼り合わせ条件 <span class="math inline">p_{23}^*(\theta) \circ p_{12}^*(\theta) = p_{13}^*(\theta)</span> および単位条件 <span class="math inline">\Delta^*(\theta) = \mathrm{id}_A</span> を満たす<strong>降下データ / Descent Datum</strong>）の組を与えることと圏同値である： <span class="math display">
+\mathbf{Con}/Y \;\xrightarrow{\;\simeq\;}\; \mathrm{Alg}\left(f^*\Sigma_f\right) \;\xrightarrow{\;\simeq\;}\; \mathbf{Desc}(f)
+</span></p></li>
+<li><p><strong>コモナド <span class="math inline">\mathbb{G}_f = f^*\Pi_f</span> に関するコモナド性（有効降下の余代数表現）</strong>： 引き戻し関手 <span class="math inline">f^*: \mathbf{Con}/Y \to \mathbf{Con}/X</span> は左随伴 <span class="math inline">\Sigma_f</span> を持つため<strong>すべての小極限を保存し</strong>、かつ(1)により保守的である。したがって、双対Beckのコモナド性定理（Crude Comonadicity Theorem）の仮定をすべて満たし、コモナド比較関手 <span class="math display">
+\Phi_{\mathbb{G}} \;:\; \mathbf{Con}/Y \;\xrightarrow{\;\simeq\;}\; \mathrm{CoAlg}(\mathbb{G}_f) \;=\; \mathrm{CoAlg}\left(f^*\Pi_f\right), \qquad B \longmapsto \left( f^*B, \; f^*\eta_B^{\Pi}: f^*B \to f^*\Pi_f f^*B \right)
+</span> もまた独立に<strong>圏同値</strong>を与える。</p></li>
+</ol>
+<p><strong>証明</strong>： (1) トポスにおいてすべてのエピ射は有効（正則）であり、また余極限の引き戻し普遍性（公理G6）により有効エピ射は引き戻しに関して安定である。<span class="math inline">\mathbf{Con}/Y</span> の射 <span class="math inline">h: B_1 \to B_2</span> に対し <span class="math inline">f^*(h)</span> が同型であれば、核対上の引き戻しも同型となり、有効エピ射が自身の核対のコイコライザーであることからコイコライザーの一意性により <span class="math inline">h</span> 自身が同型となる（よって <span class="math inline">f^*</span> は保守的である）。 (2) 関手 <span class="math inline">R = f^*: \mathbf{Con}/Y \to \mathbf{Con}/X</span> は左随伴 <span class="math inline">L = \Sigma_f</span> を持ち、<span class="math inline">\mathbf{Con}/Y</span> はすべてのコイコライザーを持ち、<span class="math inline">f^*</span> はすべての余極限（特に反射的コイコライザー）を保存し、かつ(1)より保守的である。したがってBeckのモナド性定理（Mac Lane 1998, Theorem VI.7.1; Johnstone 2002, A1.5.8）により、比較関手 <span class="math inline">\Phi_{\mathbb{M}}: \mathbf{Con}/Y \xrightarrow{\simeq} \mathrm{Alg}(f^*\Sigma_f)</span> は圏同値である。また引き戻し四角形 <span class="math inline">f \circ p_1 = f \circ p_2</span> に対するBeck–Chevalley同型 <span class="math inline">f^*\Sigma_f A \cong \Sigma_{p_2} p_1^* A</span> と随伴 <span class="math inline">\Sigma_{p_2} \dashv p_2^*</span> により、構造射 <span class="math inline">\alpha: \Sigma_{p_2} p_1^* A \to A</span> は転置射 <span class="math inline">\theta: p_1^* A \to p_2^* A</span> と一対一に対応し、モナド代数則（単位律と結合律）は降下データの単位条件とコサイクル条件に対応する（Bénabou–Roubaudの定理）。 (3) 同様に <span class="math inline">L' = f^*: \mathbf{Con}/Y \to \mathbf{Con}/X</span> は右随伴 <span class="math inline">R' = \Pi_f</span> を持ち、<span class="math inline">\mathbf{Con}/Y</span> はすべてのイコライザーを持ち、<span class="math inline">f^*</span> はすべての極限（特にイコライザー）を保存しかつ保守的であるから、双対Beckの定理（Mac Lane–Moerdijk 1992, Theorem IV.7.4）により比較関手 <span class="math inline">\Phi_{\mathbb{G}}: \mathbf{Con}/Y \xrightarrow{\simeq} \mathrm{CoAlg}(f^*\Pi_f)</span> もまた独立に圏同値を与える。<span class="math inline">\square</span></p>
+</section>
+<section id="命題-10.8直和被覆並置とkan拡張による異質文脈間の調停構造" class="level3">
+<h3 class="anchored" data-anchor-id="命題-10.8直和被覆並置とkan拡張による異質文脈間の調停構造">命題 10.8（直和被覆並置とKan拡張による異質文脈間の調停構造）</h3>
+<p>直接の包含関係を持たない2つの異なる局所文脈対象 <span class="math inline">X_1, X_2 \in \mathrm{Ob}(\mathbf{Con})</span> 上の概念（または図式）<span class="math inline">F_1 \in [\mathcal{C}_1, \mathbf{Con}], \, F_2 \in [\mathcal{C}_2, \mathbf{Con}]</span> を統合・調停する操作は、以下の2つの圏論的構成によって定式化される：</p>
+<ol type="1">
+<li><p><strong>余積文脈 <span class="math inline">X_1 \amalg X_2</span> 上への直和並置と広義スライス同値</strong>： 公理G6（余積の互いに素性と引き戻し普遍性：トポスの広義性 / Extensivity）により、2項余積 <span class="math inline">X_1 \amalg X_2</span> 上のスライス・トポスは各文脈スライス・トポスの積圏と正準に圏同値である： <span class="math display">
+\mathbf{Con}/(X_1 \amalg X_2) \;\xrightarrow{\;\simeq\;}\; \mathbf{Con}/X_1 \times \mathbf{Con}/X_2, \qquad E \longmapsto \left( \iota_1^* E, \, \iota_2^* E \right)
+</span> （逆関手は <span class="math inline">(A_1 \to X_1, \, A_2 \to X_2) \mapsto (A_1 \amalg A_2 \to X_1 \amalg X_2)</span>）。</p></li>
+<li><p><strong>共通上位小圏 <span class="math inline">\mathcal{D}</span> への左・右Kan拡張による調停区間の形成</strong>： 小圏の埋め込みスパン <span class="math inline">\mathcal{C}_1 \xhookrightarrow{K_1} \mathcal{D} \xhookleftarrow{K_2} \mathcal{C}_2</span> に沿って図式 <span class="math inline">F_i: \mathcal{C}_i \to \mathbf{Con}</span>（<span class="math inline">i=1,2</span>）を共通圏 <span class="math inline">\mathcal{D}</span> 上へ延長するとき、左Kan拡張の余積による<strong>最小外延的統合（自由貼り合わせ）</strong> <span class="math inline">\mathrm{Lan}_{K_1} F_1 \amalg \mathrm{Lan}_{K_2} F_2</span> と、右Kan拡張の積による<strong>最大内包的統合（共通制約交差）</strong> <span class="math inline">\mathrm{Ran}_{K_1} F_1 \times \mathrm{Ran}_{K_2} F_2</span> が第0章事実0.3により常に存在し、すべての整合的調停図式 <span class="math inline">H: \mathcal{D} \to \mathbf{Con}</span>（自然変換 <span class="math inline">F_i \Rightarrow K_i^* H</span>（左 Kan 拡張側）または <span class="math inline">K_i^* H \Rightarrow F_i</span>（右 Kan 拡張側）、特に <span class="math inline">K_i^* H \cong F_i</span> を満たすもの）を挟み込む境界を与える。</p></li>
+</ol>
+<p><strong>証明</strong>： (1) はGiraud公理G6から従うトポスの標準的な広義性定理（Carboni–Lack–Walters 1993; Johnstone 2002, A1.4）であり、(2) は第0章事実0.3の随伴 <span class="math inline">\mathrm{Lan}_{K_i} \dashv K_i^* \dashv \mathrm{Ran}_{K_i}</span> の普遍性から直ちに従う。<span class="math inline">\square</span></p>
+<blockquote class="blockquote">
+<p><strong>備考 10.8-A（降下理論とKan拡張の普遍境界）</strong> 定理10.7と命題10.8は、局所的な概念・モデルをいかにして大域的・共通の地平へ統合し得るかを定式化している。被覆射 <span class="math inline">f</span> が有効エピ射であれば、降下データ（1-コサイクル貼り合わせ条件）を満たす対象は大域対象へと復元される（有効降下定理）。一方、共通の埋め込みを持つ異質圏の調停においては、単一の解が一意に定まるのではなく、自由な外延的余極限（<span class="math inline">\mathrm{Lan}</span>）と制約的な内包的極限（<span class="math inline">\mathrm{Ran}</span>）という2つの普遍境界に挟まれた調停区間が形成される。</p>
+</blockquote>
+<blockquote class="blockquote">
+<p><strong>備考 10.8-B（対立する文脈の調停と合意の構造）</strong> 互いに異なる前提（文脈 <span class="math inline">X_1, X_2</span>）に立つ2つの概念体系や主張が対立しているとき、それらを調停する手続きは命題10.8の2段階に対応する。まず第1段階として、一方の文脈に他方を直接還元するのではなく、直和文脈 <span class="math inline">X_1 \amalg X_2</span> を構成して「それぞれの主張がどの文脈に依存しているかを明示したまま並置する（トポスの広義性）」。続いて第2段階として、より広い共通の地平 <span class="math inline">\mathcal{D}</span> へ移行し、両者の事例を包含する「外延的包摂（左Kan拡張）」と、両者のいずれの文脈からも整合する「内包的合意核（右Kan拡張）」という2つの普遍的境界を与えることができる。</p>
+</blockquote>
+
+
+</section>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const toggle = window.document.createElement('button');
+      toggle.type = "button";
+      toggle.setAttribute("role", "switch");
+      toggle.setAttribute("aria-checked", "false");
+      toggle.classList.add('top-right');
+      toggle.classList.add('quarto-color-scheme-toggle');
+      toggle.setAttribute("aria-label", "ダークモードの切り替え");
+      toggle.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      toggle.appendChild(i);
+      // Put the toggle in a landmark of its own, so that landmark navigation
+      // can reach it.
+      //
+      // The container is always a fresh direct child of body, and the toggle is
+      // never moved into page furniture that the theme or the author controls.
+      // The toggle is positioned against the page, so any ancestor that
+      // establishes a containing block captures it: a positioned element or a
+      // grid for position: absolute, and transform, filter, will-change or
+      // contain for position: fixed. A direct child of body has none of these
+      // to inherit, and the shift when one appears is silent and visual.
+      //
+      // ARIA says a document should have at most one banner, and axe reports a
+      // duplicate whether or not the banners carry distinct labels. So use a
+      // header when the page has no banner yet, and a named region otherwise.
+      //
+      // A header is a banner wherever it sits, unless it is inside sectioning
+      // content, so this cannot just look at the children of body: a custom
+      // page layout wraps the title block header in a plain div. An explicit
+      // role="banner" always counts.
+      const sectioning = 'article, aside, main, nav, section, [role="article"], [role="complementary"], [role="main"], [role="navigation"], [role="region"]';
+      const hasBanner = Array.from(
+        window.document.querySelectorAll('header:not([role]), [role="banner"]')
+      ).some(function(el) {
+        return el.hasAttribute("role") || el.closest(sectioning) === null;
+      });
+      const container = window.document.createElement(hasBanner ? "div" : "header");
+      if (hasBanner) {
+        container.setAttribute("role", "region");
+        container.setAttribute("aria-label", "ダークモードの切り替え");
+      }
+      container.classList.add('quarto-color-scheme-toggle-container');
+      container.appendChild(toggle);
+      window.document.body.appendChild(container);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "コピーしました");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "コピーしました");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"スクロール可能なコード","output":"スクロール可能な出力"};
+  </script>
+<nav class="page-navigation" aria-label="ページ">
+  <div class="nav-page nav-page-previous">
+      <a href="../chapters/ch09.html" class="pagination-link" aria-label="第9章：単価高次トポス・自己反省関手 $\mathrm{GTC}$ と終余代数 $\mathrm{Verity}$">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-title">第9章：単価高次トポス・自己反省関手 <span class="math inline">\mathrm{GTC}</span> と終余代数 <span class="math inline">\mathrm{Verity}</span></span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../chapters/ch11.html" class="pagination-link" aria-label="第11章：一般概念論の応用——圏論的意味論および形式認識論の忠実包摂">
+        <span class="nav-page-text"><span class="chapter-title">第11章：一般概念論の応用——圏論的意味論および形式認識論の忠実包摂</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

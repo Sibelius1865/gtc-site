@@ -1,0 +1,424 @@
+/* GTC Portal: 一般的なゴシック体＆余白調整 */
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap');
+
+:root {
+  --gtc-sans: "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic", "Meiryo", sans-serif;
+}
+
+body,
+main.content {
+  font-family: var(--gtc-sans);
+}
+
+main.content {
+  font-size: 0.94rem;
+  line-height: 1.72;
+  padding-top: 1.5rem;
+  padding-bottom: 4rem;
+}
+
+main.content p,
+main.content li {
+  line-height: 1.72;
+}
+
+main.content p {
+  margin-bottom: 1.05rem;
+}
+
+/* 左サイドバー：章・セクション間の上下余白と折り返し設定 */
+#quarto-sidebar {
+  overflow-x: hidden;
+}
+
+#quarto-sidebar .sidebar-title {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+#quarto-sidebar .sidebar-title > a {
+  min-width: 0;
+  flex: 1 1 auto;
+  font-size: 0.92rem;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  line-height: 1.4;
+}
+
+#quarto-sidebar .sidebar-tools-main {
+  flex-shrink: 0;
+}
+
+#quarto-sidebar .sidebar-header::after {
+  content: var(--gtc-build-date, "");
+  display: block;
+  font-size: 0.72rem;
+  color: var(--bs-secondary-color, #6c757d);
+  margin-top: 0.35rem;
+  letter-spacing: 0.02em;
+}
+
+#quarto-sidebar .sidebar-item {
+  margin-bottom: 0.45rem;
+}
+
+#quarto-sidebar .sidebar-item-section {
+  margin-top: 1rem;
+  margin-bottom: 0.65rem;
+}
+
+#quarto-sidebar .sidebar-item-container .sidebar-link {
+  font-size: 0.8rem;
+  padding-top: 0.25rem;
+  padding-bottom: 0.25rem;
+  line-height: 1.5;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+#quarto-sidebar .chapter-title {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+/* 右側目次（TOC）のアイテム間余白・文字サイズ */
+#quarto-margin-sidebar #TOC #toc-title {
+  font-size: 0.85rem;
+}
+
+#quarto-margin-sidebar #TOC li {
+  margin-top: 0.3rem;
+  margin-bottom: 0.3rem;
+}
+
+#quarto-margin-sidebar #TOC a.nav-link {
+  font-size: 0.78rem;
+  padding-top: 0.3rem;
+  padding-bottom: 0.3rem;
+  line-height: 1.5;
+}
+
+/* 段落・リストの余白 */
+main.content p {
+  margin-bottom: 1.2rem;
+}
+
+main.content ul,
+main.content ol {
+  margin-bottom: 1.2rem;
+  padding-left: 1.6rem;
+}
+
+main.content li {
+  margin-bottom: 0.4rem;
+}
+
+/* 見出しのサイズ（控えめ）と区切り余白 */
+#title-block-header h1.title {
+  font-size: 1.55rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+main.content h1 {
+  font-size: 1.45rem;
+  font-weight: 600;
+  margin-top: 2rem;
+  margin-bottom: 1.4rem;
+}
+
+main.content h2 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-top: 2.4rem;
+  margin-bottom: 1rem;
+  padding-bottom: 0.3rem;
+  border-bottom: 1px solid var(--bs-border-color);
+}
+
+main.content h3 {
+  font-size: 1.05rem;
+  font-weight: 600;
+  margin-top: 1.8rem;
+  margin-bottom: 0.8rem;
+}
+
+main.content h4 {
+  font-size: 0.98rem;
+  font-weight: 600;
+  margin-top: 1.4rem;
+  margin-bottom: 0.6rem;
+}
+
+/* 数式ブロックの上下余白・横スクロール対応 */
+.math.display,
+mjx-container[display="true"] {
+  margin: 1.35rem 0 !important;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.2rem 0;
+}
+
+/* 引用・備考ブロック */
+main.content blockquote {
+  margin: 1.5rem 0;
+  padding: 0.9rem 1.25rem;
+  border-left: 4px solid var(--bs-primary);
+  background-color: rgba(var(--bs-primary-rgb), 0.04);
+  border-radius: 0 0.25rem 0.25rem 0;
+}
+
+main.content blockquote p:last-child {
+  margin-bottom: 0;
+}
+
+/* 水平線 */
+main.content hr {
+  margin: 2.4rem 0;
+}
+
+/* テーブルの余白と可読性（長い識別子で他列が潰れないよう横スクロール対応） */
+main.content table {
+  display: block;
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  margin: 1.5rem 0;
+}
+
+main.content th,
+main.content td {
+  padding: 0.6rem 0.85rem;
+  vertical-align: top;
+  overflow-wrap: normal;
+  word-break: normal;
+}
+
+main.content th {
+  white-space: nowrap;
+}
+
+main.content td:first-child {
+  white-space: nowrap;
+}
+
+/* サイドバーと本文の間の余白 */
+@media (min-width: 992px) {
+  #quarto-content > * {
+    padding-top: 1.2rem;
+  }
+}
+
+/* ==========================================
+   モバイル対応（スマートフォン・タブレット）
+   ========================================== */
+
+/* 長いURL・数式・コードによる横はみ出し防止 */
+main.content {
+  overflow-wrap: anywhere;
+}
+
+.math.display,
+mjx-container[display="true"] {
+  max-width: 100%;
+}
+
+.mermaid {
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* ==========================================
+   TeX/PDF準拠 直交グリッド演繹グラフ (SVG)
+   ========================================== */
+.gtc-dag-figure {
+  margin: 1.8rem 0 2.2rem;
+  text-align: center;
+}
+
+.gtc-dag-figure figcaption {
+  margin-top: 0.65rem;
+  font-size: 0.88rem;
+  color: #555;
+}
+
+.gtc-dag-svg {
+  width: 100%;
+  max-width: 960px;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+  font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Noto Sans JP", "Yu Gothic", sans-serif;
+}
+
+.gtc-dag-box {
+  fill: #ffffff;
+  stroke: #333333;
+  stroke-width: 1.25;
+  transition: fill 0.15s ease, stroke 0.15s ease, stroke-width 0.15s ease;
+}
+
+.gtc-dag-node {
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.gtc-dag-node:hover .gtc-dag-box {
+  fill: #f0f6ff;
+  stroke: #2780e3;
+  stroke-width: 1.8;
+}
+
+.gtc-dag-title {
+  font-weight: 700;
+  fill: #111827;
+}
+
+.gtc-dag-body {
+  font-weight: 400;
+  fill: #374151;
+}
+
+.gtc-dag-edge {
+  fill: none;
+  stroke: #404040;
+  stroke-width: 1.3;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+
+.gtc-dag-arrowhead {
+  fill: #404040;
+}
+
+body.quarto-dark .gtc-dag-figure figcaption {
+  color: #adb5bd;
+}
+
+body.quarto-dark .gtc-dag-box {
+  fill: #22262a;
+  stroke: #8b949e;
+}
+
+body.quarto-dark .gtc-dag-node:hover .gtc-dag-box {
+  fill: #1c2d42;
+  stroke: #58a6ff;
+}
+
+body.quarto-dark .gtc-dag-title {
+  fill: #f0f6fc;
+}
+
+body.quarto-dark .gtc-dag-body {
+  fill: #c9d1d9;
+}
+
+body.quarto-dark .gtc-dag-edge {
+  stroke: #9ca3af;
+}
+
+body.quarto-dark .gtc-dag-arrowhead {
+  fill: #9ca3af;
+}
+
+/* ヘッダー（モバイル・タブレットのツールバー）UIの崩れ防止 */
+#quarto-header .quarto-secondary-nav .container-fluid {
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+#quarto-header .quarto-btn-toggle,
+#quarto-header .quarto-search-button {
+  flex-shrink: 0;
+}
+
+#quarto-header .quarto-page-breadcrumbs {
+  min-width: 0;
+  flex: 1 1 auto;
+  overflow: hidden;
+}
+
+#quarto-header .quarto-page-breadcrumbs .breadcrumb {
+  flex-wrap: nowrap;
+  margin-bottom: 0;
+  overflow: hidden;
+}
+
+#quarto-header .quarto-page-breadcrumbs .breadcrumb-item {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 100%;
+}
+
+/* 検索モーダルの「取消」ボタン折り返し防止 */
+.aa-DetachedCancelButton {
+  white-space: nowrap !important;
+  flex-shrink: 0 !important;
+}
+
+@media (max-width: 767.98px) {
+  #quarto-sidebar {
+    max-width: 85vw;
+  }
+
+  main.content {
+    font-size: 0.9rem;
+    padding-top: 1rem;
+    padding-bottom: 3rem;
+  }
+
+  #title-block-header h1.title {
+    font-size: 1.35rem;
+  }
+
+  main.content h1 {
+    font-size: 1.28rem;
+    margin-top: 1.6rem;
+    margin-bottom: 1.1rem;
+  }
+
+  main.content h2 {
+    font-size: 1.12rem;
+    margin-top: 2rem;
+    margin-bottom: 0.85rem;
+  }
+
+  main.content h3 {
+    font-size: 1rem;
+    margin-top: 1.5rem;
+    margin-bottom: 0.7rem;
+  }
+
+  /* モバイルでのテーブル横スクロール対応（表が潰れないようにする） */
+  main.content table {
+    display: block;
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    font-size: 0.84rem;
+  }
+
+  main.content th,
+  main.content td {
+    padding: 0.45rem 0.65rem;
+    min-width: 5.5rem;
+  }
+
+  /* モバイルでの備考ブロック余白調整 */
+  main.content blockquote {
+    margin: 1.2rem 0;
+    padding: 0.75rem 1rem;
+  }
+
+  /* タップしやすいリンク余白 */
+  #quarto-sidebar .sidebar-item-container .sidebar-link,
+  #quarto-margin-sidebar #TOC a.nav-link {
+    padding-top: 0.4rem;
+    padding-bottom: 0.4rem;
+  }
+}

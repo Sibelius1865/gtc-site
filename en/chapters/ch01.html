@@ -1,0 +1,1461 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Chapter 1: Axiomatic Foundations of the Category of Concepts \mathbf{Con} and Its Topos Structure – General Theory of Concepts (GTC)</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../chapters/ch02.html" rel="next">
+<link href="../chapters/ch00.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-c7249dc762bf9f52c62fb7509736123d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-9d0e0275c4d2d0170959c1642496b436.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-c7249dc762bf9f52c62fb7509736123d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+  <script>window.backupDefine = window.define; window.define = undefined;</script><script src="https://cdn.jsdelivr.net/npm/katex@latest/dist/katex.min.js"></script>
+  <script>document.addEventListener("DOMContentLoaded", function () {
+ var mathElements = document.getElementsByClassName("math");
+ var macros = [];
+ for (var i = 0; i < mathElements.length; i++) {
+  var texText = mathElements[i].firstChild;
+  if (mathElements[i].tagName == "SPAN") {
+   katex.render(texText.data, mathElements[i], {
+    displayMode: mathElements[i].classList.contains('display'),
+    throwOnError: false,
+    macros: macros,
+    fleqn: false
+   });
+}}});
+  </script>
+  <script>window.define = window.backupDefine; window.backupDefine = undefined;</script><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@latest/dist/katex.min.css">
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="../_build_meta.css">
+<link rel="stylesheet" href="../styles.css">
+</head>
+
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          toggle.setAttribute("aria-checked", alternate ? "true" : "false");
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+    }
+    // Hack to workaround the fact that safari doesn't
+    // properly recolor the scrollbar when toggling (#1455).
+    // Not run on load: stylesheets are set before first paint there, and
+    // scrolling would undo the scroll to a URL fragment (#14973).
+    // The one pixel nudge keeps the reader where they were.
+    const refreshSafariScrollbar = () => {
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        const scrollY = window.scrollY;
+        window.scrollTo(0, scrollY > 0 ? scrollY - 1 : 1);
+        setTimeout(() => {
+          window.scrollTo(0, scrollY);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      refreshSafariScrollbar();
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/ch00.html">Main Text (Chapters 0–12)</a></li><li class="breadcrumb-item"><a href="../chapters/ch01.html"><span class="chapter-title">Chapter 1: Axiomatic Foundations of the Category of Concepts <span class="math inline">\mathbf{Con}</span> and Its Topos Structure</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Site">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">General Theory of Concepts (GTC)</a> 
+        <div class="sidebar-tools-main tools-wide">
+    <a href="../../jp/index.html" title="日本語版 (Japanese)" class="quarto-navigation-tool px-1" aria-label="日本語版 (Japanese)"><i class="bi bi-translate"></i></a>
+    <a href="https://github.com/Sibelius1865/gtc" title="Source Code" class="quarto-navigation-tool px-1" aria-label="Source Code"><i class="bi bi-github"></i></a>
+  <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode" aria-label="Toggle dark mode"><i class="bi"></i></button>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Overview</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">Main Text (Chapters 0–12)</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch00.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Chapter 0: Introduction — Philosophical Principles, Foundational Axiom, and Deductive System</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch01.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">Chapter 1: Axiomatic Foundations of the Category of Concepts <span class="math inline">\mathbf{Con}</span> and Its Topos Structure</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch02.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Chapter 2: Contexts, Fibrations, and the Duality of Intension and Extension</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch03.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Chapter 3: Genus–Species Definition, Predication, Categorification of Essence, and the Cantor Obstruction</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch04.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Chapter 4: Duality of Quality and Quantity — Nerve–Realisation Adjunction and Isbell Duality</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch05.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Chapter 5: Internal Logic, Kripke–Joyal Semantics, and Excluded-Middle Subobjects</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch06.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Chapter 6: Critique Functors, State-Transition Coalgebras, and the Adjoint Structure of Meaning</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch07.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Chapter 7: The Concept of Concept, the Concept of Critique <span class="math inline">k</span>, Strong Self-Determinationality, and Four Types of Truth</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch08.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Chapter 8: Classifying Toposes, Topology of Theory Space, and Non-Abelian Cohomological Obstructions</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch09.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Chapter 9: Univalent Higher Topos, the Self-Reflective Functor <span class="math inline">\mathrm{GTC}</span>, and the Terminal Coalgebra <span class="math inline">\mathrm{Verity}</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch10.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Chapter 10: Fourfold Separation of Logical Paradoxes, Standard Models, and Effective Descent Theory</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch11.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Chapter 11: Applications of General Theory of Concepts — Faithful Subsumption of Categorical Semantics and Formal Epistemology</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch12.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Chapter 12: Conclusion — Axiomatic Synthesis, Incompleteness Boundaries, and Open Problems</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">Appendices &amp; Bibliography</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch13.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Appendix: Axiomatic Glossary of the General Theory of Concepts (GTC)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch14.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">References &amp; Bibliography</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">Ledger &amp; Verification Dashboard</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../ledger_view.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Theorem Ledger &amp; Dependency Graph (Theorem Ledger &amp; DAG)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../verification.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Formal &amp; Empirical Verification</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#basic-structural-data-of-the-extensionalgeometric-sheaf-topos-mathbfcon" id="toc-basic-structural-data-of-the-extensionalgeometric-sheaf-topos-mathbfcon" class="nav-link active" data-scroll-target="#basic-structural-data-of-the-extensionalgeometric-sheaf-topos-mathbfcon">1.1 Basic Structural Data of the Extensional/Geometric Sheaf Topos <span class="math inline">\mathbf{Con}</span></a>
+  <ul class="collapse">
+  <li><a href="#axiom-1.1-basic-structural-data-of-the-category-of-concepts-mathbfcon" id="toc-axiom-1.1-basic-structural-data-of-the-category-of-concepts-mathbfcon" class="nav-link" data-scroll-target="#axiom-1.1-basic-structural-data-of-the-category-of-concepts-mathbfcon">Axiom 1.1 (Basic Structural Data of the Category of Concepts <span class="math inline">\mathbf{Con}</span>)</a></li>
+  </ul></li>
+  <li><a href="#single-definition-of-determination-morphism-and-dual-separation-via-slicecoslice-categories" id="toc-single-definition-of-determination-morphism-and-dual-separation-via-slicecoslice-categories" class="nav-link" data-scroll-target="#single-definition-of-determination-morphism-and-dual-separation-via-slicecoslice-categories">1.2 Single Definition of Determination Morphism and Dual Separation via Slice/Coslice Categories</a>
+  <ul class="collapse">
+  <li><a href="#definition-1.2-single-definition-of-determination-morphism" id="toc-definition-1.2-single-definition-of-determination-morphism" class="nav-link" data-scroll-target="#definition-1.2-single-definition-of-determination-morphism">Definition 1.2 (Single Definition of Determination Morphism)</a></li>
+  <li><a href="#definition-1.3-extensional-context-category-and-intensional-determination-category" id="toc-definition-1.3-extensional-context-category-and-intensional-determination-category" class="nav-link" data-scroll-target="#definition-1.3-extensional-context-category-and-intensional-determination-category">Definition 1.3 (Extensional Context Category and Intensional Determination Category)</a></li>
+  <li><a href="#proposition-1.4-contravariant-duality-between-extensional-subsumption-and-intensional-determination" id="toc-proposition-1.4-contravariant-duality-between-extensional-subsumption-and-intensional-determination" class="nav-link" data-scroll-target="#proposition-1.4-contravariant-duality-between-extensional-subsumption-and-intensional-determination">Proposition 1.4 (Contravariant Duality between Extensional Subsumption and Intensional Determination)</a></li>
+  <li><a href="#corollary-1.4b-subsumption-of-unconditioned-justification-via-global-elements-and-non-thinness-of-hom-spaces" id="toc-corollary-1.4b-subsumption-of-unconditioned-justification-via-global-elements-and-non-thinness-of-hom-spaces" class="nav-link" data-scroll-target="#corollary-1.4b-subsumption-of-unconditioned-justification-via-global-elements-and-non-thinness-of-hom-spaces">Corollary 1.4b (Subsumption of Unconditioned Justification via Global Elements and Non-Thinness of Hom-Spaces)</a></li>
+  </ul></li>
+  <li><a href="#flattening-of-individual-concepts-unification-of-membership-and-subsumption-relations" id="toc-flattening-of-individual-concepts-unification-of-membership-and-subsumption-relations" class="nav-link" data-scroll-target="#flattening-of-individual-concepts-unification-of-membership-and-subsumption-relations">1.3 Flattening of Individual Concepts (Unification of Membership and Subsumption Relations)</a>
+  <ul class="collapse">
+  <li><a href="#definition-1.5-global-elements-and-individual-concepts" id="toc-definition-1.5-global-elements-and-individual-concepts" class="nav-link" data-scroll-target="#definition-1.5-global-elements-and-individual-concepts">Definition 1.5 (Global Elements and Individual Concepts)</a></li>
+  <li><a href="#proposition-1.6-categorical-flattening-of-membership-and-subsumption-relations" id="toc-proposition-1.6-categorical-flattening-of-membership-and-subsumption-relations" class="nav-link" data-scroll-target="#proposition-1.6-categorical-flattening-of-membership-and-subsumption-relations">Proposition 1.6 (Categorical Flattening of Membership and Subsumption Relations)</a></li>
+  </ul></li>
+  <li><a href="#axioms-of-elementary-and-grothendieck-toposes-and-girauds-theorem" id="toc-axioms-of-elementary-and-grothendieck-toposes-and-girauds-theorem" class="nav-link" data-scroll-target="#axioms-of-elementary-and-grothendieck-toposes-and-girauds-theorem">1.4 Axioms of Elementary and Grothendieck Toposes and Giraud’s Theorem</a>
+  <ul class="collapse">
+  <li><a href="#axiom-1.7-elementary-topos-axioms-g1g4" id="toc-axiom-1.7-elementary-topos-axioms-g1g4" class="nav-link" data-scroll-target="#axiom-1.7-elementary-topos-axioms-g1g4">Axiom 1.7 (Elementary Topos Axioms: G1–G4)</a></li>
+  <li><a href="#proposition-1.8-first-level-of-enriching-base-mathcalv-mathbf2-and-complete-heyting-algebra-structure-on-subobject-lattices" id="toc-proposition-1.8-first-level-of-enriching-base-mathcalv-mathbf2-and-complete-heyting-algebra-structure-on-subobject-lattices" class="nav-link" data-scroll-target="#proposition-1.8-first-level-of-enriching-base-mathcalv-mathbf2-and-complete-heyting-algebra-structure-on-subobject-lattices">Proposition 1.8 (First Level of Enriching Base <span class="math inline">\mathcal{V} = \mathbf{2}</span> and Complete Heyting Algebra Structure on Subobject Lattices)</a></li>
+  <li><a href="#axiom-1.9-grothendieck-topos-axioms-girauds-axioms-g5g8" id="toc-axiom-1.9-grothendieck-topos-axioms-girauds-axioms-g5g8" class="nav-link" data-scroll-target="#axiom-1.9-grothendieck-topos-axioms-girauds-axioms-g5g8">Axiom 1.9 (Grothendieck Topos Axioms: Giraud’s Axioms G5–G8)</a></li>
+  <li><a href="#fact-1.10-girauds-theorem-and-sheafification-adjunction-mathbfa-dashv-i-mac-lanemoerdijk-1992" id="toc-fact-1.10-girauds-theorem-and-sheafification-adjunction-mathbfa-dashv-i-mac-lanemoerdijk-1992" class="nav-link" data-scroll-target="#fact-1.10-girauds-theorem-and-sheafification-adjunction-mathbfa-dashv-i-mac-lanemoerdijk-1992">Fact 1.10 (Giraud’s Theorem and Sheafification Adjunction <span class="math inline">\mathbf{a} \dashv i</span>: Mac Lane–Moerdijk 1992)</a></li>
+  </ul></li>
+  <li><a href="#lawveretierney-topologies-and-the-three-way-equivalence-for-subtoposes" id="toc-lawveretierney-topologies-and-the-three-way-equivalence-for-subtoposes" class="nav-link" data-scroll-target="#lawveretierney-topologies-and-the-three-way-equivalence-for-subtoposes">1.5 Lawvere–Tierney Topologies and the Three-Way Equivalence for Subtoposes</a>
+  <ul class="collapse">
+  <li><a href="#definition-1.11-lawveretierney-topology-local-modal-closure-operator" id="toc-definition-1.11-lawveretierney-topology-local-modal-closure-operator" class="nav-link" data-scroll-target="#definition-1.11-lawveretierney-topology-local-modal-closure-operator">Definition 1.11 (Lawvere–Tierney Topology / Local Modal Closure Operator)</a></li>
+  <li><a href="#definition-1.12-j-sheaves-and-subtoposes" id="toc-definition-1.12-j-sheaves-and-subtoposes" class="nav-link" data-scroll-target="#definition-1.12-j-sheaves-and-subtoposes">Definition 1.12 (<span class="math inline">j</span>-Sheaves and Subtoposes)</a></li>
+  <li><a href="#fact-1.13-three-way-equivalence-of-topologies-universal-closure-operators-and-subtoposes-johnstone-2002-a4.4" id="toc-fact-1.13-three-way-equivalence-of-topologies-universal-closure-operators-and-subtoposes-johnstone-2002-a4.4" class="nav-link" data-scroll-target="#fact-1.13-three-way-equivalence-of-topologies-universal-closure-operators-and-subtoposes-johnstone-2002-a4.4">Fact 1.13 (Three-Way Equivalence of Topologies, Universal Closure Operators, and Subtoposes: Johnstone 2002, A4.4)</a></li>
+  </ul></li>
+  <li><a href="#correspondence-between-global-sections-and-locally-compatible-families-via-the-sheafification-functor" id="toc-correspondence-between-global-sections-and-locally-compatible-families-via-the-sheafification-functor" class="nav-link" data-scroll-target="#correspondence-between-global-sections-and-locally-compatible-families-via-the-sheafification-functor">1.6 Correspondence between Global Sections and Locally Compatible Families via the Sheafification Functor</a>
+  <ul class="collapse">
+  <li><a href="#definition-1.14-three-stages-presheaf-functoriality-sheaf-gluing-condition-and-global-sections" id="toc-definition-1.14-three-stages-presheaf-functoriality-sheaf-gluing-condition-and-global-sections" class="nav-link" data-scroll-target="#definition-1.14-three-stages-presheaf-functoriality-sheaf-gluing-condition-and-global-sections">Definition 1.14 (Three Stages: Presheaf Functoriality, Sheaf Gluing Condition, and Global Sections)</a></li>
+  <li><a href="#proposition-1.15-universality-of-sheafification-mathbfa-dashv-i-and-characteristic-morphism-representation-of-global-sections" id="toc-proposition-1.15-universality-of-sheafification-mathbfa-dashv-i-and-characteristic-morphism-representation-of-global-sections" class="nav-link" data-scroll-target="#proposition-1.15-universality-of-sheafification-mathbfa-dashv-i-and-characteristic-morphism-representation-of-global-sections">Proposition 1.15 (Universality of Sheafification <span class="math inline">\mathbf{a} \dashv i</span> and Characteristic-Morphism Representation of Global Sections)</a></li>
+  </ul></li>
+  <li><a href="#special-adjoint-functor-theorem-saft-and-three-classification-axes-for-morphisms-and-functors" id="toc-special-adjoint-functor-theorem-saft-and-three-classification-axes-for-morphisms-and-functors" class="nav-link" data-scroll-target="#special-adjoint-functor-theorem-saft-and-three-classification-axes-for-morphisms-and-functors">1.7 Special Adjoint Functor Theorem (SAFT) and Three Classification Axes for Morphisms and Functors</a>
+  <ul class="collapse">
+  <li><a href="#lemma-1.16-well-poweredness-co-well-poweredness-and-small-cogenerating-set-of-grothendieck-toposes" id="toc-lemma-1.16-well-poweredness-co-well-poweredness-and-small-cogenerating-set-of-grothendieck-toposes" class="nav-link" data-scroll-target="#lemma-1.16-well-poweredness-co-well-poweredness-and-small-cogenerating-set-of-grothendieck-toposes">Lemma 1.16 (Well-Poweredness, Co-Well-Poweredness, and Small Cogenerating Set of Grothendieck Toposes)</a></li>
+  <li><a href="#proposition-1.17-validity-of-saft-in-grothendieck-toposes" id="toc-proposition-1.17-validity-of-saft-in-grothendieck-toposes" class="nav-link" data-scroll-target="#proposition-1.17-validity-of-saft-in-grothendieck-toposes">Proposition 1.17 (Validity of SAFT in Grothendieck Toposes)</a></li>
+  <li><a href="#table-1.1-fundamental-classification-system-of-morphisms-and-functors-in-the-category-of-concepts-mathbfcon" id="toc-table-1.1-fundamental-classification-system-of-morphisms-and-functors-in-the-category-of-concepts-mathbfcon" class="nav-link" data-scroll-target="#table-1.1-fundamental-classification-system-of-morphisms-and-functors-in-the-category-of-concepts-mathbfcon">Table 1.1: Fundamental Classification System of Morphisms and Functors in the Category of Concepts <span class="math inline">\mathbf{Con}</span></a></li>
+  <li><a href="#table-1.2-fivefold-classification-system-of-morphisms-and-higher-transformations-between-concepts-and-propositions-in-the-general-theory-of-concepts" id="toc-table-1.2-fivefold-classification-system-of-morphisms-and-higher-transformations-between-concepts-and-propositions-in-the-general-theory-of-concepts" class="nav-link" data-scroll-target="#table-1.2-fivefold-classification-system-of-morphisms-and-higher-transformations-between-concepts-and-propositions-in-the-general-theory-of-concepts">Table 1.2: Fivefold Classification System of Morphisms and Higher Transformations between Concepts and Propositions in the General Theory of Concepts</a></li>
+  </ul></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/ch00.html">Main Text (Chapters 0–12)</a></li><li class="breadcrumb-item"><a href="../chapters/ch01.html"><span class="chapter-title">Chapter 1: Axiomatic Foundations of the Category of Concepts <span class="math inline">\mathbf{Con}</span> and Its Topos Structure</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-title">Chapter 1: Axiomatic Foundations of the Category of Concepts <span class="math inline">\mathbf{Con}</span> and Its Topos Structure</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>In this chapter, under the Foundational Axiom of Chapter 0 (Axiom 0.1), we formalise the internal structure of the extensional/geometric sheaf topos <span class="math inline">\mathbf{Con}_{\mathrm{geom}} \simeq \tau_{\le 0}\mathbf{Con}_\infty \simeq \mathrm{Sh}(\mathcal{C}, J)</span> derived as the <span class="math inline">0</span>-truncated subcategory of the higher topos <span class="math inline">\mathbf{Con}_\infty</span> (Theorem 0.1(2)). Throughout Chapters 1 through 6 and Chapters 8 and 11, unless otherwise stated, when we simply write the <strong>category of concepts</strong> <span class="math inline">\mathbf{Con}</span>, it refers to <span class="math inline">\mathbf{Con} := \mathbf{Con}_{\mathrm{geom}}</span>.</p>
+<hr>
+<section id="basic-structural-data-of-the-extensionalgeometric-sheaf-topos-mathbfcon" class="level2">
+<h2 class="anchored" data-anchor-id="basic-structural-data-of-the-extensionalgeometric-sheaf-topos-mathbfcon">1.1 Basic Structural Data of the Extensional/Geometric Sheaf Topos <span class="math inline">\mathbf{Con}</span></h2>
+<section id="axiom-1.1-basic-structural-data-of-the-category-of-concepts-mathbfcon" class="level3">
+<h3 class="anchored" data-anchor-id="axiom-1.1-basic-structural-data-of-the-category-of-concepts-mathbfcon">Axiom 1.1 (Basic Structural Data of the Category of Concepts <span class="math inline">\mathbf{Con}</span>)</h3>
+<p>The extensional/geometric category of concepts <span class="math inline">\mathbf{Con} := \mathbf{Con}_{\mathrm{geom}}</span> is a locally small category equipped with the following tuple of structural data:</p>
+<p><span class="math display">
+\mathfrak{D}_{\mathbf{Con}}^{(1)} \;:=\; \left( \mathbf{Con}, \, (\mathcal{C}, J), \, i_{\mathcal{C}}, \, \mathcal{G}, \, \Omega, \, \top, \, N \right)
+</span></p>
+<ol type="1">
+<li><p><strong>Formal labels for objects and morphisms</strong>: Objects <span class="math inline">A, B, X \in \mathrm{Ob}(\mathbf{Con})</span> of <span class="math inline">\mathbf{Con}</span> are called <strong>Concepts</strong> (or <strong>Types</strong>), and morphisms <span class="math inline">f \in \mathrm{Hom}_{\mathbf{Con}}(A, B)</span> (written <span class="math inline">f: A \to B</span>) are called <strong>Determination Morphisms</strong> from <span class="math inline">A</span> to <span class="math inline">B</span>.</p></li>
+<li><p><strong>Base site and category of sheaves</strong>: <span class="math inline">\mathcal{C}</span> is a <span class="math inline">\mathcal{U}_0</span>-small category of base contexts (probes), and <span class="math inline">J</span> is a Grothendieck topology on <span class="math inline">\mathcal{C}</span>. <span class="math inline">\mathbf{Con}</span> is equivalent as a category to the category of sheaves <span class="math inline">\mathrm{Sh}(\mathcal{C}, J)</span> on the site <span class="math inline">(\mathcal{C}, J)</span> (<span class="math inline">\mathbf{Con} \simeq \mathrm{Sh}(\mathcal{C}, J)</span>), and is equipped with the dense functor <span class="math inline">i_{\mathcal{C}} := \mathbf{a} \circ y_{\mathcal{C}}: \mathcal{C} \to \mathbf{Con}</span> formed by composing the Yoneda embedding <span class="math inline">y_{\mathcal{C}}: \mathcal{C} \hookrightarrow \widehat{\mathcal{C}} := [\mathcal{C}^{\mathrm{op}}, \mathbf{Set}]</span> with the sheafification functor <span class="math inline">\mathbf{a}: \widehat{\mathcal{C}} \to \mathrm{Sh}(\mathcal{C}, J)</span>.</p></li>
+<li><p><strong>Small Generating Set (Separating Family)</strong>: There exists a small subset of objects <span class="math inline">\mathcal{G} = \{i_{\mathcal{C}}(U) \mid U \in \mathrm{Ob}(\mathcal{C})\} \subset \mathrm{Ob}(\mathbf{Con})</span> such that for any two distinct parallel morphisms <span class="math inline">f, g: A \rightrightarrows B</span> (<span class="math inline">f \neq g</span>), there exist some <span class="math inline">G \in \mathcal{G}</span> and a morphism <span class="math inline">x: G \to A</span> satisfying <span class="math inline">f \circ x \neq g \circ x</span>.</p></li>
+<li><p><strong>Subobject classifier and non-degeneracy</strong>: There exist a subobject classifier <span class="math inline">\Omega \in \mathrm{Ob}(\mathbf{Con})</span> and a truth morphism <span class="math inline">\top: 1 \rightarrowtail \Omega</span>, and the initial object <span class="math inline">0</span> and the terminal object <span class="math inline">1</span> are not isomorphic (<span class="math inline">0 \not\cong 1</span>: non-degeneracy).</p></li>
+<li><p><strong>Natural Numbers Object (NNO)</strong>: There exist an object <span class="math inline">N \in \mathrm{Ob}(\mathbf{Con})</span> and a pair of morphisms <span class="math inline">1 \xrightarrow{0} N \xrightarrow{s} N</span> such that for any diagram <span class="math inline">1 \xrightarrow{q} X \xrightarrow{f} X</span>, there exists a unique morphism <span class="math inline">u: N \to X</span> satisfying <span class="math inline">u \circ 0 = q</span> and <span class="math inline">u \circ s = f \circ u</span> (Lawvere’s natural numbers object axiom; in a Grothendieck topos, this is derived from G5–G6 as <span class="math inline">N \cong \coprod_{n \in \mathbb{N}} 1</span>).</p></li>
+</ol>
+<blockquote class="blockquote">
+<p><strong>Remark 1.1-B (Equivalence of Object-Level Unity and Relational Structure, and Non-Degeneracy)</strong> 1. <strong>Equivalent Representation of Object-Level Unity and Relational Structure</strong>: In traditional metaphysics, an isolated, self-subsistent “substance (object)” and the “relations” attached to it are sometimes separated, or only one of them is regarded as primordial. In contrast, Axiom 1.1(2)–(3) formalises that the perspective of grasping a concept as a single object <span class="math inline">A</span> (<span class="math inline">P_1</span>) and the perspective of grasping it as a compatible family (sheaf) of determination morphisms relative to inquiry contexts (probes <span class="math inline">\mathcal{C}</span>) and a small generating set <span class="math inline">\mathcal{G}</span> (<span class="math inline">P_2</span>) correspond equivalently as different representations of the same structure via the sheaf topos equivalence <span class="math inline">\mathbf{Con} \simeq \mathrm{Sh}(\mathcal{C}, J)</span> and the Yoneda lemma. 2. <strong>Exclusion of Trivialism and Iterability</strong>: The non-degeneracy of Axiom 1.1(4) (<span class="math inline">0 \not\cong 1</span>) rules out the state in which contradiction (<span class="math inline">0</span>) and tautology (<span class="math inline">1</span>) coincide so that every statement is simultaneously true and false (trivialism), establishing the minimal logical condition for meaningful inference to hold. Moreover, the natural numbers object <span class="math inline">N</span> of Axiom 1.1(5) guarantees, at the foundation of the concept space, recursive constructions that iteratively apply the same rule to the next stage.</p>
+</blockquote>
+<hr>
+</section>
+</section>
+<section id="single-definition-of-determination-morphism-and-dual-separation-via-slicecoslice-categories" class="level2">
+<h2 class="anchored" data-anchor-id="single-definition-of-determination-morphism-and-dual-separation-via-slicecoslice-categories">1.2 Single Definition of Determination Morphism and Dual Separation via Slice/Coslice Categories</h2>
+<section id="definition-1.2-single-definition-of-determination-morphism" class="level3">
+<h3 class="anchored" data-anchor-id="definition-1.2-single-definition-of-determination-morphism">Definition 1.2 (Single Definition of Determination Morphism)</h3>
+<p>A morphism <span class="math inline">f: A \to B</span> in the category <span class="math inline">\mathbf{Con}</span> is uniformly and singly defined as a <strong>determination morphism from the object (type) <span class="math inline">A</span> to the object (type) <span class="math inline">B</span></strong> (a function term from type <span class="math inline">A</span> to type <span class="math inline">B</span> under the Curry–Howard–Lambek correspondence, or a projection morphism from <span class="math inline">A</span> to the base <span class="math inline">B</span> in a fibred structure).</p>
+</section>
+<section id="definition-1.3-extensional-context-category-and-intensional-determination-category" class="level3">
+<h3 class="anchored" data-anchor-id="definition-1.3-extensional-context-category-and-intensional-determination-category">Definition 1.3 (Extensional Context Category and Intensional Determination Category)</h3>
+<p>For any object <span class="math inline">X \in \mathrm{Ob}(\mathbf{Con})</span>, we define the following two categories and embedding functors:</p>
+<ol type="1">
+<li><p><strong>Extensional Context Category (Slice Category) <span class="math inline">\mathbf{Con}/X</span></strong>: The category whose objects are morphisms <span class="math inline">p: A \to X</span> with codomain <span class="math inline">X</span>, and whose morphisms <span class="math inline">h: (A, p) \to (A', p')</span> are morphisms <span class="math inline">h: A \to A'</span> in <span class="math inline">\mathbf{Con}</span> satisfying <span class="math inline">p' \circ h = p</span>. The <strong>Yoneda Embedding</strong> via the contravariant hom-functor <span class="math display">
+y \;:\; \mathbf{Con} \;\hookrightarrow\; [\mathbf{Con}^{\mathrm{op}}, \mathbf{Set}], \qquad X \longmapsto \mathrm{Hom}_{\mathbf{Con}}(-, X)
+</span> assigns to an object <span class="math inline">X</span> the family of slice morphisms into it.</p></li>
+<li><p><strong>Intensional Determination Category (Coslice Category) <span class="math inline">X/\mathbf{Con}</span></strong>: The category whose objects are morphisms <span class="math inline">q: X \to B</span> with domain <span class="math inline">X</span>, and whose morphisms <span class="math inline">k: (B, q) \to (B', q')</span> are morphisms <span class="math inline">k: B \to B'</span> in <span class="math inline">\mathbf{Con}</span> satisfying <span class="math inline">k \circ q = q'</span>. The <strong>Co-Yoneda Embedding</strong> via the covariant hom-functor <span class="math display">
+z \;:\; \mathbf{Con} \;\hookrightarrow\; [\mathbf{Con}, \mathbf{Set}]^{\mathrm{op}}, \qquad X \longmapsto \mathrm{Hom}_{\mathbf{Con}}(X, -)
+</span> assigns to an object <span class="math inline">X</span> the family of coslice morphisms out of it.</p></li>
+</ol>
+</section>
+<section id="proposition-1.4-contravariant-duality-between-extensional-subsumption-and-intensional-determination" class="level3">
+<h3 class="anchored" data-anchor-id="proposition-1.4-contravariant-duality-between-extensional-subsumption-and-intensional-determination">Proposition 1.4 (Contravariant Duality between Extensional Subsumption and Intensional Determination)</h3>
+<p>A single determination morphism <span class="math inline">f: A \to B</span> simultaneously induces the following mutually dual functors and natural transformations in the slice and coslice categories:</p>
+<ol type="1">
+<li><p><strong>Extensional (covariant) direction</strong>: Viewed as <span class="math inline">f \in \mathrm{Ob}(\mathbf{Con}/B)</span>, it induces by post-composition (dependent sum) the covariant functor <span class="math display">
+\Sigma_f \;:\; \mathbf{Con}/A \longrightarrow \mathbf{Con}/B, \qquad (u: C \to A) \longmapsto (f \circ u: C \to B)
+</span> and the Yoneda natural transformation <span class="math inline">y(f): \mathrm{Hom}_{\mathbf{Con}}(-, A) \Rightarrow \mathrm{Hom}_{\mathbf{Con}}(-, B)</span>.</p></li>
+<li><p><strong>Intensional (contravariant) direction</strong>: Viewed as <span class="math inline">f \in \mathrm{Ob}(A/\mathbf{Con})</span>, it induces by pre-composition the restriction functor between coslice categories <span class="math display">
+f^*_{\mathrm{coslice}} \;:\; B/\mathbf{Con} \longrightarrow A/\mathbf{Con}, \qquad (v: B \to D) \longmapsto (v \circ f: A \to D)
+</span> and the co-Yoneda natural transformation <span class="math inline">z(f): \mathrm{Hom}_{\mathbf{Con}}(B, -) \Rightarrow \mathrm{Hom}_{\mathbf{Con}}(A, -)</span>.</p></li>
+</ol>
+<p><strong>Proof</strong>: By the Yoneda lemma, for any <span class="math inline">A, B \in \mathrm{Ob}(\mathbf{Con})</span>, the following natural bijections hold: <span class="math display">
+\mathrm{Nat}\left(\mathrm{Hom}_{\mathbf{Con}}(-, A), \, \mathrm{Hom}_{\mathbf{Con}}(-, B)\right) \;\cong\; \mathrm{Hom}_{\mathbf{Con}}(A, B) \;\cong\; \mathrm{Nat}\left(\mathrm{Hom}_{\mathbf{Con}}(B, -), \, \mathrm{Hom}_{\mathbf{Con}}(A, -)\right)
+</span> The natural transformation <span class="math inline">y(f)</span> on the left-hand side defines <span class="math inline">\mathrm{Hom}(C, A) \to \mathrm{Hom}(C, B)</span> for any object <span class="math inline">C</span> (the covariant direction), while the natural transformation <span class="math inline">z(f)</span> on the right-hand side defines <span class="math inline">\mathrm{Hom}(B, D) \to \mathrm{Hom}(A, D)</span> for any object <span class="math inline">D</span> (the contravariant direction). <span class="math inline">\square</span></p>
+</section>
+<section id="corollary-1.4b-subsumption-of-unconditioned-justification-via-global-elements-and-non-thinness-of-hom-spaces" class="level3">
+<h3 class="anchored" data-anchor-id="corollary-1.4b-subsumption-of-unconditioned-justification-via-global-elements-and-non-thinness-of-hom-spaces">Corollary 1.4b (Subsumption of Unconditioned Justification via Global Elements and Non-Thinness of Hom-Spaces)</h3>
+<p>The system of determination morphisms in the extensional/geometric sheaf topos <span class="math inline">\mathbf{Con}</span> satisfies the following two structural properties: 1. <strong>Subsumption of global validity (truth) by relative determination</strong>: For any object <span class="math inline">A \in \mathrm{Ob}(\mathbf{Con})</span>, the existence of a morphism from the terminal object <span class="math inline">1_{\mathbf{Con}}</span> (a global element / global section) <span class="math display">s \in \mathrm{Hom}_{\mathbf{Con}}(1_{\mathbf{Con}}, \, A) \;=\; \Gamma(A)</span> is uniquely represented as the limiting case of a general inter-object determination morphism <span class="math inline">f \in \mathrm{Hom}_{\mathbf{Con}}(X, A)</span> in which the premise context is specialised to the minimal contentless object <span class="math inline">X = 1_{\mathbf{Con}}</span>. In particular, for a proposition (a subterminal object <span class="math inline">P \rightarrowtail 1_{\mathbf{Con}}</span>), the existence of a global element <span class="math inline">1_{\mathbf{Con}} \to P</span> is equivalent to <span class="math inline">P \cong 1_{\mathbf{Con}}</span> (global tautology). 2. <strong>Multiplicity of hom-spaces (Proof-Relevance / Non-thinness)</strong>: Except for inclusions between subterminal objects, the concept topos <span class="math inline">\mathbf{Con}</span> is in general not a thin category (preorder category). That is, between the same domain <span class="math inline">A</span> and codomain <span class="math inline">B</span>, there can exist multiple distinct determination morphisms <span class="math display">f, \, g \;\in\; \mathrm{Hom}_{\mathbf{Con}}(A, B) \qquad (f \neq g).</span> Each morphism defines a distinct fibre structure (ground / derivation path) in the slice category <span class="math inline">\mathbf{Con}/B</span>.</p>
+<p><strong>Proof</strong>: (1) By the universal property of the terminal object <span class="math inline">1_{\mathbf{Con}}</span>, among all determination morphisms <span class="math inline">f: X \to A</span> from <span class="math inline">X</span> to <span class="math inline">A</span>, those factoring through a global element <span class="math inline">s: 1_{\mathbf{Con}} \to A</span> as <span class="math inline">f = s \circ !_X</span> yield unconditioned determinations (global validity) that do not depend on the specificity of the context <span class="math inline">X</span>. (2) By Axioms G3 and G4 and the existence of the natural numbers object <span class="math inline">N</span> in Axiom 1.1(5), sets such as <span class="math inline">\mathrm{Hom}_{\mathbf{Con}}(1, \Omega)</span> and <span class="math inline">\mathrm{Hom}_{\mathbf{Con}}(N, N)</span> contain multiple distinct morphisms, so hom-sets do not collapse to singletons. <span class="math inline">\square</span></p>
+<blockquote class="blockquote">
+<p><strong>Remark 1.4-B (Subsumption of “Truth and Falsity” under the Network of Justification and Non-Thinness)</strong> 1. <strong>Subsumption of “Being True” under “Justification”</strong>: The “law of inverse variation of extension and intension” in traditional logic (Port-Royal Logic)—for example, in the determination morphism <span class="math inline">f: \mathrm{Human} \to \mathrm{Animal}</span>, the duality whereby extensionally humans are subsumed under animals (<span class="math inline">y(f): \mathrm{Hom}(-, \mathrm{Human}) \Rightarrow \mathrm{Hom}(-, \mathrm{Animal})</span>), whereas intensionally all determinations possessed by animals (e.g., <span class="math inline">\mathrm{Animal} \to \mathrm{Mortal}</span>) are inherited by humans so that the intension of human is richer (<span class="math inline">z(f): \mathrm{Hom}(\mathrm{Animal}, -) \Rightarrow \mathrm{Hom}(\mathrm{Human}, -)</span>)—is formalised as the contravariant duality of <span class="math inline">y</span> and <span class="math inline">z</span> with respect to a single morphism <span class="math inline">f</span>. Furthermore, as Corollary 1.4b(1) shows, the situation that “statement <span class="math inline">A</span> is unconditionally true” is subsumed within the network of justification as the limiting case <span class="math inline">s: 1_{\mathbf{Con}} \to A</span> obtained by taking the domain of a general justification relation <span class="math inline">X \to A</span> between concepts to be the terminal object <span class="math inline">1_{\mathbf{Con}}</span>. 2. <strong>Non-Thinness (Proof-Relevance) and Multiple Routes of Justification</strong>: In the order structure (thin category) of classical propositional logic, inference from <span class="math inline">A</span> to <span class="math inline">B</span> asks only “whether it is derivable or not (whether there is at most one morphism or zero),” abstracting away the process—the grounds and context by which it was derived (proof-relevance). By contrast, in the non-thin category <span class="math inline">\mathbf{Con}</span>, the Hom-set <span class="math inline">\mathrm{Hom}_{\mathbf{Con}}(A, B)</span> simultaneously retains multiple distinct justification paths (grounds and derivation processes) between the same domain <span class="math inline">A</span> and codomain <span class="math inline">B</span>, and further describes as a sheaf how they vary according to context (coverings and restriction morphisms of the site <span class="math inline">\mathcal{C}</span>).</p>
+</blockquote>
+<hr>
+</section>
+</section>
+<section id="flattening-of-individual-concepts-unification-of-membership-and-subsumption-relations" class="level2">
+<h2 class="anchored" data-anchor-id="flattening-of-individual-concepts-unification-of-membership-and-subsumption-relations">1.3 Flattening of Individual Concepts (Unification of Membership and Subsumption Relations)</h2>
+<section id="definition-1.5-global-elements-and-individual-concepts" class="level3">
+<h3 class="anchored" data-anchor-id="definition-1.5-global-elements-and-individual-concepts">Definition 1.5 (Global Elements and Individual Concepts)</h3>
+<p>For an object <span class="math inline">A \in \mathrm{Ob}(\mathbf{Con})</span>, a morphism <span class="math inline">a: 1 \to A</span> from the terminal object <span class="math inline">1</span> is called a <strong>Global Element</strong> (or <strong>Global Section</strong>) of <span class="math inline">A</span>. The subobject obtained by the image factorisation of a global element <span class="math inline">a: 1 \to A</span> is denoted <span class="math inline">X_a := \mathrm{Im}(a) \rightarrowtail A</span>, and is defined as the <strong>Individual Concept</strong> corresponding to the global element <span class="math inline">a</span>.</p>
+</section>
+<section id="proposition-1.6-categorical-flattening-of-membership-and-subsumption-relations" class="level3">
+<h3 class="anchored" data-anchor-id="proposition-1.6-categorical-flattening-of-membership-and-subsumption-relations">Proposition 1.6 (Categorical Flattening of Membership and Subsumption Relations)</h3>
+<p>Any morphism <span class="math inline">a: 1 \to A</span> from the terminal object <span class="math inline">1</span> is a split monomorphism, and hence a monomorphism <span class="math inline">a: 1 \rightarrowtail A</span>. In this case, the individual concept <span class="math inline">X_a</span> is canonically isomorphic to the terminal object <span class="math inline">1</span> (<span class="math inline">X_a \cong 1</span>), and the membership relation of the global element <span class="math inline">a</span> in the object <span class="math inline">A</span> corresponds bijectively to a monomorphism (subobject relation) in the subobject lattice <span class="math inline">\mathrm{Sub}(A)</span>:</p>
+<p><span class="math display">
+m_a \;:\; X_a \;\rightarrowtail\; A
+</span></p>
+<p>Furthermore, the image of a global element under a determination morphism <span class="math inline">f: A \to B</span> coincides with the composite morphism <span class="math inline">f \circ m_a: X_a \to B</span>.</p>
+<p><strong>Proof</strong>: By the universal property of the terminal object <span class="math inline">1</span>, the unique morphism <span class="math inline">!_A: A \to 1</span> satisfies <span class="math inline">!_A \circ a = \mathrm{id}_1</span>. Since any morphism with a left inverse is a monomorphism, <span class="math inline">a: 1 \rightarrowtail A</span> is a monomorphism. Because the image factorisation of a monomorphism in a topos is isomorphic to the monomorphism itself, we have <span class="math inline">X_a = \mathrm{Im}(a) \cong 1</span>, which determines the monomorphism <span class="math inline">m_a: X_a \rightarrowtail A</span>. <span class="math inline">\square</span></p>
+<blockquote class="blockquote">
+<p><strong>Remark 1.6-B (Unified Treatment of “Individuals” and “Universals”)</strong> In Aristotle’s <em>Categories</em>, the distinction between “primary substance (an individual such as Socrates: that which can only be a subject and never a predicate)” and “secondary substance (species and genera such as human and animal),” as well as the “type distinction between element membership (<span class="math inline">a \in A</span>) and class subsumption (<span class="math inline">A \subseteq B</span>)” in modern logic since Frege–Russell, places individuals and concepts on separate levels. In contrast, Proposition 1.6 shows that the designation of an individual (<span class="math inline">a: 1 \to A</span>) is also represented as a minimal subconcept (<span class="math inline">m_a: X_a \rightarrowtail A</span>) determining the object <span class="math inline">A</span> from the terminal object (<span class="math inline">1</span>), and that both “Socrates is human (membership)” and “humans are animals (subsumption)” can be treated uniformly within a single categorical structure, namely the composition of determination morphisms <span class="math inline">f \circ m_a</span>. This structure corresponds analogously to Leibniz’s “complete individual concept (<em>notio completa</em>),” according to which every true predicate is contained in the subject concept (the predicate-in-subject doctrine): it is not the object <span class="math inline">X_a \cong 1</span> in isolation, but rather the totality of the embedding <span class="math inline">m_a</span> together with the family of compositions <span class="math inline">\{f \circ m_a\}</span> issuing from it that carries the determination of the individual. However, in a general topos <span class="math inline">\mathbf{Con}</span>, even a non-empty object need not admit a global element <span class="math inline">1 \to A</span>, and because the internal logic is intuitionistic logic, neither complete determinacy of all predicates via the law of excluded middle in the Leibnizian sense nor substantial monadicity isolated from relations to others is assumed.</p>
+</blockquote>
+<hr>
+</section>
+</section>
+<section id="axioms-of-elementary-and-grothendieck-toposes-and-girauds-theorem" class="level2">
+<h2 class="anchored" data-anchor-id="axioms-of-elementary-and-grothendieck-toposes-and-girauds-theorem">1.4 Axioms of Elementary and Grothendieck Toposes and Giraud’s Theorem</h2>
+<section id="axiom-1.7-elementary-topos-axioms-g1g4" class="level3">
+<h3 class="anchored" data-anchor-id="axiom-1.7-elementary-topos-axioms-g1g4">Axiom 1.7 (Elementary Topos Axioms: G1–G4)</h3>
+<p>The category <span class="math inline">\mathbf{Con}</span> is an elementary topos with a natural numbers object <span class="math inline">N</span>, satisfying the following four conditions G1–G4:</p>
+<ul>
+<li><p><strong>(G1: Finite Completeness)</strong>: <span class="math inline">\mathbf{Con}</span> has all finite limits (the terminal object <span class="math inline">1</span>, binary products <span class="math inline">X \times Y</span>, pullbacks <span class="math inline">X \times_Z Y</span> along any pair of morphisms <span class="math inline">f: X \to Z, \, g: Y \to Z</span>, and equalizers <span class="math inline">\mathrm{Eq}(f, g) \rightarrowtail X</span> of parallel morphisms).</p></li>
+<li><p><strong>(G2: Finite Cocompleteness)</strong>: <span class="math inline">\mathbf{Con}</span> has all finite colimits (the initial object <span class="math inline">0</span>, binary coproducts <span class="math inline">X \amalg Y</span>, pushouts <span class="math inline">X \amalg_Z Y</span>, and coequalizers <span class="math inline">\mathrm{Coeq}(f, g)</span>) (in an elementary topos, this is derived as a theorem from G1, G3, and G4: Mikkelsen 1976).</p></li>
+<li><p><strong>(G3: Cartesian Closedness)</strong>: For any objects <span class="math inline">X, Y \in \mathrm{Ob}(\mathbf{Con})</span>, there exist an <strong>Exponential Object</strong> <span class="math inline">Y^X \in \mathrm{Ob}(\mathbf{Con})</span> and an <strong>Evaluation Morphism</strong> <span class="math inline">\mathrm{ev}_{X,Y}: Y^X \times X \to Y</span> such that for any object <span class="math inline">Z</span>, the following bijection holds naturally in <span class="math inline">Z</span> and <span class="math inline">Y</span> (<span class="math inline">(- \times X) \dashv (-)^X</span>): <span class="math display">
+\mathrm{Hom}_{\mathbf{Con}}(Z \times X, Y) \;\xrightarrow{\;\sim\;}\; \mathrm{Hom}_{\mathbf{Con}}(Z, Y^X), \qquad g \longmapsto \ulcorner g \urcorner
+</span></p></li>
+<li><p><strong>(G4: Subobject Classifier)</strong>: There exist a subobject classifier <span class="math inline">\Omega \in \mathrm{Ob}(\mathbf{Con})</span> and a truth morphism <span class="math inline">\top: 1 \rightarrowtail \Omega</span> such that for any monomorphism <span class="math inline">m: A \rightarrowtail X</span>, there exists a unique <strong>Characteristic Morphism</strong> <span class="math inline">\chi_A: X \to \Omega</span> making the following diagram a pullback: <span class="math display">
+\begin{array}{ccc}
+A &amp; \xrightarrow{\quad !_A \quad} &amp; 1 \\
+\mathllap{m\;} \Bigg\downarrow &amp; \begin{array}{cc}{\LARGE \lrcorner} &amp; \qquad \\ \phantom{x} &amp;\end{array} &amp; \Bigg\downarrow \mathrlap{\;\top} \\
+X &amp; \xrightarrow[\quad \chi_A \quad]{} &amp; \Omega
+\end{array}
+</span> Consequently, there is a natural bijection between the set <span class="math inline">\mathrm{Sub}(X)</span> of isomorphism classes of subobjects of <span class="math inline">X</span> and the hom-set: <span class="math display">
+\mathrm{Sub}(X) \;\cong\; \mathrm{Hom}_{\mathbf{Con}}(X, \Omega)
+</span></p></li>
+</ul>
+</section>
+<section id="proposition-1.8-first-level-of-enriching-base-mathcalv-mathbf2-and-complete-heyting-algebra-structure-on-subobject-lattices" class="level3">
+<h3 class="anchored" data-anchor-id="proposition-1.8-first-level-of-enriching-base-mathcalv-mathbf2-and-complete-heyting-algebra-structure-on-subobject-lattices">Proposition 1.8 (First Level of Enriching Base <span class="math inline">\mathcal{V} = \mathbf{2}</span> and Complete Heyting Algebra Structure on Subobject Lattices)</h3>
+<p>For any object <span class="math inline">X \in \mathrm{Ob}(\mathbf{Con})</span>, its set of subobjects <span class="math inline">\mathrm{Sub}(X) \cong \mathrm{Hom}_{\mathbf{Con}}(X, \Omega)</span> forms a preorder category (a category enriched over the truth-value monoidal category <span class="math inline">\mathbf{2} = \{\bot \le \top\}</span>) under inclusion, and carries the structure of a complete Heyting algebra (frame). In particular, the logical connectives <span class="math inline">\top, \bot, \land, \lor, \Rightarrow, \neg</span> are uniquely defined as internal algebraic morphisms on <span class="math inline">\Omega</span>.</p>
+<p><strong>Proof</strong>: In <span class="math inline">\mathrm{Sub}(X)</span>, the greatest element <span class="math inline">1_X</span> is given by the identity morphism <span class="math inline">\mathrm{id}_X: X \to X</span>, the least element <span class="math inline">0_X</span> by the unique monomorphism <span class="math inline">0 \rightarrowtail X</span> from the initial object, the meet <span class="math inline">A \land B</span> by the pullback <span class="math inline">A \times_X B \rightarrowtail X</span>, and the join <span class="math inline">A \lor B</span> by the image factorisation <span class="math inline">\mathrm{Im}(A \amalg B \to X) \rightarrowtail X</span> of the morphism from the coproduct. Furthermore, by the local Cartesian closedness of a topos (Chapter 2, Fact 2.3), pullback <span class="math inline">m_A^*: \mathrm{Sub}(X) \to \mathrm{Sub}(A)</span> along the inclusion <span class="math inline">m_A: A \rightarrowtail X</span> has a right adjoint <span class="math inline">\Pi_{m_A}</span>, uniquely determining the Heyting implication <span class="math inline">(A \Rightarrow B) := \Pi_{m_A}(m_A^*(B))</span> and the pseudo-complement (intuitionistic negation) <span class="math inline">\neg A := (A \Rightarrow 0_X)</span> (moreover, by G5–G6 of Axiom 1.9, joins <span class="math inline">\bigvee_i A_i = \mathrm{Im}(\coprod_i A_i \to X)</span> of arbitrary small families <span class="math inline">\{A_i\}</span> and the infinite distributive law hold, yielding a complete Heyting algebra). <span class="math inline">\square</span></p>
+</section>
+<section id="axiom-1.9-grothendieck-topos-axioms-girauds-axioms-g5g8" class="level3">
+<h3 class="anchored" data-anchor-id="axiom-1.9-grothendieck-topos-axioms-girauds-axioms-g5g8">Axiom 1.9 (Grothendieck Topos Axioms: Giraud’s Axioms G5–G8)</h3>
+<p>In addition to the elementary topos axioms G1–G4, the extensional/geometric category of concepts <span class="math inline">\mathbf{Con} = \mathbf{Con}_{\mathrm{geom}}</span> is a Grothendieck topos satisfying the following four Giraud conditions G5–G8:</p>
+<ul>
+<li><p><strong>(G5: Small Completeness and Small Cocompleteness)</strong>: <span class="math inline">\mathbf{Con}</span> has all <span class="math inline">\mathcal{U}_0</span>-small limits and all <span class="math inline">\mathcal{U}_0</span>-small colimits.</p></li>
+<li><p><strong>(G6: Disjointness and Pullback-Universality of Coproducts)</strong>: For any small family <span class="math inline">\{A_i\}_{i \in I}</span>, all coproduct injections <span class="math inline">\iota_i: A_i \to \coprod A_k</span> into <span class="math inline">\coprod_{i \in I} A_i</span> are monomorphisms, and for <span class="math inline">i \neq j</span> the pullback satisfies <span class="math inline">A_i \times_{\coprod A_k} A_j \cong 0</span> (disjointness). Moreover, for any morphism <span class="math inline">f: X \to Y</span>, the pullback functor <span class="math inline">f^*</span> preserves all small colimits (pullback-universality of colimits).</p></li>
+<li><p><strong>(G7: Effectiveness of Equivalence Relations / Exactness)</strong>: Every internal equivalence relation <span class="math inline">R \rightarrowtail X \times X</span> in <span class="math inline">\mathbf{Con}</span> is effective. That is, every equivalence relation is isomorphic to the kernel pair (<span class="math inline">X \times_{X/R} X</span>) of its coequalizer <span class="math inline">q: X \twoheadrightarrow X/R</span>.</p></li>
+<li><p><strong>(G8: Existence of a Small Generating Set)</strong>: There exists the small generating set <span class="math inline">\mathcal{G} \subset \mathrm{Ob}(\mathbf{Con})</span> specified in Axiom 1.1(3).</p></li>
+</ul>
+</section>
+<section id="fact-1.10-girauds-theorem-and-sheafification-adjunction-mathbfa-dashv-i-mac-lanemoerdijk-1992" class="level3">
+<h3 class="anchored" data-anchor-id="fact-1.10-girauds-theorem-and-sheafification-adjunction-mathbfa-dashv-i-mac-lanemoerdijk-1992">Fact 1.10 (Giraud’s Theorem and Sheafification Adjunction <span class="math inline">\mathbf{a} \dashv i</span>: Mac Lane–Moerdijk 1992)</h3>
+<p>A necessary and sufficient condition for a locally small category <span class="math inline">\mathbf{Con}</span> to satisfy Axiom 1.9 (G5–G8, from which the elementary topos axioms G1–G4 also follow) is that there exists a <span class="math inline">\mathcal{U}_0</span>-small site <span class="math inline">(\mathcal{C}, J)</span> such that <span class="math inline">\mathbf{Con}</span> is equivalent as a category to the category of sheaves <span class="math inline">\mathrm{Sh}(\mathcal{C}, J)</span> on <span class="math inline">(\mathcal{C}, J)</span>:</p>
+<p><span class="math display">
+\mathbf{Con} \;\simeq\; \mathrm{Sh}(\mathcal{C}, J) \;\hookrightarrow\; \widehat{\mathcal{C}} \;:=\; [\mathcal{C}^{\mathrm{op}}, \mathbf{Set}]
+</span></p>
+<p>Furthermore, the inclusion functor <span class="math inline">i: \mathrm{Sh}(\mathcal{C}, J) \hookrightarrow \widehat{\mathcal{C}}</span> preserves all small limits and has a left adjoint that preserves finite limits and all small colimits, namely the <strong>Sheafification Functor</strong> <span class="math inline">\mathbf{a}: \widehat{\mathcal{C}} \to \mathrm{Sh}(\mathcal{C}, J)</span>:</p>
+<p><span class="math display">
+\mathbf{a} \;\dashv\; i \;:\; \mathrm{Sh}(\mathcal{C}, J) \;\stackrel{\longrightarrow}{\longleftarrow}\; \widehat{\mathcal{C}}
+</span></p>
+<blockquote class="blockquote">
+<p><strong>Remark 1.10-B (Intuitionistic Logic and Synthesis of Coherent Objects in Constructive Cognition)</strong> 1. <strong>Intuitionism as the Foundational Logic of Thought</strong>: As Axiom 1.7 and Proposition 1.8 show, the internal logic derived solely from the basic operations on concepts—“extracting common parts (pullbacks),” “integrating (pushouts),” “objectifying relations (exponentials),” and “predication (subobject classifier)”—is not classical logic presupposing the law of excluded middle, but constructive intuitionistic logic (a complete Heyting algebra). Classical two-valued logic, which assigns two truth values (true or false) in advance to unverified domains, is positioned as a special case accompanied by an additional assumption (double-negation elimination). 2. <strong>Synthesis from Local Fragments to Coherent Objects (Sheaf Condition and Sheafification Adjunction)</strong>: Giraud’s axioms (Axiom 1.9) and the sheafification adjunction <span class="math inline">\mathbf{a} \dashv i</span> of Fact 1.10 provide a mechanism that—once the site <span class="math inline">(\mathcal{C}, J)</span> specifies “what counts as a legitimate contextual covering (the topology <span class="math inline">J</span>)”—glues any family of local sections among the fragmentary data (presheaves <span class="math inline">\widehat{\mathcal{C}}</span>) at each local context <span class="math inline">U \in \mathcal{C}</span> that agree pairwise on overlaps of a covering <span class="math inline">\{U_\alpha \to U\} \in J(U)</span> into a unique global section (crystallising it into a sheaf in <span class="math inline">\mathrm{Sh}(\mathcal{C}, J)</span> via the separation-and-gluing reflection <span class="math inline">\mathbf{a}</span>). The unified object constructed here is strictly a structure relative to the chosen topology (coherence criterion) <span class="math inline">J</span>.</p>
+</blockquote>
+<hr>
+</section>
+</section>
+<section id="lawveretierney-topologies-and-the-three-way-equivalence-for-subtoposes" class="level2">
+<h2 class="anchored" data-anchor-id="lawveretierney-topologies-and-the-three-way-equivalence-for-subtoposes">1.5 Lawvere–Tierney Topologies and the Three-Way Equivalence for Subtoposes</h2>
+<section id="definition-1.11-lawveretierney-topology-local-modal-closure-operator" class="level3">
+<h3 class="anchored" data-anchor-id="definition-1.11-lawveretierney-topology-local-modal-closure-operator">Definition 1.11 (Lawvere–Tierney Topology / Local Modal Closure Operator)</h3>
+<p>A Lawvere–Tierney topology in the topos <span class="math inline">\mathbf{Con}</span> is an endomorphism <span class="math inline">j: \Omega \to \Omega</span> on the subobject classifier satisfying the following three conditions:</p>
+<ol type="1">
+<li><strong>Preservation of truth (unit law)</strong>: <span class="math inline">j \circ \top = \top</span></li>
+<li><strong>Idempotence</strong>: <span class="math inline">j \circ j = j</span></li>
+<li><strong>Preservation of conjunction (product)</strong>: <span class="math inline">j \circ \land = \land \circ (j \times j)</span></li>
+</ol>
+<p>For a subobject <span class="math inline">m: A \rightarrowtail X</span> of an arbitrary object <span class="math inline">X</span> (with characteristic morphism <span class="math inline">\chi_A: X \to \Omega</span>), the subobject <span class="math inline">\overline{A}^j \rightarrowtail X</span> classified by the composite <span class="math inline">j \circ \chi_A: X \to \Omega</span> is called the <strong><span class="math inline">j</span>-Closure</strong> of <span class="math inline">A</span>. In particular, a monomorphism <span class="math inline">m: A \rightarrowtail X</span> satisfying <span class="math inline">\overline{A}^j = 1_X</span> (i.e., <span class="math inline">j \circ \chi_A = \top \circ !_X</span>) is called <strong><span class="math inline">j</span>-Dense</strong>.</p>
+</section>
+<section id="definition-1.12-j-sheaves-and-subtoposes" class="level3">
+<h3 class="anchored" data-anchor-id="definition-1.12-j-sheaves-and-subtoposes">Definition 1.12 (<span class="math inline">j</span>-Sheaves and Subtoposes)</h3>
+<p>An object <span class="math inline">F \in \mathrm{Ob}(\mathbf{Con})</span> is a <strong><span class="math inline">j</span>-Sheaf</strong> if, for every <span class="math inline">j</span>-dense monomorphism <span class="math inline">m: A \rightarrowtail X</span>, the restriction map by pre-composition <span class="math display">
+m^* \;=\; (- \circ m) \;:\; \mathrm{Hom}_{\mathbf{Con}}(X, F) \;\xrightarrow{\;\sim\;}\; \mathrm{Hom}_{\mathbf{Con}}(A, F)
+</span> is a bijection (every local morphism <span class="math inline">f: A \to F</span> extends uniquely to a global morphism <span class="math inline">\tilde{f}: X \to F</span>). The full subcategory of <span class="math inline">\mathbf{Con}</span> consisting of all <span class="math inline">j</span>-sheaves is denoted <span class="math inline">\mathrm{Sh}_j(\mathbf{Con})</span>.</p>
+</section>
+<section id="fact-1.13-three-way-equivalence-of-topologies-universal-closure-operators-and-subtoposes-johnstone-2002-a4.4" class="level3">
+<h3 class="anchored" data-anchor-id="fact-1.13-three-way-equivalence-of-topologies-universal-closure-operators-and-subtoposes-johnstone-2002-a4.4">Fact 1.13 (Three-Way Equivalence of Topologies, Universal Closure Operators, and Subtoposes: Johnstone 2002, A4.4)</h3>
+<p>In any elementary topos (or Grothendieck topos) <span class="math inline">\mathbf{Con}</span>, there is an order-preserving one-to-one correspondence among the following three structures:</p>
+<ol type="1">
+<li>Lawvere–Tierney topologies <span class="math inline">j: \Omega \to \Omega</span> on <span class="math inline">\Omega</span>.</li>
+<li>Pullback-stable families of universal closure operators <span class="math inline">c_X: \mathrm{Sub}(X) \to \mathrm{Sub}(X)</span> on the subobject lattices of all objects <span class="math inline">X</span> (<span class="math inline">A \le c_X(A)</span>, <span class="math inline">c_X(c_X(A)) = c_X(A)</span>, <span class="math inline">c_X(A \land B) = c_X(A) \land c_X(B)</span>).</li>
+<li><strong>Subtoposes</strong> of <span class="math inline">\mathbf{Con}</span>, that is, left-exact reflective full subcategories <span class="math inline">\mathcal{E}' = \mathrm{Sh}_j(\mathbf{Con})</span> whose inclusion functor <span class="math inline">i_j: \mathcal{E}' \hookrightarrow \mathbf{Con}</span> has a finite-limit-preserving left adjoint (the sheafification functor <span class="math inline">\mathbf{a}_j: \mathbf{Con} \to \mathcal{E}'</span>).</li>
+</ol>
+<blockquote class="blockquote">
+<p><strong>Remark 1.13-B (Simultaneous Determination of “Truth Criterion” and “Scope of Reality” in a Paradigm)</strong> The three-way equivalence theorem of Fact 1.13 formalises the correlation between an epistemological criterion (the topology <span class="math inline">j</span>) and an ontological scope (<span class="math inline">j</span>-sheaves). Once a discourse context adopts a single closure criterion (a Lawvere–Tierney topology <span class="math inline">j: \Omega \to \Omega</span>) specifying by what procedures and evidence something is “counted as effectively true (<span class="math inline">j</span>-dense),” the subtopos <span class="math inline">\mathrm{Sh}_j(\mathbf{Con})</span> consisting solely of “objects that maintain their identity under that criterion (<span class="math inline">j</span>-sheaves)” is uniquely determined in correspondence with it. That is, the scope of concepts admitted as objects there is determined relatively according to the adopted topology <span class="math inline">j</span>. This structure of “simultaneous determination of truth criterion and domain of objects” offers a structural suggestion, from the standpoint of the relativity of ontology to a topological criterion, toward the problematic raised by Quine’s “ontological relativity” and Putnam’s “internal realism.”</p>
+</blockquote>
+<hr>
+</section>
+</section>
+<section id="correspondence-between-global-sections-and-locally-compatible-families-via-the-sheafification-functor" class="level2">
+<h2 class="anchored" data-anchor-id="correspondence-between-global-sections-and-locally-compatible-families-via-the-sheafification-functor">1.6 Correspondence between Global Sections and Locally Compatible Families via the Sheafification Functor</h2>
+<section id="definition-1.14-three-stages-presheaf-functoriality-sheaf-gluing-condition-and-global-sections" class="level3">
+<h3 class="anchored" data-anchor-id="definition-1.14-three-stages-presheaf-functoriality-sheaf-gluing-condition-and-global-sections">Definition 1.14 (Three Stages: Presheaf Functoriality, Sheaf Gluing Condition, and Global Sections)</h3>
+<p>In the presheaf category <span class="math inline">\widehat{\mathcal{C}} = [\mathcal{C}^{\mathrm{op}}, \mathbf{Set}]</span> and the sheaf topos <span class="math inline">\mathbf{Con} \simeq \mathrm{Sh}(\mathcal{C}, J)</span> on a site <span class="math inline">(\mathcal{C}, J)</span>, the structure of objects and sections is divided into the following three stages:</p>
+<ol type="1">
+<li><p><strong>Presheaf Functoriality</strong>: The state in which, as a contravariant functor <span class="math inline">P: \mathcal{C}^{\mathrm{op}} \to \mathbf{Set}</span>, the set <span class="math inline">P(U)</span> over each base context <span class="math inline">U \in \mathrm{Ob}(\mathcal{C})</span> and the restriction maps <span class="math inline">P(f): P(U) \to P(V), \, s \mapsto s|_f</span> along morphisms <span class="math inline">f: V \to U</span> satisfy the functoriality conditions (<span class="math inline">s|_{\mathrm{id}_U} = s, \, (s|_f)|_g = s|_{f \circ g}</span>).</p></li>
+<li><p><strong>Global Sheaf Gluing Condition</strong>: The state in which a presheaf <span class="math inline">P \in \mathrm{Ob}(\widehat{\mathcal{C}})</span> has, for every covering sieve <span class="math inline">S = \{f_k: U_k \to U\}_{k \in K} \in J(U)</span> of the topology <span class="math inline">J</span> and every family of local sections <span class="math inline">\{s_k \in P(U_k)\}_{k \in K}</span> that is compatible on overlaps (<span class="math inline">s_k|_g = s_l|_h</span> for any common refinement <span class="math inline">W \xrightarrow{g} U_k, \, W \xrightarrow{h} U_l</span>), a <strong>unique</strong> glued section <span class="math inline">s \in P(U)</span> satisfying <span class="math inline">s|_{f_k} = s_k</span> (<span class="math inline">\forall k \in K</span>).</p></li>
+<li><p><strong>Invariant Global Section</strong>: The state in which, for a sheaf <span class="math inline">D \in \mathrm{Ob}(\mathbf{Con})</span>, a global element <span class="math inline">a: 1_{\mathbf{Con}} \rightarrowtail D</span> from the global terminal object <span class="math inline">1_{\mathbf{Con}}</span> (whose image is the individual concept <span class="math inline">X_a = \mathrm{Im}(a) \cong 1_{\mathbf{Con}}</span>) is determined, yielding a single family of elements <span class="math inline">(a_U)_{U \in \mathrm{Ob}(\mathcal{C})}</span> satisfying <span class="math inline">D(f)(a_U) = a_V</span> for all contexts <span class="math inline">U \in \mathrm{Ob}(\mathcal{C})</span> and transition morphisms <span class="math inline">f: V \to U</span>.</p></li>
+</ol>
+</section>
+<section id="proposition-1.15-universality-of-sheafification-mathbfa-dashv-i-and-characteristic-morphism-representation-of-global-sections" class="level3">
+<h3 class="anchored" data-anchor-id="proposition-1.15-universality-of-sheafification-mathbfa-dashv-i-and-characteristic-morphism-representation-of-global-sections">Proposition 1.15 (Universality of Sheafification <span class="math inline">\mathbf{a} \dashv i</span> and Characteristic-Morphism Representation of Global Sections)</h3>
+<p>In the sheaf topos <span class="math inline">\mathbf{Con} \simeq \mathrm{Sh}(\mathcal{C}, J)</span> on a site <span class="math inline">(\mathcal{C}, J)</span>, the following hold:</p>
+<ol type="1">
+<li><p><strong>Universality of sheafification</strong>: For any presheaf <span class="math inline">P \in \mathrm{Ob}(\widehat{\mathcal{C}})</span>, the unit morphism <span class="math inline">\eta_P: P \to i(\mathbf{a}(P))</span> of the sheafification functor <span class="math inline">\mathbf{a}: \widehat{\mathcal{C}} \to \mathbf{Con}</span> is a universal morphism that factors every morphism <span class="math inline">g: P \to i(F)</span> from <span class="math inline">P</span> to any sheaf <span class="math inline">F \in \mathrm{Ob}(\mathbf{Con})</span> through a unique sheaf morphism <span class="math inline">\tilde{g}: \mathbf{a}(P) \to F</span> (<span class="math inline">i(\tilde{g}) \circ \eta_P = g</span>).</p></li>
+<li><p><strong>Pullback equivalence between global sections and characteristic predicate morphisms</strong>: For a sheaf <span class="math inline">D \in \mathrm{Ob}(\mathbf{Con})</span>, giving a global section <span class="math inline">a: 1_{\mathbf{Con}} \rightarrowtail D</span> (i.e., an element of <span class="math inline">\varprojlim_{U \in \mathcal{C}^{\mathrm{op}}} D(U)</span>) is in one-to-one correspondence with giving a characteristic predicate morphism <span class="math inline">\chi_a: D \to \Omega</span> satisfying the following pullback diagram (whose pullback subobject <span class="math inline">X_a := D \times_\Omega 1_{\mathbf{Con}}</span> is isomorphic to the terminal object <span class="math inline">1_{\mathbf{Con}}</span>): <span class="math display">
+\begin{array}{ccc}
+X_a \cong 1_{\mathbf{Con}} &amp; \xrightarrow{\quad \mathrm{id}_1 \quad} &amp; 1_{\mathbf{Con}} \\
+\mathllap{a\;} \Bigg\downarrow &amp; \begin{array}{cc}{\LARGE \lrcorner} &amp; \qquad \\ \phantom{x} &amp;\end{array} &amp; \Bigg\downarrow \mathrlap{\;\top} \\
+D &amp; \xrightarrow[\quad \chi_a \quad]{} &amp; \Omega
+\end{array}
+</span></p></li>
+</ol>
+<p><strong>Proof</strong>: (1) This is directly the universal property of the adjunction <span class="math inline">\mathrm{Hom}_{\mathbf{Con}}(\mathbf{a}(P), F) \cong \mathrm{Hom}_{\widehat{\mathcal{C}}}(P, i(F))</span> in Fact 1.10. (2) In the sheaf topos <span class="math inline">\mathbf{Con} \simeq \mathrm{Sh}(\mathcal{C}, J)</span>, the terminal object <span class="math inline">1_{\mathbf{Con}}</span> is the constant sheaf assigning <span class="math inline">1_{\mathbf{Con}}(U) = \{*\}</span> to every <span class="math inline">U \in \mathrm{Ob}(\mathcal{C})</span>. Hence a global section <span class="math inline">a \in \mathrm{Hom}_{\mathbf{Con}}(1_{\mathbf{Con}}, D) \cong \varprojlim_{U \in \mathcal{C}^{\mathrm{op}}} D(U)</span> coincides with a compatible family of sections <span class="math inline">(a_U)_{U \in \mathcal{C}}</span> satisfying <span class="math inline">D(f)(a_U) = a_V</span> for all transition morphisms <span class="math inline">f: V \to U</span>. By Proposition 1.6, <span class="math inline">a: 1_{\mathbf{Con}} \rightarrowtail D</span> is a monomorphism, and by Axiom 1.7 (G4), its image <span class="math inline">X_a = \mathrm{Im}(a) \cong 1_{\mathbf{Con}}</span> is uniquely characterised as the pullback of the characteristic morphism <span class="math inline">\chi_a: D \to \Omega</span>. <span class="math inline">\square</span></p>
+<blockquote class="blockquote">
+<p><strong>Remark 1.15-A (Contraction of Local Information under Sheafification)</strong> For the sheafification functor <span class="math inline">\mathbf{a}: \widehat{\mathcal{C}} \to \mathrm{Sh}(\mathcal{C}, J)</span> of Proposition 1.15(1), the unit morphism <span class="math inline">\eta_P: P \to i\mathbf{a}(P)</span> is not a monomorphism unless the presheaf <span class="math inline">P</span> is a separated presheaf. That is, even if two local elements <span class="math inline">s, t \in P(U)</span> (<span class="math inline">s \neq t</span>) are distinct in the presheaf <span class="math inline">P(U)</span>, if <span class="math inline">s|_{f_k} = t|_{f_k}</span> for all <span class="math inline">k</span> on some covering <span class="math inline">\{f_k: U_k \to U\} \in J(U)</span>, then in the sheafified object <span class="math inline">\mathbf{a}(P)(U)</span> they are identified (contracted) as <span class="math inline">\eta_P(s) = \eta_P(t)</span>. Furthermore, a global section <span class="math inline">a: 1_{\mathbf{Con}} \to D</span> does not always exist for a general sheaf <span class="math inline">D</span> (obstructions to the existence of global sections are treated via non-Abelian cohomology in Chapter 8, Proposition 8.9).</p>
+</blockquote>
+<blockquote class="blockquote">
+<p><strong>Remark 1.15-B (Two Stages of Concept Positing and Characteristic-Morphism Representation of Global Sections)</strong> 1. <strong>Transition from Hypothetical Positing to Coherent Unification</strong>: The stage of provisionally constructing data for each individual context <span class="math inline">U</span> corresponds to a “presheaf <span class="math inline">P \in \widehat{\mathcal{C}}</span>,” and the process of gluing compatible sections across intersections of different perspectives and contexts (covering sieves <span class="math inline">J(U)</span>) corresponds to the “sheafification functor <span class="math inline">\mathbf{a}: \widehat{\mathcal{C}} \to \mathrm{Sh}(\mathcal{C}, J)</span>.” 2. <strong>Equivalence of Global Individual Designation and Characteristic Predicate Morphisms</strong>: The pullback diagram of Proposition 1.15(2) shows the mathematical equivalence between giving a global section <span class="math inline">a: 1_{\mathbf{Con}} \rightarrowtail D</span> (an element of <span class="math inline">\varprojlim_{U \in \mathcal{C}^{\mathrm{op}}} D(U)</span>) that remains invariant under all transition morphisms, and giving a characteristic predicate morphism <span class="math inline">\chi_a: D \to \Omega</span> whose pullback is isomorphic to the global terminal object <span class="math inline">1_{\mathbf{Con}}</span>. Unlike a general predicate <span class="math inline">\psi: D \to \Omega</span> expressing a contingent property (whose pullback <span class="math inline">[\![\psi]\!]</span> varies from context to context and is not isomorphic to <span class="math inline">1_{\mathbf{Con}}</span>), <span class="math inline">\chi_a</span> is a form of representation that characterises an element invariant across all contexts <span class="math inline">U</span>. This equivalence offers a categorical suggestion regarding the contrast between Quinean extensional predication, which rewrites singular terms into predicates, and Kripkean rigid designators, which designate the same object across contexts (possible worlds).</p>
+</blockquote>
+<hr>
+</section>
+</section>
+<section id="special-adjoint-functor-theorem-saft-and-three-classification-axes-for-morphisms-and-functors" class="level2">
+<h2 class="anchored" data-anchor-id="special-adjoint-functor-theorem-saft-and-three-classification-axes-for-morphisms-and-functors">1.7 Special Adjoint Functor Theorem (SAFT) and Three Classification Axes for Morphisms and Functors</h2>
+<section id="lemma-1.16-well-poweredness-co-well-poweredness-and-small-cogenerating-set-of-grothendieck-toposes" class="level3">
+<h3 class="anchored" data-anchor-id="lemma-1.16-well-poweredness-co-well-poweredness-and-small-cogenerating-set-of-grothendieck-toposes">Lemma 1.16 (Well-Poweredness, Co-Well-Poweredness, and Small Cogenerating Set of Grothendieck Toposes)</h3>
+<p>The Grothendieck topos <span class="math inline">\mathbf{Con}</span> is well-powered and co-well-powered, and moreover possesses a <span class="math inline">\mathcal{U}_0</span>-small cogenerating set <span class="math inline">\mathcal{G}_{\mathrm{cogen}} := \{\Omega^G \mid G \in \mathcal{G}\}</span>. That is, for every object <span class="math inline">X \in \mathrm{Ob}(\mathbf{Con})</span>, both the set <span class="math inline">\mathrm{Sub}(X)</span> of isomorphism classes of subobjects and the set <span class="math inline">\mathrm{Quot}(X)</span> of quotient objects (isomorphism classes of epimorphisms) are <span class="math inline">\mathcal{U}_0</span>-small sets, and for any distinct parallel morphisms <span class="math inline">f \neq g: A \rightrightarrows B</span>, there exist some <span class="math inline">C \in \mathcal{G}_{\mathrm{cogen}}</span> and a morphism <span class="math inline">h: B \to C</span> satisfying <span class="math inline">h \circ f \neq h \circ g</span>.</p>
+<p><strong>Proof</strong>: Since <span class="math inline">\mathbf{Con}</span> is locally small, the hom-set <span class="math inline">\mathrm{Hom}_{\mathbf{Con}}(X, \Omega)</span> is a small set. By Axiom 1.7 (G4), <span class="math inline">\mathrm{Sub}(X) \cong \mathrm{Hom}_{\mathbf{Con}}(X, \Omega)</span>, so <span class="math inline">\mathrm{Sub}(X)</span> is a small set. Moreover, every epimorphism <span class="math inline">e: X \twoheadrightarrow Y</span> is uniquely recovered up to isomorphism as the coequalizer of its kernel pair <span class="math inline">\mathrm{Ker}(e) = X \times_Y X \rightarrowtail X \times X</span> (Axiom 1.9, G7). Thus <span class="math inline">\mathrm{Quot}(X)</span> injects into <span class="math inline">\mathrm{Sub}(X \times X)</span> and is therefore a small set. Next, we establish the small cogenerating set. For any <span class="math inline">f \neq g: A \rightrightarrows B</span>, by the small generating set <span class="math inline">\mathcal{G}</span> (Axiom 1.1(3) / G8), there exist <span class="math inline">G \in \mathcal{G}</span> and <span class="math inline">x: G \to A</span> such that <span class="math inline">f \circ x \neq g \circ x</span>. The graph morphism <span class="math inline">\Gamma_{f \circ x} := \langle \mathrm{id}_G, f \circ x \rangle: G \to G \times B</span> is a split monomorphism because <span class="math inline">\pi_1 \circ \Gamma_{f \circ x} = \mathrm{id}_G</span>, and by Axiom G4 it corresponds to a unique characteristic morphism <span class="math inline">\chi: G \times B \to \Omega</span>. Let <span class="math inline">h := \ulcorner \chi \urcorner: B \to \Omega^G</span> be its exponential transpose (Axiom G3). If <span class="math inline">h \circ f = h \circ g</span>, then <span class="math inline">h \circ f \circ x = h \circ g \circ x</span>; taking the inverse transpose and pre-composing with the diagonal morphism <span class="math inline">\Delta_G: G \to G \times G</span> yields <span class="math inline">\chi \circ \langle \mathrm{id}_G, f \circ x \rangle = \chi \circ \langle \mathrm{id}_G, g \circ x \rangle</span>. Since the left-hand side factors through <span class="math inline">\top: 1 \to \Omega</span>, the universal property of the pullback implies that <span class="math inline">\langle \mathrm{id}_G, g \circ x \rangle</span> factors through <span class="math inline">\Gamma_{f \circ x}</span>, and comparing the first and second projections gives <span class="math inline">g \circ x = f \circ x</span>, a contradiction. Therefore <span class="math inline">h \circ f \neq h \circ g</span>, and <span class="math inline">\mathcal{G}_{\mathrm{cogen}} = \{\Omega^G \mid G \in \mathcal{G}\}</span> forms a <span class="math inline">\mathcal{U}_0</span>-small cogenerating set. <span class="math inline">\square</span></p>
+</section>
+<section id="proposition-1.17-validity-of-saft-in-grothendieck-toposes" class="level3">
+<h3 class="anchored" data-anchor-id="proposition-1.17-validity-of-saft-in-grothendieck-toposes">Proposition 1.17 (Validity of SAFT in Grothendieck Toposes)</h3>
+<p>Let <span class="math inline">\mathcal{E}_1, \mathcal{E}_2</span> be Grothendieck toposes (for example, <span class="math inline">\mathbf{Con}</span> or any of its slice categories <span class="math inline">\mathbf{Con}/X</span>). Then all hypotheses of Chapter 0, Fact 0.3 (Freyd’s Special Adjoint Functor Theorem) are satisfied, and the following hold:</p>
+<ol type="1">
+<li>If a functor <span class="math inline">R: \mathcal{E}_1 \to \mathcal{E}_2</span> preserves all small limits, then <span class="math inline">R</span> has a left adjoint functor <span class="math inline">L: \mathcal{E}_2 \to \mathcal{E}_1</span> (<span class="math inline">L \dashv R</span>).</li>
+<li>If a functor <span class="math inline">L: \mathcal{E}_2 \to \mathcal{E}_1</span> preserves all small colimits, then <span class="math inline">L</span> has a right adjoint functor <span class="math inline">R: \mathcal{E}_1 \to \mathcal{E}_2</span> (<span class="math inline">L \dashv R</span>).</li>
+</ol>
+<p><strong>Proof</strong>: By Axiom 1.9 and Lemma 1.16, the Grothendieck toposes <span class="math inline">\mathcal{E}_1, \mathcal{E}_2</span> are small-complete, small-cocomplete, and locally small, possess a small generating set <span class="math inline">\mathcal{G}</span> and a small cogenerating set <span class="math inline">\mathcal{G}_{\mathrm{cogen}} = \{\Omega^G \mid G \in \mathcal{G}\}</span>, and are well-powered and co-well-powered. Hence Freyd’s SAFT and its dual (Chapter 0, Fact 0.3) apply directly. <span class="math inline">\square</span></p>
+</section>
+<section id="table-1.1-fundamental-classification-system-of-morphisms-and-functors-in-the-category-of-concepts-mathbfcon" class="level3">
+<h3 class="anchored" data-anchor-id="table-1.1-fundamental-classification-system-of-morphisms-and-functors-in-the-category-of-concepts-mathbfcon">Table 1.1: Fundamental Classification System of Morphisms and Functors in the Category of Concepts <span class="math inline">\mathbf{Con}</span></h3>
+<p>The fundamental classification of morphisms and functors derived from the axioms (G1–G8) and Proposition 1.17 of this chapter is summarised in the table below.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Classification Axis</th>
+<th style="text-align: left;">Mathematical Structure</th>
+<th style="text-align: left;">Symbol / Diagram</th>
+<th style="text-align: left;">Underlying Axiom / Proposition</th>
+<th style="text-align: left;">Concept-Theoretic / Logical Correspondence (see Remark B)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>I. Categorical Properties of Morphisms</strong> <em>(Properties of Morphisms)</em></td>
+<td style="text-align: left;"><strong>Monomorphism</strong></td>
+<td style="text-align: left;"><span class="math inline">m: A \rightarrowtail B</span></td>
+<td style="text-align: left;">Definition of any category</td>
+<td style="text-align: left;"><strong>Extensional subsumption / subconceptualisation</strong> (embedding preserving distinctions)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"></td>
+<td style="text-align: left;"><strong>Epimorphism</strong></td>
+<td style="text-align: left;"><span class="math inline">e: A \twoheadrightarrow B</span></td>
+<td style="text-align: left;">Definition of any category / G7</td>
+<td style="text-align: left;"><strong>Quotienting / abstraction</strong> (contraction of local distinctions via an equivalence relation)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"></td>
+<td style="text-align: left;"><strong>Isomorphism</strong></td>
+<td style="text-align: left;"><span class="math inline">f: A \xrightarrow{\sim} B</span></td>
+<td style="text-align: left;">Balancedness of a topos (Balanced)</td>
+<td style="text-align: left;"><strong>Coincidence of extension and intension</strong> (structural identity)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>II. Morphisms via Universal Constructions</strong> <em>(Universal Constructions)</em></td>
+<td style="text-align: left;"><strong>Pullback morphism</strong></td>
+<td style="text-align: left;"><span class="math inline">\pi_1: X \times_Z Y \to X</span></td>
+<td style="text-align: left;">Axiom G1 (Finite Completeness)</td>
+<td style="text-align: left;"><strong>Genus–species restriction / contextualisation / extraction of the solution space of a question</strong></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"></td>
+<td style="text-align: left;"><strong>Pushout morphism</strong></td>
+<td style="text-align: left;"><span class="math inline">\iota_1: X \to X \amalg_Z Y</span></td>
+<td style="text-align: left;">Axiom G2 (Finite Cocompleteness)</td>
+<td style="text-align: left;"><strong>Conceptual extension / synthesis / gluing along a common core</strong></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"></td>
+<td style="text-align: left;"><strong>Exponential currying morphism</strong></td>
+<td style="text-align: left;"><span class="math inline">\ulcorner f \urcorner: 1 \to Y^X</span></td>
+<td style="text-align: left;">Axiom G3 (Cartesian Closedness)</td>
+<td style="text-align: left;"><strong>Objectification (conceptualisation) of determination relations and predicates</strong></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"></td>
+<td style="text-align: left;"><strong>Characteristic morphism</strong></td>
+<td style="text-align: left;"><span class="math inline">\chi_A: X \to \Omega</span></td>
+<td style="text-align: left;">Axiom G4 (Subobject Classifier)</td>
+<td style="text-align: left;"><strong>Predication / intensional decision rule</strong></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"></td>
+<td style="text-align: left;"><strong>Lawvere–Tierney topology</strong></td>
+<td style="text-align: left;"><span class="math inline">j: \Omega \to \Omega</span></td>
+<td style="text-align: left;">Fact 1.13 (Internal topology)</td>
+<td style="text-align: left;"><strong>Modal closure operator / covering criterion</strong></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>III. Structure Preservation of Functors</strong> <em>(Functorial Preservation)</em></td>
+<td style="text-align: left;"><strong>Small-limit-preserving functor</strong> (Right Adjoint)</td>
+<td style="text-align: left;"><span class="math inline">R(\varprojlim D_i) \cong \varprojlim R(D_i)</span></td>
+<td style="text-align: left;">Axioms G5, G8 + Proposition 1.17</td>
+<td style="text-align: left;"><strong>Preservation of intensional constraints / necessitation / right Kan extension</strong> <span class="math inline">\mathrm{Ran}</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"></td>
+<td style="text-align: left;"><strong>Small-colimit-preserving functor</strong> (Left Adjoint)</td>
+<td style="text-align: left;"><span class="math inline">L(\varinjlim D_i) \cong \varinjlim L(D_i)</span></td>
+<td style="text-align: left;">Axioms G5, G6 + Proposition 1.17</td>
+<td style="text-align: left;"><strong>Extensional free generation / critique (decontextualisation) / left Kan extension</strong> <span class="math inline">\mathrm{Lan}</span></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"></td>
+<td style="text-align: left;"><strong>Left-exact reflector</strong> (Lex Reflector)</td>
+<td style="text-align: left;"><span class="math inline">\mathbf{a}_j: \mathbf{Con} \to \mathrm{Sh}_j(\mathbf{Con})</span></td>
+<td style="text-align: left;">Fact 1.10, Fact 1.13</td>
+<td style="text-align: left;"><strong>Conceptual crystallisation via sheafification / global coherence</strong></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="table-1.2-fivefold-classification-system-of-morphisms-and-higher-transformations-between-concepts-and-propositions-in-the-general-theory-of-concepts" class="level3">
+<h3 class="anchored" data-anchor-id="table-1.2-fivefold-classification-system-of-morphisms-and-higher-transformations-between-concepts-and-propositions-in-the-general-theory-of-concepts">Table 1.2: Fivefold Classification System of Morphisms and Higher Transformations between Concepts and Propositions in the General Theory of Concepts</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Level</th>
+<th style="text-align: left;">Type of Morphism / Transformation</th>
+<th style="text-align: left;">Categorical / Topos-Theoretic Formulation</th>
+<th style="text-align: left;">Concept-Theoretic / Semantic Function (corresponding to Remark B)</th>
+<th style="text-align: left;">Corresponding Sections</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>Type 1</strong></td>
+<td style="text-align: left;"><strong>Constructive / Dependent Derivation Morphisms</strong><br>(Proof-Relevant Terms)</td>
+<td style="text-align: left;">Determination morphisms <span class="math inline">f: A \to B</span>, monomorphisms <span class="math inline">A \rightarrowtail B</span>, epimorphisms <span class="math inline">A \twoheadrightarrow B</span>, dependent morphisms <span class="math inline">s: \Sigma_A B \to C</span></td>
+<td style="text-align: left;">Concrete inference procedures / proof terms (witnesses), specialisation / inclusion, abstraction / quotienting</td>
+<td style="text-align: left;">Sections 1.2, 2.1</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Type 2</strong></td>
+<td style="text-align: left;"><strong>Adjunction / Cross-Domain Translation Morphisms</strong><br>(Adjunction Morphisms)</td>
+<td style="text-align: left;">Unit <span class="math inline">\eta</span> and counit <span class="math inline">\varepsilon</span> of the fundamental adjunction <span class="math inline">\Sigma_f \dashv f^* \dashv \Pi_f</span>, evaluation morphism <span class="math inline">\mathrm{ev}</span></td>
+<td style="text-align: left;">Contextualisation (pullback) and decontextualisation (extensional critique / intensional necessitation), translation between syntax and models</td>
+<td style="text-align: left;">Sections 2.1, 6.1</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Type 3</strong></td>
+<td style="text-align: left;"><strong>Metric / Cost-Bearing Deformation Morphisms</strong><br>(Enriched / Metric Arrows)</td>
+<td style="text-align: left;"><span class="math inline">\bar{\mathbb{R}}_+</span>-enriched hom-values <span class="math inline">d_X(A, B) \in [0, \infty]</span>, <span class="math inline">1</span>-Lipschitz non-expansive morphisms</td>
+<td style="text-align: left;">Similarity / typicality gradient between concepts, cognitive cost and information loss accompanying context transitions</td>
+<td style="text-align: left;">Sections 4.1, 11.4</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Type 4</strong></td>
+<td style="text-align: left;"><strong>Sheaf-Theoretic / Localisation Restriction Morphisms</strong><br>(Sheaf Restriction &amp; Gluing)</td>
+<td style="text-align: left;">Presheaf restriction morphisms <span class="math inline">\mathrm{res}_{V, U}: P(U) \to P(V)</span>, global gluing via the sheafification functor <span class="math inline">\mathbf{a}_J</span></td>
+<td style="text-align: left;">Modulation of conceptual meaning under narrowing of contexts, and global agreement / integration of local discourses</td>
+<td style="text-align: left;">Sections 1.4, 5.1</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Type 5</strong></td>
+<td style="text-align: left;"><strong>Higher Meta-Morphisms / Homotopy Deformations</strong><br>(2-Cells &amp; Higher Paths)</td>
+<td style="text-align: left;">Natural transformations <span class="math inline">\alpha: F \Rightarrow G</span>, identity paths <span class="math inline">\mathrm{Id}_A(x, y)</span> in the <span class="math inline">(\infty, 1)</span>-topos <span class="math inline">\mathbf{Con}_\infty</span></td>
+<td style="text-align: left;">Deformation from one inference route <span class="math inline">f</span> to another inference route <span class="math inline">g</span>, rephrasing, historical paradigm shifts</td>
+<td style="text-align: left;">Sections 8.3, 9.1</td>
+</tr>
+</tbody>
+</table>
+<blockquote class="blockquote">
+<p><strong>Remark 1.17-B (Control of Conceptual Differentiation and the Duality of Inference)</strong> Lemma 1.16 (well-poweredness and co-well-poweredness) guarantees that, for any concept <span class="math inline">X</span>, both the collection of ways of specialising and restricting it downward (<span class="math inline">\mathrm{Sub}(X)</span>) and the collection of ways of abstracting and quotienting it upward by dividing out differences via an equivalence relation (<span class="math inline">\mathrm{Quot}(X)</span>) remain within the scope of small sets without diverging into proper classes. Proposition 1.17 (SAFT) then grounds the “adjoint duality of extension and restriction” in inference: in a concept space where specialisation and quotienting are thus controlled as small sets, whenever there is an “operation that integrates and extends instances (a functor <span class="math inline">L</span> preserving colimits),” there necessarily exists as its dual a “reverse operation that restricts by imposing intensional conditions (a right adjoint <span class="math inline">R</span> preserving limits),” and conversely, whenever there is an intensional restriction, it is necessarily accompanied by an extensional generation.</p>
+</blockquote>
+
+
+</section>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const toggle = window.document.createElement('button');
+      toggle.type = "button";
+      toggle.setAttribute("role", "switch");
+      toggle.setAttribute("aria-checked", "false");
+      toggle.classList.add('top-right');
+      toggle.classList.add('quarto-color-scheme-toggle');
+      toggle.setAttribute("aria-label", "Toggle dark mode");
+      toggle.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      toggle.appendChild(i);
+      // Put the toggle in a landmark of its own, so that landmark navigation
+      // can reach it.
+      //
+      // The container is always a fresh direct child of body, and the toggle is
+      // never moved into page furniture that the theme or the author controls.
+      // The toggle is positioned against the page, so any ancestor that
+      // establishes a containing block captures it: a positioned element or a
+      // grid for position: absolute, and transform, filter, will-change or
+      // contain for position: fixed. A direct child of body has none of these
+      // to inherit, and the shift when one appears is silent and visual.
+      //
+      // ARIA says a document should have at most one banner, and axe reports a
+      // duplicate whether or not the banners carry distinct labels. So use a
+      // header when the page has no banner yet, and a named region otherwise.
+      //
+      // A header is a banner wherever it sits, unless it is inside sectioning
+      // content, so this cannot just look at the children of body: a custom
+      // page layout wraps the title block header in a plain div. An explicit
+      // role="banner" always counts.
+      const sectioning = 'article, aside, main, nav, section, [role="article"], [role="complementary"], [role="main"], [role="navigation"], [role="region"]';
+      const hasBanner = Array.from(
+        window.document.querySelectorAll('header:not([role]), [role="banner"]')
+      ).some(function(el) {
+        return el.hasAttribute("role") || el.closest(sectioning) === null;
+      });
+      const container = window.document.createElement(hasBanner ? "div" : "header");
+      if (hasBanner) {
+        container.setAttribute("role", "region");
+        container.setAttribute("aria-label", "Toggle dark mode");
+      }
+      container.classList.add('quarto-color-scheme-toggle-container');
+      container.appendChild(toggle);
+      window.document.body.appendChild(container);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<nav class="page-navigation" aria-label="Page">
+  <div class="nav-page nav-page-previous">
+      <a href="../chapters/ch00.html" class="pagination-link" aria-label="Chapter 0: Introduction — Philosophical Principles, Foundational Axiom, and Deductive System">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-title">Chapter 0: Introduction — Philosophical Principles, Foundational Axiom, and Deductive System</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../chapters/ch02.html" class="pagination-link" aria-label="Chapter 2: Contexts, Fibrations, and the Duality of Intension and Extension">
+        <span class="nav-page-text"><span class="chapter-title">Chapter 2: Contexts, Fibrations, and the Duality of Intension and Extension</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
