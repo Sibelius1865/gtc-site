@@ -1,6 +1,6 @@
 # General Theory of Concepts (GTC)
 
-### — A Parameterised Categorical and Topos-Theoretic Framework and the Geometry of Self-Reference —
+### — A Categorical Formulation of Concepts, Determinality, and Critique via a Univalent Higher Topos —
 
 # Table of Contents
 - [Overview](#toc-heading-1)

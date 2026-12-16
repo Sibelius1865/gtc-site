@@ -422,3 +422,120 @@ body.quarto-dark .gtc-dag-arrowhead {
     padding-bottom: 0.4rem;
   }
 }
+
+/* ==========================================
+   ダウンロードテーブル・アイコンボタン (PDF / Markdown)
+   ========================================== */
+.gtc-downloads-table table {
+  display: table !important;
+  width: 100%;
+  overflow-x: visible !important;
+  table-layout: fixed;
+}
+
+.gtc-downloads-table colgroup col:nth-child(1) {
+  width: auto !important;
+}
+
+.gtc-downloads-table colgroup col:nth-child(2) {
+  width: 7.5rem !important;
+}
+
+.gtc-downloads-table colgroup col:nth-child(3) {
+  width: 8.5rem !important;
+}
+
+.gtc-downloads-table th,
+.gtc-downloads-table td {
+  min-width: 0 !important;
+  padding: 0.95rem 0.9rem;
+  vertical-align: middle;
+}
+
+.gtc-downloads-table td:first-child {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.gtc-downloads-table th:nth-child(2),
+.gtc-downloads-table td:nth-child(2) {
+  width: 7.5rem;
+  white-space: nowrap;
+}
+
+.gtc-downloads-table th:nth-child(3),
+.gtc-downloads-table td:nth-child(3) {
+  width: 8.5rem;
+  white-space: nowrap;
+}
+
+.gtc-dl-pages {
+  font-size: 0.85em;
+  opacity: 0.8;
+}
+
+.gtc-dl-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.35rem;
+  height: 2.35rem;
+  border-radius: 0.45rem;
+  font-size: 1.3rem;
+  line-height: 1;
+  text-decoration: none !important;
+  border: 1px solid transparent;
+  transition: background-color 0.15s ease, border-color 0.15s ease, transform 0.12s ease;
+}
+
+.gtc-dl-btn:hover {
+  transform: translateY(-1px);
+}
+
+.gtc-dl-pdf {
+  color: #c82333;
+  background-color: rgba(220, 53, 69, 0.08);
+  border-color: rgba(220, 53, 69, 0.25);
+}
+
+.gtc-dl-pdf:hover {
+  color: #a71d2a;
+  background-color: rgba(220, 53, 69, 0.16);
+  border-color: rgba(220, 53, 69, 0.45);
+}
+
+.gtc-dl-md {
+  color: #0969da;
+  background-color: rgba(13, 110, 253, 0.08);
+  border-color: rgba(13, 110, 253, 0.25);
+}
+
+.gtc-dl-md:hover {
+  color: #0550ae;
+  background-color: rgba(13, 110, 253, 0.16);
+  border-color: rgba(13, 110, 253, 0.45);
+}
+
+body.quarto-dark .gtc-dl-pdf {
+  color: #ff7b86;
+  background-color: rgba(255, 107, 121, 0.12);
+  border-color: rgba(255, 107, 121, 0.3);
+}
+
+body.quarto-dark .gtc-dl-pdf:hover {
+  color: #ffa1aa;
+  background-color: rgba(255, 107, 121, 0.22);
+  border-color: rgba(255, 107, 121, 0.5);
+}
+
+body.quarto-dark .gtc-dl-md {
+  color: #58a6ff;
+  background-color: rgba(88, 166, 255, 0.12);
+  border-color: rgba(88, 166, 255, 0.3);
+}
+
+body.quarto-dark .gtc-dl-md:hover {
+  color: #79c0ff;
+  background-color: rgba(88, 166, 255, 0.22);
+  border-color: rgba(88, 166, 255, 0.5);
+}
