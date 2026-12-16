@@ -75,7 +75,7 @@
   - [11.1 標準的圏論的意味論・Montague内包論理・推論主義の圏論的モデル化](#toc-heading-70)
   - [11.2 マクロ領域の局所特殊化前順序とメゾ領域ゲージ（Maslov脱量子化とSpohnランキング）](#toc-heading-71)
   - [11.3 意味論的Galois接続・AGM信念改訂・DEL公開告知・共通知識とFitchパラドックスの回避](#toc-heading-72)
-  - [11.4 Isbell包絡からKantorovich実行可能対への正準写像、およびGiryモナドとKL情報射影によるベイズ・Jeffrey更新](#toc-heading-73)
+  - [11.4 $\bar{\mathbb{R}}_+$-豊穣Isbell有限値成分とKantorovich–Rubinstein双対、およびGiryモナドとKL情報射影によるベイズ・Jeffrey更新](#toc-heading-73)
   - [11.5 発話行為論・語用論の随伴双対性と文脈更新力学](#toc-heading-74)
   - [11.6 診断的表現論としての学際的適用範囲——形式的必然（概念現象）と領域固有剰余の峻別](#toc-heading-75)
 - [第12章：結論——一般概念論の公理的総括・不完全性境界と今後の課題](#toc-heading-76)
@@ -1300,7 +1300,7 @@ $$\ulcorner \chi_P \urcorner \;:\; 1 \longrightarrow \Omega^D$$
 **証明**：
 1. 単一の基底型 $X$ から自由生成される初等トポスを $\mathcal{F}_{\mathcal{L}_1}[X]$ とおく。Lambek–Scott の圏同値定理（Lambek–Scott 1986, Part II）により、初等トポスと論理射の圏 $\mathbf{Top}_{\mathrm{log}}$ と直観主義高階型理論（$\mathrm{IHL}$）および解釈翻訳の圏 $\mathbf{Lang}$ は随伴同値 $L \dashv \mathcal{C}$ をなし、$\mathcal{F}_{\mathcal{L}_1}[X]$ は単一基底型 $X$ のみを持つ自由 $\mathrm{IHL}$ 理論 $\mathbb{T}_0[X]$ の構文圏 $\mathcal{C}(\mathbb{T}_0[X])$ と同値である。
 2. 構文圏 $\mathcal{C}(\mathbb{T}_0[X])$ の対象は基本型形成子 $\{X, 1, \times, \Omega, (-)^-\}$ から有限帰納的に生成された型 $A$ 上の内包部分型 $\{x : A \mid \varphi(x)\}$（等化子・引き戻しおよび有限余極限・$\Sigma, \Pi, \neg$ を含む）であり、射は $\mathbb{T}_0[X]$ 内で証明可能な関数関係（functional relation）の同値類である。
-3. さらに $\mathbb{T}_0[X]$ に、Lawvere–Tierney 位相公理（$j \circ \top = \top$, $j \circ j = j$, $j(\varphi \land \psi) = j(\varphi) \land j(\psi)$）を満たす論理定数射 $j: \Omega \to \Omega$、および $T$ を定める内部パラメータ対象・射（例：多項式関手 $T_p$ の係数射 $p : B \to A$、あるいは文脈積 $T_A(-) = (-) \times A$ の対象 $A$）を付加した高階理論 $\mathbb{T}_{\mathcal{L}_2}[X]$ を考えると、その構文圏 $\mathcal{C}(\mathbb{T}_{\mathcal{L}_2}[X])$ が自由 $\mathcal{L}_2$-トポス $\mathcal{F}_{\mathcal{L}_2}[X]$ を与える（高階理論の構文圏構成の普遍性：Johnstone 2002, D4.3）。
+3. さらに $\mathbb{T}_0[X]$ に、Lawvere–Tierney 位相の3つの等式公理（$j \circ \top = \top$, $j \circ j = j$, $j(\varphi \land \psi) = j(\varphi) \land j(\psi)$）を満たす論理定数射 $j: \Omega \to \Omega$、および $T$ を定める内部パラメータ対象・射（例：多項式関手 $T_p$ の係数射 $p : B \to A$、あるいは文脈積 $T_A(-) = (-) \times A$ の対象 $A$）を生成データとして付加した高階理論 $\mathbb{T}_{\mathcal{L}_2}[X]$ を考えると、その構文圏 $\mathcal{C}(\mathbb{T}_{\mathcal{L}_2}[X])$ が、基底型 $X$（および $j, T$ のパラメータ）から自由生成される LT 位相・状態遷移付き初等トポス $\mathcal{F}_{\mathcal{L}_2}[X]$ を与える（高階理論の構文圏構成の普遍性：Johnstone 2002, D4.3）。なお、$\mathbb{T}_{\mathcal{L}_2}[X]$ は $j = \mathrm{id}_\Omega$ および $j = \top \circ !_\Omega$ のいずれも証明しない（定理 3.16(3) の Sierpiński 有限前層モデル $\mathcal{E}_{\mathrm{fin}}$ における $j = \neg\neg$ が反例を与える）ため、この自由モデルの $j$ は結果として定義 3.14(3) の非自明性条件を自動的に満たす。
 4. ゆえに、$\mathcal{F}_{\mathcal{L}_2}[X]$ 内の任意の対象および射は、上記の有限個の生成子と内包・関数関係の構成規則による有限構文表示の同値類として表現され、$\mathcal{L}_0 \cup \mathcal{L}_1 \cup \mathcal{L}_2$ の枠内における有限的構成の漏れ（不足）は存在しない。$\square$
 
 ---
@@ -1464,7 +1464,7 @@ $$[\mathcal{B}, \mathcal{V}]\bigl(\psi, \, I^\uparrow(\varphi)\bigr) \;\cong\; \
 >
 
 > **備考 4.5-B（形式概念分析［FCA］の静的・薄圏的断面としての位置づけ）**
-> 系 4.5 は、ウィレ（Wille 1982）以来の形式概念分析（FCA）およびそのクオンタール・計量拡張が、一般概念論（GTC）の内部に無理なく包摂されることを示している。同時に、この包摂関係は両者の構造的射程の差異も明確にする。すなわち、古典 FCA の概念束 $\mathfrak{B}(G, M, I)$ は、(1) 対象集合 $G$・属性集合 $M$・二項関係 $I$ という単一の文脈を外部から固定し（第6章の批判関手 $\mathcal{K}_X^\exists$ による前提相対化を凍結した状態）、かつ (2) 概念間の関係を高々 1 本の包摂順序（薄圏・完備束）へと縮約して正当化経路の多重性（Proof-Relevance）を捨象した、最も基礎的な静的・離散的局所断面に対応する。これに対し、$\bar{\mathbb{R}}_+$-計量 FCA や命題 4.6 の Isbell 包絡は、離散的本質核（$\mathbf{2}$）と連続的類似度勾配（$\bar{\mathbb{R}}_+$）を単一の豊穣極性随伴の枠組みで接続する。
+> 系 4.5 は、ウィレ（Wille 1982）以来の形式概念分析（FCA）およびそのクオンタール・計量拡張が、一般概念論（GTC）の内部に無理なく包摂されることを示している。同時に、この包摂関係は両者の構造的射程の差異も明確にする。すなわち、古典 FCA の概念束 $\mathfrak{B}(G, M, I)$ は、(1) 対象集合 $G$・属性集合 $M$・二項関係 $I$ という単一の文脈を外部から固定し（第6章の批判関手 $\mathcal{K}_X^\exists$ による前提相対化を凍結した状態）、かつ (2) 概念間の関係を高々 1 本の包摂順序（薄圏・完備束）へと縮約して正当化経路の多重性（Proof-Relevance）を捨象した、最も基礎的な静的・離散的局所断面に対応する。これに対し、$\bar{\mathbb{R}}_+$-計量 FCA や命題 4.4 の Isbell 包絡は、離散的本質核（$\mathbf{2}$）と連続的類似度勾配（$\bar{\mathbb{R}}_+$）を単一の豊穣極性随伴の枠組みで接続する。
 
 ### 命題 4.6（2極離散空間 $\mathcal{C}_2$ のIsbell包絡による連続区間 $[0, 1]$ の代数的生成）
 距離 $d(p_0, p_1) = d(p_1, p_0) = 1, \, d(p_i, p_i) = 0$ を持つ2点Lawvere空間 $\mathcal{C}_2 = \{p_0, p_1\}$ に対し、その $\bar{\mathbb{R}}_+$-豊穣Isbell包絡 $\mathcal{E}(\mathcal{C}_2)$ はユークリッド閉区間 $[0, 1]$ と等長同型である：
@@ -2125,7 +2125,7 @@ $$\mathbb{T}^{(0)} := \mathbb{T}_0, \qquad \mathbb{T}^{(n+1)} := \mathrm{Philo}_
    * **(St2) 非孤立性**：同値射（単価性のもとで恒等射へ輸送される射）および定数射（終対象 $\mathbf{1}$ を経由して因子化する射、すなわち $\mathrm{isConst}(f) := \|\Sigma_{c : B}\Pi_{a : A}(f(a) =_B c)\|_{-1}$ を満たす射 $f : A \to B$）のいずれでもない非自明な射に関与していることを表す内部命題
      $$\mathrm{NonTrivRel}_i(X) \;:=\; \left\|\,\Sigma_{Y : \mathcal{U}_i}\Sigma_{f : Y \to X}\, \mathrm{NonTriv}(f) \;+\; \Sigma_{Z : \mathcal{U}_i}\Sigma_{g : X \to Z}\, \mathrm{NonTriv}(g)\,\right\|_{-1} \;:\; \Omega$$
      （ここで $\mathrm{NonTriv}(f) := \neg\mathrm{isEquiv}(f) \land \neg\mathrm{isConst}(f) : \Omega$）。
-   * **(St3) 述語的展開可能性**：第 7.3 節（定義 7.8(1)）の意味における非自明な識別述語 $\Phi_X : [\mathcal{U}_i, \Omega]$ であって $\Phi_X(X) = \top$ を満たすもの（$X$ 自身が属する識別述語）を少なくとも 1 つ伴うこと。
+   * **(St3) 述語的展開可能性**：第 7.3 節（定義 7.8(1)）の意味における非自明な識別述語 $\Phi_X : [\mathcal{U}_i, \Omega]$ であって $\Phi_X(X) = \top$ を満たすもの（$X$ 自身が属する識別述語）の指定（データ）。
 
    関数空間 $[\mathcal{U}_i, \mathcal{U}_i]$ および $[\mathcal{U}_i, \Omega]$ はともに $\mathcal{U}_{i+1}$ に属し、公理 0.1 の命題サイズ縮小により $\Omega : \mathcal{U}_0 \hookrightarrow \mathcal{U}_{i+1}$ であるため、$\mathrm{Str}_{\mathrm{Con}}(X) : \mathcal{U}_{i+1}$ が成立する。これらを束ねた依存和型
    $$\mathbf{EssCon}_i \;:=\; \Sigma_{X : \mathcal{U}_i}\; \mathrm{Str}_{\mathrm{Con}}(X) \;:\; \mathcal{U}_{i+1}$$
@@ -2175,6 +2175,10 @@ $$\mathbf{Ctx}_i \;:=\; \Sigma_{A : \mathcal{U}_i}\Sigma_{X : \mathcal{U}_i}\; (
 全体を $(-1)$-切断した内部命題 $\mathrm{IsCrit}_i(F) := \|\mathrm{(Cr1)}(F) \times \mathrm{(Cr2)}(F) \times \mathrm{(Cr3)}(F)\|_{-1} : \Omega$ により、第 $i$ 階層の**批判概念 $k_i$**（典型多相性のもとで単に **$k$**）を次で定義する：
 $$k_i \;:=\; \mathrm{Crit}_i \;:=\; \Sigma_{F : [\mathbf{Ctx}_i, \mathbf{Ctx}_i]}\; \mathrm{IsCrit}_i(F) \;:\; \mathcal{U}_{i+1}.$$
 なお、合成に関する閉包（モノイド構造）を扱う代数的文脈では、(Cr1) と (Cr2) のみを課した広義の批判モノイド $\mathrm{CritMon}_i := \Sigma_{F : [\mathbf{Ctx}_i, \mathbf{Ctx}_i]} \|\mathrm{(Cr1)}(F) \times \mathrm{(Cr2)}(F)\|_{-1}$ を併置し、$k_i \rightarrowtail \mathrm{CritMon}_i$ をその部分空間とする。
+
+> **備考 7.4-A（サイズ整合性と $\mathrm{CritMon}_i$ の構造的特徴づけ）**
+> (Cr1)〜(Cr3) は $\mathbf{Ctx}_i : \mathcal{U}_{i+1}$ および $\mathcal{U}_i : \mathcal{U}_{i+1}$ にわたる量化を含むため、切断前の型は $\mathcal{U}_{i+1}$ に属するが、公理 0.1 の命題サイズ縮小（空間値層 $(\infty, 1)$-トポスにおける任意の $(-1)$-切断対象の $\Omega : \mathcal{U}_0$ による分類）により、$(-1)$-切断後の内部命題 $\mathrm{IsCrit}_i(F)$ は $\Omega : \mathcal{U}_0 \hookrightarrow \mathcal{U}_{i+1}$ に収まり、したがって $k_i := \Sigma_{F : [\mathbf{Ctx}_i, \mathbf{Ctx}_i]} \mathrm{IsCrit}_i(F) : \mathcal{U}_{i+1}$ は階層上昇を起こさず well-typed である。また、(Cr2) が成り立つとき各 $X : \mathcal{U}_i$ に対する $(X', u_X)$ は $F(\mathbf{1}_{/X}) = (X \xrightarrow{u_X} X')$ として復元されるため（かつ (Cr2) は (Cr1) を含意する）、広義の批判モノイド $\mathrm{CritMon}_i$ の各元は基底変換の選択族 $\prod_{X : \mathcal{U}_i} \Sigma_{X' : \mathcal{U}_i} (X \to X')$ に沿う依存和 $\Sigma_{u_X}$ として特徴づけられ、$[\mathbf{Ctx}_i, \mathbf{Ctx}_i]$ の中から批判作用のみを弁別する部分空間をなす。
+>
 
 ### 定理 7.5（批判概念 $k_i$ の非退化実在定理）
 任意の階層 $i \in \mathbb{N}$ において、批判概念 $k_i$ は少なくとも 2 つの互いに非同値な大域要素を持ち、$k_i \not\simeq \mathbf{0}$ かつ $k_i \not\simeq \mathbf{1}$ である。
@@ -2315,7 +2319,7 @@ $$k_i \;:=\; \mathrm{Crit}_i \;:=\; \Sigma_{F : [\mathbf{Ctx}_i, \mathbf{Ctx}_i]
    が成立する。ここで $k_i \not\simeq \mathbf{1}$（定理 7.5）かつ $\kappa_A$ はモノ射ゆえ $E_{\mathrm{act}}(\widetilde{\Phi}_A) \not\simeq \mathbf{1}$ が自動的に従い、$\mathcal{K}_{i+1}^\exists(\mathbf{1}_{/E_{\mathrm{act}}(\widetilde{\Phi}_A)}) \neq_{\mathbf{Ctx}_{i+1}} \mathbf{1}_{/\mathbf{1}}$ となって吸収外延 $E_{\mathrm{act}}(\widetilde{\Phi}_A)$ の局所終対象性が剥奪される。また $\kappa_A$ の始域は $k_i : \mathcal{U}_{i+1}$ であるため、上位階層の批判要素 $\ulcorner \mathcal{K}_{i+1}^\exists \urcorner : k_{i+1} : \mathcal{U}_{i+2}$ は $\kappa_A$ の定義域に属さない。
 
 **証明**：
-(1) は直観主義命題論理の恒真式 $\neg\neg(P \lor \neg P)$ による。(2) は仮定 $r_B : \neg\Phi_A(B)$ および定義 7.8(1) から直ちに従う。(3) は定理 7.5・定理 7.7 の $\mathcal{K}_{i+1}^\exists$ の定義より $\mathcal{K}_{i+1}^\exists(D \xrightarrow{q} W) = (D \xrightarrow{!_D} \mathbf{1})$ である。もし $E_{\mathrm{act}}(\widetilde{\Phi}_A) \simeq \mathbf{1}$ ならば、モノ射 $\kappa_A : k_i \rightarrowtail \mathbf{1}$ より $k_i$ は $(-1)$-切断型となり、少なくとも 2 つの非同値要素 $\mathcal{K}_i^\exists \neq \mathcal{K}_i^{\exists, \mathrm{rel}}$ を持つ定理 7.5 に反する。ゆえに $E_{\mathrm{act}}(\widetilde{\Phi}_A) \not\simeq \mathbf{1}$ であり、台対象の非同値性から $(E_{\mathrm{act}}(\widetilde{\Phi}_A) \xrightarrow{!} \mathbf{1}) \neq_{\mathbf{Ctx}_{i+1}} \mathbf{1}_{/\mathbf{1}}$ が従う。型階層の分離は公理 0.1 の累積的単価宇宙階層 $\{\mathcal{U}_i\}$ による。$\square$
+(1) は直観主義命題論理の恒真式 $\neg\neg(P \lor \neg P)$ による。(2) は仮定 $r_B : \neg\Phi_A(B)$ および定義 7.8(1) から直ちに従う。(3) は定理 7.5・定理 7.7 の $\mathcal{K}_{i+1}^\exists$ の定義より $\mathcal{K}_{i+1}^\exists(D \xrightarrow{q} W) = (D \xrightarrow{!_D} \mathbf{1})$ である。もし $E_{\mathrm{act}}(\widetilde{\Phi}_A) \simeq \mathbf{1}$ ならば、モノ射 $\kappa_A : k_i \rightarrowtail \mathbf{1}$ より $k_i$ は $(-1)$-切断型となり、少なくとも 2 つの非同値要素 $\ulcorner \mathcal{K}_i^\exists \urcorner \not\simeq \ulcorner \mathcal{K}_i^+ \urcorner$ を持つ定理 7.5 に反する。ゆえに $E_{\mathrm{act}}(\widetilde{\Phi}_A) \not\simeq \mathbf{1}$ であり、台対象の非同値性から $(E_{\mathrm{act}}(\widetilde{\Phi}_A) \xrightarrow{!} \mathbf{1}) \neq_{\mathbf{Ctx}_{i+1}} \mathbf{1}_{/\mathbf{1}}$ が従う。型階層の分離は公理 0.1 の累積的単価宇宙階層 $\{\mathcal{U}_i\}$ による。$\square$
 
 ### 命題 7.16（類型 3［領域限定的自己規定的概念］に対する前提解体と仮言的必然性への還元）
 任意の類型 3 の対象 $\pi_A : \widetilde{A} \to X_A$（非自明な前提基底 $X_A : \mathcal{U}_i$, $X_A \not\simeq \mathbf{1}$ 上のスライス $(\mathbf{Con}_\infty)_{/X_A}$ においてスライス内否定不可能性を満たす対象）に対し、以下が成立する：
@@ -3429,9 +3433,9 @@ $$
 ---
 
 <a id="toc-heading-73"></a>
-## 11.4 Isbell包絡からKantorovich実行可能対への正準写像、およびGiryモナドとKL情報射影によるベイズ・Jeffrey更新
+## 11.4 $\bar{\mathbb{R}}_+$-豊穣Isbell有限値成分とKantorovich–Rubinstein双対、およびGiryモナドとKL情報射影によるベイズ・Jeffrey更新
 
-(1) 一般の $\bar{\mathbb{R}}_+$-豊穣Isbell包絡（$\varphi(x) + \psi(y) \ge d_X(x, y)$）とKantorovich–Rubinstein双対を直接には同一視せず、Isbell共役ポテンシャル対から一般化Kantorovich双対制約および1-Lipschitz関数を経由してKantorovichポテンシャル対を構成する独立補題として定式化する（補題11.6）。また (2) Giryモナドの舞台を標準ボレル空間の圏 $\mathbf{Meas}$ に固定し、絶対連続性の継承（$Q \ll P$ かつ $Q(E)=1 \implies Q \ll P_E$）と可算可測分割の仮定のもとでベイズ更新およびJeffrey更新を証明する（定理11.7）。
+(1) 一般の $\bar{\mathbb{R}}_+$-豊穣Isbell包絡（$\varphi(x) + \psi(y) \ge d_X(x, y)$）とKantorovich–Rubinstein双対を直接には同一視せず、Isbell有限値成分の基点正規化像が 1-Lipschitz 関数空間の下に有界な部分集合をなし $W_1$ の下界を与える関係として独立補題に定式化する（補題11.6）。また (2) Giryモナドの舞台を標準ボレル空間の圏 $\mathbf{Meas}$ に固定し、絶対連続性の継承（$Q \ll P$ かつ $Q(E)=1 \implies Q \ll P_E$）と可算可測分割の仮定のもとでベイズ更新およびJeffrey更新を証明する（定理11.7）。
 
 ### 補題 11.6（$\bar{\mathbb{R}}_+$-豊穣Isbell双対性とKantorovich–Rubinstein双対の1-Lipschitz関数空間を介した関係）
 
@@ -3837,7 +3841,7 @@ $$\mathcal{K}_X^{\exists} := \Sigma_{!_X} \;\dashv\; F_X := {!_X}^* \;\dashv\; \
 > 1. **本論と補論（カノン）の役割分担**：純粋な現事実性（*Faktizität*：存在そのものの地平への引き込み）、前提を問い直す批判の原理的規範（$P_3$）、および個別領域の経験的・実践的選択は本論が引き受ける。これに対し『一般概念論』は、本論の諸範疇を数理的形式体系の圏へ写像する表現関手 $\mathrm{GTC} : \mathbf{Phl} \to \mathbf{Frm}$ として、本論が措定した規範的実践が概念構造の内部で従うべき形式的規準（カノン）を与える補論であり、文脈的事実性（*Tatsächlichkeit*：$X, T_X, 1_{\mathcal{E}_X}$）と志向性（$\Box_X, \partial\mathcal{S}_{X,0}$）の随伴・極性双対（第6章命題6.12）として演繹可能な一般概念現象を個別議論から分離する枠組みとして機能する。
 > 2. **エミール・ラスク（Lask 1911, 1912）との構造的対応**：本体系の設計思想——超越論的主観性（意識）を脱中心化し、論理的形式（妥当構造）と非論理的質料の絡み合いとして意味の領野を捉え、さらに形式そのものを対象とする「範疇の範疇論」を構想した姿勢——はエミール・ラスクの『哲学の論理学』および『判断論』と構造的に対応する。具体的には、(i) 非論理的質料（*Urmaterial*）は体系外部の無規定起点 $W = \mathbf{1}_{\mathrm{Cat}}$（第2章定義2.16）として保存され、(ii) 範疇的形式と意味の領野（*Ineinander*）は規定射・スライス圏 $\mathbf{Con}/X$ および解釈関手 $M$ に、(iii) 範疇の範疇論は累積的単価宇宙階層上のメタ概念化（$\mathbf{C}_i, \mathbf{EssCon}_i, k_i$：第7章）に対応する。さらに、ラスクが未完に残した「ある段階で形式であったものが次の反省で質料へと反転する無限後退のアポリア」に対し、本体系は外延的批判関手 $\mathcal{K}_X^{\exists}$ の終対象非保存性による形式の相対化（$\mathcal{K}_X^{\exists}(1_{\mathcal{E}_X}) = X \not\cong 1_{\mathbf{Con}}$：第6章命題6.12(3)）と、完備化境界 $\partial\mathcal{S}_0 / \mathrm{Verity} \in \partial\mathbf{Th}$（第8章命題8.14・第9章定理9.12）および累積的単価宇宙階層（第7章・第10章）による無矛盾な閉包として一つの数学的定式化を与えている。
 
-### 系 12.5（哲学の不可能性定理：大域的絶対基盤および有限的極限完結の非存在）
+### 系 12.5（哲学の不可能性定理：無批判的絶対基盤および有限的極限完結を同時に満たす基礎づけ主義的完結体系の非存在）
 基礎公理（公理 0.1）および独立に構成される算術的理論の Pro-完備化 $\mathbf{Th}_\infty = \mathbf{Pro}_{\mathbb{V}_{\kappa_{\mathrm{site}}}}(\mathbf{Th}_{\mathrm{arith}})$（第9章定義 9.8・定理 9.12 の 4 仮定）のもとで、無制限の前提相対化と極限理念への到達を同時に満たす完結的体系は、それぞれの前提に対応する以下の 3 水準のいずれにおいても存在しない：
 
 1. **トポス・宇宙階層における無批判基底の非存在（公理 0.1 による立脚の不可能性）**：
