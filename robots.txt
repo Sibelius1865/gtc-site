@@ -1,0 +1,21 @@
+User-agent: *
+Allow: /
+
+# Allow major AI / LLM crawlers for accurate citation of GTC
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+Sitemap: https://sibelius1865.github.io/gtc-site/en/sitemap.xml
+Sitemap: https://sibelius1865.github.io/gtc-site/jp/sitemap.xml

@@ -1,0 +1,41 @@
+# General Theory of Concepts (GTC) / 一般概念論
+
+> An axiomatic and categorical formulation of concepts, grounding/determination relations between concepts, and theoretical critique via a univalent (∞,1)-topos, accompanied by a Lean 4 formalization ledger and empirical verification dashboard.
+
+- **Author**: 原田 太陽（はらだ たいよう / HARADA Taiyo） / Handles: `Sibelius1865`, `riding_padmasambhava`
+- **Title**: 一般概念論 / General Theory of Concepts (GTC)
+- **Repository**: [https://github.com/Sibelius1865/gtc](https://github.com/Sibelius1865/gtc)
+
+This site hosts the bilingual (English / Japanese) online treatise and research portal for the **General Theory of Concepts (GTC / 一般概念論)**.
+
+## Preferred Full-Text Markdown for LLMs
+
+For complete, noise-free reading without HTML/KaTeX/Mermaid markup, use the compiled Markdown editions:
+
+- [GTC Full Text (English, Markdown)](https://sibelius1865.github.io/gtc-site/en/downloads/gtc_en.md): Complete English treatise (Chapters 0–14)
+- [GTC Full Text (Japanese, Markdown)](https://sibelius1865.github.io/gtc-site/jp/downloads/gtc_ja.md): Complete Japanese treatise (第0章〜第14章)
+
+## Core Structure (English Edition)
+
+- [Overview (English)](https://sibelius1865.github.io/gtc-site/en/index.html): System overview and axiomatic architecture
+- [Chapter 0: Introduction & Foundational Axiom](https://sibelius1865.github.io/gtc-site/en/chapters/ch00.html): Three principles (P1–P3), five requirements (C1–C5), and Axiom 0.1
+- [Chapters 1–3: Extensional Topos & Concept Construction](https://sibelius1865.github.io/gtc-site/en/chapters/ch01.html): Determination morphisms, slice/coslice duality, hierarchical internalisation
+- [Chapter 4: Enriching Base & Essence Representations](https://sibelius1865.github.io/gtc-site/en/chapters/ch04.html): Nerve–Realisation adjunction and Isbell conjugacy
+- [Chapter 5: Internal Logic](https://sibelius1865.github.io/gtc-site/en/chapters/ch05.html): Lawvere–Tierney topologies, Kripke–Joyal semantics
+- [Chapter 6: Contextualisation & Critique](https://sibelius1865.github.io/gtc-site/en/chapters/ch06.html): Aufhebung pushout and coalgebra equivalence
+- [Chapter 7: Concept of Concept & Self-Critique](https://sibelius1865.github.io/gtc-site/en/chapters/ch07.html): Univalent universe hierarchy and four types of truth (T1–T4)
+- [Chapter 8: Classifying Topos & Obstructions](https://sibelius1865.github.io/gtc-site/en/chapters/ch08.html): Cohomological obstructions and Pro/Ind limit concepts
+- [Chapter 9: Higher Topos & Metatheory](https://sibelius1865.github.io/gtc-site/en/chapters/ch09.html): Rezk internal hom-types and Gödelian incompleteness boundaries
+- [Chapter 10: Relative Consistency & Descent](https://sibelius1865.github.io/gtc-site/en/chapters/ch10.html): Standard models over ZFC + LC_GTC and effective descent
+- [Chapter 11: Formal Epistemology Subsumption](https://sibelius1865.github.io/gtc-site/en/chapters/ch11.html): AGM belief revision, DEL, Giry monad Bayesian updating
+- [Chapter 12: Synthesis & Impossibility Theorem of Philosophy](https://sibelius1865.github.io/gtc-site/en/chapters/ch12.html): Corollary 12.5 and open problems
+- [Chapter 13: Appendices](https://sibelius1865.github.io/gtc-site/en/chapters/ch13.html)
+- [Chapter 14: Bibliography](https://sibelius1865.github.io/gtc-site/en/chapters/ch14.html)
+
+## Verification & Downloads
+
+- [Theorem Ledger (EN)](https://sibelius1865.github.io/gtc-site/en/ledger_view.html): Formal theorem dependency DAG and status
+- [Verification Dashboard (EN)](https://sibelius1865.github.io/gtc-site/en/verification.html): Lean 4 formalization & PyTorch empirical verification
+- [Downloads (EN)](https://sibelius1865.github.io/gtc-site/en/downloads.html): A4 / B5 PDFs and Markdown bundles
+- [Japanese Edition Portal](https://sibelius1865.github.io/gtc-site/jp/index.html): 日本語版トップページ
+- [Source Repository](https://github.com/Sibelius1865/gtc): GitHub repository
