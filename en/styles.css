@@ -29,6 +29,7 @@ main.content p {
 /* 左サイドバー：章・セクション間の上下余白と折り返し設定 */
 #quarto-sidebar {
   overflow-x: hidden;
+  padding-bottom: 3rem;
 }
 
 #quarto-sidebar .sidebar-title {
