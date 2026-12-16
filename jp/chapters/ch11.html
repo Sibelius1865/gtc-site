@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>第11章：一般概念論の応用——圏論的意味論および形式認識論の忠実包摂 – 一般概念論（General Theory of Concepts; GTC）</title>
+<title>第11章：一般概念論の応用——圏論的意味論および形式認識論の圏論的再定式化と外部ゲージ接続 – 一般概念論（General Theory of Concepts; GTC）</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -308,7 +308,7 @@ window.Quarto = {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="サイドバーを切り替える" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="パンくずリスト"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/ch00.html">本編（第0章〜第12章）</a></li><li class="breadcrumb-item"><a href="../chapters/ch11.html"><span class="chapter-title">第11章：一般概念論の応用——圏論的意味論および形式認識論の忠実包摂</span></a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="パンくずリスト"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/ch00.html">本編（第0章〜第12章）</a></li><li class="breadcrumb-item"><a href="../chapters/ch11.html"><span class="chapter-title">第11章：一般概念論の応用——圏論的意味論および形式認識論の圏論的再定式化と外部ゲージ接続</span></a></li></ol></nav>
         <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="サーチ" onclick="window.quartoOpenSearch();">
@@ -406,7 +406,7 @@ window.Quarto = {
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../chapters/ch11.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">第11章：一般概念論の応用——圏論的意味論および形式認識論の忠実包摂</span></a>
+  <a href="../chapters/ch11.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">第11章：一般概念論の応用——圏論的意味論および形式認識論の圏論的再定式化と外部ゲージ接続</span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -462,9 +462,9 @@ window.Quarto = {
     <h2 id="toc-title">目次</h2>
    
   <ul>
-  <li><a href="#標準的圏論的意味論montague内包論理推論主義の忠実包摂" id="toc-標準的圏論的意味論montague内包論理推論主義の忠実包摂" class="nav-link active" data-scroll-target="#標準的圏論的意味論montague内包論理推論主義の忠実包摂">11.1 標準的圏論的意味論・Montague内包論理・推論主義の忠実包摂</a>
+  <li><a href="#標準的圏論的意味論montague内包論理推論主義の圏論的モデル化" id="toc-標準的圏論的意味論montague内包論理推論主義の圏論的モデル化" class="nav-link active" data-scroll-target="#標準的圏論的意味論montague内包論理推論主義の圏論的モデル化">11.1 標準的圏論的意味論・Montague内包論理・推論主義の圏論的モデル化</a>
   <ul class="collapse">
-  <li><a href="#定理-11.1lambekscott高階意味論montague内包意味論lawvereドクトリン推論主義および現代的依存型意味論の包摂" id="toc-定理-11.1lambekscott高階意味論montague内包意味論lawvereドクトリン推論主義および現代的依存型意味論の包摂" class="nav-link" data-scroll-target="#定理-11.1lambekscott高階意味論montague内包意味論lawvereドクトリン推論主義および現代的依存型意味論の包摂">定理 11.1（Lambek–Scott高階意味論・Montague内包意味論・Lawvereドクトリン・推論主義および現代的依存型意味論の包摂）</a></li>
+  <li><a href="#定理-11.1lambekscott高階意味論montague内包意味論lawvereドクトリン推論主義および現代的依存型意味論のモデル化と保存要追加構造の分離" id="toc-定理-11.1lambekscott高階意味論montague内包意味論lawvereドクトリン推論主義および現代的依存型意味論のモデル化と保存要追加構造の分離" class="nav-link" data-scroll-target="#定理-11.1lambekscott高階意味論montague内包意味論lawvereドクトリン推論主義および現代的依存型意味論のモデル化と保存要追加構造の分離">定理 11.1（Lambek–Scott高階意味論・Montague内包意味論・Lawvereドクトリン・推論主義および現代的依存型意味論のモデル化と保存／要追加構造の分離）</a></li>
   </ul></li>
   <li><a href="#マクロ領域の局所特殊化前順序とメゾ領域ゲージmaslov脱量子化とspohnランキング" id="toc-マクロ領域の局所特殊化前順序とメゾ領域ゲージmaslov脱量子化とspohnランキング" class="nav-link" data-scroll-target="#マクロ領域の局所特殊化前順序とメゾ領域ゲージmaslov脱量子化とspohnランキング">11.2 マクロ領域の局所特殊化前順序とメゾ領域ゲージ（Maslov脱量子化とSpohnランキング）</a>
   <ul class="collapse">
@@ -483,12 +483,16 @@ window.Quarto = {
   </ul></li>
   <li><a href="#発話行為論語用論の随伴双対性と文脈更新力学" id="toc-発話行為論語用論の随伴双対性と文脈更新力学" class="nav-link" data-scroll-target="#発話行為論語用論の随伴双対性と文脈更新力学">11.5 発話行為論・語用論の随伴双対性と文脈更新力学</a>
   <ul class="collapse">
-  <li><a href="#命題-11.8発話内力の随伴極性分類と文脈更新作用素" id="toc-命題-11.8発話内力の随伴極性分類と文脈更新作用素" class="nav-link" data-scroll-target="#命題-11.8発話内力の随伴極性分類と文脈更新作用素">命題 11.8（発話内力の随伴極性分類と文脈更新作用素）</a></li>
+  <li><a href="#命題-11.8発話内力の随伴極性分類と文脈更新作用素モデル化規約と形式的性質" id="toc-命題-11.8発話内力の随伴極性分類と文脈更新作用素モデル化規約と形式的性質" class="nav-link" data-scroll-target="#命題-11.8発話内力の随伴極性分類と文脈更新作用素モデル化規約と形式的性質">命題 11.8（発話内力の随伴極性分類と文脈更新作用素［モデル化規約と形式的性質］）</a></li>
   <li><a href="#表-11.1発話内力の4類型と語用論的諸現象の圏論的定式化一覧" id="toc-表-11.1発話内力の4類型と語用論的諸現象の圏論的定式化一覧" class="nav-link" data-scroll-target="#表-11.1発話内力の4類型と語用論的諸現象の圏論的定式化一覧">表 11.1：発話内力の4類型と語用論的諸現象の圏論的定式化一覧</a></li>
+  <li><a href="#命題-11.9談話接続詞の基底変換相対的批判関手およびgrove球体系による統合定式化" id="toc-命題-11.9談話接続詞の基底変換相対的批判関手およびgrove球体系による統合定式化" class="nav-link" data-scroll-target="#命題-11.9談話接続詞の基底変換相対的批判関手およびgrove球体系による統合定式化">命題 11.9（談話接続詞の基底変換・相対的批判関手およびGrove球体系による統合定式化）</a></li>
+  <li><a href="#表-11.1b談話接続詞の動的意味論談話理論と一般概念論gtcの対応一覧" id="toc-表-11.1b談話接続詞の動的意味論談話理論と一般概念論gtcの対応一覧" class="nav-link" data-scroll-target="#表-11.1b談話接続詞の動的意味論談話理論と一般概念論gtcの対応一覧">表 11.1b：談話接続詞の動的意味論・談話理論と一般概念論（GTC）の対応一覧</a></li>
+  <li><a href="#命題-11.10直示前提宿泊スカラー推意曖昧性非整合談話意味拡充の語用論的モデル化と3階層分類モデル化規約と形式的性質" id="toc-命題-11.10直示前提宿泊スカラー推意曖昧性非整合談話意味拡充の語用論的モデル化と3階層分類モデル化規約と形式的性質" class="nav-link" data-scroll-target="#命題-11.10直示前提宿泊スカラー推意曖昧性非整合談話意味拡充の語用論的モデル化と3階層分類モデル化規約と形式的性質">命題 11.10（直示・前提宿泊・スカラー推意・曖昧性・非整合談話・意味拡充の語用論的モデル化と3階層分類［モデル化規約と形式的性質］）</a></li>
+  <li><a href="#表-11.1c語用論主要10議題の3階層統合マトリクス命題11.811.911.10-の総括" id="toc-表-11.1c語用論主要10議題の3階層統合マトリクス命題11.811.911.10-の総括" class="nav-link" data-scroll-target="#表-11.1c語用論主要10議題の3階層統合マトリクス命題11.811.911.10-の総括">表 11.1c：語用論主要10議題の3階層統合マトリクス（命題11.8・11.9・11.10 の総括）</a></li>
   </ul></li>
   <li><a href="#診断的表現論としての学際的適用範囲形式的必然概念現象と領域固有剰余の峻別" id="toc-診断的表現論としての学際的適用範囲形式的必然概念現象と領域固有剰余の峻別" class="nav-link" data-scroll-target="#診断的表現論としての学際的適用範囲形式的必然概念現象と領域固有剰余の峻別">11.6 診断的表現論としての学際的適用範囲——形式的必然（概念現象）と領域固有剰余の峻別</a>
   <ul class="collapse">
-  <li><a href="#命題-11.9解釈付き領域固有理論に対する形式的必然概念現象と領域固有剰余の診断的分離" id="toc-命題-11.9解釈付き領域固有理論に対する形式的必然概念現象と領域固有剰余の診断的分離" class="nav-link" data-scroll-target="#命題-11.9解釈付き領域固有理論に対する形式的必然概念現象と領域固有剰余の診断的分離">命題 11.9（解釈付き領域固有理論に対する形式的必然［概念現象］と領域固有剰余の診断的分離）</a></li>
+  <li><a href="#命題-11.11解釈付き領域固有理論に対する形式的必然概念現象と領域固有剰余の診断的分離" id="toc-命題-11.11解釈付き領域固有理論に対する形式的必然概念現象と領域固有剰余の診断的分離" class="nav-link" data-scroll-target="#命題-11.11解釈付き領域固有理論に対する形式的必然概念現象と領域固有剰余の診断的分離">命題 11.11（解釈付き領域固有理論に対する形式的必然［概念現象］と領域固有剰余の診断的分離）</a></li>
   <li><a href="#表-11.2代表的学際領域における形式的必然概念現象と領域固有剰余の峻別一覧" id="toc-表-11.2代表的学際領域における形式的必然概念現象と領域固有剰余の峻別一覧" class="nav-link" data-scroll-target="#表-11.2代表的学際領域における形式的必然概念現象と領域固有剰余の峻別一覧">表 11.2：代表的学際領域における形式的必然（概念現象）と領域固有剰余の峻別一覧</a></li>
   </ul></li>
   </ul>
@@ -498,9 +502,9 @@ window.Quarto = {
 <main class="content" id="quarto-document-content" tabindex="-1">
 
 
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="パンくずリスト"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/ch00.html">本編（第0章〜第12章）</a></li><li class="breadcrumb-item"><a href="../chapters/ch11.html"><span class="chapter-title">第11章：一般概念論の応用——圏論的意味論および形式認識論の忠実包摂</span></a></li></ol></nav>
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="パンくずリスト"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/ch00.html">本編（第0章〜第12章）</a></li><li class="breadcrumb-item"><a href="../chapters/ch11.html"><span class="chapter-title">第11章：一般概念論の応用——圏論的意味論および形式認識論の圏論的再定式化と外部ゲージ接続</span></a></li></ol></nav>
 <div class="quarto-title">
-<h1 class="title"><span class="chapter-title">第11章：一般概念論の応用——圏論的意味論および形式認識論の忠実包摂</span></h1>
+<h1 class="title"><span class="chapter-title">第11章：一般概念論の応用——圏論的意味論および形式認識論の圏論的再定式化と外部ゲージ接続</span></h1>
 </div>
 
 
@@ -517,27 +521,27 @@ window.Quarto = {
 </header>
 
 
-<p>本章では、第0章の基礎公理（公理 0.1）から導出される基本随伴トリプル <span class="math inline">K_E^\exists \dashv F_E \dashv K_E^\forall</span>（<span class="math inline">\Sigma_{i_E} \dashv i_E^* \dashv \Pi_{i_E}</span>）および Lawvere–Tierney 層化機構 <span class="math inline">\mathbf{a}_j \dashv i_j</span> が、特定の認識文脈 <span class="math inline">W \in \mathrm{Ob}(\mathbf{Con}_{\mathrm{geom}})</span> 上に局所的認識論ゲージ（Grove 球体系 <span class="math inline">\mathcal{S}_K</span>、距離コスト <span class="math inline">d</span>、または内部 Giry モナド <span class="math inline">\mathcal{G}</span> の事前確率測度 <span class="math inline">P</span>）を付加することで、主要な形式意味論および形式認識論の体系を単一の圏論的枠組みの特殊化として定式化・包摂できることを示す。</p>
-<p>具体的には、(1) Lambek–Scott 圏論的意味論・Montague 内包意味論・超高ドクトリン・Brandom 推論主義意味論および現代的依存型意味論（MTT）・高次型理論意味論の包摂（第11.1節定理11.1）、(2) 局所特殊化前順序とメゾ領域計量ゲージの2領域整合性および Maslov 脱量子化による Spohn ランキング（第11.2節命題11.2）、(3) 意味論的 Galois 接続 <span class="math inline">\mathrm{Th} \dashv \mathrm{Mod}</span> と Boolean 化トポス上の AGM 信念改訂・動的認識論理（DEL）の公開告知（第11.3節定義11.3・定理11.4）、(4) 共通知識終余代数と構成的可知性における Fitch 限界のトポスモデル（第11.3節定理11.5）、(5) Kantorovich–Rubinstein 双対上限公式、および Giry モナド上の一般化ベイズ更新・Jeffrey 更新の統合（第11.4節補題11.6・定理11.7）、ならびに (6) 基本随伴トリプルと状態遷移余代数による発話行為論・語用論の定式化（第11.5節命題11.8）を順次示す。</p>
+<p>本章では、第0章の基礎公理（公理 0.1）から導出される基本随伴トリプル <span class="math inline">\mathcal{K}_E^\exists \dashv F_E \dashv \mathcal{K}_E^\forall</span>（<span class="math inline">\Sigma_{i_E} \dashv i_E^* \dashv \Pi_{i_E}</span>）および Lawvere–Tierney 層化機構 <span class="math inline">\mathbf{a}_j \dashv i_j</span> が、特定の認識文脈 <span class="math inline">W \in \mathrm{Ob}(\mathbf{Con}_{\mathrm{geom}})</span> 上に明示的な局所認識論ゲージ・外部構造（Boolean 化 <span class="math inline">\mathcal{E}_{\neg\neg}</span>、Grove 球体系 <span class="math inline">\mathcal{S}_K</span>、距離コスト <span class="math inline">d</span>、または外部圏 <span class="math inline">\mathbf{Meas}</span> 上の Giry モナド <span class="math inline">\mathcal{G}</span>）を接続することで、主要な形式意味論および形式認識論の体系を統一的な圏論的枠組みのもとで再定式化・モデル化できることを示す（各体系において保存される構造と、古典性・非単調性・外部測度構造のように追加仮定や外部ゲージを要する構造を明確に切り分ける）。</p>
+<p>具体的には、(1) Lambek–Scott 圏論的意味論・Montague 内包意味論・超高ドクトリン・Brandom 推論主義意味論および現代的依存型意味論（MTT）・高次型理論意味論の包摂（第11.1節定理11.1）、(2) 局所特殊化前順序とメゾ領域計量ゲージの2領域整合性および Maslov 脱量子化による Spohn ランキング（第11.2節命題11.2）、(3) 意味論的 Galois 接続 <span class="math inline">\mathrm{Th} \dashv \mathrm{Mod}</span> と Boolean 化トポス上の AGM 信念改訂・動的認識論理（DEL）の公開告知（第11.3節定義11.3・定理11.4）、(4) 共通知識終余代数と構成的可知性における Fitch 限界のトポスモデル（第11.3節定理11.5）、(5) Kantorovich–Rubinstein 双対上限公式、および Giry モナド上の一般化ベイズ更新・Jeffrey 更新の統合（第11.4節補題11.6・定理11.7）、ならびに (6) 基本随伴トリプル・状態遷移余代数・Grove球体系・層化・コホモロジー障害による発話行為論・談話接続詞および語用論全般の統合定式化と3階層分類（第11.5節命題11.8・命題11.9・命題11.10）を順次示す。</p>
 <hr>
-<section id="標準的圏論的意味論montague内包論理推論主義の忠実包摂" class="level2">
-<h2 class="anchored" data-anchor-id="標準的圏論的意味論montague内包論理推論主義の忠実包摂">11.1 標準的圏論的意味論・Montague内包論理・推論主義の忠実包摂</h2>
-<section id="定理-11.1lambekscott高階意味論montague内包意味論lawvereドクトリン推論主義および現代的依存型意味論の包摂" class="level3">
-<h3 class="anchored" data-anchor-id="定理-11.1lambekscott高階意味論montague内包意味論lawvereドクトリン推論主義および現代的依存型意味論の包摂">定理 11.1（Lambek–Scott高階意味論・Montague内包意味論・Lawvereドクトリン・推論主義および現代的依存型意味論の包摂）</h3>
+<section id="標準的圏論的意味論montague内包論理推論主義の圏論的モデル化" class="level2">
+<h2 class="anchored" data-anchor-id="標準的圏論的意味論montague内包論理推論主義の圏論的モデル化">11.1 標準的圏論的意味論・Montague内包論理・推論主義の圏論的モデル化</h2>
+<section id="定理-11.1lambekscott高階意味論montague内包意味論lawvereドクトリン推論主義および現代的依存型意味論のモデル化と保存要追加構造の分離" class="level3">
+<h3 class="anchored" data-anchor-id="定理-11.1lambekscott高階意味論montague内包意味論lawvereドクトリン推論主義および現代的依存型意味論のモデル化と保存要追加構造の分離">定理 11.1（Lambek–Scott高階意味論・Montague内包意味論・Lawvereドクトリン・推論主義および現代的依存型意味論のモデル化と保存／要追加構造の分離）</h3>
 <p>外延的・幾何学的概念トポス <span class="math inline">\mathbf{Con} = \mathbf{Con}_{\mathrm{geom}} \simeq \mathrm{Sh}(\mathcal{C}, J)</span>（およびそのスライス・トポス <span class="math inline">\mathbf{Con}/W</span>）は、以下の5つの標準的意味論体系をその内部構造として包摂する：</p>
 <ol type="1">
-<li><p><strong>Lambek–Scott高階直観主義型理論意味論（Lambek–Scott 1986）</strong>： 公理1.7（G1〜G4）および公理1.1(5)により、<span class="math inline">\mathbf{Con}</span> は自然数対象 <span class="math inline">N</span> を持つ初等トポスであるため、単純型付きラムダ計算（<span class="math inline">\mathbf{1}, \times, \Rightarrow</span>）および直観主義高階述語論理（<span class="math inline">\Omega, \mathcal{P}(A) = \Omega^A, N</span>）の健全かつ完全なCurry–Howard–Lambek内部言語意味論を与える。</p></li>
+<li><p><strong>Lambek–Scott高階直観主義型理論意味論（Lambek–Scott 1986）</strong>： 公理1.9（G1〜G4）および公理1.1(5)により、<span class="math inline">\mathbf{Con}</span> は自然数対象 <span class="math inline">N</span> を持つ初等トポスであるため、単純型付きラムダ計算（<span class="math inline">\mathbf{1}, \times, \Rightarrow</span>）および直観主義高階述語論理（<span class="math inline">\Omega, \mathcal{P}(A) = \Omega^A, N</span>）の健全かつ完全なCurry–Howard–Lambek内部言語意味論を与える。</p></li>
 <li><p><strong>Montague可能世界内包意味論（Montague 1973; Gallin 1975）</strong>： 可能世界（文脈）の対象 <span class="math inline">W \in \mathrm{Ob}(\mathbf{Con})</span> と個体領域対象 <span class="math inline">E \in \mathrm{Ob}(\mathbf{Con})</span> を固定するとき、スライス・トポス <span class="math inline">\mathbf{Con}/W</span> の対象（または大域圏の指数対象 <span class="math inline">A^W = \Box_W(A)</span>）はMontagueの2ソート内包型理論 <span class="math inline">\mathsf{TY}_2</span> の標準モデルを与える：</p>
 <ul>
-<li>個体概念（Individual Concept）：<span class="math inline">E^W \in \mathrm{Ob}(\mathbf{Con})</span>（スライス対象 <span class="math inline">F_W(E) = (E \times W \to W)</span> の大域切断空間 <span class="math inline">K_W^{\forall} F_W(E)</span>）。</li>
+<li>個体概念（Individual Concept）：<span class="math inline">E^W \in \mathrm{Ob}(\mathbf{Con})</span>（スライス対象 <span class="math inline">F_W(E) = (E \times W \to W)</span> の大域切断空間 <span class="math inline">\mathcal{K}_W^{\forall} F_W(E)</span>）。</li>
 <li>命題内包（Proposition）：<span class="math inline">\Omega^W \in \mathrm{Ob}(\mathbf{Con})</span>（部分対象束 <span class="math inline">\mathrm{Sub}(W)</span> に対応する特性射空間）。</li>
-<li>1項述語内包（Property）：<span class="math inline">(\Omega^E)^W \cong \Omega^{E \times W} = \Omega^{K_W^{\exists} F_W(E)}</span>。 ここでフレージアンの「意義（Sinn / 内包）から指示対象（Bedeutung / 外延）への決定」は、特定の文脈点 <span class="math inline">w: 1 \to W</span> における評価射 <span class="math inline">\mathrm{ev}_w: A^W \times 1 \to A</span>（すなわち点 <span class="math inline">w</span> に沿った引き戻し <span class="math inline">w^*: \mathbf{Con}/W \to \mathbf{Con}</span>）として表現される。</li>
+<li>1項述語内包（Property）：<span class="math inline">(\Omega^E)^W \cong \Omega^{E \times W} = \Omega^{\mathcal{K}_W^{\exists} F_W(E)}</span>。 ここでフレージアンの「意義（Sinn / 内包）から指示対象（Bedeutung / 外延）への決定」は、特定の文脈点 <span class="math inline">w: 1 \to W</span> における評価射 <span class="math inline">\mathrm{ev}_w: A^W \times 1 \to A</span>（すなわち点 <span class="math inline">w</span> に沿った引き戻し <span class="math inline">w^*: \mathbf{Con}/W \to \mathbf{Con}</span>）として表現される。</li>
 </ul></li>
 <li><p><strong>Lawvere超高ドクトリン意味論（Lawvere 1969, 1970）</strong>： 反変部分対象関手 <span class="math inline">\mathrm{Sub}(-): \mathbf{Con}^{\mathrm{op}} \to \mathbf{cHA}</span>（完備Heyting代数の圏）は、第2章事実2.3および事実2.5により、任意の射 <span class="math inline">f: X \to Y</span> に対して随伴トリプル <span class="math inline">\exists_f \dashv f^* \dashv \forall_f</span>、Beck–Chevalley条件、およびFrobenius相互律 <span class="math inline">\exists_f(P \land f^*Q) = \exists_f(P) \land Q</span> を満たす標準的な<strong>直観主義一階超高ドクトリン（First-Order Hyperdoctrine）</strong>をなす。</p></li>
 <li><p><strong>Brandom推論主義意味論における実質的推論と非両立性（Brandom 1994）</strong>： 任意の文脈 <span class="math inline">U \in \mathrm{Ob}(\mathbf{Con})</span> の部分対象束 <span class="math inline">\mathrm{Sub}(U)</span> において、順序関係 <span class="math inline">P \le Q</span>（包含モノ射 <span class="math inline">P \hookrightarrow Q</span>）は文脈 <span class="math inline">U</span> に相対化された「実質的推論関係（Material Inference）」を与え、第5章命題5.4の直観主義的擬補元 <span class="math inline">\neg_U P = \max\{Q \in \mathrm{Sub}(U) \mid Q \times_U P \cong 0\}</span> は「<span class="math inline">P</span> と実質的に非両立（Materially Incompatible）な最大の概念領域」を与える。</p></li>
-<li><p><strong>現代的依存型自然言語意味論（MTT-Semantics: Luo 2012）および高次単価型理論意味論</strong>： <span class="math inline">\mathbf{Con}_{\mathrm{geom}}</span> の局所デカルト閉性（第2章事実2.3：任意の規定射 <span class="math inline">f: X \to Y</span> に沿う基本随伴トリプル <span class="math inline">\Sigma_f \dashv f^* \dashv \Pi_f</span>）は、共通名詞をソート（型 <span class="math inline">X, Y</span>）として扱い、形容詞的修飾・文脈依存的照応・部分型強制（Coercive Subtyping）を依存和 <span class="math inline">\Sigma_f</span>（ドンキー照応や存在修飾）および依存積 <span class="math inline">\Pi_f</span>（全称量化）として合成する現代的型理論意味論（Modern Type Theories; MTT）の圏論的モデルを与える。さらに基礎公理（公理 0.1）の <span class="math inline">(\infty, 1)</span>-トポス <span class="math inline">\mathbf{Con}_\infty</span> および <span class="math inline">0</span>-切断反射随伴 <span class="math inline">\tau_{\le 0} \dashv i_0</span>（第0章定理0.1(2)）により、外延的モデル空間 <span class="math inline">\mathbf{Con}_{\mathrm{geom}}</span> の真理条件的意味論と、高次同一性パス（意義・証明経路）を保持する単価型理論的意味論が単一の概念宇宙の内部で整合的に統合される。</p></li>
+<li><p><strong>現代的依存型自然言語意味論（MTT-Semantics: Luo 2012）および高次単価型理論意味論</strong>： <span class="math inline">\mathbf{Con}_{\mathrm{geom}}</span> の局所デカルト閉性（第2章事実2.3：任意の規定射 <span class="math inline">f: X \to Y</span> に沿う基本随伴トリプル <span class="math inline">\Sigma_f \dashv f^* \dashv \Pi_f</span>）は、共通名詞をソート（型 <span class="math inline">X, Y</span>）として扱い、形容詞的修飾・文脈依存的照応・部分型強制（Coercive Subtyping）を依存和 <span class="math inline">\Sigma_f</span>（ドンキー照応や存在修飾）および依存積 <span class="math inline">\Pi_f</span>（全称量化）として合成する現代的型理論意味論（Modern Type Theories; MTT）の圏論的モデルを与える。さらに基礎公理（公理 0.1）の <span class="math inline">(\infty, 1)</span>-トポス <span class="math inline">\mathbf{Con}_\infty</span> および <span class="math inline">0</span>-切断反射随伴 <span class="math inline">\tau_{\le 0} \dashv i_0</span>（第0章定理0.2(2)）により、外延的モデル空間 <span class="math inline">\mathbf{Con}_{\mathrm{geom}}</span> の真理条件的意味論と、高次同一性パス（意義・証明経路）を保持する単価型理論的意味論が単一の概念宇宙の内部で整合的に統合される。</p></li>
 </ol>
-<p><strong>証明</strong>：(1)はLambek–Scott (1986) Part II、(2)はデカルト閉圏における指数法則 <span class="math inline">(A^B)^C \cong A^{B \times C}</span> と第6章定理6.2の <span class="math inline">K_W^{\exists} F_W(E) = E \times W, \, K_W^{\forall} F_W(A) \cong A^W</span>、(3)は第2章事実2.3・事実2.5、(4)は第5章命題5.4からそれぞれ直ちに従う。(5)は局所デカルト閉圏（LCCC）と外延的マルティン＝レーフ依存型理論（<span class="math inline">\Sigma, \Pi, \mathrm{Id}</span>）の Seely–Clairambault–Dybjer 圏同値により <span class="math inline">\mathbf{Con}_{\mathrm{geom}}</span> のスライス構造が MTT 意味論の型形成規則を健全に解釈すること（なお、MTT の宇宙階層は <span class="math inline">\mathbf{Con}_{\mathrm{geom}}</span> 単体ではなく <span class="math inline">\tau_{\le 0}\mathbf{Con}_\infty</span> の <span class="math inline">0</span>-切断宇宙 <span class="math inline">\mathcal{U}_i^{\le 0}</span> に由来する）、および第0章定理0.1(2)の <span class="math inline">0</span>-切断反射随伴 <span class="math inline">\tau_{\le 0} \dashv i_0</span> により <span class="math inline">\mathbf{Con}_\infty</span> の高次型意味論が <span class="math inline">\mathbf{Con}_{\mathrm{geom}}</span> の外延的意味論と整合的に接続されることから従う。<span class="math inline">\square</span></p>
+<p><strong>証明</strong>：(1)はLambek–Scott (1986) Part II、(2)はデカルト閉圏における指数法則 <span class="math inline">(A^B)^C \cong A^{B \times C}</span> と第6章定理6.2の <span class="math inline">\mathcal{K}_W^{\exists} F_W(E) = E \times W, \, \mathcal{K}_W^{\forall} F_W(A) \cong A^W</span>（ただし一般の <span class="math inline">\mathbf{Con}_{\mathrm{geom}}</span> が与えるのは直観主義版 <span class="math inline">\mathsf{TY}_2</span> のモデルであり、古典版 <span class="math inline">\mathsf{TY}_2</span> を得るには Boolean 化 <span class="math inline">\mathcal{E}_{\neg\neg}</span> を要する）、(3)は第2章事実2.3・事実2.5、(4)は第5章命題5.4からそれぞれ直ちに従う（ただし <span class="math inline">\mathrm{Sub}(U)</span> の包含順序 <span class="math inline">P \le Q</span> は単調であり、Brandom 推論主義の非単調な実質的推論を再現するには第11.3節の Grove 球体系等の外部ゲージを要する）。(5)は局所デカルト閉圏（LCCC）と外延的マルティン＝レーフ依存型理論（<span class="math inline">\Sigma, \Pi, \mathrm{Id}</span>）の Seely–Clairambault–Dybjer 圏同値により <span class="math inline">\mathbf{Con}_{\mathrm{geom}}</span> のスライス構造が MTT 意味論の型形成規則を健全に解釈すること（なお、<span class="math inline">0</span>-切断対象の分類宇宙 <span class="math inline">\mathcal{U}_i^{\le 0}</span> は <span class="math inline">\mathbf{Con}_\infty</span> において <span class="math inline">1</span>-切断対象［<span class="math inline">\tau_{\le 1}\mathbf{Con}_\infty</span> 所属］であり、MTT の厳密な宇宙階層は 1-トポス <span class="math inline">\mathbf{Con}_{\mathrm{geom}}</span> 内部の Grothendieck 宇宙［Hofmann–Streicher 型］または単体前層モデルの厳密ファイブレーション［第9章備考9.2-A］として表現される）、および第0章定理0.2(2)の <span class="math inline">0</span>-切断反射随伴 <span class="math inline">\tau_{\le 0} \dashv i_0</span> により <span class="math inline">\mathbf{Con}_\infty</span> の高次型意味論が <span class="math inline">\mathbf{Con}_{\mathrm{geom}}</span> の外延的意味論と整合的に接続されることから従う。<span class="math inline">\square</span></p>
 <blockquote class="blockquote">
 <p><strong>備考 11.1-A（Curry–Howard–Lambekと高階言語）</strong> トポス <span class="math inline">\mathbf{Con}</span> が初等トポスであることにより、高階直観主義論理の健全性・完全性が内部言語レベルで成立する。ただし、この内部論理は一般に非ブール的（直観主義的）であり、排中律 <span class="math inline">P \lor \neg P = 1</span> や選択公理は大域的には保証されない。外部的な古典論理の推論を無条件に内部言語へ持ち込むことは避ける必要がある。</p>
 </blockquote>
@@ -552,11 +556,11 @@ window.Quarto = {
 <section id="命題-11.2マクロ領域の局所特殊化前順序とメゾ領域確率トロピカル情報ゲージの階層的整合性" class="level3">
 <h3 class="anchored" data-anchor-id="命題-11.2マクロ領域の局所特殊化前順序とメゾ領域確率トロピカル情報ゲージの階層的整合性">命題 11.2（マクロ領域の局所特殊化前順序とメゾ領域確率・トロピカル情報ゲージの階層的整合性）</h3>
 <p>認識文脈対象 <span class="math inline">W \in \mathrm{Ob}(\mathbf{Con})</span> とその証拠部分対象 <span class="math inline">i_E: E \rightarrowtail W</span> が誘導するスライス随伴トリプル <span class="math display">
-K_E^{\exists} := \Sigma_{i_E} \;\dashv\; F_E := i_E^* \;\dashv\; K_E^{\forall} := \Pi_{i_E} \;:\; \mathbf{Con}/E \;\stackrel{\longrightarrow}{\longleftarrow}\; \mathbf{Con}/W
+\mathcal{K}_E^{\exists} := \Sigma_{i_E} \;\dashv\; F_E := i_E^* \;\dashv\; \mathcal{K}_E^{\forall} := \Pi_{i_E} \;:\; \mathbf{Con}/E \;\stackrel{\longrightarrow}{\longleftarrow}\; \mathbf{Con}/W
 </span> のもとで、定性的認識論（順序・位相）と定量的認識論（確率・情報量・ランキング）は以下の3階層で整合的に接続される：</p>
 <ol type="1">
-<li><p><strong>マクロ領域（文脈的解釈位相と局所特殊化前順序）</strong>： 第5章命題5.11および第8章定義8.6により、実数計量を仮定せずに、証拠族 <span class="math inline">\mathcal{U}_W \subseteq \mathrm{Sub}(W)</span> 上のKripke–Joyal強制関係のみから局所特殊化前順序 <span class="math inline">\mathbb{T}_1 \le_W \mathbb{T}_2 \iff [\![\mathbb{T}_1]\!]_W \le [\![\mathbb{T}_2]\!]_W</span> が位相的に定まる。</p></li>
-<li><p><strong>メゾ領域（確率測度上の情報量とLawvere計量ゲージ）</strong>： 可測構造を備えた世界空間 <span class="math inline">(W, \Sigma_W)</span> 上の確率測度空間 <span class="math inline">\mathcal{G}(W)</span> において、Kullback–Leibler情報量 <span class="math inline">D_{\mathrm{KL}}(Q \parallel P) \in [0, \infty]</span>（非対称有向乖離度）および1-Wasserstein距離 <span class="math inline">W_1(Q, P) \in [0, \infty]</span>（対称距離）は、第4章命題4.8・定義4.9の意味における文脈 <span class="math inline">W</span> 上のメゾ領域局所評価ゲージを与える。</p></li>
+<li><p><strong>マクロ領域（文脈的解釈位相と局所特殊化前順序）</strong>： 第5章命題5.13および第8章定義8.7により、実数計量を仮定せずに、証拠族 <span class="math inline">\mathcal{U}_W \subseteq \mathrm{Sub}(W)</span> 上のKripke–Joyal強制関係のみから局所特殊化前順序 <span class="math inline">\mathbb{T}_1 \le_W \mathbb{T}_2 \iff [\![\mathbb{T}_1]\!]_W \le [\![\mathbb{T}_2]\!]_W</span> が位相的に定まる。</p></li>
+<li><p><strong>メゾ領域（確率測度上の情報量とLawvere計量ゲージ）</strong>： 可測構造を備えた世界空間 <span class="math inline">(W, \Sigma_W)</span> 上の確率測度空間 <span class="math inline">\mathcal{G}(W)</span> において、Kullback–Leibler情報量 <span class="math inline">D_{\mathrm{KL}}(Q \parallel P) \in [0, \infty]</span>（非対称有向乖離度）および1-Wasserstein距離 <span class="math inline">W_1(Q, P) \in [0, \infty]</span>（対称距離）は、第4章命題4.9・定義4.10の意味における文脈 <span class="math inline">W</span> 上のメゾ領域局所評価ゲージを与える。</p></li>
 <li><p><strong>トロピカル極限（Maslov脱量子化によるSpohn不信度ランキング関数の導出：Spohn 1988; Litvinov 2007）</strong>： 正実数確率半環 <span class="math inline">(\mathbb{R}_{\ge 0}, +, \times, 0, 1)</span> 上の微小パラメータ <span class="math inline">\varepsilon &gt; 0</span> を伴う対数変換 <span class="math inline">\Phi_\varepsilon(p) := -\varepsilon \ln p \in [0, \infty]</span> は、<span class="math inline">\varepsilon \downarrow 0</span> の<strong>Maslov脱量子化極限（熱帯極限 / Tropical Limit）</strong> <span class="math display">
 \lim_{\varepsilon \downarrow 0} \left( -\varepsilon \ln\left( e^{-a/\varepsilon} + e^{-b/\varepsilon} \right) \right) \;=\; \min(a, b), \qquad \Phi_\varepsilon(p \cdot q) \;=\; \Phi_\varepsilon(p) + \Phi_\varepsilon(q)
 </span> によって、加法 <span class="math inline">+</span> を <span class="math inline">\min</span>（定義4.1の <span class="math inline">\bar{\mathbb{R}}_+</span> における余積 <span class="math inline">\inf</span>）、乗法 <span class="math inline">\times</span> を <span class="math inline">+</span>（<span class="math inline">\bar{\mathbb{R}}_+</span> のモノイダル積 <span class="math inline">\otimes</span>）へと連続的に変形し、Lawvereのトロピカル半環 <span class="math inline">\bar{\mathbb{R}}_+ = ([0, \infty], \ge, +, 0)</span> を導出する。このとき、一般の <span class="math inline">A, B</span> に対する確率測度の単調性・劣加法性 <span class="math inline">\max(P(A), P(B)) \le P(A \cup B) \le P(A) + P(B)</span> とベイズ条件付け <span class="math inline">P(A \mid E) = P(A \cap E) / P(E)</span> は、トロピカル極限において<strong>Spohnの不信度ランキング関数（Ordinal Conditional Function）<span class="math inline">\kappa: \mathrm{Sub}(W) \to [0, \infty]</span></strong> の公理系 <span class="math display">
@@ -588,10 +592,10 @@ K_E^{\exists} := \Sigma_{i_E} \;\dashv\; F_E := i_E^* \;\dashv\; K_E^{\forall} :
 \mathrm{Th}(K) \;:=\; \left\{ \varphi \in \mathcal{L} \;\middle|\; K \le [\![\varphi]\!]_W \right\} \;\in\; \mathcal{P}(\mathcal{L}), \qquad \mathrm{Mod}(T) \;:=\; \bigwedge_{\varphi \in T} [\![\varphi]\!]_W \;\in\; \mathrm{Sub}(W)
 </span> と定義すると、任意の <span class="math inline">K \in \mathrm{Sub}(W)</span> と <span class="math inline">T \in \mathcal{P}(\mathcal{L})</span> に対して以下の随伴関係（Galois接続 <span class="math inline">\mathrm{Th} \dashv \mathrm{Mod}</span>）が成立する： <span class="math display">
 \mathrm{Th}(K) \;\supseteq\; T \quad\text{in } \mathcal{P}(\mathcal{L})^{\mathrm{op}} \;\Longleftrightarrow\; K \;\le\; \mathrm{Mod}(T) \quad\text{in } \mathrm{Sub}(W)
-</span> （すなわち <span class="math inline">T \subseteq \mathrm{Th}(K) \iff K \le \mathrm{Mod}(T)</span>。）常に <span class="math inline">T \subseteq \mathrm{Cn}(T) \subseteq \mathrm{Th}(\mathrm{Mod}(T))</span> および <span class="math inline">K \le \mathrm{Mod}(\mathrm{Th}(K))</span> が成立する。特に、解釈 <span class="math inline">[\![-]\!]_W</span> が論理体系の演繹閉包作用素 <span class="math inline">\mathrm{Cn}</span> に関して<strong>意味論的に健全かつ完全（Semantically Sound and Complete）</strong>であり、かつ <span class="math inline">K</span> が命題定義可能（またはStone双対空間の閉開部分対象）であるとき、Galois閉包は演繹閉包と一致する： <span class="math display">
+</span> （すなわち <span class="math inline">T \subseteq \mathrm{Th}(K) \iff K \le \mathrm{Mod}(T)</span>。なお、これは第4章系 4.5 における豊穣極性随伴 <span class="math inline">I^\uparrow \dashv I^\downarrow</span> を部分対象束 <span class="math inline">\mathrm{Sub}(W)</span> と論理式集合 <span class="math inline">\mathcal{L}</span> の間の充足関係 <span class="math inline">K \le [\![\varphi]\!]_W</span> へ特殊化した事例に他ならない。）常に <span class="math inline">T \subseteq \mathrm{Cn}(T) \subseteq \mathrm{Th}(\mathrm{Mod}(T))</span> および <span class="math inline">K \le \mathrm{Mod}(\mathrm{Th}(K))</span> が成立する。特に、解釈 <span class="math inline">[\![-]\!]_W</span> が論理体系の演繹閉包作用素 <span class="math inline">\mathrm{Cn}</span> に関して<strong>意味論的に健全かつ完全（Semantically Sound and Complete）</strong>であり、かつ <span class="math inline">K</span> が命題定義可能（またはStone双対空間の閉開部分対象）であるとき、Galois閉包は演繹閉包と一致する： <span class="math display">
 \mathrm{Th}(\mathrm{Mod}(T)) \;=\; \mathrm{Cn}(T), \qquad \mathrm{Mod}(\mathrm{Th}(K)) \;=\; K
 </span></p></li>
-<li><p><strong>証拠部分対象 <span class="math inline">i_E: E \rightarrowtail W</span> が誘導するコモナド <span class="math inline">\mathcal{C}_E</span> とモナド <span class="math inline">\mathcal{M}_E</span></strong>： 証拠命題 <span class="math inline">e \in \mathcal{L}</span> が定める部分対象 <span class="math inline">i_E: E := [\![e]\!]_W \rightarrowtail W</span> に沿った随伴トリプル <span class="math inline">K_E^{\exists} = \Sigma_{i_E} \dashv F_E = i_E^* \dashv K_E^{\forall} = \Pi_{i_E}: \mathbf{Con}/E \rightleftarrows \mathbf{Con}/W</span>（第5章定義5.1(1)）は、<span class="math inline">\mathrm{Sub}(W)</span> 上に以下の対を誘導する：</p>
+<li><p><strong>証拠部分対象 <span class="math inline">i_E: E \rightarrowtail W</span> が誘導するコモナド <span class="math inline">\mathcal{C}_E</span> とモナド <span class="math inline">\mathcal{M}_E</span></strong>： 証拠命題 <span class="math inline">e \in \mathcal{L}</span> が定める部分対象 <span class="math inline">i_E: E := [\![e]\!]_W \rightarrowtail W</span> に沿った随伴トリプル <span class="math inline">\mathcal{K}_E^{\exists} = \Sigma_{i_E} \dashv F_E = i_E^* \dashv \mathcal{K}_E^{\forall} = \Pi_{i_E}: \mathbf{Con}/E \rightleftarrows \mathbf{Con}/W</span>（第5章定義5.1(1)）は、<span class="math inline">\mathrm{Sub}(W)</span> 上に以下の対を誘導する：</p>
 <ul>
 <li><strong>証拠制限コモナド（閉核作用素 / 信念拡大作用素）<span class="math inline">\mathcal{C}_E</span></strong>： <span class="math display">
 \mathcal{C}_E(K) \;:=\; \exists_{i_E}\left(i_E^*(K)\right) \;=\; K \land E \;\le\; K \qquad (K \in \mathrm{Sub}(W))
@@ -606,9 +610,11 @@ K_E^{\exists} := \Sigma_{i_E} \;\dashv\; F_E := i_E^* \;\dashv\; K_E^{\forall} :
 <h3 class="anchored" data-anchor-id="定理-11.4del公開告知の開部分トポス層化とgrove球体系に基づくagm信念改訂公準-k1k8-の証明">定理 11.4（DEL公開告知の開部分トポス層化とGrove球体系に基づくAGM信念改訂公準 K*1〜K*8 の証明）</h3>
 <p>定義11.3の設定のもとで、動的認識論理（DEL）の公開告知とAGM信念改訂理論（Alchourrón–Gärdenfors–Makinson 1985; Grove 1988）は以下の通り圏論的に統合・証明される：</p>
 <ol type="1">
-<li><p><strong>DEL公開告知作用素 <span class="math inline">[!e]</span> と開Lawvere–Tierney層化の一致（任意のHeytingトポス）</strong>： 証拠 <span class="math inline">E = [\![e]\!]_W \rightarrowtail W</span> の公開告知（Public Announcement）によって世界空間を <span class="math inline">W</span> から <span class="math inline">E</span> へと制限する操作は、開Lawvere–Tierney位相 <span class="math inline">j_E^{\mathrm{open}} = \mathcal{M}_E = (E \Rightarrow -)</span> による開部分トポスへの層化関手 <span class="math inline">F_E = i_E^*: \mathbf{Con}/W \to \mathrm{Sh}_{j_E^{\mathrm{open}}}(\mathbf{Con}/W) \simeq \mathbf{Con}/E</span> に一致する。また元の空間 <span class="math inline">\mathrm{Sub}(W)</span> 上へ引き戻された公開告知様相論理式 <span class="math inline">[\![[!e]\varphi]\!]_W</span> は、証拠含意モナド <span class="math inline">\mathcal{M}_E</span> と証拠制限コモナド <span class="math inline">\mathcal{C}_E</span> によって以下の双対表現を持つ： <span class="math display">
-K \;\le\; \mathcal{M}_E([\![\varphi]\!]_W) = (E \Rightarrow [\![\varphi]\!]_W) \;\Longleftrightarrow\; \mathcal{C}_E(K) = K \land E \;\le\; [\![\varphi]\!]_W \;\Longleftrightarrow\; \varphi \;\in\; \mathrm{Th}\left(\mathcal{C}_E(\mathrm{Mod}(T))\right)
-</span> 特に、意味論的完全性 <span class="math inline">\mathrm{Th}(\mathrm{Mod}(T')) = \mathrm{Cn}(T')</span> のもとで、証拠制限コモナド <span class="math inline">\mathcal{C}_E</span> は構文的な<strong>AGM信念拡大（Expansion）</strong> <span class="math inline">T + e := \mathrm{Cn}(T \cup \{e\})</span> を実現する： <span class="math display">
+<li><p><strong>DEL公開告知作用素 <span class="math inline">[!e]</span> と開Lawvere–Tierney層化の一致（任意のHeytingトポス）</strong>： 証拠 <span class="math inline">E = [\![e]\!]_W \rightarrowtail W</span> の公開告知（Public Announcement）によって世界空間を <span class="math inline">W</span> から <span class="math inline">E</span> へと制限する操作は、開Lawvere–Tierney位相 <span class="math inline">j_E^{\mathrm{open}} = \mathcal{M}_E = (E \Rightarrow -)</span> による開部分トポスへの層化関手 <span class="math inline">F_E = i_E^*: \mathbf{Con}/W \to \mathrm{Sh}_{j_E^{\mathrm{open}}}(\mathbf{Con}/W) \simeq \mathbf{Con}/E</span> に一致する。特に、認識様相 <span class="math inline">K_i</span> を含まない静的（非様相）論理式 <span class="math inline">\varphi</span> に対し、元の空間 <span class="math inline">\mathrm{Sub}(W)</span> 上へ引き戻された公開告知論理式 <span class="math inline">[\![[!e]\varphi]\!]_W</span> は、証拠含意モナド <span class="math inline">\mathcal{M}_E</span> と証拠制限コモナド <span class="math inline">\mathcal{C}_E</span> によって以下の双対表現を持つ： <span class="math display">
+[\![[!e]\varphi]\!]_W \;=\; \mathcal{M}_E([\![\varphi]\!]_W) \;=\; (E \Rightarrow [\![\varphi]\!]_W), \qquad K \;\le\; \mathcal{M}_E([\![\varphi]\!]_W) \;\Longleftrightarrow\; \mathcal{C}_E(K) = K \land E \;\le\; [\![\varphi]\!]_W \;\Longleftrightarrow\; \varphi \;\in\; \mathrm{Th}\left(\mathcal{C}_E(\mathrm{Mod}(T))\right)
+</span> 一方、認識様相 <span class="math inline">K_i</span> を含む一般の DEL 論理式（例えばムーア文 <span class="math inline">e := p \land \neg K_i p</span> では <span class="math inline">[!e]e</span> が偽となる）に対しては、認識到達可能性関係 <span class="math inline">R_i \rightarrowtail W \times W</span> の制限 <span class="math inline">R_i|_E := (i_E \times i_E)^*(R_i) \rightarrowtail E \times E</span> がスライス <span class="math inline">\mathbf{Con}/E</span> 上に定める制限様相 <span class="math inline">K_i|_E</span> を経由し、Plaza の還元公理に対応する再帰式 <span class="math display">
+[\![[!e]K_i\psi]\!]_W \;=\; \forall_{i_E}\!\left(K_i|_E\left(i_E^*[\![[!e]\psi]\!]_W\right)\right) \;=\; \left(E \Rightarrow K_i([\![[!e]\psi]\!]_W)\right)
+</span> によって厳密に解釈される。特に、静的命題言語における意味論的完全性 <span class="math inline">\mathrm{Th}(\mathrm{Mod}(T')) = \mathrm{Cn}(T')</span> のもとで、証拠制限コモナド <span class="math inline">\mathcal{C}_E</span> は構文的な<strong>AGM信念拡大（Expansion）</strong> <span class="math inline">T + e := \mathrm{Cn}(T \cup \{e\})</span> を実現する： <span class="math display">
 \mathrm{Th}\left(\mathcal{C}_E(\mathrm{Mod}(T))\right) \;=\; \mathrm{Th}\left(\mathrm{Mod}(T) \land [\![e]\!]_W\right) \;=\; \mathrm{Th}\left(\mathrm{Mod}(T \cup \{e\})\right) \;=\; \mathrm{Cn}(T \cup \{e\}) \;=\; T + e
 </span></p></li>
 <li><p><strong>Boolean化トポス <span class="math inline">\mathcal{E}_{\neg\neg}</span> 上のブール部分代数性（B2）・強完全性仮定（B3）とGrove球体系によるAGM信念改訂 <span class="math inline">T * e</span>（K*1〜K*8）</strong>： 二重否定位相 <span class="math inline">j_{\neg\neg}</span> によるBoolean化トポス <span class="math inline">\mathcal{E}_{\neg\neg} := \mathrm{Sh}_{j_{\neg\neg}}(\mathbf{Con}/W)</span> の部分対象束 <span class="math inline">\mathcal{B}_W := \mathrm{Sub}_{\mathcal{E}_{\neg\neg}}(1)</span> を考える。以下の仮定 (B1)〜(B3) が満たされているとする：</p>
@@ -636,7 +642,7 @@ K *_S E \;:=\; \begin{cases} \mathcal{C}_E\left(U_{\alpha_{\min}(E)}\right) = U_
 <li><strong>(K*8：準拡大性 / Subexpansion for Conjunction)</strong>：<span class="math inline">\neg e_2 \notin T * e_1</span> ならば <span class="math inline">(T * e_1) + e_2 \subseteq T * (e_1 \land e_2)</span>。</li>
 </ul></li>
 </ol>
-<p><strong>証明</strong>： (1) は命題5.8(1)および定義11.3(1)(2)から直ちに従う。 (2) 各公準 K*1〜K*8 を順番に検証する（ここで <span class="math inline">E = [\![e]\!]_W, \, E_1 = [\![e_1]\!]_W, \, E_2 = [\![e_2]\!]_W \in \mathcal{B}_W</span> と置く）： * <strong>K*1</strong>：任意の <span class="math inline">X \in \mathcal{B}_W</span> に対して <span class="math inline">\mathrm{Th}(X)</span> は演繹に関して閉じているため <span class="math inline">\mathrm{Cn}(T * e) = T * e</span>。 * <strong>K*2</strong>：<span class="math inline">E &gt; 0_W</span> のとき <span class="math inline">K *_S E = U_{\alpha_{\min}(E)} \land E \le E = [\![e]\!]_W</span> であり、<span class="math inline">E = 0_W</span> のとき <span class="math inline">0_W \le E</span> であるから、定義11.3(1)より常に <span class="math inline">e \in \mathrm{Th}(K *_S E) = T * e</span>。 * <strong>K*3・K*4</strong>：<span class="math inline">\neg e \notin T \iff K \not\le \neg E \iff K \land E &gt; 0_W</span>（ブール代数 <span class="math inline">\mathcal{B}_W</span> の性質による）。 もし <span class="math inline">K \land E &gt; 0_W</span>（<span class="math inline">\neg e \notin T</span>）ならば、(S1) <span class="math inline">U_0 = K</span> より最小整合添字は <span class="math inline">\alpha_{\min}(E) = 0</span> となり、<span class="math inline">K *_S E = U_0 \land E = K \land E = \mathcal{C}_E(K)</span> となる。したがって(1)より <span class="math inline">T * e = \mathrm{Th}(K \land E) = T + e</span> となり K*3 と K*4 が同時に成立する。一方 <span class="math inline">K \land E = 0_W</span>（<span class="math inline">\neg e \in T</span>）ならば <span class="math inline">T + e = \mathcal{L}</span> であるから自明に <span class="math inline">T * e \subseteq \mathcal{L} = T + e</span>（K*3）が成立する。 * <strong>K*5</strong>：<span class="math inline">e</span> が無矛盾ならば完全性より <span class="math inline">E = [\![e]\!]_W &gt; 0_W</span> であり、(S4)より <span class="math inline">K *_S E = U_{\alpha_{\min}(E)} \land E &gt; 0_W</span> となるため、<span class="math inline">\bot \notin \mathrm{Th}(K *_S E) = T * e</span>。 * <strong>K*6</strong>：<span class="math inline">\vdash e_1 \leftrightarrow e_2</span> ならば <span class="math inline">E_1 = [\![e_1]\!]_W = [\![e_2]\!]_W = E_2</span> であり、<span class="math inline">K *_S E_1</span> は <span class="math inline">E_1</span> のみに依存するため <span class="math inline">T * e_1 = T * e_2</span>。 * <strong>K*7・K*8</strong>：まず (S0) により任意の <span class="math inline">E_1 = [\![e_1]\!]_W</span> に対して <span class="math inline">K *_S E_1</span> は Galois 閉である。実際、<span class="math inline">E_1 &gt; 0_W</span> のとき <span class="math inline">K *_S E_1 = U_{\alpha_1} \land E_1 = \mathrm{Mod}(\mathrm{Th}(U_{\alpha_1})) \land \mathrm{Mod}(\{e_1\}) = \mathrm{Mod}(\mathrm{Th}(U_{\alpha_1}) \cup \{e_1\})</span>、また <span class="math inline">E_1 = 0_W</span> のとき <span class="math inline">K *_S 0_W = 0_W = \mathrm{Mod}(\mathcal{L})</span> であるため、Galois 接続の恒等式 <span class="math inline">\mathrm{Mod} \circ \mathrm{Th} \circ \mathrm{Mod} = \mathrm{Mod}</span> により <span class="math display">
+<p><strong>証明</strong>： (1) は命題5.9(1)および定義11.3(1)(2)から直ちに従う。 (2) 各公準 K*1〜K*8 を順番に検証する（ここで <span class="math inline">E = [\![e]\!]_W, \, E_1 = [\![e_1]\!]_W, \, E_2 = [\![e_2]\!]_W \in \mathcal{B}_W</span> と置く）： * <strong>K*1</strong>：任意の <span class="math inline">X \in \mathcal{B}_W</span> に対して <span class="math inline">\mathrm{Th}(X)</span> は演繹に関して閉じているため <span class="math inline">\mathrm{Cn}(T * e) = T * e</span>。 * <strong>K*2</strong>：<span class="math inline">E &gt; 0_W</span> のとき <span class="math inline">K *_S E = U_{\alpha_{\min}(E)} \land E \le E = [\![e]\!]_W</span> であり、<span class="math inline">E = 0_W</span> のとき <span class="math inline">0_W \le E</span> であるから、定義11.3(1)より常に <span class="math inline">e \in \mathrm{Th}(K *_S E) = T * e</span>。 * <strong>K*3・K*4</strong>：<span class="math inline">\neg e \notin T \iff K \not\le \neg E \iff K \land E &gt; 0_W</span>（ブール代数 <span class="math inline">\mathcal{B}_W</span> の性質による）。 もし <span class="math inline">K \land E &gt; 0_W</span>（<span class="math inline">\neg e \notin T</span>）ならば、(S1) <span class="math inline">U_0 = K</span> より最小整合添字は <span class="math inline">\alpha_{\min}(E) = 0</span> となり、<span class="math inline">K *_S E = U_0 \land E = K \land E = \mathcal{C}_E(K)</span> となる。したがって(1)より <span class="math inline">T * e = \mathrm{Th}(K \land E) = T + e</span> となり K*3 と K*4 が同時に成立する。一方 <span class="math inline">K \land E = 0_W</span>（<span class="math inline">\neg e \in T</span>）ならば <span class="math inline">T + e = \mathcal{L}</span> であるから自明に <span class="math inline">T * e \subseteq \mathcal{L} = T + e</span>（K*3）が成立する。 * <strong>K*5</strong>：<span class="math inline">e</span> が無矛盾ならば完全性より <span class="math inline">E = [\![e]\!]_W &gt; 0_W</span> であり、(S4)より <span class="math inline">K *_S E = U_{\alpha_{\min}(E)} \land E &gt; 0_W</span> となるため、<span class="math inline">\bot \notin \mathrm{Th}(K *_S E) = T * e</span>。 * <strong>K*6</strong>：<span class="math inline">\vdash e_1 \leftrightarrow e_2</span> ならば <span class="math inline">E_1 = [\![e_1]\!]_W = [\![e_2]\!]_W = E_2</span> であり、<span class="math inline">K *_S E_1</span> は <span class="math inline">E_1</span> のみに依存するため <span class="math inline">T * e_1 = T * e_2</span>。 * <strong>K*7・K*8</strong>：まず (S0) により任意の <span class="math inline">E_1 = [\![e_1]\!]_W</span> に対して <span class="math inline">K *_S E_1</span> は Galois 閉である。実際、<span class="math inline">E_1 &gt; 0_W</span> のとき <span class="math inline">K *_S E_1 = U_{\alpha_1} \land E_1 = \mathrm{Mod}(\mathrm{Th}(U_{\alpha_1})) \land \mathrm{Mod}(\{e_1\}) = \mathrm{Mod}(\mathrm{Th}(U_{\alpha_1}) \cup \{e_1\})</span>、また <span class="math inline">E_1 = 0_W</span> のとき <span class="math inline">K *_S 0_W = 0_W = \mathrm{Mod}(\mathcal{L})</span> であるため、Galois 接続の恒等式 <span class="math inline">\mathrm{Mod} \circ \mathrm{Th} \circ \mathrm{Mod} = \mathrm{Mod}</span> により <span class="math display">
   \mathrm{Mod}(T * e_1) \;=\; \mathrm{Mod}\left(\mathrm{Th}(K *_S E_1)\right) \;=\; K *_S E_1
   </span> が成立し、(1) より <span class="math inline">(T * e_1) + e_2 = \mathrm{Th}(\mathrm{Mod}(T * e_1) \land E_2) = \mathrm{Th}((K *_S E_1) \land E_2)</span> となる。 <span class="math inline">E_1 \land E_2 = 0_W</span> のとき、<span class="math inline">(K *_S E_1) \land E_2 \le E_1 \land E_2 = 0_W</span> より <span class="math inline">(T * e_1) + e_2 = \mathrm{Th}(0_W) = \mathcal{L}</span> となり K*7 は自明に成立する（K*8 の前提 <span class="math inline">\neg e_2 \notin T * e_1</span> も不成立）。次に <span class="math inline">E_1 \land E_2 &gt; 0_W</span> とし、<span class="math inline">\alpha_1 := \alpha_{\min}(E_1), \, \alpha_{12} := \alpha_{\min}(E_1 \land E_2)</span> と置く。<span class="math inline">U_{\alpha_{12}} \land E_1 \ge U_{\alpha_{12}} \land E_1 \land E_2 &gt; 0_W</span> であるから、<span class="math inline">\alpha_1</span> の最小性より <span class="math inline">\alpha_1 \le \alpha_{12}</span> すなわち(S2)より <span class="math inline">U_{\alpha_1} \le U_{\alpha_{12}}</span> である。 よって <span class="math inline">(K *_S E_1) \land E_2 = U_{\alpha_1} \land E_1 \land E_2 \le U_{\alpha_{12}} \land E_1 \land E_2 = K *_S (E_1 \land E_2)</span> が成立する。反変関手 <span class="math inline">\mathrm{Th}</span> を適用すると包含が逆転し、 <span class="math display">
   T * (e_1 \land e_2) \;=\; \mathrm{Th}\left(K *_S (E_1 \land E_2)\right) \;\subseteq\; \mathrm{Th}\left((K *_S E_1) \land E_2\right) \;=\; (T * e_1) + e_2
@@ -646,7 +652,7 @@ K *_S E \;:=\; \begin{cases} \mathcal{C}_E\left(U_{\alpha_{\min}(E)}\right) = U_
 <h3 class="anchored" data-anchor-id="定理-11.5共通知識の終余代数表現と直観主義的fitch可知性パラドックスの回避および-mathbf3-mathbfset-反例モデル">定理 11.5（共通知識の終余代数表現と直観主義的Fitch可知性パラドックスの回避および <span class="math inline">[\mathbf{3}, \mathbf{Set}]</span> 反例モデル）</h3>
 <p>文脈対象 <span class="math inline">W \in \mathrm{Ob}(\mathbf{Con})</span> の部分対象束（完備Heyting代数）<span class="math inline">\mathrm{Sub}(W)</span> 上の認識様相作用素に関して、以下の2つの定理が成立する：</p>
 <ol type="1">
-<li><p><strong>共通知識（Common Knowledge）の終余代数表示</strong>： 有限または無限のエージェント集合 <span class="math inline">\mathcal{I}</span> の各認識作用素 <span class="math inline">K_i: \mathrm{Sub}(W) \to \mathrm{Sub}(W)</span>（第5章命題5.8(2)のS4開核コモナド）が小下限（任意の交わり <span class="math inline">\bigwedge</span>）を保存するとき、全員知識作用素を <span class="math inline">E_{\mathcal{I}}(X) := \bigwedge_{i \in \mathcal{I}} K_i(X)</span> と置く。任意の命題 <span class="math inline">A \in \mathrm{Sub}(W)</span> に対し、半順序集合圏 <span class="math inline">\mathrm{Sub}(W)</span> 上の単調自己関手 <span class="math display">
+<li><p><strong>共通知識（Common Knowledge）の終余代数表示</strong>： 有限または無限のエージェント集合 <span class="math inline">\mathcal{I}</span> の各認識作用素 <span class="math inline">K_i: \mathrm{Sub}(W) \to \mathrm{Sub}(W)</span>（第5章命題5.9(2)のS4開核コモナド）が小下限（任意の交わり <span class="math inline">\bigwedge</span>）を保存するとき、全員知識作用素を <span class="math inline">E_{\mathcal{I}}(X) := \bigwedge_{i \in \mathcal{I}} K_i(X)</span> と置く。任意の命題 <span class="math inline">A \in \mathrm{Sub}(W)</span> に対し、半順序集合圏 <span class="math inline">\mathrm{Sub}(W)</span> 上の単調自己関手 <span class="math display">
 F_A^{\mathrm{CK}}(X) \;:=\; A \land \bigwedge_{i \in \mathcal{I}} K_i(X) \;=\; A \land E_{\mathcal{I}}(X) \;:\; \mathrm{Sub}(W) \longrightarrow \mathrm{Sub}(W)
 </span> はすべての<strong>非空な族の下限</strong>（特に <span class="math inline">\omega^{\mathrm{op}}</span>-逆鎖）を保存するため、終対象 <span class="math inline">1_W</span> からの <span class="math inline">\omega^{\mathrm{op}}</span>-逆鎖極限（Knaster–Tarski最大不動点）として終余代数（最大不動点）が一意に与えられる： <span class="math display">
 \mathrm{CK}_{\mathcal{I}}(A) \;=\; \nu F_A^{\mathrm{CK}} \;=\; \bigwedge_{n &lt; \omega} \left(F_A^{\mathrm{CK}}\right)^n(1_W) \;=\; \bigwedge_{n = 0}^{\infty} E_{\mathcal{I}}^n(A)
@@ -722,17 +728,17 @@ D_{\mathrm{KL}}(Q \parallel P) \;=\; D_{\mathrm{KL}}\left(Q \parallel P_q^{\math
 </section>
 <section id="発話行為論語用論の随伴双対性と文脈更新力学" class="level2">
 <h2 class="anchored" data-anchor-id="発話行為論語用論の随伴双対性と文脈更新力学">11.5 発話行為論・語用論の随伴双対性と文脈更新力学</h2>
-<p>前節までの意味論（第11.1節）および形式認識論（第11.2〜11.4節）に加え、自然言語における発話行為（Speech Acts / 語用論）——すなわち局所世界表現 <span class="math inline">\bar{\mathbb{W}}_X</span> が展開される共有文脈スライス圏 <span class="math inline">\mathbf{Con}/X</span> の内部における命題評価と、発話を通じた基底文脈 <span class="math inline">X</span> 自体の動的な書き換え——は、第6章の脱文脈化随伴トリプル <span class="math inline">K_X^{\exists} \dashv F_X \dashv K_X^{\forall}</span>、状態遷移余代数、および第7章の形式的閉包・自己規定構造の直接の帰結として定式化される。</p>
-<section id="命題-11.8発話内力の随伴極性分類と文脈更新作用素" class="level3">
-<h3 class="anchored" data-anchor-id="命題-11.8発話内力の随伴極性分類と文脈更新作用素">命題 11.8（発話内力の随伴極性分類と文脈更新作用素）</h3>
-<p>共有文脈対象 <span class="math inline">X \in \mathrm{Ob}(\mathbf{Con})</span> 上のスライス・トポス <span class="math inline">\mathbf{Con}/X</span>（およびその上の局所世界表現 <span class="math inline">\bar{\mathbb{W}}_X</span>）において、一意射 <span class="math inline">!_X: X \to 1_{\mathbf{Con}}</span> に沿った基本随伴トリプル <span class="math display">K_X^{\exists} := \Sigma_{!_X} \;\dashv\; F_X := {!_X}^* \;\dashv\; K_X^{\forall} := \Pi_{!_X} \;:\; \mathbf{Con}/X \;\stackrel{\longrightarrow}{\longleftarrow}\; \mathbf{Con}</span> ならびにそこから誘導される直積コモナド <span class="math inline">T_X(A) := K_X^{\exists} F_X(A) = A \times X</span> と指数モナド <span class="math inline">\Box_X(A) := K_X^{\forall} F_X(A) = A^X</span>（第6章定理6.5：<span class="math inline">T_X \dashv \Box_X</span>）は、発話表現と世界状態（文脈基底 <span class="math inline">X</span>）の間の4つの基本調整操作（Searle の「適合の方向 Direction of Fit」）を以下のように対応づけて定式化する：</p>
+<p>前節までの意味論（第11.1節）および形式認識論（第11.2〜11.4節）に加え、自然言語における発話行為（Speech Acts / 語用論）——すなわち局所世界表現 <span class="math inline">\bar{\mathbb{W}}_X</span> が展開される共有文脈スライス圏 <span class="math inline">\mathbf{Con}/X</span> の内部における命題評価と、発話を通じた基底文脈 <span class="math inline">X</span> 自体の動的な書き換え——は、第6章の脱文脈化随伴トリプル <span class="math inline">\mathcal{K}_X^{\exists} \dashv F_X \dashv \mathcal{K}_X^{\forall}</span>、状態遷移余代数、および第7章の形式的閉包・自己規定構造の直接の帰結として定式化される。</p>
+<section id="命題-11.8発話内力の随伴極性分類と文脈更新作用素モデル化規約と形式的性質" class="level3">
+<h3 class="anchored" data-anchor-id="命題-11.8発話内力の随伴極性分類と文脈更新作用素モデル化規約と形式的性質">命題 11.8（発話内力の随伴極性分類と文脈更新作用素［モデル化規約と形式的性質］）</h3>
+<p>共有文脈対象 <span class="math inline">X \in \mathrm{Ob}(\mathbf{Con})</span> 上のスライス・トポス <span class="math inline">\mathbf{Con}/X</span>（およびその上の局所世界表現 <span class="math inline">\bar{\mathbb{W}}_X</span>）において、一意射 <span class="math inline">!_X: X \to 1_{\mathbf{Con}}</span> に沿った基本随伴トリプル <span class="math display">\mathcal{K}_X^{\exists} := \Sigma_{!_X} \;\dashv\; F_X := {!_X}^* \;\dashv\; \mathcal{K}_X^{\forall} := \Pi_{!_X} \;:\; \mathbf{Con}/X \;\stackrel{\longrightarrow}{\longleftarrow}\; \mathbf{Con}</span> ならびにそこから誘導される直積コモナド <span class="math inline">T_X(A) := \mathcal{K}_X^{\exists} F_X(A) = A \times X</span> と指数モナド <span class="math inline">\Box_X(A) := \mathcal{K}_X^{\forall} F_X(A) = A^X</span>（第6章定理6.7：<span class="math inline">T_X \dashv \Box_X</span>）を用いて、発話表現と世界状態（文脈基底 <span class="math inline">X</span>）の間の4つの基本調整操作（Searle の「適合の方向 Direction of Fit」）を以下の<strong>モデル化規約</strong>によって定式化する（各操作の well-definedness と随伴・余代数・不動点性質は以下の形式的帰結として保証される）：</p>
 <ol type="1">
-<li><strong>言明・断定型作用（Assertives / 言葉 <span class="math inline">\to</span> 世界：Words-to-World）</strong>： 先在する文脈基底 <span class="math inline">X</span> を固定したまま、右随伴 <span class="math inline">K_X^{\forall} = \Pi_{!_X}</span>（大域切断関手 <span class="math inline">\Gamma_X</span> および指数モナド <span class="math inline">\Box_X(A) = A^X</span>）によって文脈 <span class="math inline">X</span> の全ファイバーにわたり整合的な切断を抽出し、評価射 <span class="math inline">\mathrm{ev}_X: A^X \times X \to A</span> によって局所命題の成立を判定する操作。また、聴者に対する新情報の伝達（公開告知）としては、命題の外延モノ射 <span class="math inline">i_E: E \rightarrowtail X</span> に沿った引き戻し関手 <span class="math inline">F_E = i_E^*: \mathbf{Con}/X \to \mathbf{Con}/E</span>（定理11.4）により、共有文脈を <span class="math inline">X</span> から部分文脈 <span class="math inline">E</span> へと絞り込む（モデル制限する）基底変換として作用する。</li>
-<li><strong>指令・命令型作用（Directives / 世界 <span class="math inline">\to</span> 言葉：World-to-Words）</strong>： 既存の文脈 <span class="math inline">X</span> に対して発話者が措定した要求対象 <span class="math inline">A</span> を、左随伴 <span class="math inline">K_X^{\exists} = \Sigma_{!_X}</span> および直積コモナド <span class="math inline">T_X(A) = A \times X</span> を通じて結合・押し出し、共有文脈の基底そのものを新しい複合文脈スライス <span class="math inline">\mathbf{Con}/(A \times X)</span> へと拡張・遷移させる操作。この新スライス内では要求 <span class="math inline">A</span> が局所終対象 <span class="math inline">1_{\mathbf{Con}/(A \times X)}</span> の直積因子として組み込まれる。</li>
-<li><strong>誓約・約束型作用（Commissives / 自己拘束的状態遷移）</strong>： 第6.4節（定義6.6・定理6.7）の決定性状態遷移余代数 <span class="math inline">\alpha = \langle \tau, \pi \rangle: S \to S \times X</span>（またはデカルト閉転置によるステートモナド <span class="math inline">(A \times X)^X</span> 上の準同型 <span class="math inline">\hat{\alpha}: S \to S^X</span>）において、発話者の内部状態空間 <span class="math inline">S</span> に対し、将来の任意の文脈入力 <span class="math inline">x \in X</span> を受容した際の次状態遷移と出力行動を特定の規則へ固定し、終余代数ストリーム <span class="math inline">\mathrm{unfold}_\alpha: S \to X^N</span> への展開軌道を拘束する操作。</li>
-<li><strong>宣言・遂行型作用（Declarations / 双方向的同時適合：Double Fit）</strong>： 制度的文脈または高次単価宇宙 <span class="math inline">\mathcal{U}_i</span> において、非自明な文脈変換・様相作用 <span class="math inline">\Psi_A : \mathcal{U}_i \to \mathcal{U}_i</span> に対する関手的不動点同値性（第6章命題 6.10・第7章定義 7.9(2)） <span class="math display">p_A \;:\; \Psi_A(A) \;\xrightarrow{\;\sim\;}\; A</span> （および述語的自己充足性 <span class="math inline">\Phi_A(A) = \top</span>）を満たす形式的閉包対象を構成する操作。この不動点同値のもとでは、発話行為の遂行そのものが新しい制度的文脈と命題の成立を同時に成立させる。</li>
+<li><strong>言明・断定型作用（Assertives / 言葉 <span class="math inline">\to</span> 世界：Words-to-World）</strong>： 先在する文脈基底 <span class="math inline">X</span> を固定したまま、右随伴 <span class="math inline">\mathcal{K}_X^{\forall} = \Pi_{!_X}</span>（大域切断関手 <span class="math inline">\Gamma_X</span> および指数モナド <span class="math inline">\Box_X(A) = A^X</span>）によって文脈 <span class="math inline">X</span> の全ファイバーにわたり整合的な切断を抽出し、評価射 <span class="math inline">\mathrm{ev}_X: A^X \times X \to A</span> によって局所命題の成立を判定する操作。また、聴者に対する新情報の伝達（公開告知）としては、命題の外延モノ射 <span class="math inline">i_E: E \rightarrowtail X</span> に沿った引き戻し関手 <span class="math inline">F_E = i_E^*: \mathbf{Con}/X \to \mathbf{Con}/E</span>（定理11.4）により、共有文脈を <span class="math inline">X</span> から部分文脈 <span class="math inline">E</span> へと絞り込む（モデル制限する）基底変換として作用する。</li>
+<li><strong>指令・命令型作用（Directives / 世界 <span class="math inline">\to</span> 言葉：World-to-Words）</strong>： 既存の文脈 <span class="math inline">X</span> に対して発話者が措定した要求対象 <span class="math inline">A</span> を、左随伴 <span class="math inline">\mathcal{K}_X^{\exists} = \Sigma_{!_X}</span> および直積コモナド <span class="math inline">T_X(A) = A \times X</span> を通じて結合・押し出し、共有文脈の基底そのものを新しい複合文脈スライス <span class="math inline">\mathbf{Con}/(A \times X)</span> へと拡張・遷移させる操作。この新スライス内では要求 <span class="math inline">A</span> が局所終対象 <span class="math inline">1_{\mathbf{Con}/(A \times X)}</span> の直積因子として組み込まれる。</li>
+<li><strong>誓約・約束型作用（Commissives / 自己拘束的状態遷移）</strong>： 第6.4節（定義6.8・定理6.9）の決定性状態遷移余代数 <span class="math inline">\alpha = \langle \tau, \pi \rangle: S \to S \times X</span>（またはデカルト閉転置によるステートモナド <span class="math inline">(A \times X)^X</span> 上の準同型 <span class="math inline">\hat{\alpha}: S \to S^X</span>）において、発話者の内部状態空間 <span class="math inline">S</span> に対し、将来の任意の文脈入力 <span class="math inline">x \in X</span> を受容した際の次状態遷移と出力行動を特定の規則へ固定し、終余代数ストリーム <span class="math inline">\mathrm{unfold}_\alpha: S \to X^N</span> への展開軌道を拘束する操作。</li>
+<li><strong>宣言・遂行型作用（Declarations / 双方向的同時適合：Double Fit）</strong>： 制度的文脈または高次単価宇宙 <span class="math inline">\mathcal{U}_i</span> において、非自明な文脈変換・様相作用 <span class="math inline">\Psi_A : \mathcal{U}_i \to \mathcal{U}_i</span> に対する関手的不動点同値性（第6章命題 6.13・第7章定義 7.9(2)） <span class="math display">p_A \;:\; \Psi_A(A) \;\xrightarrow{\;\sim\;}\; A</span> （および述語的自己充足性 <span class="math inline">\Phi_A(A) = \top</span>）を満たす形式的閉包対象を構成する操作。この不動点同値のもとでは、発話行為の遂行そのものが新しい制度的文脈と命題の成立を同時に成立させる。</li>
 </ol>
-<p><strong>証明</strong>：(1)〜(3)は第2章事実2.3の随伴トリプル <span class="math inline">\Sigma_{!_X} \dashv {!_X}^* \dashv \Pi_{!_X}</span>、第6章定理6.5の随伴 <span class="math inline">T_X \dashv \Box_X</span>、第6章定理6.7の終余代数展開 <span class="math inline">\nu T_X \cong X^N</span>、および第11.3節定理11.4の開部分トポス引き戻し <span class="math inline">i_E^*</span> の普遍性から直ちに従う。(4)は第6章命題 6.10 および第7章定義 7.9・命題 7.10（形式的閉包条件を満たす対象の非自明な実在）により構成される。<span class="math inline">\square</span></p>
+<p><strong>証明（形式的性質の検証）</strong>：語用論的類型との対応づけ自体はモデル化規約であるが、各項目で用いた圏論的操作の well-definedness および構造的性質は、それぞれ (1)〜(3) については第2章事実2.3の随伴トリプル <span class="math inline">\Sigma_{!_X} \dashv {!_X}^* \dashv \Pi_{!_X}</span>、第6章定理6.7の随伴 <span class="math inline">T_X \dashv \Box_X</span>、第6章定理6.9の終余代数展開 <span class="math inline">\nu T_X \cong X^N</span>、および第11.3節定理11.4の開部分トポス引き戻し <span class="math inline">i_E^*</span> から、(4) については第6章命題 6.13 および第7章定義 7.9・命題 7.10（形式的閉包条件を満たす対象の非自明な実在）から従う。<span class="math inline">\square</span></p>
 </section>
 <section id="表-11.1発話内力の4類型と語用論的諸現象の圏論的定式化一覧" class="level3">
 <h3 class="anchored" data-anchor-id="表-11.1発話内力の4類型と語用論的諸現象の圏論的定式化一覧">表 11.1：発話内力の4類型と語用論的諸現象の圏論的定式化一覧</h3>
@@ -755,32 +761,32 @@ D_{\mathrm{KL}}(Q \parallel P) \;=\; D_{\mathrm{KL}}\left(Q \parallel P_q^{\math
 <tr class="odd">
 <td style="text-align: left;"><strong>1. 言明・断定 (Assertives)</strong></td>
 <td style="text-align: left;">言葉 <span class="math inline">\to</span> 世界</td>
-<td style="text-align: left;">右随伴 <span class="math inline">K_X^{\forall} = \Pi_{!_X}</span>（指数モナド <span class="math inline">\Box_X</span>）と公開告知制限 <span class="math inline">i_E^*: \mathbf{Con}/X \to \mathbf{Con}/E</span></td>
+<td style="text-align: left;">右随伴 <span class="math inline">\mathcal{K}_X^{\forall} = \Pi_{!_X}</span>（指数モナド <span class="math inline">\Box_X</span>）と公開告知制限 <span class="math inline">i_E^*: \mathbf{Con}/X \to \mathbf{Con}/E</span></td>
 <td style="text-align: left;">命題11.8(1)・定理11.4</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;"><strong>2. 指令・命令 (Directives)</strong></td>
 <td style="text-align: left;">世界 <span class="math inline">\to</span> 言葉</td>
-<td style="text-align: left;">左随伴 <span class="math inline">K_X^{\exists} = \Sigma_{!_X}</span>（直積コモナド <span class="math inline">T_X</span>）による新スライス <span class="math inline">\mathbf{Con}/(A \times X)</span> への拡張</td>
+<td style="text-align: left;">左随伴 <span class="math inline">\mathcal{K}_X^{\exists} = \Sigma_{!_X}</span>（直積コモナド <span class="math inline">T_X</span>）による新スライス <span class="math inline">\mathbf{Con}/(A \times X)</span> への拡張</td>
 <td style="text-align: left;">命題11.8(2)・定理6.2</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;"><strong>3. 誓約・約束 (Commissives)</strong></td>
 <td style="text-align: left;">世界 <span class="math inline">\to</span> 言葉（自己拘束）</td>
 <td style="text-align: left;">状態遷移余代数 <span class="math inline">\alpha: S \to S \times X</span> と無限ストリーム展開 <span class="math inline">\mathrm{unfold}_\alpha: S \to X^N</span></td>
-<td style="text-align: left;">命題11.8(3)・定理6.7</td>
+<td style="text-align: left;">命題11.8(3)・定理6.9</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;"><strong>4. 宣言・遂行 (Declarations)</strong></td>
 <td style="text-align: left;">双方向的同時適合（事行）</td>
 <td style="text-align: left;">関手的不動点同値 <span class="math inline">p_A : \Psi_A(A) \xrightarrow{\sim} A</span>（形式的閉包条件）</td>
-<td style="text-align: left;">命題11.8(4)・命題6.10・定義7.9</td>
+<td style="text-align: left;">命題11.8(4)・命題6.13・定義7.9</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;"><strong>5. 語用論的前提と含意</strong><br>(Presupposition &amp; Implicature)</td>
 <td style="text-align: left;">背景の透明化と条件推論</td>
 <td style="text-align: left;">スライス局所終対象 <span class="math inline">F_X(X) \cong 1_{\mathbf{Con}/X}</span> への縮退と開Lawvere–Tierney閉包モナド <span class="math inline">j_E(Q) = (E \Rightarrow Q)</span></td>
-<td style="text-align: left;">定理5.7・命題5.8(1)・定理6.3</td>
+<td style="text-align: left;">定理5.8・命題5.9(1)・定理6.4</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;"><strong>6. 間接発話行為</strong><br>(Indirect Speech Acts)</td>
@@ -791,40 +797,228 @@ D_{\mathrm{KL}}(Q \parallel P) \;=\; D_{\mathrm{KL}}\left(Q \parallel P_q^{\math
 <tr class="odd">
 <td style="text-align: left;"><strong>7. ダブルバインド</strong><br>(Double Bind / 矛盾拘束)</td>
 <td style="text-align: left;">排反規範による決定不能性とメタ脱出</td>
-<td style="text-align: left;">拘束文脈 <span class="math inline">X</span> 内での排反要求 <span class="math inline">P_1 \cap P_2 = 0_X</span>（非ブール未決定 <span class="math inline">\mathrm{Dec} &lt; 1_X</span>）と <strong>外延的批判関手 <span class="math inline">K_X^{\exists}</span> による拘束文脈 <span class="math inline">X</span> 自体の対象化・脱出</strong></td>
-<td style="text-align: left;">定理5.9・定理6.3・定理10.1</td>
+<td style="text-align: left;">拘束文脈 <span class="math inline">X</span> 内での排反要求 <span class="math inline">P_1 \cap P_2 = 0_X</span>（非ブール未決定 <span class="math inline">\mathrm{Dec} &lt; 1_X</span>）と <strong>外延的批判関手 <span class="math inline">\mathcal{K}_X^{\exists}</span> による拘束文脈 <span class="math inline">X</span> 自体の対象化・脱出</strong></td>
+<td style="text-align: left;">定理5.10・定理6.4・定理10.1</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;"><strong>8. 誤解と対話的修復</strong><br>(Misunderstanding &amp; Repair)</td>
 <td style="text-align: left;">異文脈間のズレの調停と接着</td>
 <td style="text-align: left;">有効エピ被覆 <span class="math inline">p: \coprod X_i \twoheadrightarrow Y</span> に沿う降下モナド <span class="math inline">\mathbb{M}_p = p^* \Sigma_p</span>・層化関手 <span class="math inline">\mathbf{a}</span> による大域貼り合わせとKan拡張調停</td>
-<td style="text-align: left;">命題1.15・定理10.7・命題10.8</td>
+<td style="text-align: left;">命題1.17・定理10.8・命題10.9</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;"><strong>9. 嘘・虚偽 (Deception)</strong></td>
 <td style="text-align: left;">私的認識と公開告知の意図的乖離</td>
 <td style="text-align: left;">発話者の私的スライスでの評価（<span class="math inline">\chi \circ s = \bot</span>）と聴者への偽の公開告知引き戻し <span class="math inline">i_{E_{\mathrm{false}}}^*: \mathbf{Con}/W \to \mathbf{Con}/E_{\mathrm{false}}</span> の不一致</td>
-<td style="text-align: left;">定理11.4・定理10.7</td>
+<td style="text-align: left;">定理11.4・定理10.8</td>
 </tr>
 </tbody>
 </table>
 <blockquote class="blockquote">
-<p><strong>備考 11.8-B（発話行為の「文脈自覚性」とダブルバインドの批判的相対化）</strong> 1. <strong>局所世界表現の文脈変更としての発話行為と「文脈自覚性」</strong>：命題11.8が示す通り、発話行為とはスライス圏 <span class="math inline">\mathbf{Con}/X</span> の内部で静的な命題の真偽を照合するだけの操作ではなく、「局所世界表現 <span class="math inline">\bar{\mathbb{W}}_X</span> を支える文脈基底 <span class="math inline">X</span> そのものを、制限（<span class="math inline">i_E^*</span>）・拡張（<span class="math inline">A \times X</span>）・不動点同値化によって動的に変更する文脈自覚的（Context-Reflexive）な操作」として記述できる。すなわち、発話者は現在の文脈 <span class="math inline">X</span> を局所終対象 <span class="math inline">1_{\mathbf{Con}/X} = \mathrm{id}_X</span>（語用論的前提）として引き受けた上で、発話が文脈 <span class="math inline">X</span> を次の文脈 <span class="math inline">X'</span> へ書き換える過程をステートモナド／余代数的に表現できる。 2. <strong>「ダブルバインド（二重拘束）」に対するメタコミュニケーション的相対化の形式的モデル</strong>：ダブルバインド（「自発的であれ」のような自己矛盾的命令が、離脱不能な関係性 <span class="math inline">X</span> の内部で課される状況）は、表11.1(7)の通り形式的にモデル化される。受け手が拘束文脈 <span class="math inline">X</span> のスライス圏 <span class="math inline">\mathbf{Con}/X</span> の内部に留まり、文脈 <span class="math inline">X</span> を局所終対象 <span class="math inline">1_{\mathbf{Con}/X}</span> として受け入れ続ける限り、排反する規範の間で決定不能性（<span class="math inline">\mathrm{Dec}(p) &lt; 1_X</span>、あるいは否定不動点非存在による内的不整合）が生じる。この状況に対して、スライス内部にとどまらず 外延的批判関手 <span class="math inline">K_X^{\exists} = \Sigma_{!_X}: \mathbf{Con}/X \to \mathbf{Con}</span> を適用すること がメタコミュニケーションの形式的モデルに対応する。定理6.3（終対象非保存性 <span class="math inline">K_X^{\exists}(1_{\mathbf{Con}/X}) = X \not\cong 1_{\mathbf{Con}}</span>）により、前提とされていた拘束関係 <span class="math inline">X</span> 自体が大域圏の一対象へと相対化（客体化）され、さらに命題6.2bの合目的的批判 <span class="math inline">\Sigma_f: \mathbf{Con}/X \to \mathbf{Con}/Y</span> によって上位文脈 <span class="math inline">Y</span> へと再文脈化されることで、二重拘束の前提を相対化して捉え直すことができる。</p>
+<p><strong>備考 11.8-B（発話行為の「文脈自覚性」とダブルバインドの批判的相対化）</strong> 1. <strong>局所世界表現の文脈変更としての発話行為と「文脈自覚性」</strong>：命題11.8が示す通り、発話行為とはスライス圏 <span class="math inline">\mathbf{Con}/X</span> の内部で静的な命題の真偽を照合するだけの操作ではなく、「局所世界表現 <span class="math inline">\bar{\mathbb{W}}_X</span> を支える文脈基底 <span class="math inline">X</span> そのものを、制限（<span class="math inline">i_E^*</span>）・拡張（<span class="math inline">A \times X</span>）・不動点同値化によって動的に変更する文脈自覚的（Context-Reflexive）な操作」として記述できる。すなわち、発話者は現在の文脈 <span class="math inline">X</span> を局所終対象 <span class="math inline">1_{\mathbf{Con}/X} = \mathrm{id}_X</span>（語用論的前提）として引き受けた上で、発話が文脈 <span class="math inline">X</span> を次の文脈 <span class="math inline">X'</span> へ書き換える過程をステートモナド／余代数的に表現できる。 2. <strong>「ダブルバインド（二重拘束）」に対するメタコミュニケーション的相対化の形式的モデル</strong>：ダブルバインド（「自発的であれ」のような自己矛盾的命令が、離脱不能な関係性 <span class="math inline">X</span> の内部で課される状況）は、表11.1(7)の通り形式的にモデル化される。受け手が拘束文脈 <span class="math inline">X</span> のスライス圏 <span class="math inline">\mathbf{Con}/X</span> の内部に留まり、文脈 <span class="math inline">X</span> を局所終対象 <span class="math inline">1_{\mathbf{Con}/X}</span> として受け入れ続ける限り、排反する規範の間で決定不能性（<span class="math inline">\mathrm{Dec}(p) &lt; 1_X</span>、あるいは否定不動点非存在による内的不整合）が生じる。この状況に対して、スライス内部にとどまらず 外延的批判関手 <span class="math inline">\mathcal{K}_X^{\exists} = \Sigma_{!_X}: \mathbf{Con}/X \to \mathbf{Con}</span> を適用すること がメタコミュニケーションの形式的モデルに対応する。定理6.4（終対象非保存性 <span class="math inline">\mathcal{K}_X^{\exists}(1_{\mathbf{Con}/X}) = X \not\cong 1_{\mathbf{Con}}</span>）により、前提とされていた拘束関係 <span class="math inline">X</span> 自体が大域圏の一対象へと相対化（客体化）され、さらに命題6.3の合目的的批判 <span class="math inline">\Sigma_f: \mathbf{Con}/X \to \mathbf{Con}/Y</span> によって上位文脈 <span class="math inline">Y</span> へと再文脈化されることで、二重拘束の前提を相対化して捉え直すことができる。</p>
+</blockquote>
+</section>
+<section id="命題-11.9談話接続詞の基底変換相対的批判関手およびgrove球体系による統合定式化" class="level3">
+<h3 class="anchored" data-anchor-id="命題-11.9談話接続詞の基底変換相対的批判関手およびgrove球体系による統合定式化">命題 11.9（談話接続詞の基底変換・相対的批判関手およびGrove球体系による統合定式化）</h3>
+<p>共有文脈対象 <span class="math inline">X \in \mathrm{Ob}(\mathbf{Con})</span> 上のスライス・トポス <span class="math inline">\mathbf{Con}/X</span>（および定理11.4(2)の仮定 (B1)〜(B3) と Grove 球体系 <span class="math inline">\mathcal{S}_K = \{U_\alpha\}_{\alpha \in \Lambda}</span> を備えた Boolean 化部分対象束 <span class="math inline">\mathcal{B}_X := \mathrm{Sub}_{\mathcal{E}_{\neg\neg}}(1)</span>）において、自然言語の談話接続詞に関する現代的動的意味論・談話理論の主要演算子は、以下の4機構として定式化される：</p>
+<ol type="1">
+<li><strong>文脈更新と動的連言（更新意味論 CCP：Heim 1982; Veltman 1996）</strong>： 発話 <span class="math inline">\varphi</span> が部分対象モノ射 <span class="math inline">i_\varphi : E_\varphi \rightarrowtail X</span> として与えられるとき、単文による文脈更新は公開告知引き戻し関手 <span class="math inline">F_{i_\varphi} = i_\varphi^* : \mathbf{Con}/X \to \mathbf{Con}/E_\varphi</span>（定理11.4(1)）として与えられる。後件 <span class="math inline">\psi</span> が更新後文脈 <span class="math inline">E_\varphi</span> に依存する部分対象 <span class="math inline">i_\psi : E_{\varphi;\psi} \rightarrowtail E_\varphi</span> として与えられるとき、動的連言は引き戻しの逐次合成 <span class="math display">i_\psi^* \circ i_\varphi^* \;\cong\; (i_\varphi \circ i_\psi)^* \;:\; \mathbf{Con}/X \longrightarrow \mathbf{Con}/E_{\varphi;\psi}</span> を与える（<span class="math inline">\varphi, \psi</span> がともに <span class="math inline">X</span> 上の静的部分対象である場合は <span class="math inline">E_\varphi \times_X E_\psi \cong E_\psi \times_X E_\varphi</span> により同型を除いて可換であり、非可換性は <span class="math inline">i_\psi</span> の <span class="math inline">E_\varphi</span>-型依存性から生じる）。また、現在の情報状態 <span class="math inline">K \in \mathrm{Sub}(X)</span> に対するテスト条件文（「もし <span class="math inline">\varphi</span> ならば <span class="math inline">\psi</span>」）の充足は、定義11.3(2)の随伴 <span class="math inline">\mathcal{C}_{E_\varphi} \dashv \mathcal{M}_{E_\varphi}</span> により <span class="math display">\mathcal{C}_{E_\varphi}(K) = K \land E_\varphi \;\le\; E_\psi \;\Longleftrightarrow\; K \;\le\; \mathcal{M}_{E_\varphi}(E_\psi) = j_{E_\varphi}^{\mathrm{open}}(E_\psi) = (E_\varphi \Rightarrow E_\psi)</span> と特徴づけられる。</li>
+<li><strong>談話指示子導入・併合・アクセシビリティ制約（DRT：Kamp 1981; Kamp–Reyle 1993）</strong>： 談話表示構造（DRS）を、ファイバーに談話指示子の証人を担う文脈 <span class="math inline">X</span> 上の一般の構造射 <span class="math inline">p_1 : E_1 \to X</span> とみなすとき、新指示子の導入による基底拡張は引き戻し関手 <span class="math inline">p_1^* : \mathbf{Con}/X \to \mathbf{Con}/E_1</span>（独立指示子 <span class="math inline">U</span> の場合は射影 <span class="math inline">\pi_2 : U \times X \to X</span> に沿う <span class="math inline">\pi_2^*</span>）、2つのDRS（<span class="math inline">p_1 : E_1 \to X, \, p_2 : E_2 \to X</span>）の併合はスライス圏 <span class="math inline">\mathbf{Con}/X</span> のファイバー積 <span class="math inline">E_1 \times_X E_2 \to X</span> として与えられる。従属条件文 <span class="math inline">K_1 \Rightarrow K_2</span> において、後件 <span class="math inline">K_2</span> は拡張スライス <span class="math inline">\mathbf{Con}/E_1</span> の対象 <span class="math inline">p_2 : E_2 \to E_1</span> として構成されるため <span class="math inline">E_1</span> の指示子を参照可能であるが、主文脈 <span class="math inline">\mathbf{Con}/X</span> へ戻す操作は右随伴（依存積）<span class="math inline">\Pi_{p_1}(p_2) \in \mathrm{Ob}(\mathbf{Con}/X)</span>（第2章事実2.3・定理11.1(5)）によって与えられ、<span class="math inline">E_1</span> 内の局所指示子が全称束縛されるため主文脈側からの直接参照は成立しない。</li>
+<li><strong>順接・帰結（「ゆえに」）と逆接・期待違反（「しかし」）の統一（SDRT：Asher–Lascarides 2003）</strong>：
+<ul>
+<li><strong>(a) 演繹的帰結（単調）</strong>：文脈 <span class="math inline">X</span> 上の2対象 <span class="math inline">p_1 : E_1 \to X, \, p_2 : E_2 \to X</span> の間の <span class="math inline">\mathbf{Con}/X</span> の正当化射 <span class="math inline">f : E_1 \to E_2</span>（<span class="math inline">p_2 \circ f = p_1</span>）の存在は、<span class="math inline">\mathbf{Con}/E_1</span> において引き戻し <span class="math inline">p_1^*(p_2) = (E_1 \times_X E_2 \xrightarrow{\pi_1} E_1)</span> が大域切断 <span class="math inline">s = \langle \mathrm{id}_{E_1}, f \rangle : 1_{\mathbf{Con}/E_1} \to p_1^*(p_2)</span> を持つことと同値である（部分対象の場合は <span class="math inline">E_1 \le E_2</span> in <span class="math inline">\mathrm{Sub}(X)</span>：定理11.1(4)）。また <span class="math inline">f</span> に沿う相対的外延的批判関手 <span class="math inline">\mathcal{K}_f^\exists = \Sigma_f : \mathbf{Con}/E_1 \to \mathbf{Con}/E_2</span> が議論の基底を前提 <span class="math inline">E_1</span> から結論 <span class="math inline">E_2</span> へ移行させる。</li>
+<li><strong>(b) 非単調デフォルト帰結と期待違反（Grove球体系＋相対的批判関手）</strong>：<span class="math inline">\mathcal{B}_X</span> 上の Grove 球体系 <span class="math inline">\mathcal{S}_K = \{U_\alpha\}_{\alpha \in \Lambda}</span>（定理11.4(2)、または命題11.2(3)の Spohn ランキング <span class="math inline">\kappa</span> の等位面）のもとで、<span class="math inline">E_1 \land E_2 &gt; 0_X</span> を満たす前件・後件 <span class="math inline">E_1, E_2 \in \mathcal{B}_X</span> を考える。<span class="math inline">E_1</span> の最小整合球を <span class="math inline">U_{\alpha_1} := U_{\alpha_{\min}(E_1)}</span>、連言の最小整合球を <span class="math inline">U_{\alpha_{12}} := U_{\alpha_{\min}(E_1 \land E_2)}</span> と置くと、以下の2類が分離される：
+<ul>
+<li><strong>デフォルト帰結（<span class="math inline">\mathrm{Result}</span> / 「ゆえに」）</strong>：<span class="math inline">U_{\alpha_1} \land E_1 \le E_2</span> が成り立つとき、<span class="math inline">\alpha_{12} = \alpha_1</span> となり、期待球 <span class="math inline">U_{\alpha_1}</span> を保存したまま AGM 改訂が信念拡大に一致する（<span class="math inline">K *_S (E_1 \land E_2) = (K *_S E_1) \land E_2</span>）。</li>
+<li><strong>期待違反（<span class="math inline">\mathrm{ViolatedExpectation}</span> / 「しかし」）</strong>：デフォルト期待 <span class="math inline">U_{\alpha_1} \land E_1 \le \neg E_2</span> が成り立つとき、<span class="math inline">U_{\alpha_1} \land E_1 \land E_2 = 0_X</span> となって期待球 <span class="math inline">U_{\alpha_1}</span> 内での不整合が生じ、真の拡張 <span class="math inline">\alpha_1 &lt; \alpha_{12}</span>（よって非同型な包含モノ射 <span class="math inline">i : U_{\alpha_1} \rightarrowtail U_{\alpha_{12}}</span>）が強制される。このとき <span class="math inline">i</span> に沿う相対的外延的批判関手 <span class="math display">\mathcal{K}_i^\exists := \Sigma_i \;:\; \mathbf{Con}/U_{\alpha_1} \longrightarrow \mathbf{Con}/U_{\alpha_{12}}, \qquad \mathcal{K}_i^\exists(1_{\mathbf{Con}/U_{\alpha_1}}) = (i : U_{\alpha_1} \rightarrowtail U_{\alpha_{12}}) \not\cong 1_{\mathbf{Con}/U_{\alpha_{12}}}</span> （第6章命題6.3(1)・定理6.4）により、自明視されていたデフォルト期待球 <span class="math inline">U_{\alpha_1}</span> が上位球 <span class="math inline">U_{\alpha_{12}}</span> 内の真部分対象へ相対化され、改訂状態 <span class="math inline">K *_S (E_1 \land E_2) = U_{\alpha_{12}} \land E_1 \land E_2 &gt; 0_X</span> が整合的に回復される。</li>
+</ul></li>
+</ul></li>
+<li><strong>時間的継起と手続き的意味（SDRT <span class="math inline">\mathrm{Narration}</span>・関連性理論：Blakemore 2002）</strong>： 出来事の継起（「それから」）は、状態空間 <span class="math inline">S</span> 上の遷移作用 <span class="math inline">\tau_1, \tau_2 : S \to S</span>（第6章定義6.8(1)および定理6.7(2)のモノイド文脈上の Writer モナド合成）の逐次合成 <span class="math inline">\tau_2 \circ \tau_1</span> として記述され、終余代数展開 <span class="math inline">\mathrm{unfold} : S \to X^N</span>（第6章定理6.9）の連続ステップを生成する。また関連性理論における概念的意味と手続き的意味の対比は、固定スライス圏 <span class="math inline">\mathbf{Con}/X</span> の内部対象・部分対象と、スライス基底を変換・改訂する関手作用素族（<span class="math inline">i_\varphi^*, \, p_1^*, \, \Pi_{p_1}, \, \Sigma_f, \, \mathcal{K}_i^\exists, \, *_S</span>）の区別にそれぞれ対応する。</li>
+</ol>
+<p><strong>証明</strong>： (1) 引き戻しの擬関手性より <span class="math inline">i_\psi^* \circ i_\varphi^* \cong (i_\varphi \circ i_\psi)^*</span> が成立する。テスト条件文の同値性は定義11.3(2)の随伴 <span class="math inline">\mathcal{C}_{E_\varphi} \dashv \mathcal{M}_{E_\varphi}</span> から直ちに従う。 (2) 引き戻し <span class="math inline">p_1^*</span> の定義、スライス圏の積とファイバー積の一致、および第2章事実2.3の随伴 <span class="math inline">p_1^* \dashv \Pi_{p_1}</span> による。 (3) <strong>(a)</strong> <span class="math inline">\mathbf{Con}/E_1</span> における射 <span class="math inline">s : (\mathrm{id}_{E_1} : E_1 \to E_1) \to (E_1 \times_X E_2 \xrightarrow{\pi_1} E_1)</span> は、ファイバー積の普遍性により <span class="math inline">\pi_1 \circ s = \mathrm{id}_{E_1}</span> かつ <span class="math inline">p_2 \circ (\pi_2 \circ s) = p_1 \circ (\pi_1 \circ s) = p_1</span> を満たす射 <span class="math inline">f := \pi_2 \circ s : E_1 \to E_2</span> in <span class="math inline">\mathbf{Con}/X</span> と一対一に対応する。<strong>(b)</strong> <span class="math inline">E_1 \land E_2 &gt; 0_X</span> より (S4) から <span class="math inline">\alpha_{12}</span> が存在し、<span class="math inline">U_{\alpha_{12}} \land E_1 \ge U_{\alpha_{12}} \land E_1 \land E_2 &gt; 0_X</span> より <span class="math inline">\alpha_1</span> の最小性から常に <span class="math inline">\alpha_1 \le \alpha_{12}</span> である。デフォルト帰結 <span class="math inline">U_{\alpha_1} \land E_1 \le E_2</span> が成り立つときは <span class="math inline">U_{\alpha_1} \land E_1 \land E_2 = U_{\alpha_1} \land E_1 &gt; 0_X</span> ゆえ <span class="math inline">\alpha_{12}</span> の最小性から <span class="math inline">\alpha_{12} \le \alpha_1</span>、よって <span class="math inline">\alpha_{12} = \alpha_1</span> となり、定理11.4(2)の K*8 と同じ等式 <span class="math inline">K *_S (E_1 \land E_2) = (K *_S E_1) \land E_2</span> を得る。一方、期待違反 <span class="math inline">U_{\alpha_1} \land E_1 \le \neg E_2</span> が成り立つときは <span class="math inline">U_{\alpha_1} \land E_1 \land E_2 \le \neg E_2 \land E_2 = 0_X</span> となるため <span class="math inline">\alpha_{12} \neq \alpha_1</span>、よって真の不等号 <span class="math inline">\alpha_1 &lt; \alpha_{12}</span> が従う。さらに <span class="math inline">U_{\alpha_1} \land E_1 \land E_2 = 0_X &lt; U_{\alpha_{12}} \land E_1 \land E_2</span> より <span class="math inline">U_{\alpha_1} \neq U_{\alpha_{12}}</span> であるから、(S2)の包含モノ射 <span class="math inline">i : U_{\alpha_1} \rightarrowtail U_{\alpha_{12}}</span> は同型射ではない。ゆえに第6章命題6.3(1)により <span class="math inline">\mathcal{K}_i^\exists(1_{\mathbf{Con}/U_{\alpha_1}}) = i \not\cong 1_{\mathbf{Con}/U_{\alpha_{12}}}</span> が成立する。 (4) 第6章定理6.7(2)・定義6.8(1)・定理6.9から直接従う。<span class="math inline">\square</span></p>
+</section>
+<section id="表-11.1b談話接続詞の動的意味論談話理論と一般概念論gtcの対応一覧" class="level3">
+<h3 class="anchored" data-anchor-id="表-11.1b談話接続詞の動的意味論談話理論と一般概念論gtcの対応一覧">表 11.1b：談話接続詞の動的意味論・談話理論と一般概念論（GTC）の対応一覧</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">現代的意味論・談話理論</th>
+<th style="text-align: left;">対象とする現象・演算子</th>
+<th style="text-align: left;">一般概念論（GTC）における定式化</th>
+<th style="text-align: left;">依拠する関手・定理</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>更新意味論 (CCP：更新)</strong></td>
+<td style="text-align: left;">単文更新 <span class="math inline">c[\varphi]</span>・動的連言「<span class="math inline">\varphi</span> そして <span class="math inline">\psi</span>」</td>
+<td style="text-align: left;">公開告知引き戻し <span class="math inline">i_\varphi^* : \mathbf{Con}/X \to \mathbf{Con}/E_\varphi</span> と <span class="math inline">E_\varphi</span>-依存部分対象の合成 <span class="math inline">i_\psi^* \circ i_\varphi^*</span></td>
+<td style="text-align: left;">定理11.4(1)・命題11.9(1)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>更新意味論 (CCP：テスト)</strong></td>
+<td style="text-align: left;">条件文「もし <span class="math inline">\varphi</span> ならば <span class="math inline">\psi</span>」</td>
+<td style="text-align: left;">随伴 <span class="math inline">\mathcal{C}_{E_\varphi}(K) \le E_\psi \iff K \le \mathcal{M}_{E_\varphi}(E_\psi) = (E_\varphi \Rightarrow E_\psi)</span></td>
+<td style="text-align: left;">定義11.3(2)・命題11.9(1)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>DRT</strong></td>
+<td style="text-align: left;">指示子導入・併合・アクセシビリティ</td>
+<td style="text-align: left;">一般射 <span class="math inline">p_1 : E_1 \to X</span> に沿う <span class="math inline">p_1^*</span>、ファイバー積 <span class="math inline">E_1 \times_X E_2</span>、依存積 <span class="math inline">\Pi_{p_1}</span> による変項束縛</td>
+<td style="text-align: left;">第2章事実2.3・定理11.1(5)・命題11.9(2)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>SDRT (<span class="math inline">\mathrm{Result}</span>)</strong></td>
+<td style="text-align: left;">演繹的帰結・デフォルト帰結（「ゆえに」）</td>
+<td style="text-align: left;"><span class="math inline">\mathbf{Con}/X</span> の正当化射 <span class="math inline">f : E_1 \to E_2</span>（<span class="math inline">p_1^*(p_2)</span> の切断）および期待保存球 <span class="math inline">U_{\alpha_1} \land E_1 \le E_2</span>（<span class="math inline">\alpha_{12} = \alpha_1</span>）</td>
+<td style="text-align: left;">定理11.4(2)・命題11.9(3)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>SDRT (<span class="math inline">\mathrm{ViolatedExpectation}</span>)</strong></td>
+<td style="text-align: left;">期待違反・対比（「しかし」）</td>
+<td style="text-align: left;">期待球内矛盾 <span class="math inline">U_{\alpha_1} \land E_1 \land E_2 = 0_X</span> に対する相対的批判関手 <span class="math inline">\mathcal{K}_i^\exists = \Sigma_i : \mathbf{Con}/U_{\alpha_1} \to \mathbf{Con}/U_{\alpha_{12}}</span>（<span class="math inline">\alpha_1 &lt; \alpha_{12}</span>）</td>
+<td style="text-align: left;">第6章命題6.3(1)・定理11.4(2)・命題11.9(3)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>SDRT (<span class="math inline">\mathrm{Narration}</span>)</strong></td>
+<td style="text-align: left;">時間的継起（「それから」）</td>
+<td style="text-align: left;">状態遷移作用の合成 <span class="math inline">\tau_2 \circ \tau_1</span>（Writer モナド合成）と終余代数ストリーム展開 <span class="math inline">S \to X^N</span></td>
+<td style="text-align: left;">第6章定理6.7(2)・定義6.8・定理6.9</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>関連性理論</strong></td>
+<td style="text-align: left;">概念的意味 vs 手続き的意味</td>
+<td style="text-align: left;">固定スライス <span class="math inline">\mathbf{Con}/X</span> の内部対象・部分対象 vs 基底変換・批判・改訂作用素族</td>
+<td style="text-align: left;">命題11.8・命題11.9(4)</td>
+</tr>
+</tbody>
+</table>
+<blockquote class="blockquote">
+<p><strong>備考 11.9-A（数理的注意：非単調性の外部ゲージ依存性と自然言語パーシングの分離）</strong> 命題11.9(3)(b)における「ゆえに」「しかし」の非単調デフォルト推論の区別は、基礎公理（公理 0.1）のみから一意に導かれるのではなく、定理11.4(2)の外部パラメータである Grove 球体系 <span class="math inline">\mathcal{S}_K</span>（または命題11.2(3)の Spohn 不信度ランキング <span class="math inline">\kappa</span>）の選択に依存する。また、自然言語テキストから具体的な部分対象 <span class="math inline">E_\varphi</span> や球体系 <span class="math inline">\mathcal{S}_K</span> を抽出する自動パーシング規則自体は GTC の公理系から演繹されず、次節命題11.11(2)の領域固有剰余に属する。</p>
+</blockquote>
+<blockquote class="blockquote">
+<p><strong>備考 11.9-B（伝統的真理条件的意味論［慣習的推意］から動的・手続き的意味論への接続）</strong> 伝統的な真理条件的意味論（Frege の <em>Färbung</em>、Grice の慣習的推意）では、「そして」「ゆえに」「しかし」はいずれも真理条件としては論理積 <span class="math inline">P \land Q</span> と同一視され、接続詞間の差異は真理値に関与しない語用論的付随情報として分離されてきた。命題11.9 の定式化では、これらを固定スライス内の静的な積 <span class="math inline">E_1 \times_X E_2</span>（概念的意味）にとどめず、引き戻し <span class="math inline">i_\varphi^*</span>・依存積 <span class="math inline">\Pi_{p_1}</span>・相対的批判関手 <span class="math inline">\mathcal{K}_i^\exists</span>・Grove 球体系上の改訂 <span class="math inline">*_S</span> というスライス基底遷移の演算子（手続き的意味）として同一の圏論的枠組みに配置する。とくに「ゆえに」と「しかし」の対比が、デフォルト期待球 <span class="math inline">U_{\alpha_1}</span> の保存（<span class="math inline">\alpha_{12} = \alpha_1</span>）か、期待球内不整合に伴う相対的外延的批判関手 <span class="math inline">\mathcal{K}_i^\exists</span> による上位球 <span class="math inline">U_{\alpha_{12}}</span> への拡張（<span class="math inline">\alpha_1 &lt; \alpha_{12}</span>）かという2様態として記述される点は、第6章の前提批判力学が自然言語の逆接接続詞の語用論的機能と対応していることを示している。</p>
+</blockquote>
+</section>
+<section id="命題-11.10直示前提宿泊スカラー推意曖昧性非整合談話意味拡充の語用論的モデル化と3階層分類モデル化規約と形式的性質" class="level3">
+<h3 class="anchored" data-anchor-id="命題-11.10直示前提宿泊スカラー推意曖昧性非整合談話意味拡充の語用論的モデル化と3階層分類モデル化規約と形式的性質">命題 11.10（直示・前提宿泊・スカラー推意・曖昧性・非整合談話・意味拡充の語用論的モデル化と3階層分類［モデル化規約と形式的性質］）</h3>
+<p>共有文脈 <span class="math inline">X \in \mathrm{Ob}(\mathbf{Con})</span> 上のスライス・トポス <span class="math inline">\mathbf{Con}/X</span>（および必要に応じて定理11.4(2)の Grove 球体系 <span class="math inline">\mathcal{S}_K</span>・局所 <span class="math inline">\bar{\mathbb{R}}_+</span>-準距離ゲージ・単価高次トポス <span class="math inline">\mathbf{Con}_\infty</span>）において、命題11.8および命題11.9で扱った発話行為・談話接続詞以外の主要語用論現象は、以下の6機構の<strong>モデル化規約</strong>によって定式化される（各機構における数理的等式・包含・障害分類は既出定理からの形式的帰結として保証される）：</p>
+<ol type="1">
+<li><strong>直示表現と視点移動（Deixis / Indexicals：Kaplan 1989）</strong>： 発話状況対象 <span class="math inline">C \in \mathrm{Ob}(\mathbf{Con})</span> と評価世界対象 <span class="math inline">W \in \mathrm{Ob}(\mathbf{Con})</span> に対し、直示表現の指標（Character）は基本ファイブレーション <span class="math inline">\mathrm{cod} : \mathbf{Con}^\to \to \mathbf{Con}</span> のスライス対象 <span class="math inline">p : E \to C</span>（または指数同型 <span class="math inline">A^{C \times W} \cong (A^W)^C</span>）として与えられる。具体的な発話状況 <span class="math inline">c : 1 \to C</span> の代入は引き戻し関手 <span class="math inline">c^* : \mathbf{Con}/C \to \mathbf{Con}</span> によるファイバー <span class="math inline">c^*(E)</span> の抽出であり、物語・引用における視点移動は状況変換射 <span class="math inline">\sigma : C_1 \to C_2</span> に沿う基本随伴 <span class="math inline">\Sigma_\sigma \dashv \sigma^* \dashv \Pi_\sigma</span> として記述される。</li>
+<li><strong>前提の整合的宿泊・投影遮断・メタ言語的否定（Presupposition：Lewis 1979）</strong>： 現在の情報状態 <span class="math inline">K \in \mathrm{Sub}(X)</span> と前提部分対象 <span class="math inline">i_P : E_P \rightarrowtail X</span> に対し、(a) 前提の自明化は <span class="math inline">i_P^*(E_P) \cong 1_{\mathbf{Con}/E_P}</span> への縮退、(b) 未充足かつ整合的な前提（<span class="math inline">K \not\le E_P</span> かつ <span class="math inline">K \land E_P &gt; 0_X</span>）の<strong>整合的宿泊（Accommodation）</strong>は証拠制限コモナド <span class="math inline">\mathcal{C}_{E_P}(K) = K \land E_P</span> の事後適用（不整合 <span class="math inline">K \land E_P = 0_X</span> の場合は定理11.4(2)の Grove 球体系上の改訂 <span class="math inline">K *_S E_P</span>）、(c) 条件文における前提の<strong>投影遮断（Filtering）</strong>は開 Lawvere–Tierney 閉包 <span class="math inline">\mathcal{M}_{E_P} = j_{E_P}^{\mathrm{open}}</span> の恒等式 <span class="math inline">j_{E_P}^{\mathrm{open}}(E_P) = (E_P \Rightarrow E_P) = 1_X</span>、(d) メタ言語的否定による前提の取消は外延的批判関手 <span class="math inline">\mathcal{K}_{E_P}^\exists(1_{\mathbf{Con}/E_P}) = E_P \not\cong 1_{\mathbf{Con}}</span>（第6章定理6.4）および脱文脈化・再限定モナド <span class="math inline">\mathbb{M}_{!_{E_P}} = F_{E_P} \circ \mathcal{K}_{E_P}^\exists</span>（第6章定理6.7(3)）による相対化として与えられる。</li>
+<li><strong>スカラー推意と関連性トレードオフ（Implicature &amp; Relevance：Horn 1972; Sperber–Wilson 1986）</strong>： 基底サイト上の語彙データとして与えられる情報量順序（Horn 尺度）<span class="math inline">E_{\mathrm{strong}} \le E_{\mathrm{weak}}</span> in <span class="math inline">\mathcal{B}_X</span> と定理11.4(2)の Grove 球体系 <span class="math inline">\mathcal{S}_K</span> のもとで、弱い主張 <span class="math inline">E_{\mathrm{weak}}</span> に伴う取消可能なスカラー推意は、デフォルト選好球 <span class="math inline">U_{\alpha_0}</span> 上の補空間制限 <span class="math inline">E_{\mathrm{impl}} := E_{\mathrm{weak}} \land \neg E_{\mathrm{strong}}</span> として記述される（後続発話 <span class="math inline">E_{\mathrm{strong}}</span> による取消は AGM 改訂 <span class="math inline">K *_S E_{\mathrm{strong}}</span> により上位整合球へ移行する）。また関連性理論における認知的効果と処理労力の最適化は、局所 <span class="math inline">\bar{\mathbb{R}}_+</span>-準距離ゲージ <span class="math inline">d(X, X')</span>（処理コスト）と定理11.7の KL 情報利得 <span class="math inline">D_{\mathrm{KL}}(P_{X'} \parallel P)</span>（または外部効用汎関数 <span class="math inline">\mathcal{U}</span>）に対する変分条件 <span class="math inline">X^* \in \arg\max_{X'}(\mathcal{U}(X') - \lambda \, d(X, X'))</span> として定式化される。</li>
+<li><strong>言語的曖昧性と文脈的線引き（Vagueness &amp; Precisification）</strong>： 非ブール文脈 <span class="math inline">X \not\cong 0</span> 上の述語 <span class="math inline">\varphi : X \to \Omega</span> の決定領域 <span class="math inline">\mathrm{Dec}(\varphi) := [\![\varphi \lor \neg\varphi]\!]</span> は <span class="math inline">0_X &lt; \mathrm{Dec}(\varphi) &lt; 1_X</span> かつ <span class="math inline">\neg\neg</span>-稠密性 <span class="math inline">\neg\neg\mathrm{Dec}(\varphi) = 1_X</span> を満たし（第5章定理5.10）、境界事例は双ハイティング境界 <span class="math inline">\partial A</span>（第5章命題5.11）に無矛盾に収容される。会話の場に応じた暫定的な線引き（Precisification）は、二重否定位相 <span class="math inline">j_{\neg\neg}</span> に伴う層化反射関手 <span class="math display">\mathbf{a}_{\neg\neg} \;:\; \mathbf{Con}/X \longrightarrow \mathrm{Sh}_{j_{\neg\neg}}(\mathbf{Con}/X)</span> （第5章命題5.7）による局所ブール化として与えられる。</li>
+<li><strong>非整合談話のコホモロジー・ホモトピー診断（皮肉・不条理・比喩）</strong>： 第8章命題8.10の2段階コホモロジー障害および第3章命題3.3のホモトピー押し出しにより、(a) 局所的には整合しつつ大域統合モデルが存在しない不条理・枠組み衝突は2次障害類 <span class="math inline">\mathrm{obs}_2(\mathcal{G}_{\mathbb{T}}) \in H^2(X, L) \neq 0</span>、(b) 大域モデルは存在するが局所的に字義的基準モデル <span class="math inline">M_0</span> と同型でありながら大域同型還元できない皮肉的ねじれは1次障害類 <span class="math inline">[\eta] \in \check{H}^1(\mathcal{U}, \mathcal{A}\mathit{ut}(M_0)) \neq \{1\}</span>、(c) 異なる入力空間 <span class="math inline">I_1, I_2</span> を共通基底 <span class="math inline">G</span> で接着する比喩的創発は <span class="math inline">\mathbf{Con}_\infty</span> におけるホモトピー押し出し <span class="math inline">B_\infty = I_1 \amalg_G^{\mathbb{L}} I_2</span> の非自明な基本群 <span class="math inline">\pi_1(B_\infty) \not\simeq \mathbf{1}</span> として分類される。</li>
+<li><strong>語用論的意味拡充（Explicature：Recanati 2004）</strong>： 表出命題の構築における飽和（Saturation）は文脈代入引き戻し <span class="math inline">f^*</span>、狭義化（Narrowing）は部分対象制限 <span class="math inline">i_E^*</span>、広義化（Broadening）は粗視化射 <span class="math inline">f : X \to Y</span> に沿う像 <span class="math inline">\exists_f</span>・閉包モナド <span class="math inline">j(A) \ge A</span>・または局所 <span class="math inline">\bar{\mathbb{R}}_+</span>-ゲージの <span class="math inline">\varepsilon</span>-近傍緩和 <span class="math inline">U_\varepsilon(A)</span>、転義（Modulation）は基底変換 <span class="math inline">g : X \to Y</span> に伴う随伴再構成として型分類される。</li>
+</ol>
+<p><strong>証明（形式的性質の検証）</strong>：各語用論現象への割り当て自体はモデル化規約（第11.6節命題11.11で領域固有剰余から分離される）であり、各項目に現れる圏論的等式・包含・障害分類の成立は以下の通り既出定理から従う：(1) は第2章定義2.1・事実2.3およびデカルト閉圏の指数法則 <span class="math inline">A^{C \times W} \cong (A^W)^C</span> による。(2) は定義11.3(2)（<span class="math inline">\mathcal{C}_{E_P}, \mathcal{M}_{E_P}</span>）、定理11.4(2)（<span class="math inline">K *_S E_P</span>）、完備 Heyting 代数における <span class="math inline">(E_P \Rightarrow E_P) = 1_X</span>、および第6章定理6.4・定理6.7(3)から直接従う。(3) は定理11.4(2)（Grove 球体系上の改訂 K*2・K*5）および定理11.7・第4章定義4.10の局所ゲージ付加構造による（変分条件の解の存在には探索空間のコンパクト性・上半連続性等の外部正則条件を要する）。(4) は第5章命題5.7・定理5.10・命題5.11 による。(5) は第8章命題8.10（<span class="math inline">H^2</span> 存在障害と <span class="math inline">\check{H}^1</span> 非一意性の2段階分離）および第3章命題3.3による。(6) は第2章事実2.3および第4章定義4.7（<span class="math inline">\varepsilon</span>-切片 <span class="math inline">U_\varepsilon(A)</span>）から直接従う。<span class="math inline">\square</span></p>
+</section>
+<section id="表-11.1c語用論主要10議題の3階層統合マトリクス命題11.811.911.10-の総括" class="level3">
+<h3 class="anchored" data-anchor-id="表-11.1c語用論主要10議題の3階層統合マトリクス命題11.811.911.10-の総括">表 11.1c：語用論主要10議題の3階層統合マトリクス（命題11.8・11.9・11.10 の総括）</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 23%">
+<col style="width: 29%">
+<col style="width: 23%">
+<col style="width: 23%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">語用論の主要議題</th>
+<th style="text-align: center;">統合階層</th>
+<th style="text-align: left;">GTC における中核的数理構造</th>
+<th style="text-align: left;">依拠する章節・定理と制約</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>1. 前提 (Presupposition)</strong></td>
+<td style="text-align: center;"><strong>Tier 1</strong>（宿泊選好は <strong>2</strong>）</td>
+<td style="text-align: left;"><span class="math inline">1_{\mathbf{Con}/E_P}</span>、<span class="math inline">\mathcal{C}_{E_P}</span>、<span class="math inline">j_{E_P}^{\mathrm{open}}(E_P)=1_X</span>、<span class="math inline">\mathcal{K}_{E_P}^\exists</span>・<span class="math inline">\mathbb{M}_{!_{E_P}}</span></td>
+<td style="text-align: left;">命題11.10(2)・定理6.4（大域／局所宿泊の選好はゲージ依存）</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>2. 会話の推意 (Implicature)</strong></td>
+<td style="text-align: center;"><strong>Tier 2</strong></td>
+<td style="text-align: left;">Grove 球体系 <span class="math inline">\mathcal{S}_K</span> 上の補空間制限 <span class="math inline">E_{\mathrm{weak}} \land \neg E_{\mathrm{strong}}</span>、<span class="math inline">D_{\mathrm{KL}}</span> と準距離 <span class="math inline">d</span> の最適化</td>
+<td style="text-align: left;">命題11.10(3)・定理11.4(2)（Horn 尺度はサイト側語彙データ）</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>3. 発話行為 (Speech Acts)</strong></td>
+<td style="text-align: center;"><strong>Tier 1</strong>（宣言位相は <strong>2</strong>）</td>
+<td style="text-align: left;"><span class="math inline">\mathcal{K}_X^\exists \dashv F_X \dashv \mathcal{K}_X^\forall</span>、余代数 <span class="math inline">\alpha</span>・<span class="math inline">X^N</span>、不動点同値 <span class="math inline">p_A</span>・層化 <span class="math inline">\mathbf{a}_j</span></td>
+<td style="text-align: left;">命題11.8・表11.1（宣言の制度的位相 <span class="math inline">j</span> はサイトデータ）</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>4. 直示表現 (Deixis)</strong></td>
+<td style="text-align: center;"><strong>Tier 1</strong></td>
+<td style="text-align: left;">基本ファイブレーション <span class="math inline">\mathrm{cod}</span>、<span class="math inline">\mathbf{Con}/C</span>、引き戻し <span class="math inline">c^*, \, \sigma^*</span></td>
+<td style="text-align: left;">命題11.10(1)・第2章事実2.3（追加仮定・外部ゲージ不要）</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>5. 談話接続詞・談話構造</strong></td>
+<td style="text-align: center;"><strong>Tier 1</strong>（非単調性は <strong>2</strong>）</td>
+<td style="text-align: left;"><span class="math inline">i_\psi^* \circ i_\varphi^*</span>、ファイバー積・<span class="math inline">\Pi_{p_1}</span>、Grove 球体系＋相対的批判関手 <span class="math inline">\mathcal{K}_i^\exists</span>、遷移合成</td>
+<td style="text-align: left;">命題11.9・表11.1b（非単調デフォルトは <span class="math inline">\mathcal{S}_K</span> 依存）</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>6. 共通基盤・共有知識・嘘</strong></td>
+<td style="text-align: center;"><strong>Tier 1</strong></td>
+<td style="text-align: left;">終余代数 <span class="math inline">\nu F_A^{\mathrm{CK}}</span>、<span class="math inline">\mathrm{Th} \dashv \mathrm{Mod}</span>、層化 <span class="math inline">\mathbf{a}</span>・有効降下、私的／公開乖離</td>
+<td style="text-align: left;">定理11.4・定理11.5(1)・表11.1(8)(9)・定理10.8</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>7. 非整合的語用論（皮肉・比喩等）</strong></td>
+<td style="text-align: center;"><strong>Tier 1 / 2</strong></td>
+<td style="text-align: left;"><span class="math inline">H^2 \neq 0</span>（存在障害）、<span class="math inline">\check{H}^1 \neq \{1\}</span>（ねじれ）、<span class="math inline">\pi_1(I_1 \amalg_G^{\mathbb{L}} I_2) \not\simeq \mathbf{1}</span>、4類型分離</td>
+<td style="text-align: left;">命題11.10(5)・命題8.10・命題3.3・定理10.4（意図と誤謬は単一1-層で不識別）</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>8. ポライトネス (Politeness)</strong></td>
+<td style="text-align: center;"><strong>Tier 2 / 3</strong></td>
+<td style="text-align: left;">聴者基底 <span class="math inline">\mathbf{Con}/X_H</span> への変更準距離 <span class="math inline">d</span>、開位相 <span class="math inline">j_E</span> による未決定余白の保存</td>
+<td style="text-align: left;">備考11.10-A・命題11.11（権力差・対人距離・情緒的配慮は Tier 3）</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>9. 言語的曖昧性 (Vagueness)</strong></td>
+<td style="text-align: center;"><strong>Tier 1</strong></td>
+<td style="text-align: left;"><span class="math inline">0_X &lt; \mathrm{Dec}(\varphi) &lt; 1_X</span>、<span class="math inline">\neg\neg\mathrm{Dec}(\varphi) = 1_X</span>、<span class="math inline">\partial A</span>、局所ブール化 <span class="math inline">\mathbf{a}_{\neg\neg}</span></td>
+<td style="text-align: left;">命題11.10(4)・命題5.7・定理5.10・命題5.11</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>10. 意味拡充 (Explicature)</strong></td>
+<td style="text-align: center;"><strong>Tier 1 / 2</strong></td>
+<td style="text-align: left;"><span class="math inline">f^*</span>（飽和）、<span class="math inline">i_E^*</span>（狭義化）、<span class="math inline">\exists_f / j / U_\varepsilon</span>（広義化）、随伴再構成（転義）</td>
+<td style="text-align: left;">命題11.10(6)（操作の型は Tier 1、拡充方向の選択は Tier 2）</td>
+</tr>
+</tbody>
+</table>
+<blockquote class="blockquote">
+<p><strong>備考 11.10-A（数理的注意：3階層の基準・形式的不識別性・ポライトネスの境界）</strong> 1. <strong>3階層の分類基準</strong>：表11.1c における <strong>Tier 1</strong> は基礎公理（公理 0.1）のみから演繹される純粋構造、<strong>Tier 2</strong> は局所認識論ゲージ（<span class="math inline">\bar{\mathbb{R}}_+</span>、Grove 球体系 <span class="math inline">\mathcal{S}_K</span>、事前確率 <span class="math inline">P</span>）または基底サイト <span class="math inline">(\mathcal{C}, J)</span> 上の語彙・制度データの指定を要する構造、<strong>Tier 3</strong> は公理 0.1 から演繹されない経験的・社会学的・情緒的実質（次節命題11.11(2)の領域固有剰余）を指す。 2. <strong>非整合談話における形式的不識別性</strong>：命題11.10(5)において、単一の談話層（1-層）のみを観測する限り、「意図的な皮肉・詩的比喩」と「単なる論理破綻・言い間違い・パース誤り」は同一のコホモロジー障害（<span class="math inline">H^2 \neq 0, \, \check{H}^1 \neq \{1\}</span>）や基本群 <span class="math inline">\pi_1 \not\simeq \mathbf{1}</span> として現れ、形式的に区別できない。両者の識別には、発話者の私的認識スライス <span class="math inline">\mathbf{Con}/S</span> 上のメタ射や上位目的文脈 <span class="math inline">Y</span> への合目的的射 <span class="math inline">\Sigma_f</span> を含む上位ファイブレーション構造を要する。なお、命題レベルの自己否定不動点 <span class="math inline">p \leftrightarrow \neg p</span> は第10章定理10.1により非退化トポスの内部論理で排除される一方、双ハイティング境界 <span class="math inline">\partial A = A \land \sim A</span>（第5章命題5.11）の保持や外延的批判関手 <span class="math inline">\mathcal{K}_X^\exists</span> による前提露出（第6章定理6.6）は修辞的逆説の語用論的機構に対応するが、その美的・情動的効果や修辞的価値の実質は Tier 3 の領域固有剰余に属する。 3. <strong>ポライトネス（Brown–Levinson 1987）の境界</strong>：聴者の自律的文脈スライス <span class="math inline">\mathbf{Con}/X_H</span> への強制変更コストを準距離 <span class="math inline">d(X_H, X'_H)</span> で計量し、ヘッジや間接表現を開位相 <span class="math inline">j_E</span> による未決定余白の保存として表現する枠組みは Tier 2 の数理モデルを与えるが、社会的権力差・対人距離・文化的負担度および情緒的配慮の実質は公理 0.1 の射程外（Tier 3）に属する。</p>
+</blockquote>
+<blockquote class="blockquote">
+<p><strong>備考 11.10-B（「意味論 vs 語用論」の幾何学的再編と文脈選択の2層構造）</strong> 命題11.8・11.9・11.10 および表11.1c の総括により、従来の言語学で分離されてきた「意味論」と「語用論」の境界は、単一のトポス構造内部における役割分担へと整理される。すなわち、固定された単一のスライス・トポス <span class="math inline">\mathbf{Con}/X</span> の内部における対象・射・部分対象分類子 <span class="math inline">\Omega_X</span> の静的構造が従来の意味論に対応し、スライス間を遷移させる基底変換（<span class="math inline">\Sigma_f \dashv f^* \dashv \Pi_f</span>）、前提を相対化する外延的批判関手（<span class="math inline">\mathcal{K}_X^\exists</span>）、局所的整合性を判定・古典化する位相と層化（<span class="math inline">j, \mathbf{a}_j, \mathbf{a}_{\neg\neg}</span>）、貼り合わせ障害の診断（<span class="math inline">H^2, \check{H}^1, \pi_1</span>）、および対話の展開を担う余代数（<span class="math inline">\alpha, \nu F</span>）が従来の語用論に対応する。この整理のもとでは、逆説・皮肉・比喩といった文学的・修辞的表現における不整合も、命題的真理値の爆発ではなく、これらスライス間の文脈遷移・批判関手による前提露出・コホモロジー障害類・ホモトピー創発として語用論的に記述される。なお、語用論的な文脈選択や目的設定は、固定されたサイト <span class="math inline">(\mathcal{C}, J)</span>・宇宙階層 <span class="math inline">\mathcal{U}_i</span> の内部においては分類トポス <span class="math inline">\mathcal{E}[\mathbb{T}]</span> 内の局所実現パラメータの自由度として表現される一方、どの基底サイト・局所ゲージ・宇宙階層・実践的目的を採用するか自体は公理 0.1 から演繹されない領域固有剰余（次節命題11.11(2)・第12章定理12.4(1)(5)）として切り分けられる。</p>
 </blockquote>
 <hr>
 </section>
 </section>
 <section id="診断的表現論としての学際的適用範囲形式的必然概念現象と領域固有剰余の峻別" class="level2">
 <h2 class="anchored" data-anchor-id="診断的表現論としての学際的適用範囲形式的必然概念現象と領域固有剰余の峻別">11.6 診断的表現論としての学際的適用範囲——形式的必然（概念現象）と領域固有剰余の峻別</h2>
-<p>第11.1節〜第11.5節では、数理論理学・形式認識論・語用論の内部構造を一般概念論（GTC）の随伴・層化・モナド構造によって定式化した。本節では、基礎公理（公理 0.1）が持つ<strong>モデル相対性</strong>（第12章定理12.3(1)）の帰結として、GTC を意識科学・生物学・物理学基礎論・AI安全性・規範科学などの個別領域へ適用する際の境界条件を定式化する。</p>
-<section id="命題-11.9解釈付き領域固有理論に対する形式的必然概念現象と領域固有剰余の診断的分離" class="level3">
-<h3 class="anchored" data-anchor-id="命題-11.9解釈付き領域固有理論に対する形式的必然概念現象と領域固有剰余の診断的分離">命題 11.9（解釈付き領域固有理論に対する形式的必然［概念現象］と領域固有剰余の診断的分離）</h3>
-<p>任意の経験的・規範的領域 <span class="math inline">D</span> における解釈付き理論 <span class="math inline">\mathcal{T}_D = (\mathbb{T}_D, \mathcal{S}_D, M_D)</span>（第2章定義2.9b）が、公理 0.1 のモデルである <span class="math inline">0</span>-切断層トポス <span class="math inline">\mathbf{Con}_{\mathrm{geom}} \simeq \mathrm{Sh}(\mathcal{C}_D, J_D)</span>（および必要に応じて局所 <span class="math inline">\bar{\mathbb{R}}_+</span>-計量ゲージ・小部分圏の完備化 <span class="math inline">\widehat{\mathcal{S}}_{D,0}</span>）において表現されるとき、その理論的挙動は以下の2成分へ排他的に分離される：</p>
+<p>第11.1節〜第11.5節では、数理論理学・形式認識論・語用論の内部構造を一般概念論（GTC）の随伴・層化・モナド構造によって定式化した。本節では、基礎公理（公理 0.1）が持つ<strong>モデル相対性</strong>（第12章定理12.4(1)）の帰結として、GTC を意識科学・生物学・物理学基礎論・AI安全性・規範科学などの個別領域へ適用する際の境界条件を定式化する。</p>
+<section id="命題-11.11解釈付き領域固有理論に対する形式的必然概念現象と領域固有剰余の診断的分離" class="level3">
+<h3 class="anchored" data-anchor-id="命題-11.11解釈付き領域固有理論に対する形式的必然概念現象と領域固有剰余の診断的分離">命題 11.11（解釈付き領域固有理論に対する形式的必然［概念現象］と領域固有剰余の診断的分離）</h3>
+<p>任意の経験的・規範的領域 <span class="math inline">D</span> における解釈付き理論 <span class="math inline">\mathcal{T}_D = (\mathbb{T}_D, \mathcal{S}_D, M_D)</span>（第2章定義2.12）が、公理 0.1 のモデルである <span class="math inline">0</span>-切断層トポス <span class="math inline">\mathbf{Con}_{\mathrm{geom}} \simeq \mathrm{Sh}(\mathcal{C}_D, J_D)</span>（および必要に応じて局所 <span class="math inline">\bar{\mathbb{R}}_+</span>-計量ゲージ・小部分圏の完備化 <span class="math inline">\widehat{\mathcal{S}}_{D,0}</span>）において表現されるとき、その理論的挙動は以下の2成分へ排他的に分離される：</p>
 <ol type="1">
-<li><strong>公理 0.1 から演繹される形式的不変量（概念現象）</strong>： 基底サイト <span class="math inline">(\mathcal{C}_D, J_D)</span> の具体的選択に依存せず、基礎公理のみから必然的に生じる構造的現象。具体的には、(a) 非ブール的文脈における未決定部分対象（<span class="math inline">0_X &lt; \mathrm{Dec}(\varphi) &lt; 1_X</span>：第5章定理5.9）、(b) 局所切断から大域切断への貼り合わせ障害（<span class="math inline">H^2, \check{H}^1</span>：第8章命題8.9）、(c) 有限提示構成（始代数 <span class="math inline">\mu F</span>・内部対象）と完備化境界（<span class="math inline">\partial_{\mathrm{Pro}}\mathcal{S}_{D,0} / \partial_{\mathrm{Ind}}\mathcal{S}_{D,0}</span>・終余代数 <span class="math inline">\nu F</span>）の非可縮な間隙（第2章命題2.12・第8章定義8.10・第9章定理9.8）、(d) 文脈限定 <span class="math inline">F_X</span> による局所内部対象化と外延的批判関手 <span class="math inline">K_X^{\exists}</span>・スライスモナド <span class="math inline">\mathbb{M}_{!_X}</span> による前提露出・再相対化（第6章定理6.3・定理6.5(3)・第8章命題8.11）、および (e) 局所 <span class="math inline">\bar{\mathbb{R}}_+</span>-計量ゲージが基底変換（第4章命題4.2）に依存する認識論的尺度であって文脈非依存の絶対実体ではないこと。</li>
-<li><strong>公理 0.1 から演繹不能な領域固有剰余（実質的・経験的選択）</strong>： 互いに非同値な小サイト <span class="math inline">(\mathcal{C}_D, J_D)</span> がすべて公理 0.1 のモデルをなすこと（第12章定理12.3(1)）により、公理系からは一意に決定されない実質的データ。具体的には、(i) どの基底サイト <span class="math inline">(\mathcal{C}_D, J_D)</span> と初期文脈 <span class="math inline">X_D</span> を採用するか、(ii) どの観測量・損失関数・距離測度を局所計量ゲージとして選定するか、(iii) 脱文脈化後にどの高次文脈 <span class="math inline">Y_D</span> へ合目的的再文脈化 <span class="math inline">\mathcal{R}_{X_D \to Y_D}</span> を行うか、という領域固有の問い。</li>
+<li><strong>公理 0.1 から演繹される形式的不変量（概念現象）</strong>： 基底サイト <span class="math inline">(\mathcal{C}_D, J_D)</span> の具体的選択に依存せず、基礎公理のみから必然的に生じる構造的現象。具体的には、(a) 非ブール的文脈における未決定部分対象（<span class="math inline">0_X &lt; \mathrm{Dec}(\varphi) &lt; 1_X</span>：第5章定理5.10）、(b) 局所切断から大域切断への貼り合わせ障害（<span class="math inline">H^2, \check{H}^1</span>：第8章命題8.10）、(c) 有限提示構成（始代数 <span class="math inline">\mu F</span>・内部対象）と完備化境界（<span class="math inline">\partial_{\mathrm{Pro}}\mathcal{S}_{D,0} / \partial_{\mathrm{Ind}}\mathcal{S}_{D,0}</span>・終余代数 <span class="math inline">\nu F</span>）の非可縮な間隙（第2章命題2.15・第8章定義8.12・第9章定理9.12）、(d) 文脈限定 <span class="math inline">F_X</span> による局所内部対象化と外延的批判関手 <span class="math inline">\mathcal{K}_X^{\exists}</span>・スライスモナド <span class="math inline">\mathbb{M}_{!_X}</span> による前提露出・再相対化（第6章定理6.4・定理6.7(3)・第8章命題8.13）、および (e) 局所 <span class="math inline">\bar{\mathbb{R}}_+</span>-計量ゲージが基底変換（第4章命題4.2）に依存する認識論的尺度であって文脈非依存の絶対実体ではないこと。</li>
+<li><strong>公理 0.1 から演繹不能な領域固有剰余（実質的・経験的選択）</strong>： 互いに非同値な小サイト <span class="math inline">(\mathcal{C}_D, J_D)</span> がすべて公理 0.1 のモデルをなすこと（第12章定理12.4(1)）により、公理系からは一意に決定されない実質的データ。具体的には、(i) どの基底サイト <span class="math inline">(\mathcal{C}_D, J_D)</span> と初期文脈 <span class="math inline">X_D</span> を採用するか、(ii) どの観測量・損失関数・距離測度を局所計量ゲージとして選定するか、(iii) 脱文脈化後にどの高次文脈 <span class="math inline">Y_D</span> へ合目的的再文脈化 <span class="math inline">\mathcal{R}_{X_D \to Y_D}</span> を行うか、という領域固有の問い。</li>
 </ol>
-<p><strong>証明</strong>：(1)の各項(a)–(e)はそれぞれ第2章命題2.12、第4章命題4.2、第5章定理5.9、第6章定理6.3・定理6.5(3)、第8章命題8.9・定義8.10・命題8.11、および第9章定理9.8により、公理 0.1 の任意の非退化モデル（および局所ゲージ付加構造）においてサイト <span class="math inline">(\mathcal{C}_D, J_D)</span> の細部に依らず成立する。(2)は第10章命題10.5および第12章定理12.3(1)のモデル相対性（非同値な複数サイトが公理 0.1 を充足すること）から直ちに従う。<span class="math inline">\square</span></p>
+<p><strong>証明</strong>：(1)の各項(a)–(e)はそれぞれ第2章命題2.15、第4章命題4.2、第5章定理5.10、第6章定理6.4・定理6.7(3)、第8章命題8.10・定義8.12・命題8.13、および第9章定理9.12により、公理 0.1 の任意の非退化モデル（および局所ゲージ付加構造）においてサイト <span class="math inline">(\mathcal{C}_D, J_D)</span> の細部に依らず成立する。(2)は第10章命題10.6および第12章定理12.4(1)のモデル相対性（非同値な複数サイトが公理 0.1 を充足すること）から直ちに従う。<span class="math inline">\square</span></p>
 </section>
 <section id="表-11.2代表的学際領域における形式的必然概念現象と領域固有剰余の峻別一覧" class="level3">
 <h3 class="anchored" data-anchor-id="表-11.2代表的学際領域における形式的必然概念現象と領域固有剰余の峻別一覧">表 11.2：代表的学際領域における形式的必然（概念現象）と領域固有剰余の峻別一覧</h3>
@@ -837,48 +1031,53 @@ D_{\mathrm{KL}}(Q \parallel P) \;=\; D_{\mathrm{KL}}\left(Q \parallel P_q^{\math
 <thead>
 <tr class="header">
 <th style="text-align: left;">応用領域・主題</th>
-<th style="text-align: left;">概念現象として切り分けられる形式的必然（命題11.9(1)）</th>
-<th style="text-align: left;">純化される領域固有の実質的問い（命題11.9(2)）</th>
+<th style="text-align: left;">概念現象として切り分けられる形式的必然（命題11.11(1)）</th>
+<th style="text-align: left;">純化される領域固有の実質的問い（命題11.11(2)）</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
 <td style="text-align: left;"><strong>1. 意識科学・統合情報理論（IIT）</strong><br>（「意識」の境界性と統合情報量 <span class="math inline">\Phi</span>）</td>
-<td style="text-align: left;">物理測定領域 <span class="math inline">\mathcal{S}_{\mathrm{phys}}</span> における <span class="math inline">\mathbf{Pro}</span>-極限性、現象学的領域 <span class="math inline">\mathcal{S}_{\mathrm{phen}}</span> における <span class="math inline">\mathbf{Ind}</span>-余極限性、計算論領域での有限非構成性（定義8.10）。因果ネットワーク文脈 <span class="math inline">F_{X_{\mathrm{causal}}}</span> 上の統合情報量 <span class="math inline">\Phi</span> は<strong>認識論的局所 <span class="math inline">\bar{\mathbb{R}}_+</span>-ゲージ</strong>であり、脱文脈化 <span class="math inline">K_X^{\exists}</span> を経ずに絶対的内部対象へ実体化するとカテゴリー錯誤（不活性グリッド問題等）を生じる。</td>
+<td style="text-align: left;">物理測定領域 <span class="math inline">\mathcal{S}_{\mathrm{phys}}</span> における <span class="math inline">\mathbf{Pro}</span>-極限性、現象学的領域 <span class="math inline">\mathcal{S}_{\mathrm{phen}}</span> における <span class="math inline">\mathbf{Ind}</span>-余極限性、計算論領域での有限非構成性（定義8.12）。因果ネットワーク文脈 <span class="math inline">F_{X_{\mathrm{causal}}}</span> 上の統合情報量 <span class="math inline">\Phi</span> は<strong>認識論的局所 <span class="math inline">\bar{\mathbb{R}}_+</span>-ゲージ</strong>であり、脱文脈化 <span class="math inline">\mathcal{K}_X^{\exists}</span> を経ずに絶対的内部対象へ実体化するとカテゴリー錯誤（不活性グリッド問題等）を生じる。</td>
 <td style="text-align: left;">なぜ物理的因果の統合度 <span class="math inline">\Phi</span>（およびその排他境界）こそが、主観的体験の有無・質を分かつ経験的に妥当な基底サイト <span class="math inline">(\mathcal{C}_D, J_D)</span> および局所ゲージなのか。</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;"><strong>2. 生物学・進化学・人工生命</strong><br>（「生命」「個体性」の境界事例）</td>
-<td style="text-align: left;">特定文脈（代謝・遺伝等）への限定 <span class="math inline">F_X</span> で内部定義できても、外縁事例（ウイルス・共生体・ALife）に対する脱文脈化 <span class="math inline">K_X^{\exists}</span> で境界対象 <span class="math inline">\partial\mathcal{S}_0</span> へ押し戻される構造。連続的計量（<span class="math inline">\bar{\mathbb{R}}_+</span>）と離散的分類（<span class="math inline">\mathbf{2}, \Omega</span>）の基底変換による乖離（第4章命題4.2）。</td>
+<td style="text-align: left;">特定文脈（代謝・遺伝等）への限定 <span class="math inline">F_X</span> で内部定義できても、外縁事例（ウイルス・共生体・ALife）に対する脱文脈化 <span class="math inline">\mathcal{K}_X^{\exists}</span> で境界対象 <span class="math inline">\partial\mathcal{S}_0</span> へ押し戻される構造。連続的計量（<span class="math inline">\bar{\mathbb{R}}_+</span>）と離散的分類（<span class="math inline">\mathbf{2}, \Omega</span>）の基底変換による乖離（第4章命題4.2）。</td>
 <td style="text-align: left;">自己維持・ダーウィン進化の単位として、どの物理・化学・生態スケールの基底サイト <span class="math inline">(\mathcal{C}_D, J_D)</span> を採用すれば最も高い経験的予測力を与えるか。</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;"><strong>3. 物理学基礎論・科学哲学</strong><br>（量子文脈性・創発・理論間翻訳）</td>
-<td style="text-align: left;">局所測定基底ごとの整合結果が大域的単一実在へ貼り合わさらない層論的障害（非アーベル・コホモロジー障害 <span class="math inline">H^2, \check{H}^1</span>：命題8.9）。ホモトピー押し出しによる高次創発（第3章命題3.3）と理論間翻訳随伴 <span class="math inline">F_! \dashv F^* \dashv F_*</span>（第2章命題2.10）。</td>
+<td style="text-align: left;">局所測定基底ごとの整合結果が大域的単一実在へ貼り合わさらない層論的障害（非アーベル・コホモロジー障害 <span class="math inline">H^2, \check{H}^1</span>：命題8.10）。ホモトピー押し出しによる高次創発（第3章命題3.3）と理論間翻訳随伴 <span class="math inline">F_! \dashv F^* \dashv F_*</span>（第2章命題2.13）。</td>
 <td style="text-align: left;">過剰な主観主義的憶測を排したうえで、物理空間がなぜ特定の非可換演算子代数やヒルベルト空間計量・対称性群に従うのか。</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;"><strong>4. AI安全性・形式検証・表現学習</strong><br>（仕様と価値の乖離・汎用化）</td>
-<td style="text-align: left;">有限提示仕様（始代数 <span class="math inline">\mu F</span>）と理念的極限（終余代数 <span class="math inline">\nu F</span>・境界 <span class="math inline">\partial\mathcal{S}_0</span>）の非可縮な間隙（仕様の抜け穴・Reward Hacking の構造的必然）。局所タスク適応（<span class="math inline">F_X</span>）と脱文脈的汎用化（<span class="math inline">K_X^{\exists}</span>）の随伴、および未決定領域（<span class="math inline">\mathrm{Dec} &lt; 1_X</span>）の隔離。</td>
+<td style="text-align: left;">有限提示仕様（始代数 <span class="math inline">\mu F</span>）と理念的極限（終余代数 <span class="math inline">\nu F</span>・境界 <span class="math inline">\partial\mathcal{S}_0</span>）の非可縮な間隙（仕様の抜け穴・Reward Hacking の構造的必然）。局所タスク適応（<span class="math inline">F_X</span>）と脱文脈的汎用化（<span class="math inline">\mathcal{K}_X^{\exists}</span>）の随伴、および未決定領域（<span class="math inline">\mathrm{Dec} &lt; 1_X</span>）の隔離。</td>
 <td style="text-align: left;">対象タスク領域において、どのアーキテクチャの帰納バイアスと損失関数（局所ゲージ）を選べば、有限計算資源内で最適な経験的近似が得られるか。</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;"><strong>5. 法哲学・規範倫理学</strong><br>（法的解釈の動態と規範更新）</td>
-<td style="text-align: left;">個別判決における局所的内部確定（<span class="math inline">\mathbf{Con}/X</span>）と、社会変化に伴う前提の批判的露出・脱文脈化（<span class="math inline">K_X^{\exists}</span>）および高次再文脈化（<span class="math inline">\mathcal{R}_{X \to Y}</span>）の往復運動。発話行為の随伴極性（命題11.8）。</td>
+<td style="text-align: left;">個別判決における局所的内部確定（<span class="math inline">\mathbf{Con}/X</span>）と、社会変化に伴う前提の批判的露出・脱文脈化（<span class="math inline">\mathcal{K}_X^{\exists}</span>）および高次再文脈化（<span class="math inline">\mathcal{R}_{X \to Y}</span>）の往復運動。発話行為の随伴極性（命題11.8）。</td>
 <td style="text-align: left;">絶対的自然法が形式公理から一意に演繹されないことを前提として、具体的な歴史的共同体でどの権利・価値を基底文脈 <span class="math inline">X</span> として引き受けるか。</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;"><strong>6. 精神医学・認知臨床</strong><br>（操作的診断基準とスペクトラム）</td>
-<td style="text-align: left;">操作的診断基準（DSM等）という文脈限定 <span class="math inline">F_X</span> による局所内部対象化と、脱文脈化 <span class="math inline">K_X^{\exists}</span> による境界事例・連続スペクトラム（<span class="math inline">\bar{\mathbb{R}}_+</span>）の露出。自己対象化の階層構造（第7章）。</td>
+<td style="text-align: left;">操作的診断基準（DSM等）という文脈限定 <span class="math inline">F_X</span> による局所内部対象化と、脱文脈化 <span class="math inline">\mathcal{K}_X^{\exists}</span> による境界事例・連続スペクトラム（<span class="math inline">\bar{\mathbb{R}}_+</span>）の露出。自己対象化の階層構造（第7章）。</td>
 <td style="text-align: left;">診断カテゴリーを実体ではなく臨床介入のための局所ゲージと位置づけたうえで、どの治療的介入が当事者の苦痛を経験的に軽減するか。</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>7. 知識表現・形式概念分析（FCA）</strong><br>（概念束・スケーリング・含意基底）</td>
+<td style="text-align: left;"><span class="math inline">\mathcal{V}</span>-プロ関手極性随伴 <span class="math inline">I^\uparrow \dashv I^\downarrow</span> による古典・<span class="math inline">\Omega</span>-値・Quantale値・計量概念束の構成（第4章系 4.5）、多値文脈の概念スケーリングの上位文脈からの引き戻し <span class="math inline">f^*</span> としての表現、および固定文脈 <span class="math inline">(G, M, I)</span> の前提を相対化する外延的批判関手 <span class="math inline">\mathcal{K}_X^{\exists}</span> と再文脈化 <span class="math inline">\mathcal{R}_{X \to Y}</span>。</td>
+<td style="text-align: left;">有限の観測データ表から論理的に同値な極小含意基底（Duquenne–Guigues 基底等）を抽出する組み合わせ論的アルゴリズムと計算複雑性、ならびに具体的なスケーリング写像や誤分類コスト閾値 <span class="math inline">(\alpha, \beta)</span> の選定。</td>
 </tr>
 </tbody>
 </table>
 <blockquote class="blockquote">
-<p><strong>備考 11.9-A（数理的注意：診断的適用と経験的主張の分離）</strong> 表11.2の各項目は、一般概念論（GTC）の公理系から生物学・物理学・神経科学・臨床医学等の経験的命題や規範的結論を演繹するものではない。命題11.9が保証するのは、任意の領域固有理論を解釈付き理論 <span class="math inline">\mathcal{T}_D = (\mathbb{T}_D, \mathcal{S}_D, M_D)</span> として表現した際に、<strong>「概念操作一般の形式的必然（定義の境界揺らぎ、局所ゲージの文脈相対性、有限構成と極限境界の乖離）」を特定対象の性質や理論固有の欠陥と取り違えるカテゴリー錯誤を避け、各分野が実証的・実質的に検証すべき固有の問いを切り分けることができる</strong>という診断的効用のみである。</p>
+<p><strong>備考 11.11-A（数理的注意：診断的適用と経験的主張の分離）</strong> 表11.2の各項目は、一般概念論（GTC）の公理系から生物学・物理学・神経科学・臨床医学等の経験的命題や規範的結論を演繹するものではない。命題11.11が保証するのは、任意の領域固有理論を解釈付き理論 <span class="math inline">\mathcal{T}_D = (\mathbb{T}_D, \mathcal{S}_D, M_D)</span> として表現した際に、<strong>「概念操作一般の形式的必然（定義の境界揺らぎ、局所ゲージの文脈相対性、有限構成と極限境界の乖離）」を特定対象の性質や理論固有の欠陥と取り違えるカテゴリー錯誤を避け、各分野が実証的・実質的に検証すべき固有の問いを切り分けることができる</strong>という診断的効用のみである。</p>
 </blockquote>
 <blockquote class="blockquote">
-<p><strong>備考 11.9-B（事例的注記：統合情報理論［IIT］における局所ゲージの位置づけ）</strong> 意識科学における統合情報理論（IIT）を例にとれば、命題11.9の診断的分離により、統合情報量 <span class="math inline">\Phi</span> は因果ネットワークという文脈限定 <span class="math inline">F_{X_{\mathrm{causal}}}</span> のもとに定義された局所 <span class="math inline">\bar{\mathbb{R}}_+</span>-計量ゲージとして位置づけられる。なお、現象学的公理系から物理空間を分節化する IIT の方法論自体は、構文からモデル空間を規定する本体系の視点とも構造的な接点を持つ。一方で、<span class="math inline">\Phi</span> を文脈非依存の絶対的な内部対象と同一視すべきではなく、統合・排他といった個別公理の妥当性や特定の計量尺度がなぜ主観的体験の記述に適合するのかという実質的問い（表11.2第1行右列）は、形式体系の外部で経験的・理論的に検証されるべき領域固有の問題として切り分けられる。</p>
+<p><strong>備考 11.11-B（事例的注記：統合情報理論［IIT］における局所ゲージの位置づけ）</strong> 意識科学における統合情報理論（IIT）を例にとれば、命題11.11の診断的分離により、統合情報量 <span class="math inline">\Phi</span> は因果ネットワークという文脈限定 <span class="math inline">F_{X_{\mathrm{causal}}}</span> のもとに定義された局所 <span class="math inline">\bar{\mathbb{R}}_+</span>-計量ゲージとして位置づけられる。なお、現象学的公理系から物理空間を分節化する IIT の方法論自体は、構文からモデル空間を規定する本体系の視点とも構造的な接点を持つ。一方で、<span class="math inline">\Phi</span> を文脈非依存の絶対的な内部対象と同一視すべきではなく、統合・排他といった個別公理の妥当性や特定の計量尺度がなぜ主観的体験の記述に適合するのかという実質的問い（表11.2第1行右列）は、形式体系の外部で経験的・理論的に検証されるべき領域固有の問題として切り分けられる。</p>
 </blockquote>
 
 
