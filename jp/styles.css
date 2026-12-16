@@ -547,3 +547,8 @@ body.quarto-dark .gtc-dl-md:hover {
   background-color: rgba(88, 166, 255, 0.22);
   border-color: rgba(88, 166, 255, 0.5);
 }
+
+/* タイトルブロックの「Author / 作者」ラベルを非表示にする */
+#title-block-header .quarto-title-meta-heading {
+  display: none;
+}
