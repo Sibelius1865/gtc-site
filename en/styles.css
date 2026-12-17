@@ -454,11 +454,13 @@ body.quarto-dark .gtc-dag-arrowhead {
   width: 8.5rem !important;
 }
 
+main.content .gtc-downloads-table th,
+main.content .gtc-downloads-table td,
 .gtc-downloads-table th,
 .gtc-downloads-table td {
   min-width: 0 !important;
   padding: 0.95rem 0.9rem;
-  vertical-align: middle;
+  vertical-align: middle !important;
 }
 
 .gtc-downloads-table td:first-child {
@@ -487,6 +489,7 @@ body.quarto-dark .gtc-dag-arrowhead {
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  vertical-align: middle;
   width: 2.35rem;
   height: 2.35rem;
   border-radius: 0.45rem;
