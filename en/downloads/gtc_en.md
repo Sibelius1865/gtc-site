@@ -83,14 +83,16 @@
   - [12.2 Three-Regime Structure Theorem of Conceptual Inquiry Deduced from the Foundational Axiom](#toc-heading-78)
   - [12.3 Five Metamathematical Incompleteness and Limit Boundaries](#toc-heading-79)
   - [12.4 Deductive Dependency Graph of All 13 Chapters and the Appendix, and Open Problems](#toc-heading-80)
-  - [Acknowledgements, Author Contributions, and Note on AI Collaboration](#toc-heading-81)
-- [Appendix: Axiomatic Glossary of the General Theory of Concepts (GTC)](#toc-heading-82)
-- [References & Bibliography](#toc-heading-83)
-  - [1. Category & Topos Theory, Higher Toposes & HoTT](#toc-heading-84)
-  - [2. Mathematical Logic, Incompleteness & Constructive Arithmetic](#toc-heading-85)
-  - [3. Formal Epistemology, Belief Revision, Probability & Optimal Transport](#toc-heading-86)
-  - [4. Philosophy of Language, Logic, Metaphysics & History of Ideas](#toc-heading-87)
-  - [5. Chapter-by-Chapter Quick Reference Table of Primary Sources](#toc-heading-88)
+- [Appendix: Axiomatic Glossary of the General Theory of Concepts (GTC)](#toc-heading-81)
+- [References & Bibliography](#toc-heading-82)
+  - [1. Category & Topos Theory, Higher Toposes & HoTT](#toc-heading-83)
+  - [2. Mathematical Logic, Incompleteness & Constructive Arithmetic](#toc-heading-84)
+  - [3. Formal Epistemology, Belief Revision, Probability & Optimal Transport](#toc-heading-85)
+  - [4. Philosophy of Language, Logic, Metaphysics & History of Ideas](#toc-heading-86)
+  - [5. Chapter-by-Chapter Quick Reference Table of Primary Sources](#toc-heading-87)
+- [Epilogue: Background, Acknowledgements, and Note on AI Collaboration](#toc-heading-88)
+  - [Relation to the Main Work and Background](#toc-heading-89)
+  - [Acknowledgements, Author Contributions, and Note on AI Collaboration](#toc-heading-90)
 
 ---
 
@@ -103,7 +105,7 @@ This system derives five independent requirements ($C_1\text{–}C_5$) that the 
 
 In the extensional sheaf topos $\mathbf{Con}_{\mathrm{geom}}$ of $0$-truncated objects, under the single definition of determination morphisms $f: A \to B$, we establish the extension–intension duality via slice categories $\mathbf{Con}/X$ and coslice categories $X/\mathbf{Con}$, the fundamental adjoint triple $\Sigma_f \dashv f^* \dashv \Pi_f$, the coend–end dual nexus equations, and the non-isomorphism between initial algebras and terminal coalgebras of polynomial endofunctors ($\mu F_A \not\cong \nu F_A$); we also derive the impossibility of naive same-level internalisation due to the Cantor obstruction, hierarchical internalisation via the cumulative universe hierarchy $\mathcal{U}_i \to \mathcal{U}_{i+1}$, and the categorial system of concept construction (the four-axis generative matrix, the four-level structural hierarchy, completeness, independence, uniqueness, and completion) (Chapters 1–3). Through the change of enriching base $\tau_{<\infty} \dashv i_{12} \dashv \tau_0$ over the local metric gauge $\bar{\mathbb{R}}_+$, the Nerve–Realisation adjunction $\lvert - \rvert \dashv N$, and the Isbell conjugacy $\mathcal{O} \dashv \mathrm{Spec}$, we bridge continuous prototype gradients and two-valued essence kernels, and formulate the functorial correspondence of essence representations together with the one-step reflective update cost gauge $c_X(\mathbb{T}) > 0$ (Chapter 4). In the internal logic, we distinguish sharply between the open Lawvere–Tierney closure monad $j_U$ and the preorder S4 interior comonad $\Box_R$, and prove Kripke–Joyal forcing semantics, the non-emptiness and double-negation density $\neg\neg\mathrm{Dec}(\varphi)=1_X$ of the excluded-middle subobject $\mathrm{Dec}(\varphi) := [\![\varphi \lor \neg\varphi]\!]$, and the non-existence of self-negating fixed points $[\![p \leftrightarrow \neg p]\!] = 0_X$ (Chapter 5). Furthermore, via the non-preservation of terminal objects $\mathcal{K}_X^\exists(1_{\mathbf{Con}/X}) = X \not\cong 1_{\mathbf{Con}}$ by the extensional critique functor $\mathcal{K}_X^\exists := \Sigma_{!_X}$ in the contextualisation–decontextualisation adjoint triple $\mathcal{K}_X^\exists \dashv F_X \dashv \mathcal{K}_X^\forall$, we relativise the absoluteness of local presuppositions, and establish the *Aufhebung* pushout of intracontextual opposition and the presupposition exposure isomorphism, the product comonad coalgebra equivalence $\mathbf{Con}_{T_X\text{-Coalg}} \simeq \mathbf{Con}/X$ (together with the non-equivalence for the category of algebras of the exponential monad), and the aperiodicity of update orbits (Chapter 6).
 
-Within the cumulative hierarchy of univalent universes $\{\mathcal{U}_i\}$, while preserving Lawvere's contrapositive $\mathbf{C}_i \not\simeq [\mathbf{C}_i, \mathbf{C}_i]$, we constructively prove the non-degenerate existence of the concept of concept $\mathbf{C}_i := \mathcal{U}_i$ and the concept of conceptuality $\mathbf{EssCon}_i$, the horizontal closure of the extensional essence $\Omega^{\Omega^X}$ of individual concepts, the concept of critique $k_i : \mathcal{U}_{i+1}$ and level-coherent self-critique, formal closure conditions (predicative self-satisfaction and functorial fixed-point equivalence), the four types of determinational scope and justification together with critique procedures, the ternary relation involving the limit core $k_{\mathrm{lim}} : \mathcal{U}_i$ and $k_i$, and the four types of truth (T1–T4) (Chapter 7). In addition, in the non-$T_1$ interpretation topological space induced by the classifying topos $\mathcal{E}[\mathbb{T}]$, we establish universal model reconstruction, the local specialisation preorder, the two-stage separation between the 2nd cohomological global existence obstruction $\mathrm{obs}_2(\mathcal{G}_{\mathbb{T}}) \in H^2(X, L)$ of a gerbe with abelian group sheaf band $L$ and the 1st non-abelian cohomological isomorphism-reduction obstruction $\check{H}^1(\mathcal{U}, \mathcal{A}\mathit{ut}(M_0))$, and Pro/Ind completion boundary objects (limit concepts) (Chapter 8). In the higher and metatheoretic domain, we formulate the Rezk internal directed hom-type $\mathrm{hom}_A(x,y)$ in the univalent $(\infty, 1)$-topos $\mathbf{Con}_\infty$, and prove that while the reflective critical extension functor (philosophy functor) $\mathrm{Philo} = \mathbf{Pro}(\mathrm{Philo}_0)$ ($\mathrm{Philo}_0(\mathbb{T}) = \mathbb{T} + \mathrm{Con}(\mathbb{T})$) on the Pro-completion $\mathbf{Th}_\infty := \mathbf{Pro}(\mathbf{Th}_{\mathrm{arith}})$ of the small preorder category $\mathbf{Th}_{\mathrm{arith}}$ of finitely extended presented arithmetic theories possesses a terminal coalgebra $\mathrm{Verity} := \mathbb{T}_\infty$, under the applicability hypotheses of Gödel's Second Incompleteness Theorem, for any finite theory $\mathbb{T} \in \mathrm{Ob}(\mathbf{Th}_{\mathrm{arith}})$ there is no coalgebra structure morphism $\mathrm{Hom}_{\mathbf{Th}_{\mathrm{arith}}}(\mathbb{T}, \mathrm{Philo}_0(\mathbb{T})) = \varnothing$, unreachability of the boundary at infinity $\mathrm{Iso}_{\mathbf{Th}_\infty}(i_{\mathrm{Th}}(\mathbb{T}), \mathrm{Verity}) = \varnothing$ ($\mathrm{Verity} \in \partial\mathbf{Th}$), and an empty one-step model-lifting fibre $\mathrm{Gap}_1(\mathbb{T}, M_0) = \varnothing$ (Chapter 9). Furthermore, we demonstrate relative consistency via the fourfold separation of Liar, Russell–Girard, Tarski, and intuitionistic undecidability paradoxes, the existence of standard models via the space-valued sheaf topos $\mathrm{Sh}_\infty^{\mathbb{V}_\lambda}(\mathcal{C}, J)$ over $\mathsf{ZFC} + \mathsf{LC}_{\mathrm{GTC}}$, and the effective descent equivalence ($\mathrm{Alg}(f^*\Sigma_f) \simeq \mathbf{Con}/Y \simeq \mathrm{CoAlg}(f^*\Pi_f)$) (Chapter 10). Finally, under explicitly specified local epistemological gauges and external structures (Booleanisation, Grove systems of spheres $\mathcal{S}_K$, Polish spaces, the category $\mathbf{Meas}$ of standard Borel spaces, etc.), we subsume Lambek–Scott, Montague, and MTT-semantics, the AGM belief revision postulates K\*1–K\*8 via the evidence restriction comonad, DEL public announcement open-subtopos sheafification, the terminal coalgebra representation of common knowledge and an intuitionistic Fitch countermodel in $[\mathbf{3}, \mathbf{Set}]$, Kantorovich–Rubinstein optimal transport duality via 1-Lipschitz spaces, Bayesian and Jeffrey updating via the Giry monad $\mathcal{G}$ and KL information projection, and the adjoint polarity of illocutionary forces, separating formal necessities from domain-specific residues (Chapter 11). At the same time, we synthesise the three-regime structure of conceptual inquiry and the multifold duality of static and dynamic poles, delineate the five metamathematical incompleteness boundaries inherent in the present system and the impossibility theorem of philosophy (Corollary 12.5: non-existence of an uncriticisable foundation, finite limit completion, and unmediated bridging), and identify five mathematical research tasks as open problems for future work, including an integrated model within a single higher topos incorporating local gauges (Chapter 12).
+Within the cumulative hierarchy of univalent universes $\{\mathcal{U}_i\}$, while preserving Lawvere's contrapositive $\mathbf{C}_i \not\simeq [\mathbf{C}_i, \mathbf{C}_i]$, we constructively prove the non-degenerate existence of the concept of concept $\mathbf{C}_i := \mathcal{U}_i$ and the concept of conceptuality $\mathbf{EssCon}_i$, the horizontal closure of the extensional essence $\Omega^{\Omega^X}$ of individual concepts, the concept of critique $k_i : \mathcal{U}_{i+1}$ and level-coherent self-critique, formal closure conditions (predicative self-satisfaction and functorial fixed-point equivalence), the four types of determinational scope and justification together with critique procedures, the ternary relation involving the limit core $k_{\mathrm{lim}} : \mathcal{U}_i$ and $k_i$, and the four types of truth (T1–T4) (Chapter 7). In addition, in the non-$T_1$ interpretation topological space induced by the classifying topos $\mathcal{E}[\mathbb{T}]$, we establish universal model reconstruction, the local specialisation preorder, the two-stage separation between the 2nd cohomological global existence obstruction $\mathrm{obs}_2(\mathcal{G}_{\mathbb{T}}) \in H^2(X, L)$ of a gerbe with abelian group sheaf band $L$ and the 1st non-abelian cohomological isomorphism-reduction obstruction $\check{H}^1(\mathcal{U}, \mathcal{A}\mathit{ut}(M_0))$, and Pro/Ind completion boundary objects (limit concepts) (Chapter 8). In the higher and metatheoretic domain, we formulate the Rezk internal directed hom-type $\mathrm{hom}_A(x,y)$ in the univalent $(\infty, 1)$-topos $\mathbf{Con}_\infty$, and prove that while the reflective critical extension functor (philosophy functor) $\mathrm{Philo} = \mathbf{Pro}(\mathrm{Philo}_0)$ ($\mathrm{Philo}_0(\mathbb{T}) = \mathbb{T} + \mathrm{Con}(\mathbb{T})$) on the Pro-completion $\mathbf{Th}_\infty := \mathbf{Pro}(\mathbf{Th}_{\mathrm{arith}})$ of the small preorder category $\mathbf{Th}_{\mathrm{arith}}$ of finitely extended presented arithmetic theories possesses a terminal coalgebra $\mathrm{Verity} := \mathbb{T}_\infty$, under the applicability hypotheses of Gödel's Second Incompleteness Theorem, for any finite theory $\mathbb{T} \in \mathrm{Ob}(\mathbf{Th}_{\mathrm{arith}})$ there is no coalgebra structure morphism $\mathrm{Hom}_{\mathbf{Th}_{\mathrm{arith}}}(\mathbb{T}, \mathrm{Philo}_0(\mathbb{T})) = \varnothing$, unreachability of the boundary at infinity $\mathrm{Iso}_{\mathbf{Th}_\infty}(i_{\mathrm{Th}}(\mathbb{T}), \mathrm{Verity}) = \varnothing$ ($\mathrm{Verity} \in \partial\mathbf{Th}$), and an empty one-step model-lifting fibre $\mathrm{Gap}_1(\mathbb{T}, M_0) = \varnothing$ (Chapter 9). Furthermore, we demonstrate relative consistency via the fourfold separation of Liar, Russell–Girard, Tarski, and intuitionistic undecidability paradoxes, the existence of standard models via the space-valued sheaf topos $\mathrm{Sh}_\infty^{\mathbb{V}_\lambda}(\mathcal{C}, J)$ over $\mathsf{ZFC} + \mathsf{LC}_{\mathrm{GTC}}$, and the effective descent equivalence ($\mathrm{Alg}(f^*\Sigma_f) \simeq \mathbf{Con}/Y \simeq \mathrm{CoAlg}(f^*\Pi_f)$) (Chapter 10). Finally, under explicitly specified local epistemological gauges and external structures (Booleanisation, Grove systems of spheres $\mathcal{S}_K$, Polish spaces, the category $\mathbf{Meas}$ of standard Borel spaces, etc.), we subsume Lambek–Scott, Montague, and MTT-semantics, the AGM belief revision postulates K\*1–K\*8 via the evidence restriction comonad, DEL public announcement open-subtopos sheafification, the terminal coalgebra representation of common knowledge and an intuitionistic Fitch countermodel in $[\mathbf{3}, \mathbf{Set}]$, the relation to Kantorovich–Rubinstein optimal transport duality via 1-Lipschitz spaces ($W_1$ lower bound), Bayesian and Jeffrey updating via the Giry monad $\mathcal{G}$ and KL information projection, and the adjoint polarity of illocutionary forces, separating formal necessities from domain-specific residues (Chapter 11). At the same time, we synthesise the three-regime structure of conceptual inquiry and the multifold duality of static and dynamic poles, delineate the five metamathematical incompleteness boundaries inherent in the present system and the impossibility theorem of philosophy (Corollary 12.5: non-existence of an uncriticisable foundation, finite limit completion, and unmediated bridging), and identify five mathematical research tasks as open problems for future work, including an integrated model within a single higher topos incorporating local gauges (Chapter 12).
 
 ---
 
@@ -213,6 +215,7 @@ $$(\mathrm{Lan}_K F)(b) \cong \int^{a \in \mathcal{A}} \mathcal{B}(Ka, b) \odot 
 
 #### Proposition 0.4 (2-Functoriality of Change of Enriching Base, Doctrinal Adjunction, and Induction of the Observational Resolution Hierarchy)
 Let $\mathcal{V} = (\mathcal{V}_0, \otimes_{\mathcal{V}}, I_{\mathcal{V}})$ and $\mathcal{W} = (\mathcal{W}_0, \otimes_{\mathcal{W}}, I_{\mathcal{W}})$ be symmetric monoidal categories. By standard enriched category theory (Eilenberg & Kelly 1966; Kelly 1974; Cruttwell 2008), the following hold:
+
 * **(A) Pseudo-$2$-Functoriality of Change of Base**: Any lax monoidal functor $F = (F, \phi, \phi_0): \mathcal{V} \to \mathcal{W}$ induces a change-of-base pseudo-$2$-functor (a strict $2$-functor in a strict monoidal setting) $F_*: \mathcal{V}\text{-}\mathbf{Cat} \to \mathcal{W}\text{-}\mathbf{Cat}$ that preserves the object set of each $\mathcal{V}$-enriched category $\mathcal{A}$ and transforms its hom-objects via $(F_*\mathcal{A})(x, y) := F(\mathcal{A}(x, y))$.
 * **(B) Condition for a Change-of-Base $2$-Adjunction (Doctrinal Adjunction)**: Given an adjunction $L \dashv R: \mathcal{V} \leftrightarrows \mathcal{W}$, **when the left adjoint $L$ is a strong symmetric monoidal functor**, a lax symmetric monoidal structure is uniquely induced on the right adjoint $R$ such that the unit and counit are monoidal natural transformations (Kelly 1974, §1.5), and a $2$-categorical adjunction (in general a pseudo-$2$-adjunction) $L_* \dashv R_*: \mathcal{V}\text{-}\mathbf{Cat} \leftrightarrows \mathcal{W}\text{-}\mathbf{Cat}$ holds between the induced change-of-base functors (Cruttwell 2008, Theorem 2.2.2). In particular, for posetal monoidal categories such as $\mathbf{2}$ and $\bar{\mathbb{R}}_+$ used in Chapter 4, this yields a strict $2$-adjunction.
 
@@ -245,17 +248,20 @@ In this system, (1) **crystallisation from presheaves to global sections (Kripke
 To preserve the logical consistency of this system, the following three mathematical conventions serve as common constraints throughout the proofs in every chapter.
 
 ### Convention 0.6 (Single Definition of Determination Morphism and Dual Separation via Slice/Coslice Categories)
+
 1. A morphism $f: A \to B$ in the category of concepts $\mathbf{Con}$ is uniformly and singly defined as **a determination morphism from an object (type) $A$ to an object (type) $B$** (between concepts: a determination morphism from the determined concept $A$ to the determining concept $B$, extensional subsumption, or projection onto an attribute; between propositions/types: a justification morphism or function term from premise $A$ to conclusion $B$).
 2. The duality between "extensional subsumption ($A$ is an instance / sufficient condition of $B$)" and "intensional determination ($B$ is an attribute / necessary condition of $A$)" is formalised not by splitting the definition of the morphism $f$, but by the duality (the pair of covariant and contravariant natural transformations given by the Yoneda embedding $y$ and the co-Yoneda embedding $z$) of the **slice category $\mathbf{Con}/X$ (the category of morphisms $A \to X$ into $X$, i.e., the extensional domain)** and the **coslice category $X/\mathbf{Con}$ (the category of morphisms $X \to B$ out of $X$, i.e., the intensional domain)** over an object $X$ (Chapters 1–3).
 
 ### Convention 0.7 (Direction of the Fundamental Adjoint Triple on Slice Categories and Non-Preservation of Terminal Objects)
 For an object $X \in \mathrm{Ob}(\mathbf{Con})$, we define the pullback functor along the unique morphism to the terminal object $!_X: X \to 1$ to be the **contextualisation functor (restriction functor)** $F_X := !_X^* : \mathbf{Con} \to \mathbf{Con}/X, \, A \mapsto (A \times X \xrightarrow{\pi_2} X)$. By the local Cartesian closedness of a topos, $F_X$ forms the following **fundamental adjoint triple** (Chapters 2, 6, and 11):
 $$\mathcal{K}_X^{\exists} \dashv F_X \dashv \mathcal{K}_X^{\forall} \qquad \left( \Sigma_{!_X} \dashv !_X^* \dashv \Pi_{!_X} \right)$$
+
 * The left adjoint $\mathcal{K}_X^{\exists} := \Sigma_{!_X}: \mathbf{Con}/X \to \mathbf{Con}, \, (p: A \to X) \mapsto A$ is called the **extensional critique functor (extensional decontextualisation functor)**. $\mathcal{K}_X^{\exists}$ does not send the local terminal object $1_{\mathbf{Con}/X} = (\mathrm{id}_X: X \to X)$ of the slice category to the global terminal object $1_{\mathbf{Con}}$, yielding instead $\mathcal{K}_X^{\exists}(1_{\mathbf{Con}/X}) = X \not\cong 1_{\mathbf{Con}}$ (**non-preservation of terminal objects = relativisation of local presuppositions**).
 * The right adjoint $\mathcal{K}_X^{\forall} := \Pi_{!_X}: \mathbf{Con}/X \to \mathbf{Con}, \, (p: A \to X) \mapsto \Gamma_X(p)$ is called the **intensional necessitation functor (intensional decontextualisation functor)**.
 * The composites $T_X := \mathcal{K}_X^{\exists} \circ F_X = (- \times X)$ (the product comonad) and $\Box_X := \mathcal{K}_X^{\forall} \circ F_X = (-)^X$ (the exponential monad) form an adjoint pair $T_X \dashv \Box_X$, and the category of $T_X$-coalgebras $(A, \alpha: A \to A \times X)$ is equivalent to the slice category $\mathbf{Con}/X$ (Chapter 6, Proposition 6.11).
 
 ### Convention 0.8 (Hierarchical Internalisation via Cumulative Universe Hierarchy and Elimination of Category Errors)
+
 1. **Level Separation in Total Objectification (Chapters 3 and 7)**: To avoid size contradictions (Russell–Cantor–Girard-type paradoxes) arising from demanding a full power object or a self-exponential isomorphism $\mathbf{C}_i \simeq [\mathbf{C}_i, \mathbf{C}_i]$ at the same level for the entire category or for a universe $\mathcal{U}_i$ itself, the objectification of a universe totality ($\mathbf{C}_i := \mathcal{U}_i$ and $\mathbf{EssCon}_i$) is formulated as an object one level higher in the cumulative hierarchy of univalent universes $\mathcal{U}_i \rightarrowtail \mathcal{U}_{i+1}$. The extensional essence $\Omega^{\Omega^X}$ of an individual concept $X : \mathcal{U}_i$ closes horizontally within the same level $\mathcal{U}_i$ (Chapter 7, Proposition 7.2(3) and Lemma 7.17).
 2. **Distinction of Type Constructions between the Concept of Critique $k_i$ and the Limit Object $k_{\mathrm{lim}}$ (Chapter 7)**: We eliminate the category error of directly identifying the concept of critique $k_i := \Sigma_{F : [\mathbf{Ctx}_i, \mathbf{Ctx}_i]} \mathrm{IsCrit}_i(F) : \mathcal{U}_{i+1}$ (the space of critique operators) with the homotopy limit $k_{\mathrm{lim}} := \varprojlim_{\alpha \in I} A_\alpha : \mathcal{U}_i$ of a family of self-determining objects; instead, their relationship is connected via the evaluation action $\mathrm{act}_i : k_i \times \mathbf{Ctx}_i \to \mathbf{Ctx}_i$ and the critique operators induced by the canonical projections of a non-degenerate diagram (Chapter 7, Theorem 7.20).
 
@@ -265,6 +271,7 @@ $$\mathcal{K}_X^{\exists} \dashv F_X \dashv \mathcal{K}_X^{\forall} \qquad \left
 ## 0.5 The Category of Arithmetic Theories $\mathbf{Th}_{\mathrm{arith}}$, Deductive Consequences, and Incompleteness Boundaries
 
 ### Definition 0.9 (Category of Arithmetic Theories $\mathbf{Th}_{\mathrm{arith}}$ and Pro-Completion Boundary $\partial\mathbf{Th}$)
+
 1. **Small Preorder Category of Arithmetic Theories $\mathbf{Th}_{\mathrm{arith}}$**: Let $\mathbf{Th}_{\mathrm{arith}}$ be the small preorder category (thin category) whose objects are $\Sigma^0_1$-sound ($1$-consistent) finitely presented theories equipped with elementary arithmetic (a natural numbers object $N$) — specifically canonised in Chapter 9, Definition 9.8 as extensions $(\mathrm{HA}, A_{\mathbb{T}})$ of $\mathrm{HA}$ by a finite set of additional axioms $A_{\mathbb{T}}$ true in the standard model $\mathbb{N}$ — and whose morphisms $f: \mathbb{T} \to \mathbb{S}$ are unique morphisms quotienting out the existence of derivability over the same language $\mathbb{T} \vdash A_{\mathbb{S}}$ (i.e., contravariant syntactic interpretation functors $f^*: \mathcal{C}_{\mathbb{S}} \to \mathcal{C}_{\mathbb{T}}$ accompanied by primitive recursive translations of proof codes). The base theory, Heyting arithmetic $\mathrm{HA} = (\mathrm{HA}, \varnothing)$, forms the strict terminal object $1_{\mathrm{Th}}$ of $\mathbf{Th}_{\mathrm{arith}}$.
 2. **Pro-Completion and Boundary at Infinity $\partial\mathbf{Th}$**: Let $i_{\mathrm{Th}}: \mathbf{Th}_{\mathrm{arith}} \hookrightarrow \mathbf{Pro}(\mathbf{Th}_{\mathrm{arith}})$ denote the **canonical fully faithful embedding as constant Pro-objects** from $\mathbf{Th}_{\mathrm{arith}}$ into its Pro-category (the category of filtered inverse-system limits). We then define the complement of the essential image of finitely presented theories to be the **boundary at infinity** of theory space:
    $$\partial\mathbf{Th} \;:=\; \mathrm{Ob}\big(\mathbf{Pro}(\mathbf{Th}_{\mathrm{arith}})\big) \setminus \mathrm{EssIm}(i_{\mathrm{Th}})$$
@@ -274,6 +281,7 @@ $$\mathcal{K}_X^{\exists} \dashv F_X \dashv \mathcal{K}_X^{\forall} \qquad \left
 
 ### Proposition 0.10 (Four Deductive Consequences of the Present System)
 From Axiom 0.1 (Foundational Axiom), the following four structural consequences are deduced (summary proofs are given in Chapters 10 and 12):
+
 1. **Unification of Dualities**: The dualities between intension and extension, quality and quantity, syntax and semantics, and restriction (contextualisation) and critique (decontextualisation) are derived from a single universal diagram as specialisations of Fact 0.3 (SAFT and Kan extensions) and Proposition 0.4 (change of enriching base).
 2. **Fourfold Separation of Self-Referential and Universality Paradoxes (Relative Consistency)**:
    * **Liar Type (Self-Negation of Propositions)**: In the intuitionistic internal logic of a non-degenerate topos, the negation morphism $\neg : \Omega \to \Omega$ has no fixed point over any non-empty context ($[\![p \leftrightarrow \neg p]\!] = 0_U$), and the non-existence of a surjective encoding $A \twoheadrightarrow \Omega^A$ is itself a theorem. On the higher universe $\mathcal{U}_0$, it is geometrically separated not as a point but as a non-trivial $1$-loop $\gamma_{\mathrm{liar}} \in \pi_1(\mathcal{U}_0, \mathbf{2}) \cong \mathbb{Z}/2\mathbb{Z}$ (Chapters 5 and 10).
@@ -285,6 +293,7 @@ From Axiom 0.1 (Foundational Axiom), the following four structural consequences 
 
 ### Proposition 0.11 (Five Metamathematical Boundaries and Incompleteness Limits of the Present System)
 At the same time, Axiom 0.1 (Foundational Axiom) entails the following five structural limits (undecidable boundaries) as theorems (corresponding one-to-one with Chapter 12, Theorem 12.4):
+
 1. **Model Relativity in the Choice of Base Site $(\mathcal{C}, J)$ and Local Gauges**: Axiom 0.1 specifies the general structure of the space-valued sheaf higher topos $\mathrm{Sh}_\infty^{\mathbb{V}_\lambda}(\mathcal{C}, J)$, but a unique site or local gauge (metric $d$, system of spheres $\mathcal{S}_K$, prior probability $P$) corresponding to a specific empirical domain or initial context cannot be deduced from the axiom itself (moreover, in any non-trivial context $X$, $\mathcal{K}_X^\exists(1_{\mathbf{Con}/X}) = X \not\cong 1$ rules out an absolute presuppositionless perspective; Chapters 4, 6, 11, and 12).
 2. **Non-Booleanness of the Intuitionistic Internal Logic and Intermediation of Decidable Regions**: In a non-Boolean context $X \not\cong 0$, the excluded-middle subobject $\mathrm{Dec}(\varphi) = [\![\varphi \lor \neg\varphi]\!]$ takes a strictly intermediate subobject $0_X < \mathrm{Dec}(\varphi) < 1_X$ (while remaining dense, $\neg\neg\mathrm{Dec}(\varphi) = 1_X$), and self-negating fixed points are excluded as $[\![p \leftrightarrow \neg p]\!] = 0_X$ (Chapter 5, Theorem 5.10; Chapter 10, Theorem 10.1).
 3. **Cohomological Obstructions to Global Gluing**: Even given a family of locally consistent models, no globally integrated model exists unless the 2nd obstruction class $\mathrm{obs}_2(\mathcal{G}_{\mathbb{T}}) \in H^2(X, L)$ of the gerbe over an abelian group sheaf band $L$ vanishes; and even when a reference global model $M_0$ exists, the global model is not uniquely determined up to isomorphism as long as the 1st non-abelian Čech cohomology $\check{H}^1(\mathcal{U}, \mathcal{A}\mathit{ut}(M_0))$ is non-trivial (Chapter 8, Proposition 8.10).
@@ -481,6 +490,7 @@ The natural transformation $y(f)$ on the left-hand side defines $\mathrm{Hom}(C,
 
 ### Corollary 1.5 (Subsumption of Unconditioned Justification via Global Elements and Non-Thinness of Hom-Spaces)
 The system of determination morphisms in the extensional/geometric sheaf topos $\mathbf{Con}$ satisfies the following two structural properties:
+
 1. **Subsumption of global validity (truth) by relative determination**:
    For any object $A \in \mathrm{Ob}(\mathbf{Con})$, the existence of a morphism from the terminal object $1_{\mathbf{Con}}$ (a global element / global section)
    $$s \in \mathrm{Hom}_{\mathbf{Con}}(1_{\mathbf{Con}}, \, A) \;=\; \Gamma(A)$$
@@ -499,6 +509,7 @@ The system of determination morphisms in the extensional/geometric sheaf topos $
 
 ### Proposition 1.6 (Fibration Formulation of Polyadic Relations, Symmetric Transposition, and Thin-Category Truncation)
 An $n$-ary relation on the product $P := A_1 \times \cdots \times A_n$ of concept objects $A_1, \dots, A_n \in \mathrm{Ob}(\mathbf{Con})$ is formalised not as direct bidirectional morphisms between objects, but as an object (structure morphism / fibration) $p_R: E \to P$ in the slice category $\mathbf{Con}/P$. Then the following hold:
+
 1. **Reduction to the thin-category layer via image factorisation ($(-1)$-truncation) and proof-relevance of fibres**:
    By the epi–mono factorisation $p_R = m_R \circ e_R$ ($E \xrightarrow{e_R} R \xrightarrow{m_R} P$) in a topos, $p_R$ uniquely determines an element $m_R: R \rightarrowtail P$ of the subobject lattice $\mathrm{Sub}(P)$, which corresponds bijectively by Axiom G4 to a characteristic morphism $\chi_R: P \to \Omega$. Whereas the subobject category $\mathrm{Sub}(P)$ restricted to monomorphisms forms a preorder category (thin category: Proposition 1.10), the unreduced slice category $\mathbf{Con}/P$ is in general not thin, and the pullback fibre $u^*E = U \times_P E \to U$ along each generalised element $u: U \to P$ retains the multiplicity of grounds and derivation data (proof-relevance) for the holding of the relation.
 2. **Transposition via symmetric isomorphism and symmetric intersection**:
@@ -763,6 +774,7 @@ is called the **Fundamental Fibration (Codomain Fibration)** of $\mathbf{Con}$. 
 
 ### Definition 2.2 (Base Change, Dependent Sum, and Dependent Product along a Determination Morphism)
 For any determination morphism $f: X \to Y$, we define the following three functors between the slice categories $\mathbf{Con}/X$ and $\mathbf{Con}/Y$:
+
 1. **Base-Change Functor (Pullback Functor) $f^*$**:
    The functor assigning to each $(q: B \to Y) \in \mathrm{Ob}(\mathbf{Con}/Y)$ its pullback along $f$, $(f^*q: X \times_Y B \to X) \in \mathrm{Ob}(\mathbf{Con}/X)$, determined by Axiom G1 (finite completeness):
    $$f^* \;:\; \mathbf{Con}/Y \longrightarrow \mathbf{Con}/X$$
@@ -880,6 +892,7 @@ holds, and $(\eta_X^{\mathcal{D}})_*$ coincides with the induced map on natural 
 
 ### Corollary 2.9 (Three-Level Separation of Determination — Direct Determination, Extensional Construction, and Reflective Determination)
 For a single determination morphism $f: A \to B$ ($A, B \in \mathrm{Ob}(\mathbf{Con})$), the direction of determination, duality, and reflective objectification are strictly separated into the following three levels:
+
 1. **Direct determination and inheritance of intensional conditions (Level 1)**:
    The determination morphism $f: A \to B$ itself, together with the pullback functor $f^*: \mathbf{Con}/B \to \mathbf{Con}/A$ along it (Fact 2.3), provides the operation by which structures and conditions on the determiner $B$ are inherited by the determined concept $A$.
 2. **Extensional construction (dual direction via adjunction and coend)**:
@@ -907,6 +920,7 @@ As the foundation for the subsequent Chapter 8 (Classifying Toposes) and Chapter
 
 ### Definition 2.10 (Internal Category as a Theory $\mathbb{T}$ and Category of Internal Functors)
 An **Internal Category** $\mathbb{T} = (T_0, T_1, d_0, d_1, e, m)$ in a finitely complete category $\mathbf{Con}$ (or a local slice category $\mathbf{Con}/X$) is a 6-tuple consisting of the following data:
+
 1. An **object of objects** $T_0 \in \mathrm{Ob}(\mathbf{Con})$ and an **object of morphisms** $T_1 \in \mathrm{Ob}(\mathbf{Con})$.
 2. **Domain and codomain morphisms** $d_0, d_1: T_1 \rightrightarrows T_0$, an **identity morphism** $e: T_0 \to T_1$, and a **composition morphism** $m: T_1 \times_{T_0} T_1 \to T_1$ defined on the pullback $T_1 \times_{T_0} T_1 := \{(g, f) \mid d_0(g) = d_1(f)\}$.
 3. Commutative diagrams expressing the associativity and unit laws of a category.
@@ -921,6 +935,7 @@ and is called the **Category of Local World Representations** of the theory $\ma
 
 ### Definition 2.12 (Threefold Separation of Syntax, Semantic Domain, and Interpretation, and Interpreted Theory $\mathcal{T} := (\mathbb{T}, \mathcal{S}, M)$)
 Following the discipline of functorial semantics (Lawvere 1963), in order to eliminate category confusion in discussions of theories and models, we distinguish and employ the following three notions separately:
+
 1. **Theory in the narrow sense (syntactic system) $\mathbb{T}$**: An internal category $\mathbb{T} \in \mathrm{Ob}(\mathrm{IntCat}(\mathbf{Con}))$ (or the geometric syntactic category $\mathcal{C}_{\mathbb{T}}$ of Chapter 8) independent of any specific semantic domain. The **syntactic intension** of a concept $c \in \mathrm{Ob}(\mathbb{T})$ inside the theory is determined by the Yoneda embedding $y_{\mathbb{T}}(c) = \mathrm{Hom}_{\mathbb{T}}(-, c)$.
 2. **Semantic domain (target category) $\mathcal{S}$**: A category equipped with structure serving as the target of interpretation (such as the extensional topos $\mathbf{Con}_{\mathrm{geom}}$, a context slice topos $\mathbf{Con}/X$, or the Pro/Ind completion $\widehat{\mathcal{S}}_0$ of a small subcategory $\mathcal{S}_0$).
 3. **Interpretation (model functor) $M : \mathbb{T} \to \mathcal{S}$** and **Interpreted Theory $\mathcal{T} := (\mathbb{T}, \mathcal{S}, M)$**: A structure-preserving functor $M \in \mathrm{Ob}(\mathrm{Mod}(\mathbb{T}, \mathcal{S}))$ mapping $\mathbb{T}$ into $\mathcal{S}$ while preserving its syntactic structure is called an **interpretation (model)**, and its image $M(c) \in \mathrm{Ob}(\mathcal{S})$ (or the extended image $\widehat{M}(c) \in \mathrm{Ob}(\widehat{\mathcal{S}}_0)$ in a completion) is called the **extensional realisation** of $c$ in $\mathcal{S}$. When referring to a framework incorporating an interpretation into a specific semantic domain, we explicitly distinguish the triple $\mathcal{T} := (\mathbb{T}, \mathcal{S}, M)$ as an **Interpreted Theory** from the theory in the narrow sense $\mathbb{T}$.
@@ -1114,6 +1129,7 @@ M_1 & \xrightarrow[\;j_1\;]{} & B = M_1 \amalg_C M_2
 
 ### Proposition 3.3 (Homotopy Pushouts in the Higher Topos $\mathbf{Con}_\infty$ and Emergence Conditions for Higher Homotopy Groups)
 In the higher topos $\mathbf{Con}_\infty$, consider the span of $0$-truncated objects $\Delta_0(M_1) \xleftarrow{\Delta_0(i_1)} \Delta_0(C) \xrightarrow{\Delta_0(i_2)} \Delta_0(M_2)$ induced from a span diagram of sets $M_1 \xleftarrow{i_1} C \xrightarrow{i_2} M_2$ ($M_1, M_2, C \in \mathrm{Ob}(\mathbf{Set})$) by the inverse image functor of the geometric morphism $\Delta_\infty: \mathbf{Spc} \to \mathbf{Con}_\infty$ (whose $0$-truncated restriction is denoted $\Delta_0: \mathbf{Set} \to \mathbf{Con}_{\mathrm{geom}} = \tau_{\le 0}\mathbf{Con}_\infty$). For the bipartite graph $\Gamma$ determined by this span (vertex set $V(\Gamma) := M_1 \amalg M_2$, edge set $E(\Gamma) := C$, with endpoints of each edge $c \in C$ given by $i_1(c) \in M_1$ and $i_2(c) \in M_2$) and its geometric realisation (a $1$-dimensional CW complex) $|\Gamma| \in \mathbf{Spc}$, the following hold:
+
 1. **Divergence between $1$-topos pushout and homotopy pushout**:
    The ordinary pushout $B_0 := \Delta_0(M_1) \amalg_{\Delta_0(C)} \Delta_0(M_2)$ in $\mathbf{Con}_{\mathrm{geom}} = \tau_{\le 0}\mathbf{Con}_\infty$ agrees with the result of applying the $0$-truncation reflection functor $\tau_{\le 0}$ to the **homotopy pushout** $B_\infty := \Delta_0(M_1) \amalg_{\Delta_0(C)}^{\mathbb{L}} \Delta_0(M_2) \simeq \Delta_\infty(|\Gamma|)$ in $\mathbf{Con}_\infty$:
    $$B_0 \;\simeq\; \tau_{\le 0}\left( \Delta_0(M_1) \amalg_{\Delta_0(C)}^{\mathbb{L}} \Delta_0(M_2) \right)$$
@@ -1123,6 +1139,7 @@ In the higher topos $\mathbf{Con}_\infty$, consider the span of $0$-truncated ob
    (In particular, when $M_1 = 1, \, M_2 = 1, \, C = \{c_1, c_2\}$, we have $|\Gamma| \simeq S^1$ and $b_1(\Gamma) = 1 > 0$, whence $\pi_1^{\mathrm{int}}(B_\infty, b) \cong \Delta_0(\mathbb{Z}) \not\cong 1$. Conversely, when $|\Gamma_{b_0}|$ is a tree, $b_1(\Gamma_{b_0}) = 0$ and $\pi_1^{\mathrm{int}}(B_\infty, b) \cong 1$.)
 
 **Proof**:
+
 1. Since the left adjoint $\tau_{\le 0} \dashv i_0$ preserves all homotopy colimits into colimits in $\tau_{\le 0}\mathbf{Con}_\infty$, we have $\tau_{\le 0}(\Delta_0(M_1) \amalg_{\Delta_0(C)}^{\mathbb{L}} \Delta_0(M_2)) \simeq \tau_{\le 0}\Delta_0(M_1) \amalg_{\tau_{\le 0}\Delta_0(C)} \tau_{\le 0}\Delta_0(M_2) = \Delta_0(M_1) \amalg_{\Delta_0(C)} \Delta_0(M_2)$.
 2. In the category of spaces $\mathbf{Spc}$, the $1$-dimensional CW complex $|\Gamma|$ is constructed as the homotopy pushout of discrete sets $|\Gamma| \simeq M_1 \amalg_C^{\mathbb{L}} M_2$. The inverse image functor of the geometric morphism $\Delta_\infty: \mathbf{Spc} \to \mathbf{Con}_\infty$ preserves all colimits and finite homotopy limits (in particular, pullbacks and loop spaces $\Omega$), and commutes with the truncation functor $\tau_{\le k}$ at every truncation level ($\tau_{\le k} \circ \Delta_\infty \simeq \Delta_\infty \circ \tau_{\le k}$: Lurie 2009, Proposition 5.5.6.28). Hence,
    $$B_\infty \;\simeq\; \Delta_\infty\left(M_1 \amalg_C^{\mathbb{L}} M_2\right) \;\simeq\; \Delta_\infty(|\Gamma|)$$
@@ -1147,6 +1164,7 @@ $$y(A) \cong y(B) \;\Longleftrightarrow\; A \cong B \;\Longleftrightarrow\; z(A)
 
 ### Definition 3.5 (Extensional Determination Functor $\mathrm{is}_B$ and Intensional Determination Functor $\mathrm{has}_A$)
 For any objects $A, B \in \mathrm{Ob}(\mathbf{Con})$, we define the following two functors as formal aliases for the Yoneda and co-Yoneda embeddings:
+
 1. **Extensional Determination Functor (Copula Predicate Functor) $\mathrm{is}_B$**:
    $$\mathrm{is}_B \;:=\; y(B) \;=\; \mathrm{Hom}_{\mathbf{Con}}(-, B) \;:\; \mathbf{Con}^{\mathrm{op}} \longrightarrow \mathbf{Set}, \qquad X \longmapsto \mathrm{is}_B(X) := \mathrm{Hom}_{\mathbf{Con}}(X, B)$$
 2. **Intensional Determination Functor (Attribute-Bearing Functor) $\mathrm{has}_A$**:
@@ -1173,6 +1191,7 @@ is called the **internalised name of the predicate** $P$. Similarly, a character
 
 ### Proposition 3.8 (Target-Specific Internalised Rule $\ulcorner \Phi_B \urcorner$ for Concept $B$ and Recovery of Determination Morphisms via Evaluation)
 For a reference object (probe domain) $V \in \mathrm{Ob}(\mathbf{Con})$ and an arbitrary target concept $B \in \mathrm{Ob}(\mathbf{Con})$, let the internal hom-object $B^V$ serve as the internal representation space of $B$-determinality restricted to $V$. Then:
+
 1. **Internalisation of the target-specific rule $\ulcorner \Phi_B \urcorner$**:
    A determination action $\Phi_B: 1 \times V \to B$ from the reference object $V$ to $B$ corresponds bijectively, via Cartesian closed currying, to a global element carrying the characteristic index of the target concept $B$:
    $$\ulcorner \Phi_B \urcorner \;:\; 1 \longrightarrow B^V$$
@@ -1184,6 +1203,7 @@ For a reference object (probe domain) $V \in \mathrm{Ob}(\mathbf{Con})$ and an a
 
 ### Proposition 3.9 (Strictness of the Initial Object $0$ in a Topos and Propagation of the Empty Concept)
 In any elementary topos $\mathbf{Con}$, the initial object $0$ is a **strict initial object**. Namely:
+
 1. For any object $X \in \mathrm{Ob}(\mathbf{Con})$, $X \times 0 \cong 0$.
 2. For any object $X$, if there exists a morphism $f: X \to 0$ into the initial object, then $X \cong 0$ (and $f$ is an isomorphism).
 3. For any $X$, the exponential object satisfies $X^0 \cong 1$; moreover, if $X$ admits a global element $x: 1 \to X$, then $0^X \cong 0$.
@@ -1202,6 +1222,7 @@ In any elementary topos $\mathbf{Con}$, the initial object $0$ is a **strict ini
 
 ### Proposition 3.10 (Lawvere–Cantor Diagonal Obstruction and Non-Existence of Epimorphisms onto Full Power Objects)
 In any non-degenerate topos $\mathcal{E}$ ($0 \not\cong 1$), the following obstruction (the Cantor obstruction) holds:
+
 1. **Size obstruction (non-existence of an object accommodating all objects)**: There exists no single internal object $U \in \mathrm{Ob}(\mathcal{E})$ that accommodates every object $A \in \mathrm{Ob}(\mathcal{E})$ as a retract (or subobject) of $U$.
 2. **Cantor's theorem (non-isomorphism with full power objects)**: For any object $A \in \mathrm{Ob}(\mathcal{E})$, there exists no epimorphism $s: A \twoheadrightarrow \Omega^A$ from $A$ onto its full power object $\Omega^A$. In particular, there exists no object $A$ with at least two points satisfying $A \cong \Omega^A$ or (in $\mathbf{Set}$) $A \cong A^A$.
 
@@ -1209,11 +1230,13 @@ In any non-degenerate topos $\mathcal{E}$ ($0 \not\cong 1$), the following obstr
 
 ### Definition 3.11 (Hierarchical Internalisation via the Cumulative Hierarchy of Univalent Universes)
 To internalise the totality of concepts and the spaces of predicates and operators while avoiding the Cantor obstruction of Proposition 3.10, we use the cumulative hierarchy of univalent universes $\mathcal{U}_i \xrightarrow{j_i} \mathcal{U}_{i+1}$ from the Foundational Axiom of Chapter 0 (Axiom 0.1), and hierarchically internalise the predicates and determination structures over the $i$-th universe $\mathcal{U}_i$ as objects of the $(i+1)$-th universe as follows:
+
 1. **Hierarchical internalisation of the concept of concept and the structure of conceptuality**: Let the totality of the $i$-th universe be $\mathbf{C}_i := \mathcal{U}_i : \mathcal{U}_{i+1}$ and the structure of conceptuality over it be $\mathbf{EssCon}_i := \Sigma_{X : \mathcal{U}_i} \mathrm{Str}_{\mathrm{Con}}(X) : \mathcal{U}_{i+1}$ (Chapter 7, Definition 7.1).
 2. **Hierarchical internalisation of predicate spaces and evaluation morphisms**: Whereas for any individual concept $A : \mathcal{U}_i$ its predicate space closes at the same level $\Omega^A : \mathcal{U}_i$, the predicate space $[\mathcal{U}_i, \Omega]$ and the endomorphism space $[\mathcal{U}_i, \mathcal{U}_i]$ over the entire universe $\mathcal{U}_i$ are internalised as objects of the next higher universe $\mathcal{U}_{i+1}$.
 
 ### Theorem 3.12 (Evaluation Recovery and Horizontal Closure under Hierarchical Internalisation)
 In the cumulative hierarchy of univalent universes $\{\mathcal{U}_i\}_{i \in \mathbb{N}}$, the following hold:
+
 1. **Coding and evaluation recovery of universe-wide predicates and operators**: For any parameter type $Z : \mathcal{U}_{i+1}$, a family of predicates $\varphi : Z \times \mathbf{C}_i \to \Omega$ (or a family of operators $\psi : Z \times \mathbf{C}_i \to \mathbf{C}_i$) is coded by its curried transpose $\tilde{\varphi} : Z \to [\mathbf{C}_i, \Omega]$ (or $\tilde{\psi} : Z \to [\mathbf{C}_i, \mathbf{C}_i]$) in $\mathcal{U}_{i+1}$, and is recovered via the evaluation morphism $\mathrm{ev}$ as
    $$\mathrm{ev} \circ (\tilde{\varphi} \times \mathrm{id}_{\mathbf{C}_i}) \;\simeq\; \varphi, \qquad \mathrm{ev} \circ (\tilde{\psi} \times \mathrm{id}_{\mathbf{C}_i}) \;\simeq\; \psi$$
 2. **Coexistence of horizontal closure for individual concepts and non-self-exponentiality**: For any individual concept $X : \mathcal{U}_i$, its extensional essence $\Omega^{\Omega^X}$ closes horizontally within the same level $\mathcal{U}_i$, whereas for the totality $\mathbf{C}_i$ we have $\mathbf{C}_i \not\simeq [\mathbf{C}_i, \mathbf{C}_i]$, so diagonal contradiction is avoided (Chapter 7, Proposition 7.2(3) and Lemma 7.17).
@@ -1297,6 +1320,7 @@ While the four-axis generative matrix of Proposition 3.13 is a functional and sy
 Any object and morphism constructible from a base concept object $X$ by finitely many elementary topos operations, topological operations, and internally definable state-transition operations is represented as a type and term (functional relation) finitely and inductively constructed from the basic type formers $\{X, 1, \times, \Omega, (-)^-\}$, comprehension $\{x : A \mid \varphi(x)\}$, the topology morphism $j : \Omega \to \Omega$, and the internal data of $T$, within the intuitionistic higher-order type theory $\mathbb{T}_{\mathcal{L}_2}[X]$ corresponding to the structural hierarchy $\mathcal{L}_0 \cup \mathcal{L}_1 \cup \mathcal{L}_2$.
 
 **Proof**:
+
 1. Let $\mathcal{F}_{\mathcal{L}_1}[X]$ denote the elementary topos freely generated by a single base type $X$. By the Lambek–Scott equivalence theorem (Lambek–Scott 1986, Part II), the category $\mathbf{Top}_{\mathrm{log}}$ of elementary toposes and logical morphisms and the category $\mathbf{Lang}$ of intuitionistic higher-order type theories ($\mathrm{IHL}$) and translations form an adjoint equivalence $L \dashv \mathcal{C}$, and $\mathcal{F}_{\mathcal{L}_1}[X]$ is equivalent to the syntactic category $\mathcal{C}(\mathbb{T}_0[X])$ of the free $\mathrm{IHL}$ theory $\mathbb{T}_0[X]$ with a single base type $X$.
 2. The objects of the syntactic category $\mathcal{C}(\mathbb{T}_0[X])$ are comprehension subtypes $\{x : A \mid \varphi(x)\}$ over types $A$ finitely and inductively generated from the basic type formers $\{X, 1, \times, \Omega, (-)^-\}$ (encompassing equalizers, pullbacks, finite colimits, $\Sigma, \Pi, \neg$), and the morphisms are equivalence classes of provably functional relations in $\mathbb{T}_0[X]$.
 3. Adjoining to $\mathbb{T}_0[X]$ as generating data a logical constant morphism $j: \Omega \to \Omega$ satisfying the three equational axioms of a Lawvere–Tierney topology ($j \circ \top = \top$, $j \circ j = j$, $j(\varphi \land \psi) = j(\varphi) \land j(\psi)$) together with the internal parameter objects and morphisms defining $T$ (e.g., the coefficient morphism $p : B \to A$ of a polynomial functor $T_p$, or the object $A$ of the context product $T_A(-) = (-) \times A$) yields a higher-order theory $\mathbb{T}_{\mathcal{L}_2}[X]$ whose syntactic category $\mathcal{C}(\mathbb{T}_{\mathcal{L}_2}[X])$ gives the elementary topos with an LT topology and state transition $\mathcal{F}_{\mathcal{L}_2}[X]$ freely generated by the base type $X$ (and the parameters of $j, T$) (universality of the syntactic category construction for higher-order theories: Johnstone 2002, D4.3). Moreover, since $\mathbb{T}_{\mathcal{L}_2}[X]$ proves neither $j = \mathrm{id}_\Omega$ nor $j = \top \circ !_\Omega$ (the Sierpiński finite presheaf model $\mathcal{E}_{\mathrm{fin}}$ of Theorem 3.16(3) with $j = \neg\neg$ provides a countermodel), $j$ in this free model automatically satisfies the non-triviality condition of Definition 3.14(3).
@@ -1309,6 +1333,7 @@ The four structural levels of Definition 3.14 form an axiomatically strict chain
 
 **Proof**:
 For each $k \in \{1, 2, 3\}$, we construct an explicit countermodel satisfying all axioms of $\mathcal{L}_{k-1}$ while failing the axioms of $\mathcal{L}_k$:
+
 1. **$\mathcal{L}_1 \not\subseteq \mathcal{L}_0$ (Independence of the subobject classifier $\Omega$)**:
    * Take the full subcategory $\mathbf{Set}_{\le 1} = \{\varnothing, 1\}$ of sets of cardinality at most $1$. $\mathbf{Set}_{\le 1}$ is closed under finite limits, and its slice categories $\mathbf{Set}_{\le 1}/1 \simeq \mathbf{Set}_{\le 1}$ and $\mathbf{Set}_{\le 1}/\varnothing \simeq \mathbf{1}$ are both Cartesian closed ($1^1 = 1^\varnothing = \varnothing^\varnothing = 1, \, \varnothing^1 = \varnothing$), so it is a non-degenerate ($\varnothing \not\cong 1$) LCCC (an $\mathcal{L}_0$ model). However, while $\mathrm{Sub}(1) = \{\varnothing, 1\}$ has cardinality $2$, for every object $\Omega \in \{\varnothing, 1\}$ we have $|\mathrm{Hom}(1, \Omega)| \le 1 < 2$; hence no subobject classifier $\Omega$ exists.
    * (As general counterexamples that also possess finite colimits, the category of separated presheaves [quasitopos] $\mathbf{Sep}(\mathcal{C}, J)$ on a site with a non-trivial Grothendieck topology $J$ [Johnstone 2002, A2.6], or the syntactic category $\mathcal{C}(\mathrm{MLTT}_{\mathrm{ext}})$ of extensional Martin-Löf dependent type theory, is an LCCC while lacking an $\Omega$ that classifies all monomorphisms.)
@@ -1323,6 +1348,7 @@ Thus each level is a proper extension not derivable from the lower levels. $\squ
 
 ### Theorem 3.17 (Uniqueness up to Syntactic Quotient and Non-Existence of Fixed-Order Normal Forms)
 In the free $\mathcal{L}_2$-topos $\mathcal{F}_{\mathcal{L}_2}[X] \simeq \mathcal{C}(\mathbb{T}_{\mathcal{L}_2}[X])$, the following hold:
+
 1. **Syntactic uniqueness of object isomorphism classes and morphism equality classes**:
    * **Objects (comprehension subtypes)**: Two comprehension type expressions $S_1 = \{x : A_1 \mid \varphi_1(x)\}, \, S_2 = \{y : A_2 \mid \varphi_2(y)\} \in \mathrm{ObjTerm}(X)$ in $\mathbb{T}_{\mathcal{L}_2}[X]$ determine isomorphic objects in $\mathcal{F}_{\mathcal{L}_2}[X]$ ($S_1 \sim_{\mathrm{ob}} S_2$) if and only if the existence of a pair of mutually inverse functional relations $r : S_1 \to S_2, \, s : S_2 \to S_1$ is provable in $\mathbb{T}_{\mathcal{L}_2}[X]$ (in particular, all canonical isomorphisms arising from the triangle identities of adjunctions, the Beck–Chevalley conditions $g^* \Sigma_f \cong \Sigma_{f'}(g')^*$ and $g^* \Pi_f \cong \Pi_{f'}(g')^*$, Frobenius reciprocity $\Sigma_f(f^*(A) \times B) \cong A \times \Sigma_f(B)$, and the idempotence and finite-limit preservation of the topology $j$ belong to $\sim_{\mathrm{ob}}$).
    * **Morphisms (functional relations)**: Two functional-relation expressions $r_1, r_2 \in \mathrm{MorTerm}(S_1, S_2)$ with the same domain and codomain $S_1, S_2$ determine the same morphism in $\mathcal{F}_{\mathcal{L}_2}[X]$ ($r_1 \sim_{\mathrm{mor}} r_2$) if and only if $\mathbb{T}_{\mathcal{L}_2}[X] \vdash \forall x \in S_1.\, \forall y \in S_2.\; r_1(x, y) \leftrightarrow r_2(x, y)$ is provable.
@@ -1336,6 +1362,7 @@ In the free $\mathcal{L}_2$-topos $\mathcal{F}_{\mathcal{L}_2}[X] \simeq \mathca
 
 ### Theorem 3.18 (Threefold Extension Structure of the Higher Completion Layer $\mathcal{L}_3$)
 The extension from the elementary topos level $\mathcal{L}_2$ to $\mathcal{L}_3$ — the unified conceptual universe of Axiom 0.1 together with its enrichment and $2$-categorical structure — is characterised by the following three standard directions of categorical extension, from which transfinite, quantitative, and intersubjective conceptual constructions are derived:
+
 1. **Completion of diagram size (passage to a locally presentable $(\infty,1)$-topos and $1$-topos)**: Extending finite limits and finite colimits to limits and colimits of arbitrary small diagrams and imposing local presentability yields as theorems the existence of: (i) arbitrary small projective limits $\varprojlim X_i$ internal to the topos (distinct from the external formal Pro-completion $\mathbf{Pro}(\mathbf{Th}_{\mathrm{arith}})$), (ii) initial algebras $\mu F$ and terminal coalgebras $\nu F$ of accessible endofunctors $F$ in the $1$-topos $\mathbf{Con}_{\mathrm{geom}}$ (by the theorems of Adámek–Rosický / Barr; higher initial algebras and terminal coalgebras of accessible endofunctors are likewise constructed in $(\infty,1)$-toposes), (iii) left and right Kan extensions $\mathrm{Lan}_K \dashv K^* \dashv \mathrm{Ran}_K$ along any functor $K : \mathcal{A} \to \mathcal{B}$ with small domain $\mathcal{A}$ and locally small codomain $\mathcal{B}$ (Chapter 0, Fact 0.3), and (iv) higher homotopy groups $\pi_n$ (Proposition 3.3).
 2. **Enrichment of hom-bases ($\mathbf{Set} \to \mathcal{V}$) and connection to external gauges**: Change of base to a symmetric monoidal closed category $\mathcal{V}$ (such as Lawvere's metric spaces $\bar{\mathbb{R}}_+$: Chapter 0, Proposition 0.4; Chapter 4) constructs weighted limits, metric profiles $L_X = d(-, X)$, and prototype neighbourhoods $B_\varepsilon(X)$ beyond the discrete truth-value object $\Omega$, and further connects with external gauges such as the probability monad (the Giry monad $\mathcal{G}$ on the category of standard Borel spaces $\mathbf{Meas}$: Chapter 11).
 3. **Ascent to the $2$-category of toposes (single topos $\mathcal{E} \to \mathbf{Topos}_\infty$)**: Structure-preserving morphisms between multiple conceptual toposes $\mathcal{E}_1, \mathcal{E}_2$ preserving the topos structure (finite limits and small colimits) are uniquely characterised, by definition, as geometric morphisms $f^* \dashv f_*$ (Chapter 8).
@@ -1382,6 +1409,7 @@ Moreover, the categorical product in $\bar{\mathbb{R}}_+$ (with respect to $\ge$
 
 ### Proposition 4.2 (Monoidal Adjoint Triple between the Boolean Truth-Value Base $\mathbf{2}$ and the Metric Base $\bar{\mathbb{R}}_+$)
 Between the external ($\mathbf{Set}$-level) Boolean truth-value poset $\mathbf{2} = (\{\bot \le \top\}, \land, \top)$ (with morphism $\bot \to \top$) and the metric base $\bar{\mathbb{R}}_+ = ([0, \infty], \ge, +, 0)$ (with morphisms $a \ge b$), we define the following three monotone functors (note that $\tau_{<\infty}$ and $\tau_0$ are classically $\mathbf{2}$-valued; since $r = 0 \lor r > 0$ and $r < \infty \lor r = \infty$ are in general undecidable on the internal real numbers object of a non-Boolean topos, $\bar{\mathbb{R}}_+$ in this proposition is treated as an external $\mathbf{Set}$-level metric base):
+
 1. **Discrete metric embedding functor $i_{12}: \mathbf{2} \to \bar{\mathbb{R}}_+$**:
    $$i_{12}(\top) \;:=\; 0, \qquad i_{12}(\bot) \;:=\; \infty$$
 2. **Finite-reachability domain extraction functor (left adjoint) $\tau_{<\infty}: \bar{\mathbb{R}}_+ \to \mathbf{2}$**:
@@ -1395,6 +1423,7 @@ Furthermore, by Proposition 0.4, they induce a change-of-base 2-adjoint triple b
 $$(\tau_{<\infty})_* \;\dashv\; (i_{12})_* \;\dashv\; (\tau_0)_* \;:\; \mathbf{LawMet} \;\stackrel{\longrightarrow}{\longleftarrow}\; \mathbf{Preord}$$
 
 **Proof**:
+
 1. **Proof of left adjointness $\tau_{<\infty} \dashv i_{12}$**:
    For any $y \in [0, \infty]$ and $x \in \{\bot, \top\}$, we show $\mathrm{Hom}_{\mathbf{2}}(\tau_{<\infty}(y), x) \cong \mathrm{Hom}_{\bar{\mathbb{R}}_+}(y, i_{12}(x))$, i.e., $\tau_{<\infty}(y) \le_{\mathbf{2}} x \iff y \ge_{\mathbb{R}} i_{12}(x)$.
    * When $x = \top$: the left-hand side $\tau_{<\infty}(y) \le \top$ holds for all $y \in [0, \infty]$, and since $i_{12}(\top) = 0$, the right-hand side becomes $y \ge 0$, which also holds for all $y \in [0, \infty]$.
@@ -1439,6 +1468,7 @@ and every representable profile pair $(d_{\mathcal{M}}(-, a), d_{\mathcal{M}}(a,
 For two small $\mathcal{V}$-categories $\mathcal{A}, \mathcal{B}$ over a complete and cocomplete symmetric monoidal closed category $\mathcal{V}$ and a $\mathcal{V}$-profunctor (distributor) $I : \mathcal{A}^{\mathrm{op}} \otimes \mathcal{B} \to \mathcal{V}$, define the **enriched polarity adjunction (generalised Isbell conjugacy)** $I^\uparrow \dashv I^\downarrow : [\mathcal{A}^{\mathrm{op}}, \mathcal{V}] \rightleftarrows [\mathcal{B}, \mathcal{V}]^{\mathrm{op}}$ by
 $$I^\uparrow(\varphi)(b) \;:=\; \int_{a \in \mathcal{A}} [\varphi(a), \, I(a, b)]_{\mathcal{V}}, \qquad I^\downarrow(\psi)(a) \;:=\; \int_{b \in \mathcal{B}} [\psi(b), \, I(a, b)]_{\mathcal{V}}$$
 Let its fixed-point subcategory (nucleus) be $\mathrm{Nuc}_{\mathcal{V}}(I) := \{(\varphi, \psi) \in [\mathcal{A}^{\mathrm{op}}, \mathcal{V}] \times [\mathcal{B}, \mathcal{V}]^{\mathrm{op}} \mid I^\uparrow(\varphi) \cong \psi, \; I^\downarrow(\psi) \cong \varphi\}$. Then the following hold:
+
 1. **Unification with the single-category Isbell envelope**: When $\mathcal{A} = \mathcal{B} = \mathcal{M}$ and $I = \mathrm{Hom}_{\mathcal{M}}$, $I^\uparrow \dashv I^\downarrow$ coincides with the Isbell conjugacy $\mathcal{O} \dashv \mathrm{Spec}$ of Proposition 4.4, and $\mathrm{Nuc}_{\mathcal{V}}(\mathrm{Hom}_{\mathcal{M}}) = \mathcal{E}(\mathcal{M})$.
 2. **Discrete two-space specialisation for classical, quantale-valued, and metric FCA**: When $\mathcal{A} = G$ (set of objects) and $\mathcal{B} = M$ (set of attributes) are discrete $\mathcal{V}$-categories and $\mathcal{V}$ is a commutative quantale (a thin symmetric monoidal closed category forming a complete lattice $(V, \le, \otimes, k, \to)$), the polarity operators of $I : G \times M \to V$ coincide with
    $$I^\uparrow(A)(m) \;=\; \bigwedge_{g \in G} \bigl(A(g) \to I(g, m)\bigr), \qquad I^\downarrow(B)(g) \;=\; \bigwedge_{m \in M} \bigl(B(m) \to I(g, m)\bigr)$$
@@ -1492,6 +1522,7 @@ $$\tau_0 \circ L_A \;:\; \mathcal{M}^{\mathrm{op}} \longrightarrow \mathbf{2}, \
 
 ### Proposition 4.8 (Functorial Correspondence of Essence Representations and Information Reduction via Change of Base $\tau_0$)
 Among the various representations characterising a concept object $A$, the following functorial relationships hold:
+
 1. **Fully faithful one-to-one correspondence within the same enriching base**:
    * **(Isomorphism between Yoneda representation and nerve representation)**: In the sheaf topos $\mathbf{Con} \simeq \mathrm{Sh}(\mathcal{C}, J)$, isomorphism classes of objects $A \in \mathrm{Ob}(\mathbf{Con})$, natural isomorphism classes of global extensional determination functors $\mathrm{is}_A = y(A) \in [\mathbf{Con}^{\mathrm{op}}, \mathbf{Set}]$, and natural isomorphism classes of nerve profiles $N(A) \in \widehat{\mathcal{C}}$ on the small site $\mathcal{C}$ are in one-to-one correspondence via the fully faithful functors $y$ and $N$ (Fact 3.4, Fact 4.3).
    * **(Isometric correspondence between metric Yoneda representation and Isbell fixed points)**: In a Lawvere metric space $\mathcal{M}$, isometric isomorphism classes of objects $A \in \mathrm{Ob}(\mathcal{M})$, distance profiles $L_A = d_{\mathcal{M}}(-, A)$, and representable fixed-point pairs $(d_{\mathcal{M}}(-, A), d_{\mathcal{M}}(A, -))$ in the Isbell envelope $\mathcal{E}(\mathcal{M})$ are in one-to-one correspondence via the fully faithful enriched Yoneda embedding (Proposition 4.4).
@@ -1513,6 +1544,7 @@ On the other hand, since $\tau_0: [0, \infty] \to \{\bot, \top\}$ maps every ele
 
 ### Proposition 4.9 (Contractibility of the Simplicial Nerve of the Metric Base $\bar{\mathbb{R}}_+$ and Its Role as a Local Gauge)
 For the extended non-negative reals category $\bar{\mathbb{R}}_+ = ([0, \infty], \ge)$ of Definition 4.1, consider its simplicial nerve $N(\bar{\mathbb{R}}_+) \in \mathrm{Ob}(\mathbf{sSet})$ in the category of simplicial sets $\mathbf{sSet}$. Then the following hold:
+
 1. **Homotopy contractibility of the nerve $N(\bar{\mathbb{R}}_+)$ (contractibility aporia)**:
    The thin category $\bar{\mathbb{R}}_+$ has an initial object $\infty$ ($\infty \ge r$ for all $r \in [0, \infty]$) and a terminal object $0$ ($r \ge 0$ for all $r \in [0, \infty]$) with respect to the reverse order $\ge$. Consequently, its simplicial nerve $N(\bar{\mathbb{R}}_+)$ (and its geometric realisation $|N(\bar{\mathbb{R}}_+)|$) is homotopy **contractible**: its set of connected components is isomorphic to a single point and all higher homotopy groups vanish:
    $$|N(\bar{\mathbb{R}}_+)| \;\simeq\; *, \qquad \pi_0\bigl(|N(\bar{\mathbb{R}}_+)|\bigr) \;\cong\; *, \qquad \pi_k\bigl(|N(\bar{\mathbb{R}}_+)|, \, 0\bigr) \;=\; 0 \quad (\forall k \ge 1)$$
@@ -1525,6 +1557,7 @@ For the extended non-negative reals category $\bar{\mathbb{R}}_+ = ([0, \infty],
 For the skeletal small category of finitely presented arithmetic theories $\mathbf{Th}_{\mathrm{arith}}$ defined in Definition 0.9 of Chapter 0, suppose a meso-regime local gauge function measuring translation and extension costs between theories in context $X$,
 $$d_X \;:\; \mathrm{Ob}(\mathbf{Th}_{\mathrm{arith}}) \times \mathrm{Ob}(\mathbf{Th}_{\mathrm{arith}}) \longrightarrow [0, \infty],$$
 satisfies the following Lawvere gauge conditions:
+
 1. **Reflexivity and triangle inequality**: $d_X(\mathbb{T}, \mathbb{T}) = 0$ and $d_X(\mathbb{T}_1, \mathbb{T}_2) + d_X(\mathbb{T}_2, \mathbb{T}_3) \ge d_X(\mathbb{T}_1, \mathbb{T}_3)$.
 2. **Morita non-degeneracy (separation property)**:
    $$d_X(\mathbb{T}_1, \mathbb{T}_2) = 0 \quad\text{and}\quad d_X(\mathbb{T}_2, \mathbb{T}_1) = 0 \;\Longrightarrow\; \mathbb{T}_1 \simeq \mathbb{T}_2$$
@@ -1561,6 +1594,7 @@ In this chapter, we establish the internal logic of the topos $\mathbf{Con}$ and
 
 ### Definition 5.1 (Monads and Comonads Induced by the Adjoint Triple)
 By Chapter 2, Fact 2.3, the fundamental adjoint triple $\Sigma_f \dashv f^* \dashv \Pi_f: \mathbf{Con}/X \rightleftarrows \mathbf{Con}/Y$ along an arbitrary determination morphism $f: X \to Y$ (as well as $\exists_f \dashv f^* \dashv \forall_f: \mathrm{Sub}(X) \rightleftarrows \mathrm{Sub}(Y)$ on subobject lattices) induces, by the general theory of adjunctions (for $L \dashv R$, $RL$ is a monad on the domain and $LR$ is a comonad on the codomain), the following four endofunctors (and modal operators on subobject lattices):
+
 1. **Adjoint pair on $\mathbf{Con}/Y$ (composites of $\Sigma_f \dashv f^*$ and $f^* \dashv \Pi_f$)**:
    * **Extensional restriction comonad (possibility / focusing modality)**: $\mathcal{C}_f := \Sigma_f \circ f^* : \mathbf{Con}/Y \to \mathbf{Con}/Y$ (with counit $\varepsilon: \Sigma_f f^* \Rightarrow \mathrm{Id}$). In particular, when $f = i_U: U \rightarrowtail Y$ is a monomorphism, $\exists_{i_U} i_U^*(P) = P \land U \le P$ for $P \in \mathrm{Sub}(Y)$.
    * **Intensional implication monad (open-topology closure modality)**: $\mathcal{M}_f := \Pi_f \circ f^* : \mathbf{Con}/Y \to \mathbf{Con}/Y$ (with unit $\eta: \mathrm{Id} \Rightarrow \Pi_f f^*$). In particular, when $f = i_U: U \rightarrowtail Y$ is a monomorphism, $\forall_{i_U} i_U^*(P) = (U \Rightarrow P) \ge P$ for $P \in \mathrm{Sub}(Y)$.
@@ -1574,6 +1608,7 @@ $$U \Vdash \varphi(\alpha) \;\stackrel{\mathrm{def}}{\Longleftrightarrow}\; \mat
 
 ### Fact 5.3 (Inductive Forcing Rules of Kripke–Joyal Semantics: Mac Lane–Moerdijk 1992, Theorem VI.6.1)
 For any context $U \in \mathrm{Ob}(\mathbf{Con})$, generalised element $\alpha: U \to X$, and predicates $\varphi, \psi: X \to \Omega$, the following forcing rules hold:
+
 1. **Monotonicity and locality**: If $U \Vdash \varphi(\alpha)$ and $f: V \to U$, then $V \Vdash \varphi(\alpha \circ f)$. Conversely, for an effective epimorphic covering $\{f_i: U_i \to U\}$, if $U_i \Vdash \varphi(\alpha \circ f_i)$ for all $i$, then $U \Vdash \varphi(\alpha)$.
 2. **Conjunction and disjunction**:
    * $U \Vdash (\varphi \land \psi)(\alpha) \iff U \Vdash \varphi(\alpha) \text{ and } U \Vdash \psi(\alpha)$.
@@ -1602,6 +1637,7 @@ $$[\![\neg\varphi]\!] \;=\; \max \left\{ W \rightarrowtail U \;\middle|\; W \tim
 
 ### Definition 5.5 (Excluded-Middle Subobject [Decidable Subobject] $\mathrm{Dec}(\varphi)$ and Non-Omnipresent EM Propositions)
 For a proposition $\varphi: X \to \Omega$ over a context object $X \in \mathrm{Ob}(\mathbf{Con})$ (with corresponding subobject $P := [\![\varphi]\!] \in \mathrm{Sub}(X)$):
+
 1. The subobject classified by the excluded-middle predicate $\varphi \lor \neg\varphi: X \to \Omega$ is defined as the **Excluded-Middle Subobject (Decidable Subobject)** of $\varphi$ and denoted by $\mathrm{Dec}(\varphi)$ (or $\mathrm{Dec}(P)$):
    $$\mathrm{Dec}(\varphi) \;:=\; [\![\varphi \lor \neg\varphi]\!] \;=\; P \lor \neg P \;\cong\; P \amalg \neg P \;\rightarrowtail\; X$$
    (Here, by Proposition 5.4, $P \land \neg P = 0_X$, and by Axiom G6 the join of disjoint subobjects is isomorphic to the coproduct $\amalg$.)
@@ -1609,6 +1645,7 @@ For a proposition $\varphi: X \to \Omega$ over a context object $X \in \mathrm{O
 
 ### Proposition 5.6 (Slice-Category Equivalence between Excluded-Middle Decision of Closed Propositions and Section Search of Open Predicates)
 For any objects $U, X \in \mathrm{Ob}(\mathbf{Con})$ in the extensional/geometric sheaf topos $\mathbf{Con}$, any unary predicate $\chi_P: X \to \Omega$ over the base $X$ (whose extensional subobject defined by pullback along the truth morphism $\top: 1 \to \Omega$ is denoted $m_P: [\![P]\!] \rightarrowtail X$, and whose excluded-middle subobject is denoted $\mathrm{Dec}(P) := [\![\chi_P \lor \neg\chi_P]\!] \cong [\![P]\!] \amalg [\![\neg P]\!] \rightarrowtail X$), and any generalised element $u: U \to X$, the following hold via the contextualisation functor $F_X := {!_X}^*: \mathbf{Con} \to \mathbf{Con}/X$:
+
 1. **Conversion to a closed proposition in the slice category**:
    The unary predicate $\chi_P: X \to \Omega$ over $X$ in the global category $\mathbf{Con}$ corresponds uniquely to the closed proposition morphism $\tilde{\chi}_P := \langle \chi_P, \mathrm{id}_X \rangle: 1_{\mathbf{Con}/X} \to \Omega_X$ from the local terminal object $1_{\mathbf{Con}/X} = (\mathrm{id}_X: X \to X)$ to the local subobject classifier $\Omega_X = F_X(\Omega) = (\pi_2: \Omega \times X \to X)$ in the slice topos $\mathbf{Con}/X$. Under this correspondence, there is a Heyting algebra isomorphism of subobject lattices $\mathrm{Sub}_{\mathbf{Con}}(X) \cong \mathrm{Sub}_{\mathbf{Con}/X}(1_{\mathbf{Con}/X})$, under which $[\![P]\!] \rightarrowtail X$ corresponds to $[\![\tilde{\chi}_P]\!] \rightarrowtail 1_{\mathbf{Con}/X}$ and $\mathrm{Dec}(P) \rightarrowtail X$ corresponds to $\mathrm{Dec}(\tilde{\chi}_P) = [\![\tilde{\chi}_P \lor \neg\tilde{\chi}_P]\!] \rightarrowtail 1_{\mathbf{Con}/X}$.
 2. **Bijective correspondence between factorisation through the extensional subobject and forcing of the closed proposition**:
@@ -1620,6 +1657,7 @@ For any objects $U, X \in \mathrm{Ob}(\mathbf{Con})$ in the extensional/geometri
 
 ### Proposition 5.7 (Equivalent Characterisations of the Excluded-Middle Subobject and Local Booleanisation: Mac Lane–Moerdijk 1992, VI.1)
 For a proposition $\varphi: X \to \Omega$ over a context object $X \in \mathrm{Ob}(\mathbf{Con})$ ($P = [\![\varphi]\!]$, decidable subobject $D := \mathrm{Dec}(\varphi) = P \lor \neg P \rightarrowtail X$) and a subobject $i_U: U \rightarrowtail X$, the following five conditions are all equivalent:
+
 1. **(Kripke–Joyal forcing of excluded middle)**: $U \Vdash (\varphi \lor \neg\varphi)(i_U)$.
 2. **(Inclusion into the decidable subobject)**: $U \le D$ in $\mathrm{Sub}(X)$ (that is, $U \land D = U$).
 3. **(Local trivialisation via open topology)**: With respect to the open Lawvere–Tierney topology $j_U(Q) := (U \Rightarrow Q)$ determined by $U$, we have $j_U(D) = 1_X$ (that is, $D$ is $j_U$-dense and is sheafified to the terminal object in the open subtopos $\mathrm{Sh}_{j_U}(\mathbf{Con}/X) \simeq \mathbf{Con}/U$).
@@ -1641,6 +1679,7 @@ Furthermore, for any topos $\mathcal{E}$ (in particular $\mathbf{Con}/U$), the s
 
 ### Theorem 5.8 (Internal Terminality of Contexts and Non-Preservation of Terminal Objects by the Extensional Critique Functor $\mathcal{K}_X^{\exists}$)
 For any object $X \in \mathrm{Ob}(\mathbf{Con})$ not isomorphic to the global terminal object ($X \not\cong 1_{\mathbf{Con}}$), the following hold with respect to the adjoint triple $\mathcal{K}_X^{\exists} \dashv F_X \dashv \mathcal{K}_X^{\forall}$ of Corollary 2.4:
+
 1. **Internal terminality of contexts**:
    Inside the slice topos $\mathbf{Con}/X$, the identity morphism $\mathrm{id}_X: X \to X$ on the base object $X$ itself is the **local terminal object $1_{\mathbf{Con}/X}$**, yielding the top element (tautological proposition $\top_X = 1_X$) of the internal proposition lattice $\mathrm{Sub}_{\mathbf{Con}/X}(1_{\mathbf{Con}/X}) = \mathrm{Sub}(X)$:
    $$1_{\mathbf{Con}/X} \;=\; (\mathrm{id}_X: X \to X), \qquad X \Vdash \top_X$$
@@ -1656,6 +1695,7 @@ For any object $X \in \mathrm{Ob}(\mathbf{Con})$ not isomorphic to the global te
 
 ### Proposition 5.9 (Discrimination between Open Lawvere–Tierney Closure Monad $j_U$ and Preorder S4 Interior Comonad $\Box_R$, and Counterexample to S5)
 On the subobject lattice (complete Heyting algebra) $\mathrm{Sub}(W)$ of a context object $W \in \mathrm{Ob}(\mathbf{Con})$, the following two types of modal operators are distinguished as separate structures having mutually dual algebraic characters (monad vs. comonad):
+
 1. **Open Lawvere–Tierney closure monad $j_U$ determined by a subobject $U \in \mathrm{Sub}(W)$ (in particular, a subterminal object $U \rightarrowtail 1$ when $W = 1$)**:
    The implication monad of Definition 5.1(1) for the inclusion monomorphism $i_U: U \rightarrowtail W$ (or $\forall_f f^*(P) = (\exists_f(\top_X) \Rightarrow P)$ for a general morphism $f: X \to W$),
    $$j_U(P) \;:=\; \forall_{i_U}(i_U^*(P)) \;=\; (U \Rightarrow P) \;\in\; \mathrm{Sub}(W) \qquad (P \in \mathrm{Sub}(W))$$
@@ -1695,6 +1735,7 @@ On the subobject lattice (complete Heyting algebra) $\mathrm{Sub}(W)$ of a conte
 
 ### Theorem 5.10 (Non-Emptiness, Double-Negation Density, Absence of Negation Fixed Points, and Non-Booleanness Criterion for $\mathrm{Dec}(\varphi)$)
 In a non-degenerate topos $\mathbf{Con}$ ($0 \not\cong 1$), for any non-empty context object $X \in \mathrm{Ob}(\mathbf{Con})$ ($X \not\cong 0$) and any proposition $\varphi: X \to \Omega$ over $X$ (with corresponding subobject $P := [\![\varphi]\!] \in \mathrm{Sub}(X)$ and excluded-middle subobject $\mathrm{Dec}(\varphi) = P \lor \neg P \in \mathrm{Sub}(X)$), the following four properties hold:
+
 1. **Vanishing of the negation of excluded middle and non-emptiness of $\mathrm{Dec}(\varphi)$ ($\mathrm{Dec}(\varphi) \neq 0_X$)**:
    In the complete Heyting algebra $\mathrm{Sub}(X)$, the negation of excluded middle equals the bottom element $0_X$:
    $$\neg \mathrm{Dec}(\varphi) \;=\; \neg(P \lor \neg P) \;=\; \neg P \land \neg\neg P \;=\; 0_X$$
@@ -1711,6 +1752,7 @@ In a non-degenerate topos $\mathbf{Con}$ ($0 \not\cong 1$), for any non-empty co
    * A necessary and sufficient condition for the slice topos $\mathbf{Con}/X$ not to be a Boolean topos is that there exist a slice object $(p: Y \to X) \in \mathrm{Ob}(\mathbf{Con}/X)$ ($Y \not\cong 0$) and a proposition $\psi: Y \to \Omega$ such that $0_Y < \mathrm{Dec}(\psi) < 1_Y$ (that is, $\mathrm{Dec}(\psi) \neq 1_Y$) in $\mathrm{Sub}(Y)$.
 
 **Proof.**
+
 1. In any Heyting algebra, De Morgan's law $\neg(A \lor B) = \neg A \land \neg B$ holds. Substituting $A = P$ and $B = \neg P$, the law of non-contradiction yields $\neg(P \lor \neg P) = \neg P \land \neg\neg P = 0_X$. If $\mathrm{Dec}(\varphi) = 0_X$, then taking negations on both sides gives $\neg \mathrm{Dec}(\varphi) = \neg 0_X = 1_X$, while simultaneously $\neg \mathrm{Dec}(\varphi) = 0_X$, so $1_X = 0_X$, i.e., $X \cong 0$, contradicting the assumption $X \not\cong 0$. Hence $\mathrm{Dec}(\varphi) \neq 0_X$.
 2. Taking the negation of both sides of $\neg \mathrm{Dec}(\varphi) = 0_X$ from (1) immediately gives $\neg\neg \mathrm{Dec}(\varphi) = \neg 0_X = 1_X$.
 3. If some $P \in \mathrm{Sub}(X)$ satisfied $P = \neg P$, then $P = P \land P = P \land \neg P = 0_X$, and simultaneously $P = \neg P = \neg 0_X = 1_X$, yielding $0_X = 1_X$, i.e., $X \cong 0$, contradicting $X \not\cong 0$.
@@ -1725,6 +1767,7 @@ In a non-degenerate topos $\mathbf{Con}$ ($0 \not\cong 1$), for any non-empty co
 
 ### Proposition 5.11 (Duality of Co-Heyting Negation $\sim$, Boundary $\partial A$, and Decidable Regions in Bi-Heyting Contexts)
 Suppose that the subobject lattice $\mathrm{Sub}(X)$ of a context object $X \in \mathrm{Ob}(\mathbf{Con})$ (or an object $X$ at the presheaf-positing stage $\widehat{\mathcal{C}} = [\mathcal{C}^{\mathrm{op}}, \mathbf{Set}]$ of Chapter 1) forms a complete bi-Heyting algebra. In any presheaf topos $\widehat{\mathcal{C}}$, the subobject lattice $\mathrm{Sub}_{\widehat{\mathcal{C}}}(X)$ of any object $X \in \mathrm{Ob}(\widehat{\mathcal{C}})$ is a complete bi-Heyting algebra without additional site conditions (Lawvere 1991; Reyes–Zolfaghari 1996), and for each $U \in \mathrm{Ob}(\mathcal{C})$ and $x \in X(U)$ the two negations are characterised as follows:
+
 * **Heyting negation (strict exclusion under refinement)**:
   $$x \in (\neg A)(U) \;\Longleftrightarrow\; \forall (f: V \to U),\; X(f)(x) \notin A(V)$$
 * **Co-Heyting negation (downward closure via ascent to higher contexts)**:
@@ -1762,6 +1805,7 @@ In general, in a complete bi-Heyting algebra $\mathrm{Sub}(X)$, for any subobjec
 
 ### Definition 5.12 (Contextual Satisfaction Subobject $[\![\mathbb{T}]\!]_{M_X}$ of a Theory and Contextual Basic Open Neighbourhood $O_{(X, M_X, U)}$)
 For a pair consisting of a context object $X \in \mathrm{Ob}(\mathbf{Con})$ and an interpretation structure $M_X$ over $X$ (a **context–model pair** $(X, M_X)$), the contextual satisfaction subobject of a theory is defined as follows:
+
 * For a finitely presented geometric theory $\mathbb{T} \in \mathrm{Ob}(\mathbf{Th}_{\mathrm{geom}}(\Sigma))$ over a fixed signature $\Sigma$, it is defined as the largest subobject (satisfaction region) $[\![\mathbb{T}]\!]_{M_X} \in \mathrm{Sub}(X)$ on which the conjunction of the axioms of $\mathbb{T}$ is satisfied in the fixed $\Sigma$-interpretation structure $M_X$ in $\mathbf{Con}/X$.
 * For a finitely extended presented arithmetic theory $\mathbb{T} = (\mathrm{HA}, A_{\mathbb{T}}) \in \mathrm{Ob}(\mathbf{Th}_{\mathrm{arith}})$, it is defined via interpretation in an internal $\mathrm{HA}$-model structure $M_X$ in $\mathbf{Con}/X$ (in general including non-standard models, such as the constant sheaf $\Delta(M)$ of a classical non-standard $\mathrm{PA}$-model, or an internal model in the classifying topos or a slice of an arithmetic theory), as $[\![\mathbb{T}]\!]_{M_X} := [\![\bigwedge A_{\mathbb{T}}]\!]_{M_X} \in \mathrm{Sub}(X)$ under the canonical isomorphism $\mathrm{Sub}_{\mathbf{Con}/X}(1_X) \simeq \mathrm{Sub}_{\mathbf{Con}}(X)$ (abbreviated $[\![\mathbb{T}]\!]_X$ when the context–model pair is clear from context; $\mathbb{T}_1 \vdash \mathbb{T}_2 \implies [\![\mathbb{T}_1]\!]_{M_X} \le [\![\mathbb{T}_2]\!]_{M_X}$). (Note: the constant sheaf $N_X := F_X(N)$ obtained from the standard natural numbers object $N \cong \Delta(\mathbb{N})$ of the Grothendieck topos $\mathbf{Con}_{\mathrm{geom}}$ interprets every $\mathbb{N}$-true closed sentence identically as $1_X$, and therefore degenerates to $[\![\mathbb{T}]\!]_{N_X} = 1_X$ for every object of $\mathbf{Th}_{\mathrm{arith}}$. Non-trivial separation and comparison between theories requires adopting context–model pairs $(X, M_X)$ including general non-standard internal $\mathrm{HA}$-models $M_X$.)
 
@@ -1773,6 +1817,7 @@ and call this the **Contextual Basic Open Neighbourhood** determined by the loca
 For a context–model pair $(X, M_X)$ and a family of non-empty subobjects $\mathcal{U}_X \subseteq \mathrm{Sub}(X) \setminus \{0_X\}$, define the **Local Specialisation Preorder** $\le_{(X, M_X)}$ (abbreviated $\le_X$ when clear from context) induced on theory space by the family of open neighbourhoods $\{O_{(X, M_X, U)}\}_{U \in \mathcal{U}_X}$ by
 $$\mathbb{T}_1 \;\le_{(X, M_X)}\; \mathbb{T}_2 \;\stackrel{\mathrm{def}}{\Longleftrightarrow}\; \left( \forall U \in \mathcal{U}_X, \;\; \mathbb{T}_1 \in O_{(X, M_X, U)} \implies \mathbb{T}_2 \in O_{(X, M_X, U)} \right)$$
 Then the following properties hold:
+
 1. **Coincidence with the inclusion order of the subobject lattice**:
    When $\mathcal{U}_X = \mathrm{Sub}(X) \setminus \{0_X\}$, by the Yoneda order lemma, the local specialisation preorder coincides with the inclusion relation of satisfaction regions in the context–model pair $(X, M_X)$:
    $$\mathbb{T}_1 \;\le_{(X, M_X)}\; \mathbb{T}_2 \;\Longleftrightarrow\; [\![\mathbb{T}_1]\!]_{M_X} \;\le\; [\![\mathbb{T}_2]\!]_{M_X} \quad \text{in } \mathrm{Sub}(X)$$
@@ -1833,6 +1878,7 @@ $$\mathcal{K}_X^{\exists} \;\dashv\; F_X \;\dashv\; \mathcal{K}_X^{\forall} \;:\
 That is, for any local concepts $(p: A \to X) \in \mathrm{Ob}(\mathbf{Con}/X)$, $(q: C \to X) \in \mathrm{Ob}(\mathbf{Con}/X)$ and any global concept $B \in \mathrm{Ob}(\mathbf{Con})$, the following two natural bijections hold simultaneously:
 $$\mathrm{Hom}_{\mathbf{Con}}\left( \mathcal{K}_X^{\exists}(p), \, B \right) \;\cong\; \mathrm{Hom}_{\mathbf{Con}/X}\left( p, \, F_X(B) \right), \qquad \mathrm{Hom}_{\mathbf{Con}/X}\left( F_X(B), \, q \right) \;\cong\; \mathrm{Hom}_{\mathbf{Con}}\left( B, \, \mathcal{K}_X^{\forall}(q) \right)$$
 Furthermore, the following limit and colimit preservation properties hold for each functor:
+
 1. **Complete continuity and cocontinuity of the contextualisation functor $F_X$**: Since $F_X$ has both a left adjoint $\mathcal{K}_X^{\exists}$ and a right adjoint $\mathcal{K}_X^{\forall}$, it **preserves all small limits and all small colimits** (in particular, it preserves the terminal object $F_X(1_{\mathbf{Con}}) = (\mathrm{id}_X: X \to X) = 1_{\mathbf{Con}/X}$ and the initial object $F_X(0_{\mathbf{Con}}) = (0 \to X) = 0_{\mathbf{Con}/X}$).
 2. **Cocontinuity and preservation of connected limits by the extensional critique functor $\mathcal{K}_X^{\exists}$**: Since $\mathcal{K}_X^{\exists}$ is a left adjoint, it **preserves all small colimits**, and as a slice forgetful functor it **preserves all non-empty connected small limits (such as pullbacks and equalizers)**, whereas it **does not in general preserve the terminal object**, which is the empty limit.
 3. **Continuity of the intensional necessitation functor $\mathcal{K}_X^{\forall}$**: Since $\mathcal{K}_X^{\forall}$ is a right adjoint, it **preserves all small limits (in particular, the terminal object $\mathcal{K}_X^{\forall}(1_{\mathbf{Con}/X}) \cong 1_{\mathbf{Con}}$)**, whereas it does not in general preserve colimits.
@@ -2130,11 +2176,13 @@ Under the Foundational Axiom (Axiom 0.1), for any universe level $i \in \mathbb{
 
 ### Proposition 7.2 (Concept-Theoretic Difference, Non-Degenerate Existence, and Horizontal Closure of the Essence of Individual Concepts)
 At any level $i \in \mathbb{N}$, the following hold:
+
 1. **Difference between the Concept of Concept and Conceptuality**: The forgetful morphism given by the first projection $\mathrm{pr}_1 : \mathbf{EssCon}_i \to \mathbf{C}_i$ is not an equivalence in general.
 2. **Non-Degenerate Existence ($\mathbf{EssCon}_i \not\simeq \mathbf{0}$)**: $\mathbf{EssCon}_i$ is non-empty and possesses at least one global element.
 3. **Horizontal Closure of the Essence of Individual Concepts**: For any individual concept $X : \mathcal{U}_i$, its extensional essence $\Omega^{\Omega^X}$ and any substructure type $\Sigma_{x : X} P(x)$ ($P : X \to \mathcal{U}_i$) remain at the same level $\mathcal{U}_i$ by the closure properties of the small universe $\mathcal{U}_i$. A level shift $\mathcal{U}_i \to \mathcal{U}_{i+1}$ is required only when objectifying the universe totality $\mathcal{U}_i$ itself.
 
 **Proof**:
+
 1. For the object $X := \mathbf{1} + \mathbf{1} : \mathcal{U}_i$ constructed in (2) below, take the two non-trivial discriminating predicates $\Phi_1(Y) := \|Y \simeq (\mathbf{1} + \mathbf{1})\|_{-1}$ and $\Phi_2(Y) := \neg\|Y \simeq \mathbf{0}\|_{-1}$. By non-degeneracy $\mathbf{0} \not\simeq \mathbf{1}$, we have $\Phi_1(X) = \Phi_2(X) = \top$ and $\Phi_1(\mathbf{0}) = \Phi_2(\mathbf{0}) = \bot$, so both satisfy (St3); moreover, $\Phi_1(\mathbf{1}) = \bot \neq \top = \Phi_2(\mathbf{1})$ implies $\Phi_1 \neq \Phi_2$. Consequently, the pairs $\langle X, (y_X, z_X, r, \Phi_1) \rangle$ and $\langle X, (y_X, z_X, r, \Phi_2) \rangle$ both map to $X$ under $\mathrm{pr}_1$ yet are non-equivalent in $\mathbf{EssCon}_i$. Hence $\mathrm{pr}_1$ is not an equivalence.
 2. Set $X := \mathbf{1} + \mathbf{1} : \mathcal{U}_i$ and $Z := X + \mathbf{1} = (\mathbf{1} + \mathbf{1}) + \mathbf{1} : \mathcal{U}_i$, and consider the left coproduct inclusion $g := \mathrm{inl} : X \to Z$. By the non-degeneracy of $\mathbf{Con}_\infty$ ($\mathbf{0} \not\simeq \mathbf{1}$) and the disjointness of coproducts, the homotopy fibre of $g$ over $\mathrm{inr}(\ast) : Z$ is equivalent to $\mathbf{0}$; hence if $g$ were an equivalence, we would obtain $\mathbf{0} \simeq \mathbf{1}$, a contradiction (so $\neg\mathrm{isEquiv}(g)$). Moreover, if $g$ were a constant morphism, then for some $c : Z$ we would have $g(\mathrm{inl}_X(\ast)) =_Z c =_Z g(\mathrm{inr}_X(\ast))$; since the coproduct inclusion $g = \mathrm{inl}$ is an embedding (monomorphism), this yields $\mathrm{inl}_X(\ast) =_X \mathrm{inr}_X(\ast)$, contradicting the disjointness of $\mathbf{1} + \mathbf{1}$ ($\mathbf{0} \not\simeq \mathbf{1}$) (so $\neg\mathrm{isConst}(g)$). Therefore $g : X \to Z$ satisfies $\mathrm{NonTriv}(g)$ and provides a witness for (St2). Furthermore, the discriminating predicate $\Phi_1(Y) := \|Y \simeq (\mathbf{1} + \mathbf{1})\|_{-1} : \Omega$ satisfies $\Phi_1(\mathbf{1} + \mathbf{1}) = \top$, and assuming $\mathbf{0} \simeq \mathbf{1} + \mathbf{1}$ yields a morphism $\mathbf{1} \to \mathbf{0}$, contradicting non-degeneracy, so $\Phi_1(\mathbf{0}) = \bot$. Thus $\Phi_1$ is non-trivial and satisfies (St3). Hence $\langle \mathbf{1} + \mathbf{1}, (y_X, z_X, |g|, \Phi_1) \rangle : \mathbf{EssCon}_i$ exists, and $\mathbf{EssCon}_i \not\simeq \mathbf{0}$.
 3. By the Foundational Axiom (Axiom 0.1), each universe $\mathcal{U}_i$ is closed under $\Sigma$-types, $\Pi$-types (in particular, exponential types), and contains the proposition classifier $\Omega : \mathcal{U}_0 \hookrightarrow \mathcal{U}_i$. Therefore, for $X : \mathcal{U}_i$, we have $\Omega^X : \mathcal{U}_i$, $\Omega^{\Omega^X} : \mathcal{U}_i$, and $\Sigma_{x:X} P(x) : \mathcal{U}_i$. $\square$
@@ -2160,6 +2208,7 @@ For each element $(A \xrightarrow{p} X) : \mathbf{Ctx}_i$, we call $\mathrm{dom}
 
 ### Definition 7.4 (Critique Predicate $\mathrm{IsCrit}_i(F)$ and the Concept of Critique $k_i$)
 For a map $F : [\mathbf{Ctx}_i, \mathbf{Ctx}_i]$, we specify the following three conditions (types):
+
 1. **(Cr1) Preservation of the Underlying Object**:
    $$\mathrm{(Cr1)}(F) \;:=\; \prod_{(A \xrightarrow{p} X) : \mathbf{Ctx}_i} \bigl(\mathrm{dom}(F(p)) \simeq A\bigr).$$
 2. **(Cr2) Factorisation via Base Change**:
@@ -2182,10 +2231,12 @@ At any level $i \in \mathbb{N}$, the concept of critique $k_i$ possesses at leas
 
 **Proof**:
 Define the following two maps $\mathcal{K}_i^\exists, \mathcal{K}_i^+ : [\mathbf{Ctx}_i, \mathbf{Ctx}_i]$:
+
 * **Complete Decontextualisation Map**: $\mathcal{K}_i^\exists(A \xrightarrow{p} X) := (A \xrightarrow{!_A} \mathbf{1})$ (for each $X$, $X' = \mathbf{1},\; u_X = !_X : X \to \mathbf{1}$).
 * **Coproduct-Extension Critique Map**: $\mathcal{K}_i^+(A \xrightarrow{p} X) := (A \xrightarrow{\mathrm{inl}_X \circ p} X + \mathbf{1})$ (for each $X$, $X' = X + \mathbf{1},\; u_X = \mathrm{inl}_X : X \to X + \mathbf{1}$).
 
 By construction, both satisfy (Cr1) and (Cr2). For (Cr3), taking $X := \mathbf{1} + \mathbf{1} : \mathcal{U}_i$ (which satisfies $X \not\simeq \mathbf{1}$ by non-degeneracy and disjointness of coproducts):
+
 * $\mathcal{K}_i^\exists(\mathbf{1}_{/X}) = (X \xrightarrow{!_X} \mathbf{1})$ has underlying object $X \not\simeq \mathbf{1}$ and is therefore non-equivalent to $\mathbf{1}_{/\mathbf{1}} = (\mathbf{1} \xrightarrow{\mathrm{id}_{\mathbf{1}}} \mathbf{1})$.
 * $\mathcal{K}_i^+(\mathbf{1}_{/X}) = (X \xrightarrow{\mathrm{inl}_X} X + \mathbf{1})$ is non-equivalent to $\mathbf{1}_{/(X + \mathbf{1})}$, because by disjointness of coproducts the fibre over $\mathrm{inr}_X$ is $\mathbf{0}$ and hence $\mathrm{inl}_X$ is not an equivalence.
 
@@ -2193,16 +2244,19 @@ Therefore $\mathrm{IsCrit}_i(\mathcal{K}_i^\exists)$ and $\mathrm{IsCrit}_i(\mat
 
 ### Definition 7.6 (Level-Coherent Family of Critique Operators $\mathbf{K}$)
 Let $\tilde{j}_i : \mathbf{Ctx}_i \hookrightarrow \mathbf{Ctx}_{i+1}$ denote the canonical embedding induced by the cumulative embedding $j_i : \mathcal{U}_i \rightarrowtail \mathcal{U}_{i+1}$. A family of maps $\mathbf{K} = \{\mathcal{K}_i : \mathbf{Ctx}_i \to \mathbf{Ctx}_i\}_{i \in \mathbb{N}}$ is called a **level-coherent family of critique operators** if for all $i \in \mathbb{N}$ it satisfies:
+
 * **(Coh1)** $\mathrm{IsCrit}_i(\mathcal{K}_i)$ holds (i.e., $\ulcorner \mathcal{K}_i \urcorner : k_i$).
 * **(Coh2)** $\mathcal{K}_{i+1} \circ \tilde{j}_i \simeq \tilde{j}_i \circ \mathcal{K}_i : \mathbf{Ctx}_i \to \mathbf{Ctx}_{i+1}$.
 
 ### Theorem 7.7 (Non-Trivial Validity of Level-Coherent Self-Critique)
+
 1. Both the complete decontextualisation family $\mathbf{K}^\exists = \{\mathcal{K}_i^\exists\}_{i \in \mathbb{N}}$ and the coproduct-extension critique family $\mathbf{K}^+ = \{\mathcal{K}_i^+\}_{i \in \mathbb{N}}$ form level-coherent families of critique operators.
 2. For any $i \in \mathbb{N}$, applying $\mathcal{K}_{i+1}^\exists$ to the local terminal object $\mathbf{1}_{/k_i} := (k_i \xrightarrow{\mathrm{id}_{k_i}} k_i) : \mathbf{Ctx}_{i+1}$ associated with the concept of critique $k_i : \mathcal{U}_{i+1}$ yields
    $$\mathcal{K}_{i+1}^\exists(\mathbf{1}_{/k_i}) \;=\; (k_i \xrightarrow{\,!_{k_i}\,} \mathbf{1}) \;\neq_{\mathbf{Ctx}_{i+1}}\; \mathbf{1}_{/\mathbf{1}},$$
    while preserving $\mathrm{dom}\!\left(\mathcal{K}_{i+1}^\exists(\mathbf{1}_{/k_i})\right) \simeq k_i$.
 
 **Proof**:
+
 1. By the Foundational Axiom (Axiom 0.1), the cumulative embedding $j_i : \mathcal{U}_i \rightarrowtail \mathcal{U}_{i+1}$ preserves the terminal object $\mathbf{1}$ and finite coproducts $+$. Hence for any $(A \xrightarrow{p} X) : \mathbf{Ctx}_i$, we have $\mathcal{K}_{i+1}^\exists(\tilde{j}_i(p)) \simeq (j_i(A) \xrightarrow{!} \mathbf{1}) \simeq \tilde{j}_i(\mathcal{K}_i^\exists(p))$ and $\mathcal{K}_{i+1}^+(\tilde{j}_i(p)) \simeq (j_i(A) \xrightarrow{\mathrm{inl} \circ j_i(p)} j_i(X) + \mathbf{1}) \simeq \tilde{j}_i(\mathcal{K}_i^+(p))$, so (Coh2) holds. (Coh1) follows from Theorem 7.5.
 2. By Theorem 7.5, $k_i \not\simeq \mathbf{1}$, so the underlying object $k_i$ of $(k_i \xrightarrow{!_{k_i}} \mathbf{1})$ is not equivalent to the underlying object $\mathbf{1}$ of $\mathbf{1}_{/\mathbf{1}}$. Moreover, $\mathrm{dom}(\mathcal{K}_{i+1}^\exists(\mathbf{1}_{/k_i})) \simeq k_i$ holds by (Cr1). $\square$
 
@@ -2220,12 +2274,14 @@ Let $\tilde{j}_i : \mathbf{Ctx}_i \hookrightarrow \mathbf{Ctx}_{i+1}$ denote the
 
 ### Definition 7.8 (Non-Trivial Predicative Determination and Functorial Action)
 For any level $i \in \mathbb{N}$, we define the following:
+
 1. **Predicative Determination**: A pair $(A, \Phi_A)$ consisting of an object $A : \mathcal{U}_i$ and a predicate $\Phi_A : \mathcal{U}_i \to \Omega$ that satisfies **discriminating non-triviality**:
    $$\neg\bigl(\forall X : \mathcal{U}_i.\; \Phi_A(X) = \top\bigr) \;\land\; \neg\bigl(\forall X : \mathcal{U}_i.\; \Phi_A(X) = \bot\bigr).$$
 2. **Functorial Action**: A pair $(A, \Psi_A)$ consisting of an object $A : \mathcal{U}_i$ and a $\mathcal{U}_i$-smallness-preserving $(\infty, 1)$-endofunctor $\Psi_A : \mathcal{U}_i \to \mathcal{U}_i$ (an internal endofunctor acting functorially not merely on types, but also on morphisms and higher homotopies) that satisfies **transformational non-triviality**:
    $$\neg\bigl(\forall X : \mathcal{U}_i.\; \Psi_A(X) \simeq X\bigr).$$
 
 ### Definition 7.9 (Formal Closure Conditions: Predicative Self-Satisfaction and Functorial Fixed-Point Equivalence)
+
 1. **Predicative Self-Satisfaction**:
    A non-trivial predicative determination $(A, \Phi_A)$ satisfies self-application $\Phi_A(A) = \top$ (i.e., $A$ itself appears as an element $\langle A, p_A \rangle$ of the extension $E(\Phi_A) := \Sigma_{X : \mathcal{U}_i} \Phi_A(X) : \mathcal{U}_{i+1}$).
 2. **Functorial Fixed-Point Equivalence**:
@@ -2235,6 +2291,7 @@ For any level $i \in \mathbb{N}$, we define the following:
 
 ### Proposition 7.10 (Non-Trivial Existence and Mutual Relation of Objects Satisfying the Formal Closure Conditions)
 In the univalent universe $\mathcal{U}_i$, non-trivial objects satisfying predicative self-satisfaction and functorial fixed-point equivalence exist (below, as a witness of a non-trivial $1$-type $B : \mathcal{U}_i$, for $i \ge 1$ we take $\mathrm{B}\mathbb{Z}_2 := \Sigma_{X : \mathcal{U}_0} \|X \simeq (\mathbf{1} + \mathbf{1})\|_{-1} : \mathcal{U}_1 \hookrightarrow \mathcal{U}_i$, which is obtained directly from univalence, and for $i = 0$, under the closure of $\mathcal{U}_0$ under finite homotopy pushouts [such as the standard model of Chapter 10, Proposition 10.6], we take the circle $S^1 := \mathbf{1} \sqcup_{\mathbf{1}+\mathbf{1}}^{\mathbb{L}} \mathbf{1} : \mathcal{U}_0$ [which satisfies $\pi_1^{\mathrm{int}}(S^1, b) \cong \Delta_0(\mathbb{Z}) \not\cong \mathbf{1}$ by Chapter 3, Proposition 3.3]):
+
 1. **Instance of Predicative Self-Satisfaction**: In a universe $\mathcal{U}_i$ containing the non-trivial $1$-type $B : \mathcal{U}_i$ above ($\mathrm{isSet}(B) = \bot$), the $0$-type object $A := \Omega : \mathcal{U}_0 \hookrightarrow \mathcal{U}_i$ from Axiom 0.1 and the discriminating predicate $\Phi_\Omega(X) := \mathrm{isSet}(X) : \mathcal{U}_i \to \Omega$ satisfy $\Phi_\Omega(\Omega) = \top$ and $\Phi_\Omega(B) = \bot$, and therefore satisfy non-trivial predicative self-satisfaction.
 2. **Instances of Functorial Fixed-Point Equivalence**:
    * The $0$-truncation reflective functor $\Psi(X) := \tau_{\le 0}(X) : \mathcal{U}_i \to \mathcal{U}_i$ satisfies transformational non-triviality since $\Psi(B) \simeq \mathbf{1} \not\simeq B$ for the non-trivial $1$-type $B : \mathcal{U}_i$ above; on the other hand, for any $0$-type object $A : \mathcal{U}_i$ (e.g., $A = \Omega$ or $A = \mathbf{1} + \mathbf{1}$), the inverse $p_A := \eta_A^{-1} : \tau_{\le 0}(A) \xrightarrow{\sim} A$ of the reflection unit $\eta_A : A \xrightarrow{\sim} \tau_{\le 0}(A)$ satisfies the monad algebra laws, so $(A, \tau_{\le 0}, p_A)$ satisfies non-trivial functorial fixed-point equivalence.
@@ -2243,6 +2300,7 @@ In the univalent universe $\mathcal{U}_i$, non-trivial objects satisfying predic
 
 ### Proposition 7.11 (Mutual Determination with the Concept of Concept $\mathbf{C}_i$ by Formally Closed Objects)
 Via the cumulative embedding $j_i : \mathcal{U}_i \rightarrowtail \mathcal{U}_{i+1}$, an object $A : \mathcal{U}_i$ at level $i$ satisfying the formal closure conditions of Definition 7.9 is placed at the same level as the concept of concept $\mathbf{C}_i := \mathcal{U}_i : \mathcal{U}_{i+1}$ in the $(i+1)$-th universe and enters into the following bidirectional relation:
+
 1. **Subsumption into the Totality**: Via the structural morphism $a : \mathbf{1} \to \mathbf{C}_i$, the object $A$ itself is subsumed as an element of $\mathbf{C}_i$.
 2. **Action and Determination upon the Totality**: The discriminating predicate $\Phi_A : \mathbf{C}_i \to \Omega$ of a predicative determination $(A, \Phi_A)$ directly classifies $\mathbf{C}_i$ itself; and when a functorial action is given as a universe-polymorphic family of functors $\{\Psi_{A, k} : \mathcal{U}_k \to \mathcal{U}_k\}_{k \in \mathbb{N}}$ (such as $\tau_{\le 0}$ or $L_j$), the application of the higher component $\Psi_{A,\,i+1}(\mathbf{C}_i)$ yields a determining action upon $\mathbf{C}_i$ itself. $\square$
 
@@ -2291,6 +2349,7 @@ Under the Foundational Axiom (Axiom 0.1), for any level $i \in \mathbb{N}$, we d
    An object $A : \mathcal{U}_i$ possesses a functorial fixed-point equivalence $p_A : \Psi_{A, i}(A) \xrightarrow{\sim} A$ (Definition 7.9(2)) with respect to a universe-polymorphic family of endofunctors $\{\Psi_{A, m} : \mathcal{U}_m \to \mathcal{U}_m\}_{m \in \mathbb{N}}$ acting transformationally non-trivially at every level $m \in \mathbb{N}$ (such as a reflective modality equipped with structural morphisms $X \to \Psi_{A, m}(X)$ for each $X : \mathcal{U}_m$), acting globally as $\Psi_{A, i+1}$ upon all objects including $\mathbf{C}_i : \mathcal{U}_{i+1}$ and $k_i : \mathcal{U}_{i+1}$.
 
 Based on these conditions, according to the stability of the grounding morphism $j : G \to \mathrm{Valid}(A)$ (structure of justification) and the scope of determination, we classify conceptual objects into the following **four types**:
+
 * **Type 1 (Non-Self-Determining Concepts / Empirical and Conditional Justification)**: An object $(A \xrightarrow{p} X) : \mathbf{Ctx}_i$ over a non-trivial external context $X \not\simeq \mathbf{1}$ that possesses neither intraslice non-negatability nor a critique-absorption morphism $\kappa_A$, remaining open to both object-level negation $\neg_X$ and presupposition dismantling $\mathcal{K}_X^\exists$.
 * **Type 2 (Critique-Determining Concepts / Immunising Justification)**: An object whose discriminatingly non-trivial predicative determination $(A, \Phi_A)$ retains object-level negatability ($E(\Phi_{\neg A}) \not\simeq \mathbf{0}$) while possessing an absorption predicate $\widetilde{\Phi}_A : [\mathbf{Ctx}_i, \mathbf{Ctx}_i] \to \Omega$ on the action space and a monomorphic level-$i$ critique-absorption morphism $\kappa_A : k_i \rightarrowtail E_{\mathrm{act}}(\widetilde{\Phi}_A)$, without possessing global determinationality.
 * **Type 3 (Domain-Restricted Self-Determining Concepts / Axiomatic and Domain-Closed Justification)**: An object closed within the slice $(\mathbf{Con}_\infty)_{/X_A}$ over a non-trivial presupposition base $X_A \not\simeq \mathbf{1}$ and satisfying intraslice non-negatability, without possessing a critique-absorption morphism $\kappa_A$ or global determinationality.
@@ -2298,15 +2357,18 @@ Based on these conditions, according to the stability of the grounding morphism 
 
 ### Proposition 7.14 (Level-$i$ Critique-Absorption of Type 2 [Critique-Determining Concepts] and Exclusion from $\mathrm{IsCrit}_i$)
 For any Type 2 object $(A, \Phi_A, \widetilde{\Phi}_A, \kappa_A)$, the following hold:
+
 1. **Faithful Recapture of Level-$i$ Critique**: Any level-$i$ critical operation $F : k_i$ is mapped injectively by the monomorphism $\kappa_A$ to $\kappa_A(F) = \langle G_F, q_F \rangle : E_{\mathrm{act}}(\widetilde{\Phi}_A)$, with $\widetilde{\Phi}_A(G_F) = \top$. That is, the entire level-$i$ critique space $k_i$ is absorbed, without degenerating into a constant map, into the contextualised object $(k_i \xrightarrow{\kappa_A} E_{\mathrm{act}}(\widetilde{\Phi}_A)) : \mathbf{Ctx}_{i+1}$ over $E_{\mathrm{act}}(\widetilde{\Phi}_A)$.
 2. **Exclusion of Constant Absorption Maps from $\mathrm{IsCrit}_i$**: For a non-trivial fixed context $X_A : \mathcal{U}_i$ ($X_A \not\simeq \mathbf{1}$), the constant absorption map $F_{X_A} : [\mathbf{Ctx}_i, \mathbf{Ctx}_i],\; F_{X_A}(B \xrightarrow{p} X) := \mathbf{1}_{/X_A} = (X_A \xrightarrow{\mathrm{id}_{X_A}} X_A)$ that forcibly recaptures every contextualised object $(B \xrightarrow{p} X) : \mathbf{Ctx}_i$ into the local terminal object of $X_A$ violates all three conditions (Cr1), (Cr2), and (Cr3) of Definition 7.4, so $\neg\mathrm{IsCrit}_i(F_{X_A})$ holds (and thus $F_{X_A}$ does not belong to the concept of critique $k_i$).
 
 **Proof**:
+
 1. By Definition 7.13(3), we are given a monomorphism $\kappa_A : k_i \rightarrowtail \Sigma_{G : [\mathbf{Ctx}_i, \mathbf{Ctx}_i]}\widetilde{\Phi}_A(G)$, so for any $F : k_i$, $\mathrm{pr}_2(\kappa_A(F)) : \widetilde{\Phi}_A(\mathrm{pr}_1(\kappa_A(F)))$ holds, and the pair $(k_i \xrightarrow{\kappa_A} E_{\mathrm{act}}(\widetilde{\Phi}_A))$ forms an element of $\mathbf{Ctx}_{i+1}$.
 2. Since $X_A \not\simeq \mathbf{1}$, for $(\mathbf{1} \xrightarrow{\mathrm{id}_{\mathbf{1}}} \mathbf{1}) : \mathbf{Ctx}_i$ we have $\mathrm{dom}(F_{X_A}(\mathbf{1}_{/\mathbf{1}})) = X_A \not\simeq \mathbf{1}$, violating (Cr1) and (Cr2). Furthermore, for every $X : \mathcal{U}_i$, $F_{X_A}(\mathbf{1}_{/X}) = \mathbf{1}_{/X_A} = \mathbf{1}_{/\mathrm{ctx}(F_{X_A}(\mathbf{1}_{/X}))}$ holds, so there is no context $X \not\simeq \mathbf{1}$ whose local terminal object fails to be preserved, violating (Cr3) as well. Hence $\neg\mathrm{IsCrit}_i(F_{X_A})$. $\square$
 
 ### Proposition 7.15 (Three-Stage Meta-Critical Procedure for Type 2: Exposure of Closed Circuits and De-Absolutisation via Level Ascent)
 For any Type 2 object $(A, \Phi_A, \widetilde{\Phi}_A, \kappa_A)$ (with discriminatingly non-trivial $\Phi_A : \mathcal{U}_i \to \Omega$, a witness $\langle B, r_B \rangle : E(\Phi_{\neg A})$ of the negative extension, and a monomorphic critique-absorption morphism $\kappa_A : k_i \rightarrowtail E_{\mathrm{act}}(\widetilde{\Phi}_A)$), the following three stages hold:
+
 1. **Reflexive Membership Bifurcation**: For the evaluation $\Phi_A(A) : \Omega$ at $A$ itself, $\neg\neg(\Phi_A(A) \lor \neg\Phi_A(A))$ holds in the intuitionistic internal logic. If $\Phi_A(A) = \top$, then $A$ itself is subsumed into the extension $E(\Phi_A)$; if $\neg\Phi_A(A)$, then $A \in E(\Phi_{\neg A})$, exposing the boundary condition that treats $A$ as an exception.
 2. **Consistency Constraint from the Negative Extension**: Because the witness $\langle B, r_B \rangle : E(\Phi_{\neg A})$ ($\neg\Phi_A(B)$) exists, extending the absorption condition to $B$ by imposing $\Phi_A(B) = \top$ derives $\bot$, and imposing $\Phi_A(Y) = \top$ for all $Y : \mathcal{U}_i$ contradicts the discriminating non-triviality of Definition 7.8(1). Therefore $E(\Phi_{\neg A})$ cannot be recaptured inside $E(\Phi_A)$.
 3. **De-Absolutisation via Universe-Level Ascent**: Applying the level-$(i+1)$ complete decontextualisation map $\mathcal{K}_{i+1}^\exists : [\mathbf{Ctx}_{i+1}, \mathbf{Ctx}_{i+1}]$ (Theorem 7.7) to the level-$(i+1)$ contextualised objects $(k_i \xrightarrow{\kappa_A} E_{\mathrm{act}}(\widetilde{\Phi}_A)) : \mathbf{Ctx}_{i+1}$ and $\mathbf{1}_{/E_{\mathrm{act}}(\widetilde{\Phi}_A)} : \mathbf{Ctx}_{i+1}$ determined by the critique-absorption morphism $\kappa_A : k_i \rightarrowtail E_{\mathrm{act}}(\widetilde{\Phi}_A)$ yields
@@ -2318,6 +2380,7 @@ For any Type 2 object $(A, \Phi_A, \widetilde{\Phi}_A, \kappa_A)$ (with discrimi
 
 ### Proposition 7.16 (Presupposition Dismantling and Reduction to Hypothetical Necessity for Type 3 [Domain-Restricted Self-Determining Concepts])
 For any Type 3 object $\pi_A : \widetilde{A} \to X_A$ (an object satisfying intraslice non-negatability in the slice $(\mathbf{Con}_\infty)_{/X_A}$ over a non-trivial presupposition base $X_A : \mathcal{U}_i$, $X_A \not\simeq \mathbf{1}$), the following hold:
+
 1. **De-Absolutisation by the Presupposition-Dismantling Functor**: Applying the extensional critique functor $\mathcal{K}_{X_A}^\exists := \Sigma_{!_{X_A}} : (\mathbf{Con}_\infty)_{/X_A} \to \mathbf{Con}_\infty$ yields
    $$\mathcal{K}_{X_A}^\exists(\mathbf{1}_{/X_A}) \;\simeq\; X_A \;\not\simeq\; \mathbf{1}, \qquad \mathcal{K}_{X_A}^\exists(\pi_A) \;\simeq\; \Sigma_{x : X_A}\widetilde{A}(x),$$
    relativising the context-independence (global terminality) of the local terminal object $\mathbf{1}_{/X_A}$ of the slice $(\mathbf{Con}_\infty)_{/X_A}$.
@@ -2371,6 +2434,7 @@ A diagram $\mathcal{A} : I \to \mathcal{U}_i$ ($\alpha \mapsto A_\alpha$, mappin
 Let $\mathcal{A} : I \to \mathcal{U}_i$ be a self-determining diagram (i.e., equipped with a lift $\widetilde{\mathcal{A}} \in \mathrm{Fun}(I, \mathrm{Alg}_\Psi(\mathcal{U}_i))$; automatically coherent for reflective modalities such as $L_j$ and $\tau_{\le 0}$) with respect to a non-trivial $\mathcal{U}_i$-smallness-preserving $(\infty, 1)$-endofunctor $\Psi : \mathcal{U}_i \to \mathcal{U}_i$ that preserves finite limits (or $\kappa_i^{\mathrm{univ}}$-small limits) (for example, a left-exact modality $L_j$ from Proposition 7.10(2); note that for $\Psi = \tau_{\le 0}$, this is restricted to discrete diagrams, i.e., finite products). Then, by the limit closure of $\mathcal{U}_i$, the homotopy limit
 $$k_{\mathrm{lim}} \;:=\; \varprojlim_{\alpha \in I} A_\alpha \;:\; \mathcal{U}_i$$
 and the family of canonical projections $\pi_\alpha : k_{\mathrm{lim}} \to A_\alpha$ ($\alpha \in I$) exist inside $\mathcal{U}_i$, and the following hold:
+
 1. By the composite of the limit-preservation equivalence $\theta : \Psi(k_{\mathrm{lim}}) \xrightarrow{\sim} \varprojlim_{\alpha \in I} \Psi(A_\alpha)$ of $\Psi$ with the limit of the natural equivalence $\{p_\alpha\}_{\alpha \in I}$,
    $$p_{\mathrm{lim}} \;:=\; \left(\varprojlim_{\alpha \in I} p_\alpha\right) \circ \theta \;:\; \Psi(k_{\mathrm{lim}}) \xrightarrow{\;\sim\;} k_{\mathrm{lim}},$$
    the triple $(k_{\mathrm{lim}}, \Psi, p_{\mathrm{lim}})$ itself satisfies functorial fixed-point equivalence (Definition 7.9(2)).
@@ -2381,6 +2445,7 @@ Since $\mathcal{U}_i$ is closed under small limits, $k_{\mathrm{lim}} : \mathcal
 
 ### Theorem 7.20 (Ternary Relation among the Concept of Concept $\mathbf{C}_i$, the Concept of Critique $k_i$, and the Limit Core $k_{\mathrm{lim}}$)
 For any level $i \in \mathbb{N}$ and any self-determining diagram $\mathcal{A} : I \to \mathcal{U}_i$ as in Theorem 7.19, the following relations hold among the concept of concept $\mathbf{C}_i : \mathcal{U}_{i+1}$, the concept of critique $k_i : \mathcal{U}_{i+1}$, and the limit object $k_{\mathrm{lim}} : \mathcal{U}_i$:
+
 1. **Non-Self-Exponentiality**: By Lemma 7.17, $\mathbf{C}_i \not\simeq [\mathbf{C}_i, \mathbf{C}_i]$.
 2. **Evaluation Action of the Concept of Critique $k_i$ on $k_{\mathrm{lim}}$**: $k_i : \mathcal{U}_{i+1}$ and $k_{\mathrm{lim}} : \mathcal{U}_i$ belong to different type constructions (an action space versus a limit object) and are not unconditionally equivalent. Under the evaluation action $\mathrm{act}_i : k_i \times \mathbf{Ctx}_i \to \mathbf{Ctx}_i$, we have $\mathcal{K}_i^\exists(\mathbf{1}_{/k_{\mathrm{lim}}}) = (k_{\mathrm{lim}} \xrightarrow{!} \mathbf{1})$, so as long as $k_{\mathrm{lim}} \not\simeq \mathbf{1}$, the local terminality of $k_{\mathrm{lim}}$ is also de-absolutised.
 3. **Relative and Global Critique Operations Induced by Canonical Projections of a Non-Degenerate Self-Determining Diagram**: When the diagram $\mathcal{A}$ satisfies **preservation of individuality (non-degeneracy)**—that is, $k_{\mathrm{lim}} \not\simeq A_\alpha$ for at least one vertex $\alpha \in I$—the following hold for the canonical projection $\pi_\alpha : k_{\mathrm{lim}} \to A_\alpha$:
@@ -2431,6 +2496,7 @@ Under the Foundational Axiom of Chapter 0 (Axiom 0.1) and the Pro-theory categor
 
 ### Proposition 7.23 (Distinction between Intra-Universe Existence of Internal Self-Determination [T3] and Boundary Unreachability of External Limit Truth [T4])
 Among the four levels of truth in Definition 7.22, the following structural contrast holds in particular between T3 and T4:
+
 1. **Intra-Universe Existence of T3**: Formally closed and self-determining objects $(A, \Phi_A / \Psi_A)$, the limit core $k_{\mathrm{lim}} : \mathcal{U}_i$, and the concept of critique $k_i : \mathcal{U}_{i+1}$ exist as objects and global elements internal to the universes under the Foundational Axiom ($\mathbf{Con}_\infty$ and $\{\mathcal{U}_i\}$) (Theorem 7.5, Proposition 7.10, Theorem 7.19).
 2. **Externality and Unreachability of T4 from the Category of Finitely Presented Theories**: By contrast, $\mathrm{Verity} = \mathbb{T}_\infty$ of type T4 does not exist inside the small category $\mathbf{Th}_{\mathrm{arith}}$ of finitely presented arithmetic theories; by Chapter 9, Theorem 9.12, it belongs to the complement class of the essential image (the limit boundary) of the constant Pro-embedding $i_{\mathrm{Th}} : \mathbf{Th}_{\mathrm{arith}} \hookrightarrow \mathbf{Th}_\infty$:
    $$\mathrm{Verity} \;\in\; \partial\mathbf{Th} \;=\; \mathrm{Ob}(\mathbf{Th}_\infty) \setminus \mathrm{EssIm}(i_{\mathrm{Th}})$$
@@ -2642,6 +2708,7 @@ $$\partial_{\mathrm{Pro}}\mathcal{S}_0 \;:=\; \mathrm{Ob}\big(\mathbf{Pro}_{\mat
 (Note: The boundary at infinity $\partial\mathbf{Th} = \partial_{\mathrm{Pro}}\mathbf{Th}_{\mathrm{arith}}$ of the category of arithmetic theories in Chapter 0, Definition 0.9 and Chapter 9, Definition 9.8 is a special case of this general definition.)
 
 For a concept $c \in \mathrm{Ob}(\mathbb{T})$ of a theory $\mathbb{T}$, we distinguish two modes of realisation:
+
 1. **Internal Realisation**: The mode in which, under an interpretation $M: \mathbb{T} \to \mathcal{S}_0$, the concept is determined as $C := M(c) \in \mathrm{Ob}(\mathcal{S}_0)$ and the Yoneda embedding $y_{\mathcal{S}_0}(C) = \mathrm{Hom}_{\mathcal{S}_0}(-, C)$ forms a representable functor.
 2. **Boundary Realisation (Limit Concept)**: The mode in which, under an extended interpretation $\widehat{M}: \mathbb{T} \to \widehat{\mathcal{S}}_0$ into $\widehat{\mathcal{S}}_0 \in \{\mathbf{Pro}_{\mathbb{V}_\kappa}(\mathcal{S}_0), \mathbf{Ind}_{\mathbb{V}_\kappa}(\mathcal{S}_0)\}$, the image $\hat{C} := \widehat{M}(c)$ belongs to the boundary class $\partial\mathcal{S}_0$ ($\partial_{\mathrm{Pro}}\mathcal{S}_0$ or $\partial_{\mathrm{Ind}}\mathcal{S}_0$). By definition, every boundary object $\hat{C} \in \partial\mathcal{S}_0$ satisfies the following three conditions:
    * **(L1) Extra-categoricity**: $\hat{C} \notin \mathrm{EssIm}(i)$ (it is not isomorphic to any object in $\mathcal{S}_0$).
@@ -2772,16 +2839,19 @@ For a geometric morphism $f = (f^* \dashv f_*) : \mathcal{E}_2 \to \mathcal{E}_1
 
 ### Definition 9.4 (Reflective Modalities, Stable Orthogonal Factorisation Systems, and Open/Closed Modalities in the Higher Topos $\mathbf{Con}_\infty$: Rijke–Shulman–Spitters 2020)
 On a universe $\mathcal{U}_\alpha$ of the univalent $(\infty, 1)$-topos $\mathbf{Con}_\infty$, a pair consisting of an endomap $\bigcirc : \mathcal{U}_\alpha \to \mathcal{U}_\alpha$ and a natural transformation (unit morphism) $\eta_X : X \to \bigcirc X$ is called a **higher modality** if, with respect to the full subuniverse $\mathcal{U}_{\alpha, \bigcirc} \hookrightarrow \mathcal{U}_\alpha$ of objects for which $\eta_Y$ is a homotopy equivalence (**$\bigcirc$-modal objects**), it satisfies the following two conditions:
+
 1. **Universal Reflectivity (Idempotent Monad Property)**: For every $X : \mathcal{U}_\alpha$ and every $Y : \mathcal{U}_{\alpha, \bigcirc}$, pre-composition $(-) \circ \eta_X : \mathrm{Map}(\bigcirc X, Y) \xrightarrow{\simeq} \mathrm{Map}(X, Y)$ is a homotopy equivalence (as a consequence, $\eta_{\bigcirc X}, \bigcirc(\eta_X) : \bigcirc X \xrightarrow{\simeq} \bigcirc\bigcirc X$).
 2. **$\Sigma$-Closure (Fibre Stability)**: For a base space $B : \mathcal{U}_\alpha$ and a type family $E : B \to \mathcal{U}_\alpha$ over it, if $B \in \mathcal{U}_{\alpha, \bigcirc}$ and $E(b) \in \mathcal{U}_{\alpha, \bigcirc}$ for all $b : B$, then the dependent sum satisfies $\Sigma_{b : B} E(b) \in \mathcal{U}_{\alpha, \bigcirc}$.
 
 A morphism $f : A \to B$ is called a **$\bigcirc$-connected map** if every homotopy fibre $F = \mathrm{fib}_b(f)$ satisfies $\bigcirc F \simeq \mathbf{1}$, and a **$\bigcirc$-modal map** if every fibre $F$ belongs to $\mathcal{U}_{\alpha, \bigcirc}$. In particular, in $\mathbf{Con}_\infty$ of Axiom 0.1, the following provide representative higher modalities:
+
 * **$n$-Truncation Modalities** $\tau_{\le n} = \|-\|_n$ ($n \ge -2$: Definition 9.1(2), Proposition 9.3(2)) and **Sheafification Modalities** $\mathbf{a}_J$ (left-exact / lex modalities).
 * **Higher Open Modality**: For a $(-1)$-truncated proposition $P : \mathcal{U}_\alpha$, $\bigcirc_P(X) := (P \to X) = X^P$ (a left-exact modality whose modal subuniverse $\mathcal{U}_{\alpha, \bigcirc_P}$ corresponds to the universe of the slice $(\infty, 1)$-topos $\mathbf{Con}_\infty / P$).
 * **Higher Closed Modality**: For a $(-1)$-truncated proposition $P : \mathcal{U}_\alpha$, ${\Large\bullet}_P(X) := X * P := X \amalg_{X \times P} P$ (the join formed by homotopy pushout; not left-exact in general).
 
 ### Proposition 9.5 (Equivalence with Stable Orthogonal Factorisation Systems, Meets of Modalities, and the Fracture Square of Higher Open and Closed Modalities: Rijke–Shulman–Spitters 2020)
 On a universe $\mathcal{U}_\alpha$ of the univalent $(\infty, 1)$-topos $\mathbf{Con}_\infty$, the following hold:
+
 1. **Equivalence with Stable Orthogonal Factorisation Systems**: Giving a higher modality $(\bigcirc, \eta)$ on $\mathcal{U}_\alpha$ is equivalent to giving a pullback-stable orthogonal factorisation system $(\mathcal{L}_\bigcirc, \mathcal{R}_\bigcirc)$ (a structure in which every morphism $f : A \to B$ factors uniquely up to homotopy as a composite $A \xrightarrow{e} I \xrightarrow{m} B$ of a $\bigcirc$-connected map $e \in \mathcal{L}_\bigcirc$ and a $\bigcirc$-modal map $m \in \mathcal{R}_\bigcirc$).
 2. **Meet of Multiple Modalities**: For two accessible modalities $\bigcirc_1, \bigcirc_2$, the full subuniverse of commonly modal objects $\mathcal{U}_{\alpha, \bigcirc_1} \cap \mathcal{U}_{\alpha, \bigcirc_2}$ again forms a $\Sigma$-closed reflective subuniverse, whose reflector defines the meet modality $\bigcirc_1 \wedge \bigcirc_2$.
 3. **Fracture Square of Higher Open and Closed Modalities**: For any $(-1)$-truncated proposition $P$ and type $X : \mathcal{U}_\alpha$, the commutative square induced by the unit morphisms forms a homotopy pullback (**fracture square**):
@@ -2811,6 +2881,7 @@ On a universe $\mathcal{U}_\alpha$ of the univalent $(\infty, 1)$-topos $\mathbf
 Consider a simplicial object $A_\bullet : \Delta^{\mathrm{op}} \to \mathbf{Con}_\infty$ in the category of simplicial objects $\mathrm{Fun}(\Delta^{\mathrm{op}}, \mathbf{Con}_\infty)$ over the $(\infty, 1)$-topos $\mathbf{Con}_\infty$ of Axiom 0.1 (a contravariant diagram assigning to each $[n] \in \Delta$ an $n$-simplex object $A_n \in \mathbf{Con}_\infty$). For each point $(x, y) : 1 \to A_0 \times A_0$, we define the **directed hom-object (directed hom-type)** from $x$ to $y$ in $A_\bullet$ as the homotopy fibre over $(x, y)$ along the source–target projection $\langle d_1, d_0 \rangle: A_1 \to A_0 \times A_0$ from the object of $1$-simplices (directed $1$-morphisms) $A_1$ to $A_0 \times A_0$ (pairs of $0$-simplices / objects):
 $$\mathrm{hom}_A(x, y) \;:=\; \mathrm{fib}_{(x, y)}\left( \langle d_1, d_0 \rangle: A_1 \longrightarrow A_0 \times A_0 \right)$$
 When a simplicial object $A_\bullet \in \mathrm{Fun}(\Delta^{\mathrm{op}}, \mathbf{Con}_\infty)$ satisfies the following two conditions, we call $A_\bullet$ a **complete Segal object (Rezk object / internal $(\infty, 1)$-category)** in $\mathbf{Con}_\infty$:
+
 1. **Segal Condition (Uniqueness of Directed Composition)**: For every $n \ge 2$, the restriction morphism $A_n \xrightarrow{\simeq} A_1 \times_{A_0} \cdots \times_{A_0} A_1$ induced by the spine inclusion $\Delta^1 \amalg_{\Delta^0} \Delta^1 \amalg_{\Delta^0} \cdots \amalg_{\Delta^0} \Delta^1 \hookrightarrow \Delta^n$ is an equivalence in $\mathbf{Con}_\infty$ (this uniquely determines a homotopical composition map $\circ: \mathrm{hom}_A(y, z) \times \mathrm{hom}_A(x, y) \to \mathrm{hom}_A(x, z)$ satisfying associativity).
 2. **Rezk Completeness (Local Univalence)**: The subobject $\mathrm{iso}_A(x, y) \hookrightarrow \mathrm{hom}_A(x, y)$ of invertible directed morphisms (isomorphisms) in $A_\bullet$ is canonically equivalent to the symmetric Martin-Löf identity path space of the object space $A_0$ (equivalently, the degeneracy morphism $s_0 : A_0 \to A_{\mathrm{eq}} \hookrightarrow A_1$ is an equivalence):
    $$\mathrm{Id}_{A_0}(x, y) \;\xrightarrow{\;\simeq\;}\; \mathrm{iso}_A(x, y) \;\hookrightarrow\; \mathrm{hom}_A(x, y)$$
@@ -2858,6 +2929,7 @@ We syntactically define an endofunctor $\mathrm{Philo}_0$ on the preorder catego
 
 ### Lemma 9.10 (Cofiltered-Limit Completeness of the Pro-Category and Cofiltered-Limit Preservation of the Extended Functor $\mathrm{Philo} \simeq \mathbf{Pro}_{\mathbb{V}_{\kappa_{\mathrm{site}}}}(\mathrm{Philo}_0)$)
 In the Pro-completion category $\mathbf{Th}_\infty := \mathbf{Pro}_{\mathbb{V}_{\kappa_{\mathrm{site}}}}(\mathbf{Th}_{\mathrm{arith}})$ of Definition 9.8, the following hold:
+
 1. **$\mathbb{V}_{\kappa_{\mathrm{site}}}$-Small Cofiltered-Limit Completeness**: By SGA 4, Exposé I, §8.10.15, $\mathbf{Th}_\infty$ admits all $\mathbb{V}_{\kappa_{\mathrm{site}}}$-small cofiltered limits (in particular, limits of countable $\omega^{\mathrm{op}}$-inverse chains).
 2. **Existence and Cofiltered-Limit Preservation of the Extended Functor $\mathrm{Philo}$**: Applying the dual of SGA 4, Exposé I, Proposition 8.8.3 (the universal property of Pro-completion) to $F := i_{\mathrm{Th}} \circ \mathrm{Philo}_0: \mathbf{Th}_{\mathrm{arith}} \to \mathbf{Th}_\infty$ yields, uniquely up to natural equivalence, an endofunctor
    $$\mathrm{Philo} \;:=\; \widehat{F} \;\simeq\; \mathbf{Pro}_{\mathbb{V}_{\kappa_{\mathrm{site}}}}(\mathrm{Philo}_0) \;:\; \mathbf{Th}_\infty \longrightarrow \mathbf{Th}_\infty$$
@@ -2883,6 +2955,7 @@ $$\mathrm{Verity} \;:=\; \mathbb{T}_\infty \;:=\; \varprojlim_{n < \omega} i_{\m
 Then $\mathbb{T}_\infty$ is a **terminal coalgebra** for the endofunctor $\mathrm{Philo}: \mathbf{Th}_\infty \to \mathbf{Th}_\infty$, and its structure morphism $\omega_{\mathrm{Ver}}: \mathbb{T}_\infty \xrightarrow{\simeq} \mathrm{Philo}(\mathbb{T}_\infty)$ is an isomorphism.
 
 **Proof**:
+
 1. **Construction of the Structure Isomorphism $\omega_{\mathrm{Ver}}$ and Its Inverse $v = \omega_{\mathrm{Ver}}^{-1}$**:
    By the $\omega^{\mathrm{op}}$-inverse-limit preservation of Lemma 9.10, the projection components $\mathrm{pr}_n^{\mathrm{Philo}} := \mathrm{Philo}(\mathrm{pr}_n): \mathrm{Philo}(\mathbb{T}_\infty) \to \mathrm{Philo}(i_{\mathrm{Th}}(\mathrm{Philo}_0^n(1_{\mathrm{Th}}))) \simeq i_{\mathrm{Th}}(\mathrm{Philo}_0^{n+1}(1_{\mathrm{Th}}))$ exhibit $\mathrm{Philo}(\mathbb{T}_\infty)$ as a limit cone. Setting $\bar{p}_n := i_{\mathrm{Th}}(p_n): i_{\mathrm{Th}}(\mathrm{Philo}_0^{n+1}(1_{\mathrm{Th}})) \to i_{\mathrm{Th}}(\mathrm{Philo}_0^n(1_{\mathrm{Th}}))$, the universal property of the limit $\mathbb{T}_\infty$ yields a unique morphism $v: \mathrm{Philo}(\mathbb{T}_\infty) \to \mathbb{T}_\infty$ whose projection components satisfy, for every $n$,
    $$\mathrm{pr}_n \circ v \;:=\; \bar{p}_n \circ \mathrm{pr}_n^{\mathrm{Philo}} \;:\; \mathrm{Philo}(\mathbb{T}_\infty) \longrightarrow i_{\mathrm{Th}}\left(\mathrm{Philo}_0^n(1_{\mathrm{Th}})\right)$$
@@ -2896,6 +2969,7 @@ Then $\mathbb{T}_\infty$ is a **terminal coalgebra** for the endofunctor $\mathr
 
 ### Theorem 9.12 (Hypotheses of Gödel's Second Incompleteness Theorem, Non-Existence of Coalgebra Morphisms, and Unreachability of $\mathrm{Verity}$)
 Every theory $\mathbb{T} = (\mathrm{HA}, A_{\mathbb{T}}) \in \mathrm{Ob}(\mathbf{Th}_{\mathrm{arith}})$ satisfies all **four hypotheses** required for the application of Gödel's Second Incompleteness Theorem:
+
 * **(Hypothesis ①: Primitive Recursive Axiomatisability)**: The axiom set of $\mathbb{T}$, obtained by adjoining a finite set of closed sentences $A_{\mathbb{T}}$ to $\mathrm{HA}$, is primitive recursive, and the proof relation $\mathrm{Prov}_{\mathbb{T}}(p, \ulcorner \varphi \urcorner)$ is represented as a primitive recursive predicate.
 * **(Hypothesis ②: Inclusion of $\mathrm{HA}$)**: $\mathbb{T}$ contains Heyting arithmetic $\mathrm{HA}$ (and hence the basic axioms of Robinson arithmetic $\mathrm{Q}$ together with the induction schema).
 * **(Hypothesis ③: Consistency via Standard-Model Soundness)**: By $\mathbb{N} \models A_{\mathbb{T}}$ and the standard-model soundness of $\mathrm{HA}$, $\mathbb{T}$ is consistent ($\mathbb{T} \not\vdash \bot$).
@@ -2911,6 +2985,7 @@ Under these four hypotheses, the following two impossibility and unreachability 
    $$\mathrm{Iso}_{\mathbf{Th}_\infty}\left( i_{\mathrm{Th}}(\mathbb{T}), \, \mathbb{T}_\infty \right) \;=\; \varnothing \qquad \left(\text{i.e., } \mathrm{Verity} = \mathbb{T}_\infty \in \partial\mathbf{Th}\right)$$
 
 **Proof**:
+
 1. Under Hypotheses ①–④, Gödel's Second Incompleteness Theorem (and Löb's theorem) applies and gives $\mathbb{T} \not\vdash \mathrm{Con}(\mathbb{T})$. By Definitions 9.8(2) and 9.9(1), a necessary and sufficient condition for a morphism $\alpha: \mathbb{T} \to \mathrm{Philo}_0(\mathbb{T}) = (\mathrm{HA}, A_{\mathbb{T}} \cup \{\mathrm{Con}(\mathbb{T})\})$ to exist is $\mathbb{T} \vdash \bigwedge(A_{\mathbb{T}} \cup \{\mathrm{Con}(\mathbb{T})\})$, and in particular $\mathbb{T} \vdash \mathrm{Con}(\mathbb{T})$; hence $\mathrm{Hom}_{\mathbf{Th}_{\mathrm{arith}}}(\mathbb{T}, \mathrm{Philo}_0(\mathbb{T})) = \varnothing$ (and therefore $\mathrm{Philo}_0(\mathbb{T}) \not\simeq \mathbb{T}$) follows immediately.
 2. Suppose for contradiction that for some $\mathbb{T} \in \mathrm{Ob}(\mathbf{Th}_{\mathrm{arith}})$ there existed an isomorphism $h: i_{\mathrm{Th}}(\mathbb{T}) \xrightarrow{\sim} \mathbb{T}_\infty$ in $\mathbf{Th}_\infty$. Then **transport of structure** via the structure isomorphism $\omega_{\mathrm{Ver}}: \mathbb{T}_\infty \xrightarrow{\sim} \mathrm{Philo}(\mathbb{T}_\infty)$ of Theorem 9.11 constructs
    $$\tilde{\alpha} \;:=\; \mathrm{Philo}(h)^{-1} \circ \omega_{\mathrm{Ver}} \circ h \;:\; i_{\mathrm{Th}}(\mathbb{T}) \xrightarrow{\;\sim\;} \mathrm{Philo}\left(i_{\mathrm{Th}}(\mathbb{T})\right) \;\simeq\; i_{\mathrm{Th}}\left(\mathrm{Philo}_0(\mathbb{T})\right)$$
@@ -2923,6 +2998,7 @@ $$\mathrm{Id}_{\mathcal{U}_1}\left( \llbracket i_{\mathrm{Th}}(\mathbb{T}) \rrbr
 
 ### Proposition 9.14 (Model-Lifting Obstruction at Reflective Steps and Emptiness of Homotopy Fibres)
 Under the assumptions of Definition 9.8 and Theorem 9.12 (a consistent, primitive recursively axiomatised theory $\mathbb{T} = (\mathrm{HA}, A_{\mathbb{T}})$, the HBL conditions D1–D3 for the standard provability predicate $\mathrm{Pr}_{\mathbb{T}}(y)$ via primitive recursiveness of the proof relation, primitive recursiveness of proof-code concatenation, and formalised provability of $\Sigma^0_1$ sentences in $\mathrm{HA}$, and the consistency sentence $\mathrm{Con}(\mathbb{T}) :\equiv \forall x\,(\mathrm{Prf}_{\mathbb{T}}(x, \ulcorner \bot \urcorner) \to \bot)$), let $\mathbb{T}^{\mathrm{cl}} := \mathrm{PA} + A_{\mathbb{T}}$ denote the classicalisation of $\mathbb{T}$. For a functor $U: \mathcal{M}' \to \mathcal{M}$ between model groupoids, define its homotopy fibre by $\mathrm{Fib}_{M_0}(U) := \{(N, \theta) \mid \theta: U(N) \xrightarrow{\cong} M_0\}$, and in particular set $\mathrm{Gap}_1(\mathbb{T}, M_0) := \mathrm{Fib}_{M_0}(U_{\pi_{\mathbb{T}}})$ for the fibre of the forgetful functor $U_{\pi_{\mathbb{T}}}$.
+
 1. **Intuitionistic Kripke Model Groupoids**: From Theorem 9.12(1) ($\mathbb{T} \nvdash_{\mathrm{HA}} \mathrm{Con}(\mathbb{T})$) and the Kripke completeness theorem (Troelstra & van Dalen 1988, Vol. I, Ch. 2, Theorem 6.8), we obtain a countermodel world $w_0$ with $w_0 \Vdash \mathbb{T}$ and $w_0 \nVdash \mathrm{Con}(\mathbb{T})$; taking the model $\mathcal{K}_0 \in \mathrm{Ob}(\mathrm{Mod}_{\mathrm{Kripke}}(\mathbb{T}))$ restricted to the upward closure $W_0 := \{w \mid w_0 \preceq w\}$, we have $\mathrm{Fib}_{\mathcal{K}_0}(U_{\pi_{\mathbb{T}}}) = \varnothing$.
 2. **Set-Valued Model Groupoids**:
    * **(a) The Class of Additional Axioms Equivalent over $\mathrm{HA}$ to Syntactically Negative Formulas (in Particular, the Iterated Reflective Sequence $\mathrm{Philo}_0^n(\mathrm{HA})$ Starting from the Initial Theory $\mathrm{HA}$)**: By the deductibility preservation of the Gödel–Gentzen negative translation ($\mathrm{PA} + \Gamma \vdash_{\mathrm{CL}} \varphi \implies \mathrm{HA} + \Gamma^N \vdash_{\mathrm{HA}} \varphi^N$) and double-negation elimination for equational atoms in $\mathrm{HA}$, we deduce $\mathbb{T}^{\mathrm{cl}} \nvdash_{\mathrm{CL}} \mathrm{Con}(\mathbb{T})$. By the classical completeness theorem, there exists a non-standard model $M_0 \models_{\mathbf{Set}} \mathbb{T} + \neg\mathrm{Con}(\mathbb{T})$ such that $\mathrm{Fib}_{M_0}(U_{\pi_{\mathbb{T}}}^{\mathbf{Set}}) = \varnothing$.
@@ -3370,6 +3446,7 @@ Under the setting of Definition 11.3, public announcements in Dynamic Epistemic 
 **Proof**:
 (1) follows immediately from Proposition 5.9(1) and Definition 11.3(1)–(2).
 (2) We verify each postulate K\*1–K\*8 in turn (setting $E = [\![e]\!]_W, \, E_1 = [\![e_1]\!]_W, \, E_2 = [\![e_2]\!]_W \in \mathcal{B}_W$):
+
 * **K\*1**: For any $X \in \mathcal{B}_W$, $\mathrm{Th}(X)$ is closed under deduction, so $\mathrm{Cn}(T * e) = T * e$.
 * **K\*2**: When $E > 0_W$, $K *_S E = U_{\alpha_{\min}(E)} \land E \le E = [\![e]\!]_W$, and when $E = 0_W$, $0_W \le E$; hence by Definition 11.3(1), $e \in \mathrm{Th}(K *_S E) = T * e$ always holds.
 * **K\*3, K\*4**: $\neg e \notin T \iff K \not\le \neg E \iff K \land E > 0_W$ (by the properties of the Boolean algebra $\mathcal{B}_W$).
@@ -3481,6 +3558,7 @@ Consider the **Giry probability monad** $(\mathcal{G}, \delta, \mu^{\mathcal{G}}
    $$
 
 **Proof**:
+
 1. **(Verification of absolute continuity $Q \ll P_E$)**: Let $Q \in \mathcal{G}_E(W)$ and suppose $P_E(A) = 0$ for some $A \in \Sigma_W$. Since $P_E(A) = P(A \cap E)/P(E) = 0$ and $P(E) > 0$, we have $P(A \cap E) = 0$. By the assumption $Q \ll P$, we get $Q(A \cap E) = 0$; moreover, since $Q(E) = 1$, i.e., $Q(W \setminus E) = 0$, we have $Q(A) = Q(A \cap E) + Q(A \setminus E) = 0 + 0 = 0$. Hence $Q \ll P_E$.
    **(KL decomposition)**: On $E$ we have $\frac{dP_E}{dP} = \frac{1}{P(E)}$, so by the chain rule for Radon–Nikodym derivatives, $\frac{dQ}{dP} = \frac{dQ}{dP_E} \frac{dP_E}{dP} = \frac{1}{P(E)} \frac{dQ}{dP_E}$ holds $Q$-almost everywhere (on $E$, since $Q(E)=1$). Therefore,
    $$
@@ -3967,15 +4045,6 @@ The theorems established in this monograph are results proved under the Foundati
 ---
 
 <a id="toc-heading-81"></a>
-## Acknowledgements, Author Contributions, and Note on AI Collaboration
-
-In the writing and theoretical development of this system, large language models (AI) were employed as interactive research partners and assistive tools for formalisation and drafting. The author personally directed the fundamental conception of this study, the formulation of its research questions, the overall vision of how philosophy is integrated with mathematics, computer science, and related disciplines, and the selection of the mathematical frameworks adopted. Meanwhile, iterative dialogue and generation processes with AI were used in drafting concrete prose based on that conception, developing categorical and topos-theoretic formulations, and constructing detailed mathematical proofs.
-
-All mathematical statements and proofs generated with AI assistance have been integrated after critical scrutiny by the author, who assumes sole and final responsibility for the content and the logical and academic validity of this work.
-
----
-
-<a id="toc-heading-82"></a>
 # Appendix: Axiomatic Glossary of the General Theory of Concepts (GTC)
 
 In this appendix, following the policy of Chapter 0, Section 0.1, all major concepts and symbols introduced and defined throughout this paper (all 13 chapters) are catalogued with a clear separation between **[Mathematical Definition (Categorical and Topos-Theoretic Entity)]** and **[Philosophical Correspondence (Concept-Theoretic Interpretation in Remark B)]**.
@@ -4156,7 +4225,7 @@ In this appendix, following the policy of Chapter 0, Section 0.1, all major conc
 
 ---
 
-<a id="toc-heading-83"></a>
+<a id="toc-heading-82"></a>
 # References & Bibliography
 
 This document compiles the comprehensive bibliography referenced across all 13 chapters (Chapters 0–12) and the Appendix of the *General Theory of Concepts* (GTC), spanning pure mathematics (category theory, topos theory, higher category theory, homotopy type theory), mathematical logic (incompleteness theorems, constructive arithmetic), formal epistemology, probability, and information theory (belief revision, dynamic epistemic logic, optimal transport, Markov categories), as well as philosophy of language, metaphysics, and history of ideas (concept theory, semantics, infinite judgement, critical philosophy).
@@ -4176,7 +4245,8 @@ For each entry, alongside standard bibliographic information (author(s), year of
 ---
 
 <a id="sec-ref-1"></a>
-<a id="toc-heading-84"></a>
+
+<a id="toc-heading-83"></a>
 ## 1. Category & Topos Theory, Higher Toposes & HoTT
 
 * **Adámek, Jiří (1974)**. "Free algebras and automata realizations in the language of categories." *Commentationes Mathematicae Universitatis Carolinae*, 15(4), pp. 589–602.
@@ -4438,7 +4508,8 @@ For each entry, alongside standard bibliographic information (author(s), year of
 ---
 
 <a id="sec-ref-2"></a>
-<a id="toc-heading-85"></a>
+
+<a id="toc-heading-84"></a>
 ## 2. Mathematical Logic, Incompleteness & Constructive Arithmetic
 
 * **Feferman, Solomon (1962)**. "Transfinite recursive progressions of axiomatic theories." *The Journal of Symbolic Logic*, 27(3), pp. 259–316.
@@ -4461,7 +4532,8 @@ For each entry, alongside standard bibliographic information (author(s), year of
 ---
 
 <a id="sec-ref-3"></a>
-<a id="toc-heading-86"></a>
+
+<a id="toc-heading-85"></a>
 ## 3. Formal Epistemology, Belief Revision, Probability & Optimal Transport
 
 * **Abramsky, Samson, and Adam Brandenburger (2011)**. "The sheaf-theoretic structure of non-locality and contextuality." *New Journal of Physics*, 13(11), 113036.
@@ -4547,7 +4619,8 @@ For each entry, alongside standard bibliographic information (author(s), year of
 ---
 
 <a id="sec-ref-4"></a>
-<a id="toc-heading-87"></a>
+
+<a id="toc-heading-86"></a>
 ## 4. Philosophy of Language, Logic, Metaphysics & History of Ideas
 
 * **Agamben, Giorgio (1999)**. *Potentialities: Collected Essays in Philosophy* (ed. and trans. Daniel Heller-Roazen). Stanford University Press.
@@ -4712,7 +4785,8 @@ For each entry, alongside standard bibliographic information (author(s), year of
 ---
 
 <a id="sec-ref-5"></a>
-<a id="toc-heading-88"></a>
+
+<a id="toc-heading-87"></a>
 ## 5. Chapter-by-Chapter Quick Reference Table of Primary Sources
 
 | Chapter | Topic | Primary Mathematical & Logical Sources | Philosophical & Concept-Theoretic Contrasting Sources (Remark B) |
@@ -4731,3 +4805,24 @@ For each entry, alongside standard bibliographic information (author(s), year of
 | **Chapter 11** | Subsumption of Formal Epistemology & General Pragmatics (AGM, DEL, Fitch, Isbell/Kantorovich, Giry Bayes, Speech Acts, Discourse Connectives, Deixis/Presupposition/Implicature/Ambiguity) | Lambek–Scott (1986); Alchourrón–Gärdenfors–Makinson (1985); Grove (1988); Plaza (1989); Baltag–Moss–Solecki (1998); Fitch (1963); Williamson (1982/1988); Kantorovich (1942); Villani (2009); Giry (1982); Csiszár (1975); Jeffrey (1965); Spohn (1988); Litvinov (2007) | Montague (1973); Brandom (1994, 2008); Austin (1962); Searle (1969, 1979); Bateson (1972); Luo (2012); Horn (1972); Grice (1975); Lewis (1979); Heim (1982); Kamp (1981) / Kamp–Reyle (1993); Sperber–Wilson (1986/1995); Brown–Levinson (1987); Kaplan (1989); Veltman (1996); Blakemore (2002); Asher–Lascarides (2003); Recanati (2004) |
 | **Chapter 12** | Deductive Synthesis of the Foundational Axiom, Static/Dynamic Duality & Relativity of Base Change, Metamathematical Boundaries, Open Problems | Synthesis of primary sources across all chapters | Kant (1781/1787); Deleuze (1968); Lask (1911/1912) |
 | **Appendix** | Axiomatic Glossary of the General Theory of Concepts (GTC) | Index of definitions and theorems across all chapters | Index of Remarks B across all chapters |
+
+---
+
+<a id="toc-heading-88"></a>
+# Epilogue: Background, Acknowledgements, and Note on AI Collaboration
+
+<a id="toc-heading-89"></a>
+## Relation to the Main Work and Background
+
+This *General Theory of Concepts (GTC)* was originally conceived as an appendix (supplement) to the main treatise *Philosophology and Aphilosophy* (『哲学論と無哲学』), which was in progress at the time of writing, and was formulated and organised into an independent system.
+
+Against the background of the problematic developed in the main treatise, the present work was organised to formulate the fundamental structure of concepts, determinality, and critique independently and rigorously by means of a univalent higher topos and categorical/topos-theoretic frameworks.
+
+---
+
+<a id="toc-heading-90"></a>
+## Acknowledgements, Author Contributions, and Note on AI Collaboration
+
+In the writing and theoretical development of this supplement (the present system), large language models (AI) were employed as interactive research partners and assistive tools for formalisation and drafting (note that the use of AI is confined solely to the present supplement, and AI was not used in writing the main treatise *Philosophology and Aphilosophy*). The author personally directed the fundamental conception of this study, the formulation of its research questions, the overall vision of how philosophy is integrated with mathematics, computer science, and related disciplines, and the selection of the mathematical frameworks adopted. Meanwhile, iterative dialogue and generation processes with AI were used in drafting concrete prose based on that conception, developing categorical and topos-theoretic formulations, and constructing detailed mathematical proofs.
+
+All mathematical statements and proofs generated with AI assistance have been integrated after critical scrutiny by the author, who assumes sole and final responsibility for the content and the logical and academic validity of this work.

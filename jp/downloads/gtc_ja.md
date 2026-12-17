@@ -83,14 +83,16 @@
   - [12.2 基礎公理から演繹される概念探求の3領域構造定理](#toc-heading-78)
   - [12.3 5つのメタ数学的不完全性・限界境界](#toc-heading-79)
   - [12.4 全13章および付録の演繹的依存関係グラフと今後の統合研究課題（Open Problems）](#toc-heading-80)
-  - [謝辞・著者貢献およびAIとの共同作業に関する注記](#toc-heading-81)
-- [付録：一般概念論（GTC）公理的用語辞書](#toc-heading-82)
-- [参考文献・総合文献表（References & Bibliography）](#toc-heading-83)
-  - [1. トポス理論・圏論・高次圏論・ホモトピー型理論（Category & Topos Theory, Higher Toposes & HoTT）](#toc-heading-84)
-  - [2. 数理論理学・不完全性・構成的算術（Mathematical Logic, Incompleteness & Constructive Arithmetic）](#toc-heading-85)
-  - [3. 形式認識論・動的認識論理・確率・最適輸送・情報理論（Formal Epistemology, Belief Revision, Probability & Optimal Transport）](#toc-heading-86)
-  - [4. 言語哲学・論理哲学・形而上学・思想史（Philosophy of Language, Logic, Metaphysics & History of Ideas）](#toc-heading-87)
-  - [5. 章別・主要依拠文献クイックリファレンス表](#toc-heading-88)
+- [付録：一般概念論（GTC）公理的用語辞書](#toc-heading-81)
+- [参考文献・総合文献表（References & Bibliography）](#toc-heading-82)
+  - [1. トポス理論・圏論・高次圏論・ホモトピー型理論（Category & Topos Theory, Higher Toposes & HoTT）](#toc-heading-83)
+  - [2. 数理論理学・不完全性・構成的算術（Mathematical Logic, Incompleteness & Constructive Arithmetic）](#toc-heading-84)
+  - [3. 形式認識論・動的認識論理・確率・最適輸送・情報理論（Formal Epistemology, Belief Revision, Probability & Optimal Transport）](#toc-heading-85)
+  - [4. 言語哲学・論理哲学・形而上学・思想史（Philosophy of Language, Logic, Metaphysics & History of Ideas）](#toc-heading-86)
+  - [5. 章別・主要依拠文献クイックリファレンス表](#toc-heading-87)
+- [あとがき——執筆経緯・謝辞およびAIとの共同作業に関する注記](#toc-heading-88)
+  - [本論との関係および執筆経緯](#toc-heading-89)
+  - [謝辞・著者貢献およびAIとの共同作業に関する注記](#toc-heading-90)
 
 ---
 
@@ -103,7 +105,7 @@
 
 $0$-切断対象からなる外延的層トポス $\mathbf{Con}_{\mathrm{geom}}$ においては、規定射 $f: A \to B$ の単一定義のもとでスライス圏 $\mathbf{Con}/X$ と余スライス圏 $X/\mathbf{Con}$ による外延・内包双対、基本随伴トリプル $\Sigma_f \dashv f^* \dashv \Pi_f$、コエンド・エンド双対結節点方程式、および多項式自己関手の始代数・終余代数非同型性（$\mu F_A \not\cong \nu F_A$）を確立し、カントール制約による同一階層での単純内部化不可能性と累積的宇宙階層 $\mathcal{U}_i \to \mathcal{U}_{i+1}$ による階層的内部化、ならびに概念構成の範疇体系（4軸生成マトリクス・4段階構造階層・完全性・独立性・一意性・完備化）を導出する（第1〜3章）。局所計量ゲージ $\bar{\mathbb{R}}_+$ 上の豊穣化基底変換 $\tau_{<\infty} \dashv i_{12} \dashv \tau_0$、Nerve–Realisation 随伴 $\lvert - \rvert \dashv N$、および Isbell 共役 $\mathcal{O} \dashv \mathrm{Spec}$ により連続的プロトタイプ勾配と2値的本質核を架橋し、本質表現の関手的対応と1ステップ反省更新コストゲージ $c_X(\mathbb{T}) > 0$ を定式化する（第4章）。内部論理においては、開 Lawvere–Tierney 閉包モナド $j_U$ と前順序 S4 開核コモナド $\Box_R$ を峻別し、Kripke–Joyal 強制意味論、排中律成立部分対象 $\mathrm{Dec}(\varphi) := [\![\varphi \lor \neg\varphi]\!]$ の非零性・二重否定稠密性 $\neg\neg\mathrm{Dec}(\varphi)=1_X$、および自己否定不動点の非存在 $[\![p \leftrightarrow \neg p]\!] = 0_X$ を証明する（第5章）。さらに文脈化・脱文脈化随伴トリプル $\mathcal{K}_X^\exists \dashv F_X \dashv \mathcal{K}_X^\forall$ における外延的批判関手 $\mathcal{K}_X^\exists := \Sigma_{!_X}$ の終対象非保存性 $\mathcal{K}_X^\exists(1_{\mathbf{Con}/X}) = X \not\cong 1_{\mathbf{Con}}$ によって局所的前提の絶対性を相対化し、文脈内対立の押し出し（Aufhebung）と前提露出の同型定理、直積コモナド余代数同値 $\mathbf{Con}_{T_X\text{-Coalg}} \simeq \mathbf{Con}/X$（および指数モナド代数圏の非同値性）、ならびに更新軌道の非周期性を確立する（第6章）。
 
-累積的単価宇宙階層 $\{\mathcal{U}_i\}$ の内部においては、Lawvere の対偶 $\mathbf{C}_i \not\simeq [\mathbf{C}_i, \mathbf{C}_i]$ を保持したまま、概念概念 $\mathbf{C}_i := \mathcal{U}_i$・概念性 $\mathbf{EssCon}_i$ の非退化な実在と個別概念の外延的本質 $\Omega^{\Omega^X}$ の水平閉包性、批判概念 $k_i : \mathcal{U}_{i+1}$ と階層整合的自己批判、形式的閉包条件（述語的自己充足性・関手的不動点同値性）と規定射程・正当性の4類型および批判手続き、極限核 $k_{\mathrm{lim}} : \mathcal{U}_i$ と $k_i$ の3者関係、および真理の4類型（T1〜T4）を構成的に証明する（第7章）。また、分類トポス $\mathcal{E}[\mathbb{T}]$ が誘導する非 $T_1$ 的解釈位相空間において、普遍モデル復元、局所特殊化前順序、アーベル群層バンド $L$ 上の Gerbe の2次コホモロジー大域存在障害 $\mathrm{obs}_2(\mathcal{G}_{\mathbb{T}}) \in H^2(X, L)$ と1次非アーベル・コホモロジー同型還元障害 $\check{H}^1(\mathcal{U}, \mathcal{A}\mathit{ut}(M_0))$ の2段階分離、および Pro/Ind 完備化境界対象（限界概念）を確立する（第8章）。高次・メタ理論領域では、単価 $(\infty, 1)$-トポス $\mathbf{Con}_\infty$ 上の Rezk 内部有向ホム型 $\mathrm{hom}_A(x,y)$ を定式化し、有限拡張提示算術的理論の小前順序圏 $\mathbf{Th}_{\mathrm{arith}}$ の Pro-完備化 $\mathbf{Th}_\infty := \mathbf{Pro}(\mathbf{Th}_{\mathrm{arith}})$ 上で反射的批判拡張関手（哲学関手）$\mathrm{Philo} = \mathbf{Pro}(\mathrm{Philo}_0)$（$\mathrm{Philo}_0(\mathbb{T}) = \mathbb{T} + \mathrm{Con}(\mathbb{T})$）が終余代数 $\mathrm{Verity} := \mathbb{T}_\infty$ を持つ一方、Gödel の第2不完全性定理の適用仮定のもとで任意の有限理論 $\mathbb{T} \in \mathrm{Ob}(\mathbf{Th}_{\mathrm{arith}})$ に対し余代数構造射の非存在 $\mathrm{Hom}_{\mathbf{Th}_{\mathrm{arith}}}(\mathbb{T}, \mathrm{Philo}_0(\mathbb{T})) = \varnothing$、無限遠境界への未達性 $\mathrm{Iso}_{\mathbf{Th}_\infty}(i_{\mathrm{Th}}(\mathbb{T}), \mathrm{Verity}) = \varnothing$（$\mathrm{Verity} \in \partial\mathbf{Th}$）、および1段階モデル持ち上げ空ファイバー $\mathrm{Gap}_1(\mathbb{T}, M_0) = \varnothing$ を証明する（第9章）。さらに、Liar・Russell–Girard・Tarski・直観主義的非決定性の4類型分離による相対的無矛盾性、$\mathsf{ZFC} + \mathsf{LC}_{\mathrm{GTC}}$ 上の空間値層トポス $\mathrm{Sh}_\infty^{\mathbb{V}_\lambda}(\mathcal{C}, J)$ による標準モデルの存在、および有効降下同値（$\mathrm{Alg}(f^*\Sigma_f) \simeq \mathbf{Con}/Y \simeq \mathrm{CoAlg}(f^*\Pi_f)$）を示す（第10章）。最後に、明示された局所認識論ゲージ・外部構造（Boolean 化・Grove 球体系 $\mathcal{S}_K$・Polish 空間・標準ボレル空間圏 $\mathbf{Meas}$ 等）のもとで、Lambek–Scott・Montague・MTT 意味論、証拠制限コモナドによる AGM 信念改訂公準 K\*1〜K\*8、DEL 公開告知開部分トポス層化、共通知識の終余代数表示と $[\mathbf{3}, \mathbf{Set}]$ による直観主義的 Fitch 反例モデル、1-Lipschitz 空間を介した Kantorovich–Rubinstein 最適輸送双対、Giry モナド $\mathcal{G}$ と KL 情報射影によるベイズ・Jeffrey 更新、および発話内力の随伴極性を包摂して形式的必然と領域固有剰余を分離する（第11章）。同時に、概念探求の3領域構造と静性・動性の多重双対性を総括し、本体系が内蔵する5つのメタ数学的不完全性境界および哲学の不可能性定理（系12.5：無批判基底・有限的極限完結・無媒介架橋の非存在）を画定するとともに、局所ゲージを含む単一高次トポス内統合モデル等の5つの数理研究課題を今後の課題として明示する（第12章）。
+累積的単価宇宙階層 $\{\mathcal{U}_i\}$ の内部においては、Lawvere の対偶 $\mathbf{C}_i \not\simeq [\mathbf{C}_i, \mathbf{C}_i]$ を保持したまま、概念概念 $\mathbf{C}_i := \mathcal{U}_i$・概念性 $\mathbf{EssCon}_i$ の非退化な実在と個別概念の外延的本質 $\Omega^{\Omega^X}$ の水平閉包性、批判概念 $k_i : \mathcal{U}_{i+1}$ と階層整合的自己批判、形式的閉包条件（述語的自己充足性・関手的不動点同値性）と規定射程・正当性の4類型および批判手続き、極限核 $k_{\mathrm{lim}} : \mathcal{U}_i$ と $k_i$ の3者関係、および真理の4類型（T1〜T4）を構成的に証明する（第7章）。また、分類トポス $\mathcal{E}[\mathbb{T}]$ が誘導する非 $T_1$ 的解釈位相空間において、普遍モデル復元、局所特殊化前順序、アーベル群層バンド $L$ 上の Gerbe の2次コホモロジー大域存在障害 $\mathrm{obs}_2(\mathcal{G}_{\mathbb{T}}) \in H^2(X, L)$ と1次非アーベル・コホモロジー同型還元障害 $\check{H}^1(\mathcal{U}, \mathcal{A}\mathit{ut}(M_0))$ の2段階分離、および Pro/Ind 完備化境界対象（限界概念）を確立する（第8章）。高次・メタ理論領域では、単価 $(\infty, 1)$-トポス $\mathbf{Con}_\infty$ 上の Rezk 内部有向ホム型 $\mathrm{hom}_A(x,y)$ を定式化し、有限拡張提示算術的理論の小前順序圏 $\mathbf{Th}_{\mathrm{arith}}$ の Pro-完備化 $\mathbf{Th}_\infty := \mathbf{Pro}(\mathbf{Th}_{\mathrm{arith}})$ 上で反射的批判拡張関手（哲学関手）$\mathrm{Philo} = \mathbf{Pro}(\mathrm{Philo}_0)$（$\mathrm{Philo}_0(\mathbb{T}) = \mathbb{T} + \mathrm{Con}(\mathbb{T})$）が終余代数 $\mathrm{Verity} := \mathbb{T}_\infty$ を持つ一方、Gödel の第2不完全性定理の適用仮定のもとで任意の有限理論 $\mathbb{T} \in \mathrm{Ob}(\mathbf{Th}_{\mathrm{arith}})$ に対し余代数構造射の非存在 $\mathrm{Hom}_{\mathbf{Th}_{\mathrm{arith}}}(\mathbb{T}, \mathrm{Philo}_0(\mathbb{T})) = \varnothing$、無限遠境界への未達性 $\mathrm{Iso}_{\mathbf{Th}_\infty}(i_{\mathrm{Th}}(\mathbb{T}), \mathrm{Verity}) = \varnothing$（$\mathrm{Verity} \in \partial\mathbf{Th}$）、および1段階モデル持ち上げ空ファイバー $\mathrm{Gap}_1(\mathbb{T}, M_0) = \varnothing$ を証明する（第9章）。さらに、Liar・Russell–Girard・Tarski・直観主義的非決定性の4類型分離による相対的無矛盾性、$\mathsf{ZFC} + \mathsf{LC}_{\mathrm{GTC}}$ 上の空間値層トポス $\mathrm{Sh}_\infty^{\mathbb{V}_\lambda}(\mathcal{C}, J)$ による標準モデルの存在、および有効降下同値（$\mathrm{Alg}(f^*\Sigma_f) \simeq \mathbf{Con}/Y \simeq \mathrm{CoAlg}(f^*\Pi_f)$）を示す（第10章）。最後に、明示された局所認識論ゲージ・外部構造（Boolean 化・Grove 球体系 $\mathcal{S}_K$・Polish 空間・標準ボレル空間圏 $\mathbf{Meas}$ 等）のもとで、Lambek–Scott・Montague・MTT 意味論、証拠制限コモナドによる AGM 信念改訂公準 K\*1〜K\*8、DEL 公開告知開部分トポス層化、共通知識の終余代数表示と $[\mathbf{3}, \mathbf{Set}]$ による直観主義的 Fitch 反例モデル、1-Lipschitz 空間を介した Kantorovich–Rubinstein 最適輸送双対との関係（$W_1$ 下界）、Giry モナド $\mathcal{G}$ と KL 情報射影によるベイズ・Jeffrey 更新、および発話内力の随伴極性を包摂・定式化して形式的必然と領域固有剰余を分離する（第11章）。同時に、概念探求の3領域構造と静性・動性の多重双対性を総括し、本体系が内蔵する5つのメタ数学的不完全性境界および哲学の不可能性定理（系12.5：無批判基底・有限的極限完結・無媒介架橋の非存在）を画定するとともに、局所ゲージを含む単一高次トポス内統合モデル等の5つの数理研究課題を今後の課題として明示する（第12章）。
 
 ---
 
@@ -213,6 +215,7 @@ $$(\mathrm{Lan}_K F)(b) \cong \int^{a \in \mathcal{A}} \mathcal{B}(Ka, b) \odot 
 
 #### 命題 0.4（豊穣化基底変換の2-関手性と Doctrinal Adjunction、および観測解像度階層の誘導）
 $\mathcal{V} = (\mathcal{V}_0, \otimes_{\mathcal{V}}, I_{\mathcal{V}})$ および $\mathcal{W} = (\mathcal{W}_0, \otimes_{\mathcal{W}}, I_{\mathcal{W}})$ を対称モノイダル圏とする。標準的な豊穣圏論（Eilenberg & Kelly 1966; Kelly 1974; Cruttwell 2008）により以下が成立する：
+
 * **(A) 基底変換の擬 2-関手性**：任意の lax モノイダル関手 $F = (F, \phi, \phi_0): \mathcal{V} \to \mathcal{W}$ は、各 $\mathcal{V}$-豊穣圏 $\mathcal{A}$ の対象集合を保ちホム対象を $(F_*\mathcal{A})(x, y) := F(\mathcal{A}(x, y))$ と変換する基底変換擬 2-関手（厳密モノイダル環境では厳密 2-関手）$F_*: \mathcal{V}\text{-}\mathbf{Cat} \to \mathcal{W}\text{-}\mathbf{Cat}$ を誘導する。
 * **(B) 基底変換 2-随伴の成立条件（Doctrinal Adjunction）**：随伴対 $L \dashv R: \mathcal{V} \leftrightarrows \mathcal{W}$ において、**左随伴 $L$ が強対称モノイダル関手であるとき**、右随伴 $R$ に lax 対称モノイダル構造が一意に誘導され、単位・余単位はモノイダル自然変換となり（Kelly 1974, §1.5）、誘導される基底変換関手の間に 2-圏的随伴（一般には擬 2-随伴）$L_* \dashv R_*: \mathcal{V}\text{-}\mathbf{Cat} \leftrightarrows \mathcal{W}\text{-}\mathbf{Cat}$ が成立する（Cruttwell 2008, Theorem 2.2.2）。特に第4章で用いる $\mathbf{2}$ や $\bar{\mathbb{R}}_+$ のような半順序モノイダル圏では厳密な 2-随伴となる。
 
@@ -245,17 +248,20 @@ $\mathcal{V} = (\mathcal{V}_0, \otimes_{\mathcal{V}}, I_{\mathcal{V}})$ およ�
 本体系の論理的無矛盾性を保つため、以下の3つの数学的規律を各章の証明における共通制約とする。
 
 ### 規律 0.6（規定射の単一定義とスライス／余スライスによる双対的分離）
+
 1. 概念圏 $\mathbf{Con}$ における射 $f: A \to B$ は、一貫して**「対象（型）$A$ から対象（型）$B$ への規定射（Determination Morphism）」**（概念間においては被規定概念 $A$ から規定概念 $B$ への被規定射・外延的包摂・属性への射影、命題・型間においては前提 $A$ から結論 $B$ への正当化射・関数項）として単一に定義される。
 2. 「外延的包摂（$A$ は $B$ の事例・十分条件である）」と「内包的規定（$B$ は $A$ の属性・必要条件である）」の双対性は、射 $f$ の定義を分裂させることによってではなく、対象 $X$ 上の**スライス圏 $\mathbf{Con}/X$（$X$ への射 $A \to X$ の圏＝外延的領域）**と**余スライス圏 $X/\mathbf{Con}$（$X$ からの射 $X \to B$ の圏＝内包的領域）**の双対性（米田埋め込み $y$ と余米田埋め込み $z$ による共変・反変自然変換の対）によって定式化される（第1章〜第3章）。
 
 ### 規律 0.7（スライス圏における基本随伴トリプルの向きと終対象非保存性）
 対象 $X \in \mathrm{Ob}(\mathbf{Con})$ に対し、終対象への一意射 $!_X: X \to 1$ に沿った引き戻し関手を**文脈化関手（限定関手）** $F_X := !_X^* : \mathbf{Con} \to \mathbf{Con}/X, \, A \mapsto (A \times X \xrightarrow{\pi_2} X)$ と定義する。トポスの局所デカルト閉性により、$F_X$ は以下の**基本随伴トリプル**を形成する（第2章・第6章・第11章）：
 $$\mathcal{K}_X^{\exists} \dashv F_X \dashv \mathcal{K}_X^{\forall} \qquad \left( \Sigma_{!_X} \dashv !_X^* \dashv \Pi_{!_X} \right)$$
+
 * 左随伴 $\mathcal{K}_X^{\exists} := \Sigma_{!_X}: \mathbf{Con}/X \to \mathbf{Con}, \, (p: A \to X) \mapsto A$ を**外延的批判関手（外延的脱文脈化関手）**と呼ぶ。$\mathcal{K}_X^{\exists}$ はスライス圏の局所終対象 $1_{\mathbf{Con}/X} = (\mathrm{id}_X: X \to X)$ を大域終対象 $1_{\mathbf{Con}}$ へ写さず、$\mathcal{K}_X^{\exists}(1_{\mathbf{Con}/X}) = X \not\cong 1_{\mathbf{Con}}$ となる（**終対象非保存性＝局所的前提の相対化**）。
 * 右随伴 $\mathcal{K}_X^{\forall} := \Pi_{!_X}: \mathbf{Con}/X \to \mathbf{Con}, \, (p: A \to X) \mapsto \Gamma_X(p)$ を**内包的必然化関手（内包的脱文脈化関手）**と呼ぶ。
 * 合成 $T_X := \mathcal{K}_X^{\exists} \circ F_X = (- \times X)$（直積コモナド）と $\Box_X := \mathcal{K}_X^{\forall} \circ F_X = (-)^X$（指数モナド）は随伴対 $T_X \dashv \Box_X$ をなし、$T_X$-余代数 $(A, \alpha: A \to A \times X)$ の圏はスライス圏 $\mathbf{Con}/X$ と圏同値となる（第6章命題6.11）。
 
 ### 規律 0.8（累積的宇宙階層による階層的内部化とカテゴリー錯誤の排除）
+
 1. **総体対象化における階層分離（第3章・第7章）**：圏全体あるいは宇宙 $\mathcal{U}_i$ 自体に対して同一階層で全べき対象や自己指数同型 $\mathbf{C}_i \simeq [\mathbf{C}_i, \mathbf{C}_i]$ を要求することによるサイズ背理（Russell–Cantor–Girard 型パラドックス）を回避するため、宇宙総体の対象化（$\mathbf{C}_i := \mathcal{U}_i$ および $\mathbf{EssCon}_i$）は累積的単価宇宙階層 $\mathcal{U}_i \rightarrowtail \mathcal{U}_{i+1}$ の一段上位の対象として定式化される。個別概念 $X : \mathcal{U}_i$ の外延的本質 $\Omega^{\Omega^X}$ は同一階層 $\mathcal{U}_i$ 内に水平に閉じる（第7章命題 7.2(3)・補題 7.17）。
 2. **批判概念 $k_i$ と極限対象 $k_{\mathrm{lim}}$ の型構成の区別（第7章）**：批判作用の空間である批判概念 $k_i := \Sigma_{F : [\mathbf{Ctx}_i, \mathbf{Ctx}_i]} \mathrm{IsCrit}_i(F) : \mathcal{U}_{i+1}$ と、自己規定的対象族のホモトピー極限 $k_{\mathrm{lim}} := \varprojlim_{\alpha \in I} A_\alpha : \mathcal{U}_i$ とを直接同一視するカテゴリー錯誤を排し、両者の関係は評価作用 $\mathrm{act}_i : k_i \times \mathbf{Ctx}_i \to \mathbf{Ctx}_i$ および非退化図式の正準射影が誘導する批判作用素によって接続される（第7章定理 7.20）。
 
@@ -265,6 +271,7 @@ $$\mathcal{K}_X^{\exists} \dashv F_X \dashv \mathcal{K}_X^{\forall} \qquad \left
 ## 0.5 算術的理論圏 $\mathbf{Th}_{\mathrm{arith}}$ と本体系の演繹的到達点・不完全性境界
 
 ### 定義 0.9（算術的理論圏 $\mathbf{Th}_{\mathrm{arith}}$ とPro-完備化境界 $\partial\mathbf{Th}$）
+
 1. **算術的理論の小前順序圏 $\mathbf{Th}_{\mathrm{arith}}$**：初等算術（自然数対象 $N$）を備えた $\Sigma^0_1$-健全（1-無矛盾）な有限提示理論（具体的には第9章定義 9.8 において、標準モデル $\mathbb{N}$ で真なる有限追加公理集合 $A_{\mathbb{T}}$ による $\mathrm{HA}$ の拡張提示 $(\mathrm{HA}, A_{\mathbb{T}})$ として正準化される）を対象とし、同一言語上の導出関係 $\mathbb{T} \vdash A_{\mathbb{S}}$（すなわち証明コードの原始再帰的翻訳を伴う逆向き構文解釈関手 $f^*: \mathcal{C}_{\mathbb{S}} \to \mathcal{C}_{\mathbb{T}}$ の存在を同値商化した一意な射 $f: \mathbb{T} \to \mathbb{S}$）を射とする小前順序圏（薄圏）を $\mathbf{Th}_{\mathrm{arith}}$ と定義する。基底理論であるHeyting算術 $\mathrm{HA} = (\mathrm{HA}, \varnothing)$ は $\mathbf{Th}_{\mathrm{arith}}$ の厳密な終対象 $1_{\mathrm{Th}}$ をなす。
 2. **Pro-完備化と無限遠境界 $\partial\mathbf{Th}$**：$\mathbf{Th}_{\mathrm{arith}}$ からそのPro-圏（フィルター付き逆系極限の圏）への**定数Pro対象としての正準充満忠実埋め込み**を $i_{\mathrm{Th}}: \mathbf{Th}_{\mathrm{arith}} \hookrightarrow \mathbf{Pro}(\mathbf{Th}_{\mathrm{arith}})$ とおく。このとき、有限提示理論の本質的像の補領域を理論空間の**無限遠境界**として定義する：
    $$\partial\mathbf{Th} \;:=\; \mathrm{Ob}\big(\mathbf{Pro}(\mathbf{Th}_{\mathrm{arith}})\big) \setminus \mathrm{EssIm}(i_{\mathrm{Th}})$$
@@ -274,6 +281,7 @@ $$\mathcal{K}_X^{\exists} \dashv F_X \dashv \mathcal{K}_X^{\forall} \qquad \left
 
 ### 命題 0.10（本体系の4つの演繹的帰結）
 公理 0.1（基礎公理）から、以下の4つの構造的帰結が演繹される（第10章・第12章において総括証明を与える）：
+
 1. **双対性の統合**：内包と外延、質と量、構文論と意味論、および限定（文脈化）と批判（脱文脈化）の双対性は、事実0.3（SAFTとKan拡張）および命題0.4（豊穣化基底変換）の特殊化として単一の普遍性図式から導出される。
 2. **自己言及・普遍性パラドックスの4類型分離（相対的無矛盾性）**：
    * **Liar 型（命題の自己否定）**：非退化トポスの直観主義内部論理において、否定射 $\neg : \Omega \to \Omega$ は非空文脈上で不動点を持たず（$[\![p \leftrightarrow \neg p]\!] = 0_U$）、全射的コード化 $A \twoheadrightarrow \Omega^A$ の非存在自体が定理となる。高次宇宙 $\mathcal{U}_0$ 上では点ではなく非自明な $1$-ループ $\gamma_{\mathrm{liar}} \in \pi_1(\mathcal{U}_0, \mathbf{2}) \cong \mathbb{Z}/2\mathbb{Z}$ として幾何学的に分離される（第5章・第10章）。
@@ -285,6 +293,7 @@ $$\mathcal{K}_X^{\exists} \dashv F_X \dashv \mathcal{K}_X^{\forall} \qquad \left
 
 ### 命題 0.11（本体系の5つのメタ数学的境界・不完全性限界）
 同時に、基礎公理（公理 0.1）は以下の5つの構造的限界（決定不可能境界）を定理として含む（第12章定理 12.4 と1対1に対応する）：
+
 1. **基底サイト $(\mathcal{C}, J)$ および局所ゲージの選択に関するモデル相対性**：公理 0.1 は空間値層高次トポス $\mathrm{Sh}_\infty^{\mathbb{V}_\lambda}(\mathcal{C}, J)$ の一般構造を定めるが、特定の経験領域や初期文脈に対応する唯一のサイトや局所ゲージ（距離 $d$、球体系 $\mathcal{S}_K$、事前確率 $P$）を公理自身から演繹することはできない（また任意の非自明文脈 $X$ において $\mathcal{K}_X^\exists(1_{\mathbf{Con}/X}) = X \not\cong 1$ により絶対的無前提視点は否定される：第4章・第6章・第11章・第12章）。
 2. **直観主義内部論理の非ブール性と決定領域の中間性**：非ブール文脈 $X \not\cong 0$ においては排中律成立部分対象 $\mathrm{Dec}(\varphi) = [\![\varphi \lor \neg\varphi]\!]$ が真の中間部分対象 $0_X < \mathrm{Dec}(\varphi) < 1_X$ をとり（かつ常に稠密 $\neg\neg\mathrm{Dec}(\varphi) = 1_X$）、自己否定不動点は $[\![p \leftrightarrow \neg p]\!] = 0_X$ として排除される（第5章定理 5.10・第10章定理 10.1）。
 3. **大域的貼り合わせのコホモロジー障害**：局所的に無矛盾なモデル族が与えられても、アーベル群層バンド $L$ 上の Gerbe に対する 2 次障害類 $\mathrm{obs}_2(\mathcal{G}_{\mathbb{T}}) \in H^2(X, L)$ が消滅しない限り大域統合モデルは存在せず、基準大域モデル $M_0$ が存在する場合でも 1 次非アーベル Čech コホモロジー $\check{H}^1(\mathcal{U}, \mathcal{A}\mathit{ut}(M_0))$ が非自明である限り大域モデルは同型を除いて一意に定まらない（第8章命題 8.10）。
@@ -481,6 +490,7 @@ $$
 
 ### 系 1.5（大域要素による無前提正当化の包摂と射空間の非薄圏性）
 外延的・幾何学的層トポス $\mathbf{Con}$ における規定射の体系は、以下の2つの構造的性質を満たす：
+
 1. **相対的規定による大域的成立（真理性）の包摂**：
    任意の対象 $A \in \mathrm{Ob}(\mathbf{Con})$ に対し、終対象 $1_{\mathbf{Con}}$ を始域とする射（大域要素 / 大域切断）
    $$s \in \mathrm{Hom}_{\mathbf{Con}}(1_{\mathbf{Con}}, \, A) \;=\; \Gamma(A)$$
@@ -499,6 +509,7 @@ $$
 
 ### 命題 1.6（多項関係のファイブレーション定式化・対称転置および薄圏切断）
 概念対象 $A_1, \dots, A_n \in \mathrm{Ob}(\mathbf{Con})$ の直積 $P := A_1 \times \cdots \times A_n$ 上の $n$ 項関係は、対象間の直接の往復射ではなく、スライス圏 $\mathbf{Con}/P$ の対象（構造射／ファイブレーション）$p_R: E \to P$ として定式化される。このとき以下が成立する：
+
 1. **像分解（$(-1)$-切断）による薄圏層への縮約とファイバーの証明関連性**：
    トポスにおけるエピ–モノ分解 $p_R = m_R \circ e_R$（$E \xrightarrow{e_R} R \xrightarrow{m_R} P$）により、$p_R$ は部分対象束 $\mathrm{Sub}(P)$ の元 $m_R: R \rightarrowtail P$ を一意に定め、公理G4により特性射 $\chi_R: P \to \Omega$ と一対一に対応する。モノ射に制限された部分対象圏 $\mathrm{Sub}(P)$ は前順序圏（薄圏：命題1.10）をなす一方、縮約前の一般のスライス圏 $\mathbf{Con}/P$ は一般に薄圏ではなく、各一般化要素 $u: U \to P$ に沿う引き戻しファイバー $u^*E = U \times_P E \to U$ が関係の成立根拠・導出データの多重性（Proof-Relevance）を保持する。
 2. **対称同型による転置と対称交差**：
@@ -761,6 +772,7 @@ $$\mathrm{cod} \;:\; \mathbf{Con}^{\mathbf{2}} \longrightarrow \mathbf{Con}, \qq
 
 ### 定義 2.2（規定射に沿った基底変換・依存和・依存積）
 任意の規定射 $f: X \to Y$ に対し、スライス圏 $\mathbf{Con}/X$ と $\mathbf{Con}/Y$ の間の以下の3つの関手を定義する：
+
 1. **基底変換関手（引き戻し関手 / Pullback Functor）$f^*$**：
    任意の $(q: B \to Y) \in \mathrm{Ob}(\mathbf{Con}/Y)$ に対し、公理G1（有限完備性）により定まる $f$ に沿った引き戻し $(f^*q: X \times_Y B \to X) \in \mathrm{Ob}(\mathbf{Con}/X)$ を対応させる関手：
    $$f^* \;:\; \mathbf{Con}/Y \longrightarrow \mathbf{Con}/X$$
@@ -879,6 +891,7 @@ $$\mathrm{Hom}_{\mathbf{Con}}\left(W, \, T_{\mathcal{D}}(X)\right) \;\cong\; \in
 
 ### 系 2.9（規定の3層分離——直接的規定・外延的構成・反省的規定）
 単一の規定射 $f: A \to B$（$A, B \in \mathrm{Ob}(\mathbf{Con})$）に関し、規定の向き・双対性・反省的対象化は以下の3層に厳密に分離される：
+
 1. **直接的規定と内包的条件の継承（第1層）**：
    規定射 $f: A \to B$ 自体、およびこれに沿う引き戻し関手 $f^*: \mathbf{Con}/B \to \mathbf{Con}/A$（事実2.3）が、規定者 $B$ 上の構造・条件を被規定者 $A$ へ継承させる操作を与える。
 2. **外延的構成（随伴およびコエンドによる双対方向）**：
@@ -906,6 +919,7 @@ $$\mathrm{Hom}_{\mathbf{Con}}\left(W, \, T_{\mathcal{D}}(X)\right) \;\cong\; \in
 
 ### 定義 2.10（内部圏としての理論 $\mathbb{T}$ と内部関手圏）
 有限完備な圏 $\mathbf{Con}$（または局所スライス圏 $\mathbf{Con}/X$）における**内部圏（Internal Category）** $\mathbb{T} = (T_0, T_1, d_0, d_1, e, m)$ とは、以下のデータからなる6つ組である：
+
 1. **対象の対象** $T_0 \in \mathrm{Ob}(\mathbf{Con})$ および **射の対象** $T_1 \in \mathrm{Ob}(\mathbf{Con})$。
 2. **始域射・終域射** $d_0, d_1: T_1 \rightrightarrows T_0$、**恒等射** $e: T_0 \to T_1$、および引き戻し $T_1 \times_{T_0} T_1 := \{(g, f) \mid d_0(g) = d_1(f)\}$ 上で定義された **合成射** $m: T_1 \times_{T_0} T_1 \to T_1$。
 3. これらが圏の結合律および単位律を表す可換図式を満たすこと。
@@ -920,6 +934,7 @@ $$\bar{\mathbb{W}}_X(\mathbb{T}) \;:=\; [\mathbb{T}, \, \mathbf{Con}/X]_{\mathrm
 
 ### 定義 2.12（構文・意味領域・解釈の3者分離と解釈付き理論 $\mathcal{T} := (\mathbb{T}, \mathcal{S}, M)$）
 関手意味論（Lawvere 1963）の規律に従い、理論とモデルの議論におけるカテゴリー混同を排除するため、以下の3者を分離して用いる：
+
 1. **狭義の理論（構文的体系）$\mathbb{T}$**：特定の意味領域に依存しない内部圏 $\mathbb{T} \in \mathrm{Ob}(\mathrm{IntCat}(\mathbf{Con}))$（または第8章の幾何学的構文圏 $\mathcal{C}_{\mathbb{T}}$）。概念 $c \in \mathrm{Ob}(\mathbb{T})$ の理論内部における**構文的内包**は米田埋め込み $y_{\mathbb{T}}(c) = \mathrm{Hom}_{\mathbb{T}}(-, c)$ によって規定される。
 2. **意味領域（標的圏）$\mathcal{S}$**：解釈の受け皿となる構造を備えた圏（外延的トポス $\mathbf{Con}_{\mathrm{geom}}$、文脈スライス・トポス $\mathbf{Con}/X$、または小部分圏 $\mathcal{S}_0$ の Pro/Ind 完備化 $\widehat{\mathcal{S}}_0$ など）。
 3. **解釈（モデル関手）$M : \mathbb{T} \to \mathcal{S}$** および **解釈付き理論 $\mathcal{T} := (\mathbb{T}, \mathcal{S}, M)$**：$\mathbb{T}$ の構文的構造を保存して $\mathcal{S}$ へ写す構造保存関手 $M \in \mathrm{Ob}(\mathrm{Mod}(\mathbb{T}, \mathcal{S}))$ を**解釈（モデル）**と呼び、その像 $M(c) \in \mathrm{Ob}(\mathcal{S})$（または完備化への拡張像 $\widehat{M}(c) \in \mathrm{Ob}(\widehat{\mathcal{S}}_0)$）を $c$ の $\mathcal{S}$ における**外延的実現**と呼ぶ。特定の意味領域への解釈を組み込んだ枠組みを指すときは、3つ組 $\mathcal{T} := (\mathbb{T}, \mathcal{S}, M)$ を**解釈付き理論（Interpreted Theory）**として狭義の理論 $\mathbb{T}$ と明示的に区別する。
@@ -1113,6 +1128,7 @@ M_1 & \xrightarrow[\;j_1\;]{} & B = M_1 \amalg_C M_2
 
 ### 命題 3.3（高次トポス $\mathbf{Con}_\infty$ におけるホモトピー押し出しと高次ホモトピー群の創発条件）
 高次トポス $\mathbf{Con}_\infty$ において、幾何学的射の逆像関手 $\Delta_\infty: \mathbf{Spc} \to \mathbf{Con}_\infty$（その $0$-切断制限を $\Delta_0: \mathbf{Set} \to \mathbf{Con}_{\mathrm{geom}} = \tau_{\le 0}\mathbf{Con}_\infty$ と記す）によって集合のスパン図式 $M_1 \xleftarrow{i_1} C \xrightarrow{i_2} M_2$（$M_1, M_2, C \in \mathrm{Ob}(\mathbf{Set})$）から誘導される $0$-切断対象のスパン $\Delta_0(M_1) \xleftarrow{\Delta_0(i_1)} \Delta_0(C) \xrightarrow{\Delta_0(i_2)} \Delta_0(M_2)$ を考える。このスパンが定める二部グラフ $\Gamma$（頂点集合 $V(\Gamma) := M_1 \amalg M_2$、辺集合 $E(\Gamma) := C$、各辺 $c \in C$ の両端点を $i_1(c) \in M_1$ と $i_2(c) \in M_2$ とする）およびその幾何学的実現（1次元CW複体）$|\Gamma| \in \mathbf{Spc}$ に対し、以下が成立する：
+
 1. **1-トポス押し出しとホモトピー押し出しの乖離**：
    $\mathbf{Con}_{\mathrm{geom}} = \tau_{\le 0}\mathbf{Con}_\infty$ における通常の押し出し $B_0 := \Delta_0(M_1) \amalg_{\Delta_0(C)} \Delta_0(M_2)$ は、$\mathbf{Con}_\infty$ における**ホモトピー押し出し（Homotopy Pushout）** $B_\infty := \Delta_0(M_1) \amalg_{\Delta_0(C)}^{\mathbb{L}} \Delta_0(M_2) \simeq \Delta_\infty(|\Gamma|)$ に $0$-切断反射関手 $\tau_{\le 0}$ を適用したものに一致する：
    $$B_0 \;\simeq\; \tau_{\le 0}\left( \Delta_0(M_1) \amalg_{\Delta_0(C)}^{\mathbb{L}} \Delta_0(M_2) \right)$$
@@ -1122,6 +1138,7 @@ M_1 & \xrightarrow[\;j_1\;]{} & B = M_1 \amalg_C M_2
    （特に $M_1 = 1, \, M_2 = 1, \, C = \{c_1, c_2\}$ のとき $|\Gamma| \simeq S^1$ であり $b_1(\Gamma) = 1 > 0$ より $\pi_1^{\mathrm{int}}(B_\infty, b) \cong \Delta_0(\mathbb{Z}) \not\cong 1$ となる。逆に、$|\Gamma_{b_0}|$ が木であるとき $b_1(\Gamma_{b_0}) = 0$ となり $\pi_1^{\mathrm{int}}(B_\infty, b) \cong 1$ である。）
 
 **証明**：
+
 1. 左随伴 $\tau_{\le 0} \dashv i_0$ はすべてのホモトピー余極限を $\tau_{\le 0}\mathbf{Con}_\infty$ の余極限へ保存するため、$\tau_{\le 0}(\Delta_0(M_1) \amalg_{\Delta_0(C)}^{\mathbb{L}} \Delta_0(M_2)) \simeq \tau_{\le 0}\Delta_0(M_1) \amalg_{\tau_{\le 0}\Delta_0(C)} \tau_{\le 0}\Delta_0(M_2) = \Delta_0(M_1) \amalg_{\Delta_0(C)} \Delta_0(M_2)$ が成立する。
 2. 空間の圏 $\mathbf{Spc}$ において、1次元CW複体 $|\Gamma|$ は離散集合のホモトピー押し出し $|\Gamma| \simeq M_1 \amalg_C^{\mathbb{L}} M_2$ として構成される。幾何学的射の逆像関手 $\Delta_\infty: \mathbf{Spc} \to \mathbf{Con}_\infty$ はすべての余極限と有限ホモトピー極限（特に引き戻しとループ空間 $\Omega$）を保存し、さらに各切断次数の切断関手 $\tau_{\le k}$ と可換である（$\tau_{\le k} \circ \Delta_\infty \simeq \Delta_\infty \circ \tau_{\le k}$：Lurie 2009, Proposition 5.5.6.28）。したがって、
    $$B_\infty \;\simeq\; \Delta_\infty\left(M_1 \amalg_C^{\mathbb{L}} M_2\right) \;\simeq\; \Delta_\infty(|\Gamma|)$$
@@ -1146,6 +1163,7 @@ $$y(A) \cong y(B) \;\Longleftrightarrow\; A \cong B \;\Longleftrightarrow\; z(A)
 
 ### 定義 3.5（外延的被規定関手 $\mathrm{is}_B$ と内包的規定関手 $\mathrm{has}_A$）
 任意の対象 $A, B \in \mathrm{Ob}(\mathbf{Con})$ に対し、米田埋め込みおよび余米田埋め込みの形式的エイリアスとして以下の2つの関手を定義する：
+
 1. **外延的被規定関手（コピュラ述語関手）$\mathrm{is}_B$**：
    $$\mathrm{is}_B \;:=\; y(B) \;=\; \mathrm{Hom}_{\mathbf{Con}}(-, B) \;:\; \mathbf{Con}^{\mathrm{op}} \longrightarrow \mathbf{Set}, \qquad X \longmapsto \mathrm{is}_B(X) := \mathrm{Hom}_{\mathbf{Con}}(X, B)$$
 2. **内包的規定関手（属性保持関手）$\mathrm{has}_A$**：
@@ -1172,6 +1190,7 @@ $$\ulcorner \chi_P \urcorner \;:\; 1 \longrightarrow \Omega^D$$
 
 ### 命題 3.8（標的概念 $B$ に固有の内部化ルール $\ulcorner \Phi_B \urcorner$ と評価射による規定射の復元）
 基準対象（プローブ領域）$V \in \mathrm{Ob}(\mathbf{Con})$ と任意の標的概念 $B \in \mathrm{Ob}(\mathbf{Con})$ に対し、内部ホム対象 $B^V$ を「$V$ 上に制限された $B$-被規定性の内部表現空間」とする。このとき：
+
 1. **標的固有ルール $\ulcorner \Phi_B \urcorner$ の内部化**：
    基準対象 $V$ から $B$ への規定作用 $\Phi_B: 1 \times V \to B$ は、デカルト閉カリー化によって標的概念 $B$ の固有インデックスをもつ大域要素
    $$\ulcorner \Phi_B \urcorner \;:\; 1 \longrightarrow B^V$$
@@ -1184,6 +1203,7 @@ $$\ulcorner \chi_P \urcorner \;:\; 1 \longrightarrow \Omega^D$$
 
 ### 命題 3.9（トポスにおける始対象 $0$ の厳密性と空概念の伝播）
 任意の初等トポス $\mathbf{Con}$ において、始対象 $0$ は**厳密始対象（Strict Initial Object）**である。すなわち：
+
 1. 任意の対象 $X \in \mathrm{Ob}(\mathbf{Con})$ に対し、$X \times 0 \cong 0$ が成立する。
 2. 任意の対象 $X$ に対し、もし始対象への射 $f: X \to 0$ が存在するならば、$X \cong 0$（かつ $f$ は同型射）である。
 3. 任意の $X$ に対し、指数対象について $X^0 \cong 1$ であり、また $X$ が大域要素 $x: 1 \to X$ を持つならば $0^X \cong 0$ である。
@@ -1202,6 +1222,7 @@ $$\ulcorner \chi_P \urcorner \;:\; 1 \longrightarrow \Omega^D$$
 
 ### 命題 3.10（Lawvere–Cantor対角線制約と全べき対象への全射非存在）
 非退化な任意のトポス $\mathcal{E}$（$0 \not\cong 1$）において、以下の制約（Cantor制約）が成立する：
+
 1. **サイズ制約（全対象収容対象の非存在）**：圏 $\mathcal{E}$ のすべての対象 $A \in \mathrm{Ob}(\mathcal{E})$ を自身のレトラクト（あるいは部分対象）として収容する単一の内部対象 $U \in \mathrm{Ob}(\mathcal{E})$ は存在しない。
 2. **Cantorの定理（全べき対象との非同型性）**：任意の対象 $A \in \mathrm{Ob}(\mathcal{E})$ に対し、$A$ からその全べき対象 $\Omega^A$ へのエピ射 $s: A \twoheadrightarrow \Omega^A$ は存在しない。特に、$A \cong \Omega^A$ または（$\mathbf{Set}$ において）$A \cong A^A$ を満たす2点以上の対象 $A$ は存在しない。
 
@@ -1209,11 +1230,13 @@ $$\ulcorner \chi_P \urcorner \;:\; 1 \longrightarrow \Omega^D$$
 
 ### 定義 3.11（累積的単価宇宙階層による階層的内部化）
 命題 3.10 の Cantor 制約を回避しつつ概念の総体および述語・作用空間を内部化するため、第 0 章の基礎公理（公理 0.1）の累積的単価宇宙階層 $\mathcal{U}_i \xrightarrow{j_i} \mathcal{U}_{i+1}$ を用い、第 $i$ 宇宙 $\mathcal{U}_i$ 上の述語・規定構造を第 $i+1$ 宇宙の対象として次のように階層的に内部化する：
+
 1. **概念概念と概念性構造の階層的内部化**：第 $i$ 宇宙の総体を $\mathbf{C}_i := \mathcal{U}_i : \mathcal{U}_{i+1}$、その上の概念性構造を $\mathbf{EssCon}_i := \Sigma_{X : \mathcal{U}_i} \mathrm{Str}_{\mathrm{Con}}(X) : \mathcal{U}_{i+1}$ とする（第 7 章定義 7.1）。
 2. **述語空間と評価射の階層的内部化**：任意の個別概念 $A : \mathcal{U}_i$ に対する述語空間は同一階層 $\Omega^A : \mathcal{U}_i$ に閉じる一方、宇宙全体 $\mathcal{U}_i$ 上の述語空間 $[\mathcal{U}_i, \Omega]$ および自己作用空間 $[\mathcal{U}_i, \mathcal{U}_i]$ は一段上位の宇宙 $\mathcal{U}_{i+1}$ の対象として内部化される。
 
 ### 定理 3.12（階層的内部化における評価復元と水平閉包性）
 累積的単価宇宙階層 $\{\mathcal{U}_i\}_{i \in \mathbb{N}}$ において、以下が成立する：
+
 1. **宇宙上述語・作用のコード化と評価復元**：任意のパラメータ型 $Z : \mathcal{U}_{i+1}$ に対する述語族 $\varphi : Z \times \mathbf{C}_i \to \Omega$（または作用族 $\psi : Z \times \mathbf{C}_i \to \mathbf{C}_i$）は、$\mathcal{U}_{i+1}$ 内のカリー化転置 $\tilde{\varphi} : Z \to [\mathbf{C}_i, \Omega]$（または $\tilde{\psi} : Z \to [\mathbf{C}_i, \mathbf{C}_i]$）によってコード化され、評価射 $\mathrm{ev}$ を介して
    $$\mathrm{ev} \circ (\tilde{\varphi} \times \mathrm{id}_{\mathbf{C}_i}) \;\simeq\; \varphi, \qquad \mathrm{ev} \circ (\tilde{\psi} \times \mathrm{id}_{\mathbf{C}_i}) \;\simeq\; \psi$$
    として復元される。
@@ -1298,6 +1321,7 @@ $$\ulcorner \chi_P \urcorner \;:\; 1 \longrightarrow \Omega^D$$
 基底概念対象 $X$ から有限回の初等トポス操作・位相操作・内部定義可能な状態遷移操作によって構成可能な任意の対象および射は、構造階層 $\mathcal{L}_0 \cup \mathcal{L}_1 \cup \mathcal{L}_2$ に対応する直観主義高階型理論 $\mathbb{T}_{\mathcal{L}_2}[X]$ において、基本型形成子 $\{X, 1, \times, \Omega, (-)^-\}$、内包（comprehension）$\{x : A \mid \varphi(x)\}$、位相射 $j : \Omega \to \Omega$、および $T$ の内部データから有限帰納的に構成される型・項（関数関係）として表現される。
 
 **証明**：
+
 1. 単一の基底型 $X$ から自由生成される初等トポスを $\mathcal{F}_{\mathcal{L}_1}[X]$ とおく。Lambek–Scott の圏同値定理（Lambek–Scott 1986, Part II）により、初等トポスと論理射の圏 $\mathbf{Top}_{\mathrm{log}}$ と直観主義高階型理論（$\mathrm{IHL}$）および解釈翻訳の圏 $\mathbf{Lang}$ は随伴同値 $L \dashv \mathcal{C}$ をなし、$\mathcal{F}_{\mathcal{L}_1}[X]$ は単一基底型 $X$ のみを持つ自由 $\mathrm{IHL}$ 理論 $\mathbb{T}_0[X]$ の構文圏 $\mathcal{C}(\mathbb{T}_0[X])$ と同値である。
 2. 構文圏 $\mathcal{C}(\mathbb{T}_0[X])$ の対象は基本型形成子 $\{X, 1, \times, \Omega, (-)^-\}$ から有限帰納的に生成された型 $A$ 上の内包部分型 $\{x : A \mid \varphi(x)\}$（等化子・引き戻しおよび有限余極限・$\Sigma, \Pi, \neg$ を含む）であり、射は $\mathbb{T}_0[X]$ 内で証明可能な関数関係（functional relation）の同値類である。
 3. さらに $\mathbb{T}_0[X]$ に、Lawvere–Tierney 位相の3つの等式公理（$j \circ \top = \top$, $j \circ j = j$, $j(\varphi \land \psi) = j(\varphi) \land j(\psi)$）を満たす論理定数射 $j: \Omega \to \Omega$、および $T$ を定める内部パラメータ対象・射（例：多項式関手 $T_p$ の係数射 $p : B \to A$、あるいは文脈積 $T_A(-) = (-) \times A$ の対象 $A$）を生成データとして付加した高階理論 $\mathbb{T}_{\mathcal{L}_2}[X]$ を考えると、その構文圏 $\mathcal{C}(\mathbb{T}_{\mathcal{L}_2}[X])$ が、基底型 $X$（および $j, T$ のパラメータ）から自由生成される LT 位相・状態遷移付き初等トポス $\mathcal{F}_{\mathcal{L}_2}[X]$ を与える（高階理論の構文圏構成の普遍性：Johnstone 2002, D4.3）。なお、$\mathbb{T}_{\mathcal{L}_2}[X]$ は $j = \mathrm{id}_\Omega$ および $j = \top \circ !_\Omega$ のいずれも証明しない（定理 3.16(3) の Sierpiński 有限前層モデル $\mathcal{E}_{\mathrm{fin}}$ における $j = \neg\neg$ が反例を与える）ため、この自由モデルの $j$ は結果として定義 3.14(3) の非自明性条件を自動的に満たす。
@@ -1310,6 +1334,7 @@ $$\ulcorner \chi_P \urcorner \;:\; 1 \longrightarrow \Omega^D$$
 
 **証明**：
 各 $k \in \{1, 2, 3\}$ について、$\mathcal{L}_{k-1}$ の公理をすべて満たしつつ $\mathcal{L}_k$ の公理を満たさない反例モデルを具体的に構成する：
+
 1. **$\mathcal{L}_1 \not\subseteq \mathcal{L}_0$（部分対象分類子 $\Omega$ の独立性）**：
    * 基数が $1$ 以下の集合の充満部分圏 $\mathbf{Set}_{\le 1} = \{\varnothing, 1\}$ をとる。$\mathbf{Set}_{\le 1}$ は有限極限で閉じ、スライス圏 $\mathbf{Set}_{\le 1}/1 \simeq \mathbf{Set}_{\le 1}$ および $\mathbf{Set}_{\le 1}/\varnothing \simeq \mathbf{1}$ はいずれもデカルト閉（$1^1 = 1^\varnothing = \varnothing^\varnothing = 1, \, \varnothing^1 = \varnothing$）であるため、非退化（$\varnothing \not\cong 1$）な LCCC（$\mathcal{L}_0$ モデル）である。しかし $\mathrm{Sub}(1) = \{\varnothing, 1\}$ の濃度が $2$ であるのに対し、任意の対象 $\Omega \in \{\varnothing, 1\}$ について $|\mathrm{Hom}(1, \Omega)| \le 1 < 2$ であるため、部分対象分類子 $\Omega$ は存在しない。
    * （有限余極限をも備える一般的反例としては、非自明なグロタンディーク位相 $J$ を持つサイト上の分離前層の圏［擬トポス］$\mathbf{Sep}(\mathcal{C}, J)$［Johnstone 2002, A2.6］、あるいは外延的マルティン＝レーフ依存型理論の構文圏 $\mathcal{C}(\mathrm{MLTT}_{\mathrm{ext}})$ が LCCC でありつつすべてのモノ射を分類する $\Omega$ を欠く。）
@@ -1324,6 +1349,7 @@ $$\ulcorner \chi_P \urcorner \;:\; 1 \longrightarrow \Omega^D$$
 
 ### 定理 3.17（構文商による同値類一意性定理と固定順序標準形の非成立）
 自由 $\mathcal{L}_2$-トポス $\mathcal{F}_{\mathcal{L}_2}[X] \simeq \mathcal{C}(\mathbb{T}_{\mathcal{L}_2}[X])$ において、以下が成立する：
+
 1. **対象同型類と射等式類の構文的一意性**：
    * **対象（内包部分型）**：$\mathbb{T}_{\mathcal{L}_2}[X]$ における 2 つの内包型表示 $S_1 = \{x : A_1 \mid \varphi_1(x)\}, \, S_2 = \{y : A_2 \mid \varphi_2(y)\} \in \mathrm{ObjTerm}(X)$ が $\mathcal{F}_{\mathcal{L}_2}[X]$ において同型な対象を定める（$S_1 \sim_{\mathrm{ob}} S_2$）ための必要十分条件は、$\mathbb{T}_{\mathcal{L}_2}[X]$ において互いに逆となる一対の関数関係 $r : S_1 \to S_2, \, s : S_2 \to S_1$ の存在が証明可能であることである（特に、随伴の三角恒等式、Beck–Chevalley 条件 $g^* \Sigma_f \cong \Sigma_{f'}(g')^*$・$g^* \Pi_f \cong \Pi_{f'}(g')^*$、Frobenius 相互律 $\Sigma_f(f^*(A) \times B) \cong A \times \Sigma_f(B)$、および位相 $j$ の冪等性・有限極限保存性から生じる正準同型はすべて $\sim_{\mathrm{ob}}$ に含まれる）。
    * **射（関数関係）**：同一の始域・終域 $S_1, S_2$ を持つ 2 つの関数関係表示 $r_1, r_2 \in \mathrm{MorTerm}(S_1, S_2)$ が $\mathcal{F}_{\mathcal{L}_2}[X]$ において同一の射を定める（$r_1 \sim_{\mathrm{mor}} r_2$）ための必要十分条件は、$\mathbb{T}_{\mathcal{L}_2}[X] \vdash \forall x \in S_1.\, \forall y \in S_2.\; r_1(x, y) \leftrightarrow r_2(x, y)$ が証明可能であることである。
@@ -1337,6 +1363,7 @@ $$\ulcorner \chi_P \urcorner \;:\; 1 \longrightarrow \Omega^D$$
 
 ### 定理 3.18（高次完備化層 $\mathcal{L}_3$ の3方向拡張構造）
 初等トポス階層 $\mathcal{L}_2$ から公理 0.1 の単一概念宇宙（およびその豊穣化・2-圏構造）である $\mathcal{L}_3$ への拡張は、圏論的構造の以下の3方向の標準的拡張によって特徴づけられ、超限的・定量的・間主観的な概念構成が導出される：
+
 1. **図式サイズの完備化（局所提示可能 $(\infty,1)$-トポス化および 1-トポス化）**：有限極限・有限余極限を任意の小図式の極限・余極限へ拡張し局所提示可能性を課すことにより、(i) トポス内部の任意の小射影極限 $\varprojlim X_i$（外部の形式 Pro-完備化 $\mathbf{Pro}(\mathbf{Th}_{\mathrm{arith}})$ とは区別される内部極限）、(ii) 1-トポス $\mathbf{Con}_{\mathrm{geom}}$ における到達可能エンド関手 $F$ の始代数 $\mu F$ と終余代数 $\nu F$（Adámek–Rosický / Barr の定理；$(\infty,1)$-トポスでも到達可能エンド関手の高次始代数・終余代数が同様に構成される）、(iii) 小圏を始域とする任意の関手 $K : \mathcal{A} \to \mathcal{B}$（$\mathcal{A}$ 小、$\mathcal{B}$ 局所小）に沿う左・右 Kan 拡張 $\mathrm{Lan}_K \dashv K^* \dashv \mathrm{Ran}_K$（第0章事実 0.3）、ならびに (iv) 高次ホモトピー群 $\pi_n$（命題 3.3）の存在が定理として導出される。
 2. **ホム基底の豊穣化（$\mathbf{Set} \to \mathcal{V}$）と外部ゲージ接続**：対称モノイダル閉圏 $\mathcal{V}$（Lawvere 計量空間 $\bar{\mathbb{R}}_+$ 等）への基底変換（第0章命題 0.4・第4章）により、離散真理値 $\Omega$ を超えた重み付き極限・計量プロファイル $L_X = d(-, X)$・プロトタイプ近傍 $B_\varepsilon(X)$ が構成され、さらに標準ボレル空間圏 $\mathbf{Meas}$ 上の確率モナド（Giry モナド $\mathcal{G}$：第11章）等の外部ゲージとも接続される。
 3. **トポス 2-圏への上昇（単一トポス $\mathcal{E} \to \mathbf{Topos}_\infty$）**：複数の概念トポス $\mathcal{E}_1, \mathcal{E}_2$ 間でトポス構造（有限極限と小余極限）を保存する構造射は、定義上、幾何学的射 $f^* \dashv f_*$（第8章）として一意に特徴づけられる。
@@ -1383,6 +1410,7 @@ $$\mathrm{Hom}_{\bar{\mathbb{R}}_+}(a + b, \, c) \;\cong\; \mathrm{Hom}_{\bar{\m
 
 ### 命題 4.2（ブール真理値基底 $\mathbf{2}$ と計量基底 $\bar{\mathbb{R}}_+$ の間のモノイダル随伴トリプル）
 外部（$\mathbf{Set}$ レベル）のブール真理値半順序集合 $\mathbf{2} = (\{\bot \le \top\}, \land, \top)$（射は $\bot \to \top$）と計量基底 $\bar{\mathbb{R}}_+ = ([0, \infty], \ge, +, 0)$（射は $a \ge b$）の間において、以下の3つの単調関手を定義する（なお $\tau_{<\infty}, \tau_0$ は古典的 $\mathbf{2}$ 値であり、非ブール・トポス内部の実数対象上では $r = 0 \lor r > 0$ や $r < \infty \lor r = \infty$ が一般に決定不能であるため、本命題の $\bar{\mathbb{R}}_+$ は外部 $\mathbf{Set}$ レベルの計量基底として扱う）：
+
 1. **離散計量埋め込み関手 $i_{12}: \mathbf{2} \to \bar{\mathbb{R}}_+$**：
    $$i_{12}(\top) \;:=\; 0, \qquad i_{12}(\bot) \;:=\; \infty$$
 2. **有限到達可能領域抽出関手（左随伴）$\tau_{<\infty}: \bar{\mathbb{R}}_+ \to \mathbf{2}$**：
@@ -1397,6 +1425,7 @@ $$(\tau_{<\infty})_* \;\dashv\; (i_{12})_* \;\dashv\; (\tau_0)_* \;:\; \mathbf{L
 を誘導する。
 
 **証明**：
+
 1. **左随伴性 $\tau_{<\infty} \dashv i_{12}$ の証明**：
    任意の $y \in [0, \infty]$ と $x \in \{\bot, \top\}$ に対し、$\mathrm{Hom}_{\mathbf{2}}(\tau_{<\infty}(y), x) \cong \mathrm{Hom}_{\bar{\mathbb{R}}_+}(y, i_{12}(x))$、すなわち $\tau_{<\infty}(y) \le_{\mathbf{2}} x \iff y \ge_{\mathbb{R}} i_{12}(x)$ を示す。
    * $x = \top$ のとき：左辺 $\tau_{<\infty}(y) \le \top$ はすべての $y \in [0, \infty]$ で真であり、右辺も $i_{12}(\top) = 0$ より $y \ge 0$ となってすべての $y \in [0, \infty]$ で真である。
@@ -1441,6 +1470,7 @@ $$d_{\mathcal{E}}\bigl((\varphi_1, \psi_1), (\varphi_2, \psi_2)\bigr) \;:=\; \su
 完備かつ余完備な対称モノイダル閉圏 $\mathcal{V}$ 上の 2 つの小 $\mathcal{V}$-圏 $\mathcal{A}, \mathcal{B}$ と $\mathcal{V}$-プロ関手（分布子）$I : \mathcal{A}^{\mathrm{op}} \otimes \mathcal{B} \to \mathcal{V}$ に対し、**豊穣極性随伴（一般化 Isbell 共役）** $I^\uparrow \dashv I^\downarrow : [\mathcal{A}^{\mathrm{op}}, \mathcal{V}] \rightleftarrows [\mathcal{B}, \mathcal{V}]^{\mathrm{op}}$ を次式で定義する：
 $$I^\uparrow(\varphi)(b) \;:=\; \int_{a \in \mathcal{A}} [\varphi(a), \, I(a, b)]_{\mathcal{V}}, \qquad I^\downarrow(\psi)(a) \;:=\; \int_{b \in \mathcal{B}} [\psi(b), \, I(a, b)]_{\mathcal{V}}$$
 その不動点部分圏（核 / Nucleus）を $\mathrm{Nuc}_{\mathcal{V}}(I) := \{(\varphi, \psi) \in [\mathcal{A}^{\mathrm{op}}, \mathcal{V}] \times [\mathcal{B}, \mathcal{V}]^{\mathrm{op}} \mid I^\uparrow(\varphi) \cong \psi, \; I^\downarrow(\psi) \cong \varphi\}$ とおく。このとき以下が成立する：
+
 1. **単一圏 Isbell 包絡との統一**：$\mathcal{A} = \mathcal{B} = \mathcal{M}$ かつ $I = \mathrm{Hom}_{\mathcal{M}}$ のとき、$I^\uparrow \dashv I^\downarrow$ は命題 4.4 の Isbell 共役 $\mathcal{O} \dashv \mathrm{Spec}$ に一致し、$\mathrm{Nuc}_{\mathcal{V}}(\mathrm{Hom}_{\mathcal{M}}) = \mathcal{E}(\mathcal{M})$ となる。
 2. **古典・Quantale値・計量 FCA の離散二空間特殊化**：$\mathcal{A} = G$（対象集合）、$\mathcal{B} = M$（属性集合）を離散 $\mathcal{V}$-圏とし、$\mathcal{V}$ を可換クオンタール（完備束をなす対称モノイダル閉薄圏 $(V, \le, \otimes, k, \to)$）とするとき、$I : G \times M \to V$ の極性作用素は
    $$I^\uparrow(A)(m) \;=\; \bigwedge_{g \in G} \bigl(A(g) \to I(g, m)\bigr), \qquad I^\downarrow(B)(g) \;=\; \bigwedge_{m \in M} \bigl(B(m) \to I(g, m)\bigr)$$
@@ -1494,6 +1524,7 @@ $$\tau_0 \circ L_A \;:\; \mathcal{M}^{\mathrm{op}} \longrightarrow \mathbf{2}, \
 
 ### 命題 4.8（本質表現の関手的対応と基底変換 $\tau_0$ による情報縮約）
 概念対象 $A$ を特徴づける諸表現の間には、以下の関手的関係が成立する：
+
 1. **同一豊穣基底内における充満忠実な一対一対応**：
    * **（米田表現と神経表現の同型）**：層トポス $\mathbf{Con} \simeq \mathrm{Sh}(\mathcal{C}, J)$ において、対象 $A \in \mathrm{Ob}(\mathbf{Con})$ の同型類、大域的な被規定関手 $\mathrm{is}_A = y(A) \in [\mathbf{Con}^{\mathrm{op}}, \mathbf{Set}]$ の自然同型類、および小サイト $\mathcal{C}$ 上の神経プロファイル $N(A) \in \widehat{\mathcal{C}}$ の自然同型類は、充満忠実関手 $y$ および $N$ によって一対一に対応する（事実3.4、事実4.3）。
    * **（計量米田表現とIsbell不動点の等長対応）**：Lawvere計量空間 $\mathcal{M}$ において、対象 $A \in \mathrm{Ob}(\mathcal{M})$ の等長同型類、距離プロファイル $L_A = d_{\mathcal{M}}(-, A)$、およびIsbell包絡 $\mathcal{E}(\mathcal{M})$ 内の表現可能不動点対 $(d_{\mathcal{M}}(-, A), d_{\mathcal{M}}(A, -))$ は、充満忠実な豊穣米田埋め込みによって一対一に対応する（命題4.4）。
@@ -1515,6 +1546,7 @@ $$\frac{1}{2} L_1(x) \ominus \frac{1}{2} L_1(y) \;=\; \frac{1}{2}\bigl(L_1(x) \o
 
 ### 命題 4.9（計量基底 $\bar{\mathbb{R}}_+$ の単体的Nerveの可縮性と局所ゲージとしての位置づけ）
 定義4.1の拡張非負実数圏 $\bar{\mathbb{R}}_+ = ([0, \infty], \ge)$ に対し、単体的集合の圏 $\mathbf{sSet}$ におけるその単体的神経（Simplicial Nerve）$N(\bar{\mathbb{R}}_+) \in \mathrm{Ob}(\mathbf{sSet})$ を考える。このとき以下が成立する：
+
 1. **Nerve $N(\bar{\mathbb{R}}_+)$ のホモトピー可縮性（可縮性アポリア）**：
    薄圏 $\bar{\mathbb{R}}_+$ は逆順序 $\ge$ に関して始対象 $\infty$（任意の $r \in [0, \infty]$ に対して $\infty \ge r$）および終対象 $0$（任意の $r \in [0, \infty]$ に対して $r \ge 0$）を持つ。したがって、その単体的神経 $N(\bar{\mathbb{R}}_+)$（および幾何学的実現 $|N(\bar{\mathbb{R}}_+)|$）はホモトピー的に**可縮（Contractible）**であり、連結成分は一点に同型かつすべての高次ホモトピー群が消滅する：
    $$|N(\bar{\mathbb{R}}_+)| \;\simeq\; *, \qquad \pi_0\bigl(|N(\bar{\mathbb{R}}_+)|\bigr) \;\cong\; *, \qquad \pi_k\bigl(|N(\bar{\mathbb{R}}_+)|, \, 0\bigr) \;=\; 0 \quad (\forall k \ge 1)$$
@@ -1527,6 +1559,7 @@ $$\frac{1}{2} L_1(x) \ominus \frac{1}{2} L_1(y) \;=\; \frac{1}{2}\bigl(L_1(x) \o
 第0章定義0.9で定めた有限提示算術的理論の骨格的小圏 $\mathbf{Th}_{\mathrm{arith}}$ に対し、文脈 $X$ における理論間の翻訳・拡張コストを測るメゾ領域局所ゲージ関数
 $$d_X \;:\; \mathrm{Ob}(\mathbf{Th}_{\mathrm{arith}}) \times \mathrm{Ob}(\mathbf{Th}_{\mathrm{arith}}) \longrightarrow [0, \infty]$$
 が以下のLawvereゲージ条件を満たすとする：
+
 1. **反射律と三角不等式**：$d_X(\mathbb{T}, \mathbb{T}) = 0$ かつ $d_X(\mathbb{T}_1, \mathbb{T}_2) + d_X(\mathbb{T}_2, \mathbb{T}_3) \ge d_X(\mathbb{T}_1, \mathbb{T}_3)$。
 2. **森田非退化性（Separation Property）**：
    $$d_X(\mathbb{T}_1, \mathbb{T}_2) = 0 \quad\text{かつ}\quad d_X(\mathbb{T}_2, \mathbb{T}_1) = 0 \;\Longrightarrow\; \mathbb{T}_1 \simeq \mathbb{T}_2$$
@@ -1563,6 +1596,7 @@ $$c_X(\mathbb{T}) \;>\; 0$$
 
 ### 定義 5.1（随伴トリプルが誘導するモナドとコモナド）
 第2章事実2.3により、任意の規定射 $f: X \to Y$ に沿った基本随伴トリプル $\Sigma_f \dashv f^* \dashv \Pi_f: \mathbf{Con}/X \rightleftarrows \mathbf{Con}/Y$（および部分対象束上の $\exists_f \dashv f^* \dashv \forall_f: \mathrm{Sub}(X) \rightleftarrows \mathrm{Sub}(Y)$）は、随伴の一般論（$L \dashv R$ に対し $RL$ は定義域上のモナド、$LR$ は余定義域上のコモナド）に従い、以下の4つの自己関手（および部分対象束上の様相作用素）を誘導する：
+
 1. **$\mathbf{Con}/Y$ 上の随伴対（$\Sigma_f \dashv f^*$ および $f^* \dashv \Pi_f$ の合成）**：
    * **外延的制限コモナド（可能性・焦点化様相）**：$\mathcal{C}_f := \Sigma_f \circ f^* : \mathbf{Con}/Y \to \mathbf{Con}/Y$（余単位 $\varepsilon: \Sigma_f f^* \Rightarrow \mathrm{Id}$）。特に $f = i_U: U \rightarrowtail Y$ がモノ射のとき、$P \in \mathrm{Sub}(Y)$ に対して $\exists_{i_U} i_U^*(P) = P \land U \le P$。
    * **内包的含意モナド（開位相閉包様相）**：$\mathcal{M}_f := \Pi_f \circ f^* : \mathbf{Con}/Y \to \mathbf{Con}/Y$（単位 $\eta: \mathrm{Id} \Rightarrow \Pi_f f^*$）。特に $f = i_U: U \rightarrowtail Y$ がモノ射のとき、$P \in \mathrm{Sub}(Y)$ に対して $\forall_{i_U} i_U^*(P) = (U \Rightarrow P) \ge P$。
@@ -1576,6 +1610,7 @@ $$U \Vdash \varphi(\alpha) \;\stackrel{\mathrm{def}}{\Longleftrightarrow}\; \mat
 
 ### 事実 5.3（Kripke–Joyal意味論の帰納的強制規則：Mac Lane–Moerdijk 1992, Theorem VI.6.1）
 任意の文脈 $U \in \mathrm{Ob}(\mathbf{Con})$、一般化要素 $\alpha: U \to X$、および述語 $\varphi, \psi: X \to \Omega$ に対し、以下の強制規則が成立する：
+
 1. **単調性と局所性**：$U \Vdash \varphi(\alpha)$ かつ $f: V \to U$ ならば $V \Vdash \varphi(\alpha \circ f)$。また有効エピ被覆 $\{f_i: U_i \to U\}$ に対してすべての $i$ で $U_i \Vdash \varphi(\alpha \circ f_i)$ ならば $U \Vdash \varphi(\alpha)$。
 2. **連言・選言**：
    * $U \Vdash (\varphi \land \psi)(\alpha) \iff U \Vdash \varphi(\alpha) \text{ かつ } U \Vdash \psi(\alpha)$。
@@ -1604,6 +1639,7 @@ $$[\![\neg\varphi]\!] \;=\; \max \left\{ W \rightarrowtail U \;\middle|\; W \tim
 
 ### 定義 5.5（排中律成立部分対象［決定部分対象］$\mathrm{Dec}(\varphi)$ と排中律非全域的命題）
 文脈対象 $X \in \mathrm{Ob}(\mathbf{Con})$ 上の命題 $\varphi: X \to \Omega$（対応する部分対象 $P := [\![\varphi]\!] \in \mathrm{Sub}(X)$）に対し：
+
 1. 排中律述語 $\varphi \lor \neg\varphi: X \to \Omega$ が分類する部分対象を $\varphi$ の**排中律成立部分対象（Excluded-Middle Subobject / 決定部分対象）**と定義し、$\mathrm{Dec}(\varphi)$（または $\mathrm{Dec}(P)$）と記す：
    $$\mathrm{Dec}(\varphi) \;:=\; [\![\varphi \lor \neg\varphi]\!] \;=\; P \lor \neg P \;\cong\; P \amalg \neg P \;\rightarrowtail\; X$$
    （ここで命題5.4より $P \land \neg P = 0_X$ であり、公理G6より互いに素な部分対象の結びは直和 $\amalg$ と同型である。）
@@ -1611,6 +1647,7 @@ $$[\![\neg\varphi]\!] \;=\; \max \left\{ W \rightarrowtail U \;\middle|\; W \tim
 
 ### 命題 5.6（閉命題の排中律決定と開述語の切断探索のスライス圏同値）
 外延的・幾何学的層トポス $\mathbf{Con}$ における任意の対象 $U, X \in \mathrm{Ob}(\mathbf{Con})$、基底 $X$ 上の1項述語 $\chi_P: X \to \Omega$（真射 $\top: 1 \to \Omega$ に沿う引き戻しとして定まる外延部分対象を $m_P: [\![P]\!] \rightarrowtail X$、排中律成立部分対象を $\mathrm{Dec}(P) := [\![\chi_P \lor \neg\chi_P]\!] \cong [\![P]\!] \amalg [\![\neg P]\!] \rightarrowtail X$ と記す）、および任意の一般化要素 $u: U \to X$ に対し、文脈化関手 $F_X := {!_X}^*: \mathbf{Con} \to \mathbf{Con}/X$ を介して以下が成立する：
+
 1. **スライス圏における閉命題への変換**：
    大域圏 $\mathbf{Con}$ における $X$ 上の1項述語 $\chi_P: X \to \Omega$ は、スライス・トポス $\mathbf{Con}/X$ における局所終対象 $1_{\mathbf{Con}/X} = (\mathrm{id}_X: X \to X)$ から局所部分対象分類子 $\Omega_X = F_X(\Omega) = (\pi_2: \Omega \times X \to X)$ への閉じた命題射 $\tilde{\chi}_P := \langle \chi_P, \mathrm{id}_X \rangle: 1_{\mathbf{Con}/X} \to \Omega_X$ に一意に対応する。この対応のもとで部分対象束のHeyting代数同型 $\mathrm{Sub}_{\mathbf{Con}}(X) \cong \mathrm{Sub}_{\mathbf{Con}/X}(1_{\mathbf{Con}/X})$ が成立し、$[\![P]\!] \rightarrowtail X$ は $[\![\tilde{\chi}_P]\!] \rightarrowtail 1_{\mathbf{Con}/X}$ に、$\mathrm{Dec}(P) \rightarrowtail X$ は $\mathrm{Dec}(\tilde{\chi}_P) = [\![\tilde{\chi}_P \lor \neg\tilde{\chi}_P]\!] \rightarrowtail 1_{\mathbf{Con}/X}$ にそれぞれ対応する。
 2. **外延部分対象への因子分解と閉命題強制の一対一対応**：
@@ -1622,6 +1659,7 @@ $$[\![\neg\varphi]\!] \;=\; \max \left\{ W \rightarrowtail U \;\middle|\; W \tim
 
 ### 命題 5.7（排中律成立部分対象の同値特徴づけと局所ブール化：Mac Lane–Moerdijk 1992, VI.1）
 文脈対象 $X \in \mathrm{Ob}(\mathbf{Con})$ 上の命題 $\varphi: X \to \Omega$（$P = [\![\varphi]\!]$、決定部分対象 $D := \mathrm{Dec}(\varphi) = P \lor \neg P \rightarrowtail X$）と、部分対象 $i_U: U \rightarrowtail X$ に対し、以下の5条件はすべて同値である：
+
 1. **（Kripke–Joyal排中律強制）**：$U \Vdash (\varphi \lor \neg\varphi)(i_U)$。
 2. **（決定部分対象への包含）**：$\mathrm{Sub}(X)$ において $U \le D$（すなわち $U \land D = U$）。
 3. **（開位相による局所恒真化）**：$U$ が定める開Lawvere–Tierney位相 $j_U(Q) := (U \Rightarrow Q)$ に関して、$j_U(D) = 1_X$（すなわち $D$ が $j_U$-稠密であり、開部分トポス $\mathrm{Sh}_{j_U}(\mathbf{Con}/X) \simeq \mathbf{Con}/U$ において終対象に層化される）。
@@ -1643,6 +1681,7 @@ $$[\![\neg\varphi]\!] \;=\; \max \left\{ W \rightarrowtail U \;\middle|\; W \tim
 
 ### 定理 5.8（文脈の内部終対象性と外延的批判関手 $\mathcal{K}_X^{\exists}$ による終対象非保存性）
 大域終対象と同型ではない任意の対象 $X \in \mathrm{Ob}(\mathbf{Con})$（$X \not\cong 1_{\mathbf{Con}}$）に対し、系2.4の随伴トリプル $\mathcal{K}_X^{\exists} \dashv F_X \dashv \mathcal{K}_X^{\forall}$ に関して以下が成立する：
+
 1. **文脈の内部終対象性**：
    スライス・トポス $\mathbf{Con}/X$ の内部において、基底対象 $X$ 自身の恒等射 $\mathrm{id}_X: X \to X$ は**局所終対象 $1_{\mathbf{Con}/X}$** であり、内部命題束 $\mathrm{Sub}_{\mathbf{Con}/X}(1_{\mathbf{Con}/X}) = \mathrm{Sub}(X)$ の最大元（恒真命題 $\top_X = 1_X$）を与える：
    $$1_{\mathbf{Con}/X} \;=\; (\mathrm{id}_X: X \to X), \qquad X \Vdash \top_X$$
@@ -1658,6 +1697,7 @@ $$[\![\neg\varphi]\!] \;=\; \max \left\{ W \rightarrowtail U \;\middle|\; W \tim
 
 ### 命題 5.9（開Lawvere–Tierney閉包モナド $j_U$ と前順序S4開核コモナド $\Box_R$ の峻別およびS5不成立の反例）
 文脈対象 $W \in \mathrm{Ob}(\mathbf{Con})$ の部分対象束（完備Heyting代数）$\mathrm{Sub}(W)$ 上において、以下の2種類の様相作用素は互いに双対な代数的性格（モナドとコモナド）を持つ別個の構造として区別される：
+
 1. **部分対象 $U \in \mathrm{Sub}(W)$（特に $W=1$ のとき部分終対象 $U \rightarrowtail 1$）が定める開Lawvere–Tierney閉包モナド $j_U$**：
    包含モノ射 $i_U: U \rightarrowtail W$ に対する定義5.1(1)の含意モナド（または一般射 $f: X \to W$ に対する $\forall_f f^*(P) = (\exists_f(\top_X) \Rightarrow P)$）
    $$j_U(P) \;:=\; \forall_{i_U}(i_U^*(P)) \;=\; (U \Rightarrow P) \;\in\; \mathrm{Sub}(W) \qquad (P \in \mathrm{Sub}(W))$$
@@ -1697,6 +1737,7 @@ $$[\![\neg\varphi]\!] \;=\; \max \left\{ W \rightarrowtail U \;\middle|\; W \tim
 
 ### 定理 5.10（排中律成立部分対象 $\mathrm{Dec}(\varphi)$ の非零性・二重否定稠密性・否定不動点非存在・非ブール性判定）
 非退化なトポス $\mathbf{Con}$（$0 \not\cong 1$）における任意の非空な文脈対象 $X \in \mathrm{Ob}(\mathbf{Con})$（$X \not\cong 0$）と、$X$ 上の任意の命題 $\varphi: X \to \Omega$（対応する部分対象 $P := [\![\varphi]\!] \in \mathrm{Sub}(X)$、排中律成立部分対象 $\mathrm{Dec}(\varphi) = P \lor \neg P \in \mathrm{Sub}(X)$）に対し、以下の4つの性質が成立する：
+
 1. **排中律の否定の消滅と $\mathrm{Dec}(\varphi)$ の非零性（$\mathrm{Dec}(\varphi) \neq 0_X$）**：
    完備Heyting代数 $\mathrm{Sub}(X)$ において、排中律の否定は最小元 $0_X$ に等しい：
    $$\neg \mathrm{Dec}(\varphi) \;=\; \neg(P \lor \neg P) \;=\; \neg P \land \neg\neg P \;=\; 0_X$$
@@ -1713,6 +1754,7 @@ $$[\![\neg\varphi]\!] \;=\; \max \left\{ W \rightarrowtail U \;\middle|\; W \tim
    * スライス・トポス $\mathbf{Con}/X$ がブール・トポスではないための必要十分条件は、あるスライス対象 $(p: Y \to X) \in \mathrm{Ob}(\mathbf{Con}/X)$（$Y \not\cong 0$）とある命題 $\psi: Y \to \Omega$ が存在して、$\mathrm{Sub}(Y)$ において $0_Y < \mathrm{Dec}(\psi) < 1_Y$（すなわち $\mathrm{Dec}(\psi) \neq 1_Y$）を満たすことである。
 
 **証明**：
+
 1. 任意のHeyting代数においてド・モルガンの法則 $\neg(A \lor B) = \neg A \land \neg B$ が成立する。これに $A = P, \, B = \neg P$ を代入すると、無矛盾律より $\neg(P \lor \neg P) = \neg P \land \neg\neg P = 0_X$ が得られる。もし $\mathrm{Dec}(\varphi) = 0_X$ であれば、両辺の否定をとって $\neg \mathrm{Dec}(\varphi) = \neg 0_X = 1_X$ となるが、同時に $\neg \mathrm{Dec}(\varphi) = 0_X$ であるから $1_X = 0_X$ すなわち $X \cong 0$ となり、仮定 $X \not\cong 0$ に矛盾する。ゆえに $\mathrm{Dec}(\varphi) \neq 0_X$ である。
 2. (1)の等式 $\neg \mathrm{Dec}(\varphi) = 0_X$ の両辺の否定をとると、$\neg\neg \mathrm{Dec}(\varphi) = \neg 0_X = 1_X$ が直ちに従う。
 3. もしある $P \in \mathrm{Sub}(X)$ が $P = \neg P$ を満たせば、$P = P \land P = P \land \neg P = 0_X$ となり、同時に $P = \neg P = \neg 0_X = 1_X$ となるため $0_X = 1_X$ すなわち $X \cong 0$ となり、$X \not\cong 0$ に矛盾する。
@@ -1727,6 +1769,7 @@ $$[\![\neg\varphi]\!] \;=\; \max \left\{ W \rightarrowtail U \;\middle|\; W \tim
 
 ### 命題 5.11（双ハイティング文脈における余ハイティング否定 $\sim$・境界 $\partial A$ と決定領域の双対性）
 文脈対象 $X \in \mathrm{Ob}(\mathbf{Con})$（または第1章の前層定立段階 $\widehat{\mathcal{C}} = [\mathcal{C}^{\mathrm{op}}, \mathbf{Set}]$ の対象 $X$）の部分対象束 $\mathrm{Sub}(X)$ が完備双ハイティング代数（Complete Bi-Heyting Algebra）をなすとする。任意の前層トポス $\widehat{\mathcal{C}}$ においては、任意の対象 $X \in \mathrm{Ob}(\widehat{\mathcal{C}})$ の部分対象束 $\mathrm{Sub}_{\widehat{\mathcal{C}}}(X)$ は追加のサイト条件なしに完備双ハイティング代数となり（Lawvere 1991; Reyes–Zolfaghari 1996）、各 $U \in \mathrm{Ob}(\mathcal{C})$ と $x \in X(U)$ に対して 2 種の否定は以下のように特徴づけられる：
+
 * **ハイティング否定（細分化による厳格な排除）**：
   $$x \in (\neg A)(U) \;\Longleftrightarrow\; \forall (f: V \to U),\; X(f)(x) \notin A(V)$$
 * **余ハイティング否定（上位文脈への遡行による下方閉包）**：
@@ -1764,6 +1807,7 @@ $$[\![\neg\varphi]\!] \;=\; \max \left\{ W \rightarrowtail U \;\middle|\; W \tim
 
 ### 定義 5.12（理論の文脈的充足部分対象 $[\![\mathbb{T}]\!]_{M_X}$ と文脈的開近傍基 $O_{(X, M_X, U)}$）
 文脈対象 $X \in \mathrm{Ob}(\mathbf{Con})$ とその上の解釈構造 $M_X$ の対（**文脈モデル対** $(X, M_X)$）に対し、理論の文脈的充足部分対象を以下の通り定義する：
+
 * シグネチャ $\Sigma$ を固定した有限提示幾何学的理論 $\mathbb{T} \in \mathrm{Ob}(\mathbf{Th}_{\mathrm{geom}}(\Sigma))$ に対しては、$\mathbf{Con}/X$ 内の固定された $\Sigma$-解釈構造 $M_X$ において $\mathbb{T}$ の公理連言が充足される最大部分対象（充足領域）$[\![\mathbb{T}]\!]_{M_X} \in \mathrm{Sub}(X)$ として定義する。
 * 有限拡張提示算術的理論 $\mathbb{T} = (\mathrm{HA}, A_{\mathbb{T}}) \in \mathrm{Ob}(\mathbf{Th}_{\mathrm{arith}})$ に対しては、$\mathbf{Con}/X$ 内の（一般には非標準なモデルを含む）内部 $\mathrm{HA}$-モデル構造 $M_X$（例えば古典的非標準 $\mathrm{PA}$-モデルの定数層 $\Delta(M)$ や、算術理論の分類トポス・切片における内部モデル）上の解釈として、標準同型 $\mathrm{Sub}_{\mathbf{Con}/X}(1_X) \simeq \mathrm{Sub}_{\mathbf{Con}}(X)$ のもとで $[\![\mathbb{T}]\!]_{M_X} := [\![\bigwedge A_{\mathbb{T}}]\!]_{M_X} \in \mathrm{Sub}(X)$（文脈モデル対が明らかな場合は $[\![\mathbb{T}]\!]_X$ と略記；$\mathbb{T}_1 \vdash \mathbb{T}_2 \implies [\![\mathbb{T}_1]\!]_{M_X} \le [\![\mathbb{T}_2]\!]_{M_X}$）と定義する。（注：Grothendieck トポス $\mathbf{Con}_{\mathrm{geom}}$ の標準自然数対象 $N \cong \Delta(\mathbb{N})$ から得られる定数層 $N_X := F_X(N)$ は $\mathbb{N}$-真な全閉文を恒等的に $1_X$ と解釈するため、$\mathbf{Th}_{\mathrm{arith}}$ の全対象に対し $[\![\mathbb{T}]\!]_{N_X} = 1_X$ へと退化する。理論間の非自明な分離・比較には、一般の非標準内部 $\mathrm{HA}$-モデル $M_X$ を含む文脈モデル対 $(X, M_X)$ の採用が不可欠である。）
 
@@ -1775,6 +1819,7 @@ $$O_{(X, M_X, U)} \;:=\; \left\{ \mathbb{T} \;\middle|\; U \Vdash [\![\mathbb{T}
 文脈モデル対 $(X, M_X)$ と非空部分対象族 $\mathcal{U}_X \subseteq \mathrm{Sub}(X) \setminus \{0_X\}$ に対し、開近傍族 $\{O_{(X, M_X, U)}\}_{U \in \mathcal{U}_X}$ が理論空間上に誘導する**局所特殊化前順序（Local Specialization Preorder）** $\le_{(X, M_X)}$（文脈上明らかな場合は $\le_X$ と略記）を次式で定義する：
 $$\mathbb{T}_1 \;\le_{(X, M_X)}\; \mathbb{T}_2 \;\stackrel{\mathrm{def}}{\Longleftrightarrow}\; \left( \forall U \in \mathcal{U}_X, \;\; \mathbb{T}_1 \in O_{(X, M_X, U)} \implies \mathbb{T}_2 \in O_{(X, M_X, U)} \right)$$
 このとき、以下の性質が成立する：
+
 1. **部分対象束の包含順序との一致**：
    $\mathcal{U}_X = \mathrm{Sub}(X) \setminus \{0_X\}$ のとき、米田順序補題により、局所特殊化前順序は文脈モデル対 $(X, M_X)$ における充足領域の包含関係と一致する：
    $$\mathbb{T}_1 \;\le_{(X, M_X)}\; \mathbb{T}_2 \;\Longleftrightarrow\; [\![\mathbb{T}_1]\!]_{M_X} \;\le\; [\![\mathbb{T}_2]\!]_{M_X} \quad \text{in } \mathrm{Sub}(X)$$
@@ -1835,6 +1880,7 @@ $$\mathcal{K}_X^{\exists} \;\dashv\; F_X \;\dashv\; \mathcal{K}_X^{\forall} \;:\
 すなわち、任意の局所概念 $(p: A \to X) \in \mathrm{Ob}(\mathbf{Con}/X)$, $(q: C \to X) \in \mathrm{Ob}(\mathbf{Con}/X)$ および大域概念 $B \in \mathrm{Ob}(\mathbf{Con})$ に対して、以下の2つの自然全単射が同時に成立する：
 $$\mathrm{Hom}_{\mathbf{Con}}\left( \mathcal{K}_X^{\exists}(p), \, B \right) \;\cong\; \mathrm{Hom}_{\mathbf{Con}/X}\left( p, \, F_X(B) \right), \qquad \mathrm{Hom}_{\mathbf{Con}/X}\left( F_X(B), \, q \right) \;\cong\; \mathrm{Hom}_{\mathbf{Con}}\left( B, \, \mathcal{K}_X^{\forall}(q) \right)$$
 さらに、各関手の極限・余極限保存性について以下が成立する：
+
 1. **文脈化関手 $F_X$ の完全連続・余連続性**：$F_X$ は左随伴 $\mathcal{K}_X^{\exists}$ と右随伴 $\mathcal{K}_X^{\forall}$ の双方を持つため、**すべての小極限およびすべての小余極限を保存する**（特に終対象 $F_X(1_{\mathbf{Con}}) = (\mathrm{id}_X: X \to X) = 1_{\mathbf{Con}/X}$ および始対象 $F_X(0_{\mathbf{Con}}) = (0 \to X) = 0_{\mathbf{Con}/X}$ を保存する）。
 2. **外延的批判関手 $\mathcal{K}_X^{\exists}$ の余連続性と連結極限保存性**：$\mathcal{K}_X^{\exists}$ は左随伴であるため**すべての小余極限を保存し**、またスライス忘却関手の性質として**すべての非空な連結小極限（引き戻し・イコライザー等）を保存する**が、空極限である**終対象は一般には保存しない**。
 3. **内包的必然化関手 $\mathcal{K}_X^{\forall}$ の連続性**：$\mathcal{K}_X^{\forall}$ は右随伴であるため**すべての小極限（特に終対象 $\mathcal{K}_X^{\forall}(1_{\mathbf{Con}/X}) \cong 1_{\mathbf{Con}}$）を保存する**が、一般には余極限を保存しない。
@@ -2133,11 +2179,13 @@ $$\mathbb{T}^{(0)} := \mathbb{T}_0, \qquad \mathbb{T}^{(n+1)} := \mathrm{Philo}_
 
 ### 命題 7.2（概念論的差異・非退化実在・個別概念の本質の水平閉包性）
 任意の階層 $i \in \mathbb{N}$ において、以下が成立する：
+
 1. **概念概念と概念性の差異**：第 1 射影による忘却射 $\mathrm{pr}_1 : \mathbf{EssCon}_i \to \mathbf{C}_i$ は一般には同値ではない。
 2. **非退化実在（$\mathbf{EssCon}_i \not\simeq \mathbf{0}$）**：$\mathbf{EssCon}_i$ は空ではなく、少なくとも 1 つの大域要素を持つ。
 3. **個別概念の本質の水平閉包性**：任意の個別概念 $X : \mathcal{U}_i$ に対し、その外延的本質 $\Omega^{\Omega^X}$ および任意の部分構造型 $\Sigma_{x : X} P(x)$（$P : X \to \mathcal{U}_i$）は、小宇宙 $\mathcal{U}_i$ の閉包性により同一階層 $\mathcal{U}_i$ に留まる。階層上昇 $\mathcal{U}_i \to \mathcal{U}_{i+1}$ が要請されるのは、宇宙総体 $\mathcal{U}_i$ そのものを対象化する場合に限られる。
 
 **証明**：
+
 1. 後述の (2) の対象 $X := \mathbf{1} + \mathbf{1} : \mathcal{U}_i$ に対し、2 つの非自明な識別述語 $\Phi_1(Y) := \|Y \simeq (\mathbf{1} + \mathbf{1})\|_{-1}$ および $\Phi_2(Y) := \neg\|Y \simeq \mathbf{0}\|_{-1}$ をとる。非退化性 $\mathbf{0} \not\simeq \mathbf{1}$ より $\Phi_1(X) = \Phi_2(X) = \top$ かつ $\Phi_1(\mathbf{0}) = \Phi_2(\mathbf{0}) = \bot$ であるから両者ともに (St3) を満たし、さらに $\Phi_1(\mathbf{1}) = \bot \neq \top = \Phi_2(\mathbf{1})$ より $\Phi_1 \neq \Phi_2$ である。したがって組 $\langle X, (y_X, z_X, r, \Phi_1) \rangle$ と $\langle X, (y_X, z_X, r, \Phi_2) \rangle$ は $\mathrm{pr}_1$ による像がともに $X$ でありながら $\mathbf{EssCon}_i$ 内で非同値となる。ゆえに $\mathrm{pr}_1$ は同値ではない。
 2. $X := \mathbf{1} + \mathbf{1} : \mathcal{U}_i$ および $Z := X + \mathbf{1} = (\mathbf{1} + \mathbf{1}) + \mathbf{1} : \mathcal{U}_i$ とおき、余積の左入射 $g := \mathrm{inl} : X \to Z$ を考える。$\mathbf{Con}_\infty$ の非退化性（$\mathbf{0} \not\simeq \mathbf{1}$）と余積の互いに素性により、$g$ の $\mathrm{inr}(\ast) : Z$ 上のホモトピーファイバーは $\mathbf{0}$ に同値であるため、もし $g$ が同値射であれば $\mathbf{0} \simeq \mathbf{1}$ が導かれて矛盾する（よって $\neg\mathrm{isEquiv}(g)$）。また $g$ が定数射であると仮定すると、ある $c : Z$ に対し $g(\mathrm{inl}_X(\ast)) =_Z c =_Z g(\mathrm{inr}_X(\ast))$ が成り立つが、余積入射 $g = \mathrm{inl}$ は埋め込み（モノ射）であるため $\mathrm{inl}_X(\ast) =_X \mathrm{inr}_X(\ast)$ が導かれ、$\mathbf{1} + \mathbf{1}$ の互いに素性（$\mathbf{0} \not\simeq \mathbf{1}$）に矛盾する（よって $\neg\mathrm{isConst}(g)$）。したがって $g : X \to Z$ は $\mathrm{NonTriv}(g)$ を満たし、(St2) の証人を与える。さらに識別述語 $\Phi_1(Y) := \|Y \simeq (\mathbf{1} + \mathbf{1})\|_{-1} : \Omega$ は $\Phi_1(\mathbf{1} + \mathbf{1}) = \top$ であり、$\mathbf{0} \simeq \mathbf{1} + \mathbf{1}$ と仮定すると $\mathbf{1} \to \mathbf{0}$ が得られ非退化性に矛盾するため $\Phi_1(\mathbf{0}) = \bot$ となる。ゆえに $\Phi_1$ は非自明であり (St3) を満たす。したがって $\langle \mathbf{1} + \mathbf{1}, (y_X, z_X, |g|, \Phi_1) \rangle : \mathbf{EssCon}_i$ が実在し、$\mathbf{EssCon}_i \not\simeq \mathbf{0}$ である。
 3. 基礎公理（公理 0.1）により各宇宙 $\mathcal{U}_i$ は $\Sigma$-型・$\Pi$-型（特に指数型）および命題分類子 $\Omega : \mathcal{U}_0 \hookrightarrow \mathcal{U}_i$ に関して閉じている。よって $X : \mathcal{U}_i$ に対して $\Omega^X : \mathcal{U}_i$、$\Omega^{\Omega^X} : \mathcal{U}_i$、および $\Sigma_{x:X} P(x) : \mathcal{U}_i$ が成立する。$\square$
@@ -2163,6 +2211,7 @@ $$\mathbf{Ctx}_i \;:=\; \Sigma_{A : \mathcal{U}_i}\Sigma_{X : \mathcal{U}_i}\; (
 
 ### 定義 7.4（批判述語 $\mathrm{IsCrit}_i(F)$ と批判概念 $k_i$）
 写像 $F : [\mathbf{Ctx}_i, \mathbf{Ctx}_i]$ に対し、以下の 3 条件（型）を定める：
+
 1. **(Cr1) 台対象の保存**：
    $$\mathrm{(Cr1)}(F) \;:=\; \prod_{(A \xrightarrow{p} X) : \mathbf{Ctx}_i} \bigl(\mathrm{dom}(F(p)) \simeq A\bigr).$$
 2. **(Cr2) 基底変換による因子化**：
@@ -2185,10 +2234,12 @@ $$k_i \;:=\; \mathrm{Crit}_i \;:=\; \Sigma_{F : [\mathbf{Ctx}_i, \mathbf{Ctx}_i]
 
 **証明**：
 以下の 2 つの写像 $\mathcal{K}_i^\exists, \mathcal{K}_i^+ : [\mathbf{Ctx}_i, \mathbf{Ctx}_i]$ を定義する：
+
 * **完全脱文脈化写像**：$\mathcal{K}_i^\exists(A \xrightarrow{p} X) := (A \xrightarrow{!_A} \mathbf{1})$（各 $X$ に対し $X' = \mathbf{1},\; u_X = !_X : X \to \mathbf{1}$）。
 * **余積拡張批判写像**：$\mathcal{K}_i^+(A \xrightarrow{p} X) := (A \xrightarrow{\mathrm{inl}_X \circ p} X + \mathbf{1})$（各 $X$ に対し $X' = X + \mathbf{1},\; u_X = \mathrm{inl}_X : X \to X + \mathbf{1}$）。
 
 両者は構成より (Cr1) および (Cr2) を満たす。(Cr3) については、$X := \mathbf{1} + \mathbf{1} : \mathcal{U}_i$（非退化性と余積の互いに素性より $X \not\simeq \mathbf{1}$）をとると：
+
 * $\mathcal{K}_i^\exists(\mathbf{1}_{/X}) = (X \xrightarrow{!_X} \mathbf{1})$ は台対象が $X \not\simeq \mathbf{1}$ であるため $\mathbf{1}_{/\mathbf{1}} = (\mathbf{1} \xrightarrow{\mathrm{id}_{\mathbf{1}}} \mathbf{1})$ と非同値である。
 * $\mathcal{K}_i^+(\mathbf{1}_{/X}) = (X \xrightarrow{\mathrm{inl}_X} X + \mathbf{1})$ は、余積の互いに素性により $\mathrm{inr}_X$ 上のファイバーが $\mathbf{0}$ であって $\mathrm{inl}_X$ が同値ではないため、$\mathbf{1}_{/(X + \mathbf{1})}$ と非同値である。
 
@@ -2196,16 +2247,19 @@ $$k_i \;:=\; \mathrm{Crit}_i \;:=\; \Sigma_{F : [\mathbf{Ctx}_i, \mathbf{Ctx}_i]
 
 ### 定義 7.6（階層整合的批判作用族 $\mathbf{K}$）
 累積埋め込み $j_i : \mathcal{U}_i \rightarrowtail \mathcal{U}_{i+1}$ が誘導する正準埋め込みを $\tilde{j}_i : \mathbf{Ctx}_i \hookrightarrow \mathbf{Ctx}_{i+1}$ とおく。写像族 $\mathbf{K} = \{\mathcal{K}_i : \mathbf{Ctx}_i \to \mathbf{Ctx}_i\}_{i \in \mathbb{N}}$ が**階層整合的批判作用族**であるとは、すべての $i \in \mathbb{N}$ について以下を満たすことをいう：
+
 * **(Coh1)** $\mathrm{IsCrit}_i(\mathcal{K}_i)$ が成立する（すなわち $\ulcorner \mathcal{K}_i \urcorner : k_i$）。
 * **(Coh2)** $\mathcal{K}_{i+1} \circ \tilde{j}_i \simeq \tilde{j}_i \circ \mathcal{K}_i : \mathbf{Ctx}_i \to \mathbf{Ctx}_{i+1}$。
 
 ### 定理 7.7（階層整合的自己批判の非自明な成立）
+
 1. 完全脱文脈化族 $\mathbf{K}^\exists = \{\mathcal{K}_i^\exists\}_{i \in \mathbb{N}}$ および余積拡張批判族 $\mathbf{K}^+ = \{\mathcal{K}_i^+\}_{i \in \mathbb{N}}$ は、いずれも階層整合的批判作用族をなす。
 2. 任意の $i \in \mathbb{N}$ に対し、批判概念 $k_i : \mathcal{U}_{i+1}$ に対する局所終対象 $\mathbf{1}_{/k_i} := (k_i \xrightarrow{\mathrm{id}_{k_i}} k_i) : \mathbf{Ctx}_{i+1}$ に $\mathcal{K}_{i+1}^\exists$ を適用すると、
    $$\mathcal{K}_{i+1}^\exists(\mathbf{1}_{/k_i}) \;=\; (k_i \xrightarrow{\,!_{k_i}\,} \mathbf{1}) \;\neq_{\mathbf{Ctx}_{i+1}}\; \mathbf{1}_{/\mathbf{1}}$$
    が成立し、かつ $\mathrm{dom}\!\left(\mathcal{K}_{i+1}^\exists(\mathbf{1}_{/k_i})\right) \simeq k_i$ が保存される。
 
 **証明**：
+
 1. 基礎公理（公理 0.1）より累積埋め込み $j_i : \mathcal{U}_i \rightarrowtail \mathcal{U}_{i+1}$ は終対象 $\mathbf{1}$ および有限余積 $+$ を保存する。よって任意の $(A \xrightarrow{p} X) : \mathbf{Ctx}_i$ に対し $\mathcal{K}_{i+1}^\exists(\tilde{j}_i(p)) \simeq (j_i(A) \xrightarrow{!} \mathbf{1}) \simeq \tilde{j}_i(\mathcal{K}_i^\exists(p))$ および $\mathcal{K}_{i+1}^+(\tilde{j}_i(p)) \simeq (j_i(A) \xrightarrow{\mathrm{inl} \circ j_i(p)} j_i(X) + \mathbf{1}) \simeq \tilde{j}_i(\mathcal{K}_i^+(p))$ が成立し、(Coh2) を満たす。(Coh1) は定理 7.5 による。
 2. 定理 7.5 より $k_i \not\simeq \mathbf{1}$ であるから、$(k_i \xrightarrow{!_{k_i}} \mathbf{1})$ の台対象 $k_i$ は $\mathbf{1}_{/\mathbf{1}}$ の台対象 $\mathbf{1}$ と非同値である。また (Cr1) より $\mathrm{dom}(\mathcal{K}_{i+1}^\exists(\mathbf{1}_{/k_i})) \simeq k_i$ である。$\square$
 
@@ -2223,6 +2277,7 @@ $$k_i \;:=\; \mathrm{Crit}_i \;:=\; \Sigma_{F : [\mathbf{Ctx}_i, \mathbf{Ctx}_i]
 
 ### 定義 7.8（非自明な述語的規定と関手的作用）
 任意の階層 $i \in \mathbb{N}$ に対し、以下を定義する：
+
 1. **述語的規定（Predicative Determination）**：対象 $A : \mathcal{U}_i$ と述語 $\Phi_A : \mathcal{U}_i \to \Omega$ の対 $(A, \Phi_A)$ であって、**識別非自明性**
    $$\neg\bigl(\forall X : \mathcal{U}_i.\; \Phi_A(X) = \top\bigr) \;\land\; \neg\bigl(\forall X : \mathcal{U}_i.\; \Phi_A(X) = \bot\bigr)$$
    を満たすもの。
@@ -2231,6 +2286,7 @@ $$k_i \;:=\; \mathrm{Crit}_i \;:=\; \Sigma_{F : [\mathbf{Ctx}_i, \mathbf{Ctx}_i]
    を満たすもの。
 
 ### 定義 7.9（形式的閉包条件：述語的自己充足性と関手的不動点同値性）
+
 1. **述語的自己充足性（Predicative Self-Satisfaction）**：
    非自明な述語的規定 $(A, \Phi_A)$ が自己適用 $\Phi_A(A) = \top$ を満たすこと（すなわち $A$ 自身が外延 $E(\Phi_A) := \Sigma_{X : \mathcal{U}_i} \Phi_A(X) : \mathcal{U}_{i+1}$ の要素 $\langle A, p_A \rangle$ として出現すること）。
 2. **関手的不動点同値性（Functorial Fixed-Point Equivalence）**：
@@ -2240,6 +2296,7 @@ $$k_i \;:=\; \mathrm{Crit}_i \;:=\; \Sigma_{F : [\mathbf{Ctx}_i, \mathbf{Ctx}_i]
 
 ### 命題 7.10（形式的閉包条件を満たす対象の非自明な実在と相互関係）
 単価宇宙 $\mathcal{U}_i$ において、述語的自己充足性および関手的不動点同値性を満たす非自明な対象が実在する（以下、非自明な $1$-型の証人 $B : \mathcal{U}_i$ として、$i \ge 1$ では単価性から直ちに得られる $\mathrm{B}\mathbb{Z}_2 := \Sigma_{X : \mathcal{U}_0} \|X \simeq (\mathbf{1} + \mathbf{1})\|_{-1} : \mathcal{U}_1 \hookrightarrow \mathcal{U}_i$ をとり、$i = 0$ では $\mathcal{U}_0$ が有限ホモトピー押し出しで閉じるもとで［第10章命題 10.6 の標準モデル等］円 $S^1 := \mathbf{1} \sqcup_{\mathbf{1}+\mathbf{1}}^{\mathbb{L}} \mathbf{1} : \mathcal{U}_0$［第3章命題 3.3 より $\pi_1^{\mathrm{int}}(S^1, b) \cong \Delta_0(\mathbb{Z}) \not\cong \mathbf{1}$］をとる）：
+
 1. **述語的自己充足性の実例**：上記の非自明な $1$-型 $B : \mathcal{U}_i$（$\mathrm{isSet}(B) = \bot$）を含む宇宙 $\mathcal{U}_i$ において、公理 0.1 の $0$-型対象 $A := \Omega : \mathcal{U}_0 \hookrightarrow \mathcal{U}_i$ と識別述語 $\Phi_\Omega(X) := \mathrm{isSet}(X) : \mathcal{U}_i \to \Omega$ は、$\Phi_\Omega(\Omega) = \top$ かつ $\Phi_\Omega(B) = \bot$ を満たすため、非自明な述語的自己充足性を満たす。
 2. **関手的不動点同値性の実例**：
    * $0$-切断反射関手 $\Psi(X) := \tau_{\le 0}(X) : \mathcal{U}_i \to \mathcal{U}_i$ は、上記の非自明な $1$-型 $B : \mathcal{U}_i$ に対して $\Psi(B) \simeq \mathbf{1} \not\simeq B$ ゆえ変換非自明性を満たす一方、任意の $0$-型対象 $A : \mathcal{U}_i$（たとえば $A = \Omega$ や $A = \mathbf{1} + \mathbf{1}$）に対しては反射単位 $\eta_A : A \xrightarrow{\sim} \tau_{\le 0}(A)$ の逆射 $p_A := \eta_A^{-1} : \tau_{\le 0}(A) \xrightarrow{\sim} A$ がモナド代数則を満たし、$(A, \tau_{\le 0}, p_A)$ は非自明な関手的不動点同値性を満たす。
@@ -2248,6 +2305,7 @@ $$k_i \;:=\; \mathrm{Crit}_i \;:=\; \Sigma_{F : [\mathbf{Ctx}_i, \mathbf{Ctx}_i]
 
 ### 命題 7.11（形式的閉包対象による「概念」概念 $\mathbf{C}_i$ への相互規定）
 累積埋め込み $j_i : \mathcal{U}_i \rightarrowtail \mathcal{U}_{i+1}$ により、定義 7.9 の形式的閉包条件を満たす第 $i$ 階層の対象 $A : \mathcal{U}_i$ は第 $i+1$ 宇宙において概念概念 $\mathbf{C}_i := \mathcal{U}_i : \mathcal{U}_{i+1}$ と同一階層に配置され、以下の双方向関係に入る：
+
 1. **総体への包摂**：構造射 $a : \mathbf{1} \to \mathbf{C}_i$ により、対象 $A$ 自身が $\mathbf{C}_i$ の要素として包摂される。
 2. **総体に対する作用・規定**：述語的規定 $(A, \Phi_A)$ の識別述語 $\Phi_A : \mathbf{C}_i \to \Omega$ は $\mathbf{C}_i$ そのものを直接分類し、また関手的作用が宇宙多相的な関手族 $\{\Psi_{A, k} : \mathcal{U}_k \to \mathcal{U}_k\}_{k \in \mathbb{N}}$（$\tau_{\le 0}$ や $L_j$ など）として与えられるとき、上位成分の適用 $\Psi_{A,\,i+1}(\mathbf{C}_i)$ が $\mathbf{C}_i$ そのものに対する規定作用を与える。$\square$
 
@@ -2296,6 +2354,7 @@ $$k_i \;:=\; \mathrm{Crit}_i \;:=\; \Sigma_{F : [\mathbf{Ctx}_i, \mathbf{Ctx}_i]
    対象 $A : \mathcal{U}_i$ が、すべての階層 $m \in \mathbb{N}$ 上で変換非自明に作用する宇宙多相的自己関手族 $\{\Psi_{A, m} : \mathcal{U}_m \to \mathcal{U}_m\}_{m \in \mathbb{N}}$（各 $X : \mathcal{U}_m$ に構造射 $X \to \Psi_{A, m}(X)$ 等を伴う反射的モダリティ等）に関して関手的不動点同値 $p_A : \Psi_{A, i}(A) \xrightarrow{\sim} A$（定義 7.9(2)）を備え、$\mathbf{C}_i : \mathcal{U}_{i+1}$ および $k_i : \mathcal{U}_{i+1}$ を含む全対象へ $\Psi_{A, i+1}$ として全域的に作用すること。
 
 これらに基づき、根拠づけ射 $j : G \to \mathrm{Valid}(A)$ の安定性（正当性の構造）および規定の射程に応じて、概念対象を以下の **4 類型** に分類する：
+
 * **類型 1（非自己規定的概念／経験的・条件付き正当性）**：非自明な外部文脈 $X \not\simeq \mathbf{1}$ 上の対象 $(A \xrightarrow{p} X) : \mathbf{Ctx}_i$ であって、スライス内否定不可能性も批判吸収射 $\kappa_A$ も持たず、対象レベル否定 $\neg_X$ および前提解体 $\mathcal{K}_X^\exists$ の双方に開かれているもの。
 * **類型 2（批判規定的概念／免疫化的正当性）**：識別非自明な述語的規定 $(A, \Phi_A)$ が対象レベル否定可能性（$E(\Phi_{\neg A}) \not\simeq \mathbf{0}$）を保持しつつ、作用空間上の吸収述語 $\widetilde{\Phi}_A : [\mathbf{Ctx}_i, \mathbf{Ctx}_i] \to \Omega$ とモノ射であるレベル $i$ 批判吸収射 $\kappa_A : k_i \rightarrowtail E_{\mathrm{act}}(\widetilde{\Phi}_A)$ を備え、全域的規定性を持たないもの。
 * **類型 3（領域限定的自己規定的概念／公理的・領域閉包的正当性）**：非自明な前提基底 $X_A \not\simeq \mathbf{1}$ 上のスライス $(\mathbf{Con}_\infty)_{/X_A}$ 内で閉包しスライス内否定不可能性を満たすが、批判吸収射 $\kappa_A$ および全域的規定性を持たないもの。
@@ -2303,15 +2362,18 @@ $$k_i \;:=\; \mathrm{Crit}_i \;:=\; \Sigma_{F : [\mathbf{Ctx}_i, \mathbf{Ctx}_i]
 
 ### 命題 7.14（類型 2［批判規定的概念］のレベル $i$ 批判吸収性と $\mathrm{IsCrit}_i$ からの排除）
 任意の類型 2 の対象 $(A, \Phi_A, \widetilde{\Phi}_A, \kappa_A)$ に対し、以下が成立する：
+
 1. **レベル $i$ 批判の忠実回収**：任意のレベル $i$ 批判作用 $F : k_i$ はモノ射 $\kappa_A$ により $\kappa_A(F) = \langle G_F, q_F \rangle : E_{\mathrm{act}}(\widetilde{\Phi}_A)$ へ単射的に写像され、$\widetilde{\Phi}_A(G_F) = \top$ が成立する。すなわち、レベル $i$ の批判空間 $k_i$ 全体が定数射に退化することなく $E_{\mathrm{act}}(\widetilde{\Phi}_A)$ 上の文脈付き対象 $(k_i \xrightarrow{\kappa_A} E_{\mathrm{act}}(\widetilde{\Phi}_A)) : \mathbf{Ctx}_{i+1}$ へと吸収される。
 2. **定数吸収作用の $\mathrm{IsCrit}_i$ からの排除**：非自明な固定文脈 $X_A : \mathcal{U}_i$（$X_A \not\simeq \mathbf{1}$）に対し、すべての文脈付き対象 $(B \xrightarrow{p} X) : \mathbf{Ctx}_i$ を $X_A$ の局所終対象へ強制回収する定数吸収写像 $F_{X_A} : [\mathbf{Ctx}_i, \mathbf{Ctx}_i],\; F_{X_A}(B \xrightarrow{p} X) := \mathbf{1}_{/X_A} = (X_A \xrightarrow{\mathrm{id}_{X_A}} X_A)$ は、定義 7.4 の条件 (Cr1)・(Cr2)・(Cr3) のすべてを満たさず、$\neg\mathrm{IsCrit}_i(F_{X_A})$ が成立する（したがって批判概念 $k_i$ に属さない）。
 
 **証明**：
+
 1. 定義 7.13(3) よりモノ射 $\kappa_A : k_i \rightarrowtail \Sigma_{G : [\mathbf{Ctx}_i, \mathbf{Ctx}_i]}\widetilde{\Phi}_A(G)$ が与えられるため、任意の $F : k_i$ に対し $\mathrm{pr}_2(\kappa_A(F)) : \widetilde{\Phi}_A(\mathrm{pr}_1(\kappa_A(F)))$ が成立し、対 $(k_i \xrightarrow{\kappa_A} E_{\mathrm{act}}(\widetilde{\Phi}_A))$ は $\mathbf{Ctx}_{i+1}$ の要素をなす。
 2. $X_A \not\simeq \mathbf{1}$ より、$(\mathbf{1} \xrightarrow{\mathrm{id}_{\mathbf{1}}} \mathbf{1}) : \mathbf{Ctx}_i$ に対して $\mathrm{dom}(F_{X_A}(\mathbf{1}_{/\mathbf{1}})) = X_A \not\simeq \mathbf{1}$ となるため (Cr1) および (Cr2) に反する。さらに、任意の $X : \mathcal{U}_i$ に対し $F_{X_A}(\mathbf{1}_{/X}) = \mathbf{1}_{/X_A} = \mathbf{1}_{/\mathrm{ctx}(F_{X_A}(\mathbf{1}_{/X}))}$ が成立するため、局所終対象が非保存となる文脈 $X \not\simeq \mathbf{1}$ が存在せず (Cr3) にも反する。ゆえに $\neg\mathrm{IsCrit}_i(F_{X_A})$ である。$\square$
 
 ### 命題 7.15（類型 2 に対する3段階メタ批判手続き：閉鎖回路の露出と階層上昇による脱絶対化）
 任意の類型 2 の対象 $(A, \Phi_A, \widetilde{\Phi}_A, \kappa_A)$（識別非自明な $\Phi_A : \mathcal{U}_i \to \Omega$、否定的外延の証人 $\langle B, r_B \rangle : E(\Phi_{\neg A})$、およびモノ射である批判吸収射 $\kappa_A : k_i \rightarrowtail E_{\mathrm{act}}(\widetilde{\Phi}_A)$）に対し、以下の 3 段階が成立する：
+
 1. **反照的帰属分岐**：$A$ 自身への評価 $\Phi_A(A) : \Omega$ に対し、直観主義内部論理において $\neg\neg(\Phi_A(A) \lor \neg\Phi_A(A))$ が成り立つ。$\Phi_A(A) = \top$ であれば $A$ 自身が外延 $E(\Phi_A)$ へ包摂され、$\neg\Phi_A(A)$ であれば $A \in E(\Phi_{\neg A})$ として $A$ を例外扱いする境界条件が露出する。
 2. **否定的外延からの整合性制約**：証人 $\langle B, r_B \rangle : E(\Phi_{\neg A})$（$\neg\Phi_A(B)$）が存在するため、吸収条件を $B$ へ拡張して $\Phi_A(B) = \top$ を課せば $\bot$ が導かれ、また全対象 $Y : \mathcal{U}_i$ へ $\Phi_A(Y) = \top$ を課せば定義 7.8(1) の識別非自明性に矛盾する。したがって $E(\Phi_{\neg A})$ は $E(\Phi_A)$ の内部に回収されない。
 3. **宇宙階層上昇による脱絶対化**：批判吸収射 $\kappa_A : k_i \rightarrowtail E_{\mathrm{act}}(\widetilde{\Phi}_A)$ が定める第 $i+1$ 階層の文脈付き対象 $(k_i \xrightarrow{\kappa_A} E_{\mathrm{act}}(\widetilde{\Phi}_A)) : \mathbf{Ctx}_{i+1}$ および $\mathbf{1}_{/E_{\mathrm{act}}(\widetilde{\Phi}_A)} : \mathbf{Ctx}_{i+1}$ に、第 $i+1$ 階層の完全脱文脈化写像 $\mathcal{K}_{i+1}^\exists : [\mathbf{Ctx}_{i+1}, \mathbf{Ctx}_{i+1}]$（定理 7.7）を適用すると、
@@ -2323,6 +2385,7 @@ $$k_i \;:=\; \mathrm{Crit}_i \;:=\; \Sigma_{F : [\mathbf{Ctx}_i, \mathbf{Ctx}_i]
 
 ### 命題 7.16（類型 3［領域限定的自己規定的概念］に対する前提解体と仮言的必然性への還元）
 任意の類型 3 の対象 $\pi_A : \widetilde{A} \to X_A$（非自明な前提基底 $X_A : \mathcal{U}_i$, $X_A \not\simeq \mathbf{1}$ 上のスライス $(\mathbf{Con}_\infty)_{/X_A}$ においてスライス内否定不可能性を満たす対象）に対し、以下が成立する：
+
 1. **前提解体関手による脱絶対化**：外延的批判関手 $\mathcal{K}_{X_A}^\exists := \Sigma_{!_{X_A}} : (\mathbf{Con}_\infty)_{/X_A} \to \mathbf{Con}_\infty$ を適用すると、
    $$\mathcal{K}_{X_A}^\exists(\mathbf{1}_{/X_A}) \;\simeq\; X_A \;\not\simeq\; \mathbf{1}, \qquad \mathcal{K}_{X_A}^\exists(\pi_A) \;\simeq\; \Sigma_{x : X_A}\widetilde{A}(x)$$
    が成立し、スライス $(\mathbf{Con}_\infty)_{/X_A}$ の局所終対象 $\mathbf{1}_{/X_A}$ の文脈非依存性（大域的終対象性）が相対化される。
@@ -2376,6 +2439,7 @@ $$\mathbf{C}_i \;\not\simeq\; [\mathbf{C}_i, \mathbf{C}_i]$$
 $\mathcal{A} : I \to \mathcal{U}_i$ を、有限極限（あるいは $\kappa_i^{\mathrm{univ}}$-小極限）を保存する非自明な $\mathcal{U}_i$-小性保存 $(\infty, 1)$-自己関手 $\Psi : \mathcal{U}_i \to \mathcal{U}_i$（例：命題 7.10(2) の左完全モダリティ $L_j$；なお $\Psi = \tau_{\le 0}$ の場合は離散図式すなわち有限積に制限される）に関する自己規定的図式（すなわち $\mathrm{Fun}(I, \mathrm{Alg}_\Psi(\mathcal{U}_i))$ への持ち上げ $\widetilde{\mathcal{A}}$ を備える図式；反射的モダリティ $L_j, \tau_{\le 0}$ 等では自動的に整合する）とする。このとき、$\mathcal{U}_i$ の極限閉包性によりホモトピー極限
 $$k_{\mathrm{lim}} \;:=\; \varprojlim_{\alpha \in I} A_\alpha \;:\; \mathcal{U}_i$$
 および正準射影族 $\pi_\alpha : k_{\mathrm{lim}} \to A_\alpha$（$\alpha \in I$）が $\mathcal{U}_i$ の内部に存在し、以下が成立する：
+
 1. $\Psi$ の極限保存同値 $\theta : \Psi(k_{\mathrm{lim}}) \xrightarrow{\sim} \varprojlim_{\alpha \in I} \Psi(A_\alpha)$ と自然同値 $\{p_\alpha\}_{\alpha \in I}$ の極限との合成
    $$p_{\mathrm{lim}} \;:=\; \left(\varprojlim_{\alpha \in I} p_\alpha\right) \circ \theta \;:\; \Psi(k_{\mathrm{lim}}) \xrightarrow{\;\sim\;} k_{\mathrm{lim}}$$
    により、$(k_{\mathrm{lim}}, \Psi, p_{\mathrm{lim}})$ 自身が関手的不動点同値性（定義 7.9(2)）を満たす。
@@ -2386,6 +2450,7 @@ $\mathcal{U}_i$ は小極限に関して閉じているため $k_{\mathrm{lim}} 
 
 ### 定理 7.20（概念概念 $\mathbf{C}_i$・批判概念 $k_i$・極限核 $k_{\mathrm{lim}}$ の3者関係）
 任意の階層 $i \in \mathbb{N}$ および定理 7.19 の自己規定的図式 $\mathcal{A} : I \to \mathcal{U}_i$ に対し、概念概念 $\mathbf{C}_i : \mathcal{U}_{i+1}$、批判概念 $k_i : \mathcal{U}_{i+1}$、および極限対象 $k_{\mathrm{lim}} : \mathcal{U}_i$ の間に以下の関係が成立する：
+
 1. **非自己指数性**：補題 7.17 より $\mathbf{C}_i \not\simeq [\mathbf{C}_i, \mathbf{C}_i]$ である。
 2. **批判概念 $k_i$ による $k_{\mathrm{lim}}$ への評価作用**：$k_i : \mathcal{U}_{i+1}$ と $k_{\mathrm{lim}} : \mathcal{U}_i$ は異なる型構成（作用空間と極限対象）に属し、無条件には同値とならない。評価作用 $\mathrm{act}_i : k_i \times \mathbf{Ctx}_i \to \mathbf{Ctx}_i$ において $\mathcal{K}_i^\exists(\mathbf{1}_{/k_{\mathrm{lim}}}) = (k_{\mathrm{lim}} \xrightarrow{!} \mathbf{1})$ が成立し、$k_{\mathrm{lim}} \not\simeq \mathbf{1}$ である限り $k_{\mathrm{lim}}$ の局所終対象性もまた脱絶対化される。
 3. **非退化な自己規定的図式の正準射影が誘導する相対的・大域的批判作用**：図式 $\mathcal{A}$ が**個別性保存（非退化性）**——少なくとも 1 つの頂点 $\alpha \in I$ について $k_{\mathrm{lim}} \not\simeq A_\alpha$——を満たすとき、正準射影 $\pi_\alpha : k_{\mathrm{lim}} \to A_\alpha$ について以下が成立する：
@@ -2436,6 +2501,7 @@ $\mathcal{U}_i$ は小極限に関して閉じているため $k_{\mathrm{lim}} 
 
 ### 命題 7.23（内部自己規定構造［T3］の宇宙内実在性と外部極限真理［T4］の境界未達性の峻別）
 定義 7.22 の 4 つの真理階層のうち、特に T3 と T4 の間に以下の構造的対比が成立する：
+
 1. **T3 の宇宙内実在性**：形式的閉包・自己規定的対象 $(A, \Phi_A / \Psi_A)$、極限核 $k_{\mathrm{lim}} : \mathcal{U}_i$、および批判概念 $k_i : \mathcal{U}_{i+1}$ は、基礎公理（$\mathbf{Con}_\infty$ と $\{\mathcal{U}_i\}$）のもとで宇宙内部の対象および大域要素として実在する（定理 7.5、命題 7.10、定理 7.19）。
 2. **T4 の有限提示理論圏からの外部性と未達性**：これに対し、T4 の $\mathrm{Verity} = \mathbb{T}_\infty$ は有限提示算術的理論の小圏 $\mathbf{Th}_{\mathrm{arith}}$ の内部には存在せず、第 9 章定理 9.12 により定数 Pro 埋め込み $i_{\mathrm{Th}} : \mathbf{Th}_{\mathrm{arith}} \hookrightarrow \mathbf{Th}_\infty$ の本質的像の補クラス（極限境界）
    $$\mathrm{Verity} \;\in\; \partial\mathbf{Th} \;=\; \mathrm{Ob}(\mathbf{Th}_\infty) \setminus \mathrm{EssIm}(i_{\mathrm{Th}})$$
@@ -2647,6 +2713,7 @@ $$\partial_{\mathrm{Pro}}\mathcal{S}_0 \;:=\; \mathrm{Ob}\big(\mathbf{Pro}_{\mat
 （注：第0章定義0.9・第9章定義9.8における算術的理論圏の無限遠境界 $\partial\mathbf{Th} = \partial_{\mathrm{Pro}}\mathbf{Th}_{\mathrm{arith}}$ はこの一般定義の特殊例である。）
 
 理論 $\mathbb{T}$ の概念 $c \in \mathrm{Ob}(\mathbb{T})$ について、その実現様式を以下の2通りに区別する：
+
 1. **内部実現（Internal Realization）**：解釈 $M: \mathbb{T} \to \mathcal{S}_0$ のもとで $C := M(c) \in \mathrm{Ob}(\mathcal{S}_0)$ として確定し、米田埋め込み $y_{\mathcal{S}_0}(C) = \mathrm{Hom}_{\mathcal{S}_0}(-, C)$ が表現可能関手をなす様式。
 2. **境界実現（Boundary Realization / 限界概念［Limit Concept］）**：$\widehat{\mathcal{S}}_0 \in \{\mathbf{Pro}_{\mathbb{V}_\kappa}(\mathcal{S}_0), \mathbf{Ind}_{\mathbb{V}_\kappa}(\mathcal{S}_0)\}$ への拡張解釈 $\widehat{M}: \mathbb{T} \to \widehat{\mathcal{S}}_0$ のもとで像 $\hat{C} := \widehat{M}(c)$ が境界クラス $\partial\mathcal{S}_0$（$\partial_{\mathrm{Pro}}\mathcal{S}_0$ または $\partial_{\mathrm{Ind}}\mathcal{S}_0$）に属する様式。任意の境界対象 $\hat{C} \in \partial\mathcal{S}_0$ は定義より以下の3条件を満たす：
    * **(L1) 圏外性**：$\hat{C} \notin \mathrm{EssIm}(i)$（$\mathcal{S}_0$ 内のいかなる対象とも同型にならない）。
@@ -2777,16 +2844,19 @@ $(\infty, 1)$-トポス $\mathbf{Con}_\infty$ から導かれる2つの1-圏、�
 
 ### 定義 9.4（高次トポス $\mathbf{Con}_\infty$ における反射的様相・安定直交分解系および開閉様相：Rijke–Shulman–Spitters 2020）
 単価 $(\infty, 1)$-トポス $\mathbf{Con}_\infty$ の宇宙 $\mathcal{U}_\alpha$ 上において、自己写像 $\bigcirc : \mathcal{U}_\alpha \to \mathcal{U}_\alpha$ と自然変換（単位射）$\eta_X : X \to \bigcirc X$ の組が**高次様相（Modality）**であるとは、$\eta_Y$ がホモトピー同値となる対象（**$\bigcirc$-様相的対象**）の充満部分宇宙 $\mathcal{U}_{\alpha, \bigcirc} \hookrightarrow \mathcal{U}_\alpha$ に関して以下の2条件を満たすことをいう：
+
 1. **普遍的反射性（冪等モナド性）**：任意の $X : \mathcal{U}_\alpha$ と任意の $Y : \mathcal{U}_{\alpha, \bigcirc}$ に対し、前合成写像 $(-) \circ \eta_X : \mathrm{Map}(\bigcirc X, Y) \xrightarrow{\simeq} \mathrm{Map}(X, Y)$ がホモトピー同値であること（帰結として $\eta_{\bigcirc X}, \bigcirc(\eta_X) : \bigcirc X \xrightarrow{\simeq} \bigcirc\bigcirc X$ となる）。
 2. **$\Sigma$-閉包（ファイバー安定性）**：底空間 $B : \mathcal{U}_\alpha$ とその上の型家族 $E : B \to \mathcal{U}_\alpha$ について、$B \in \mathcal{U}_{\alpha, \bigcirc}$ かつすべての $b : B$ で $E(b) \in \mathcal{U}_{\alpha, \bigcirc}$ ならば、依存和 $\Sigma_{b : B} E(b) \in \mathcal{U}_{\alpha, \bigcirc}$ であること。
 
 このとき、射 $f : A \to B$ のすべてのホモトピーファイバー $F = \mathrm{fib}_b(f)$ が $\bigcirc F \simeq \mathbf{1}$ を満たすとき $f$ を**$\bigcirc$-接続的射（$\bigcirc$-connected map）**、すべてのファイバー $F$ が $\mathcal{U}_{\alpha, \bigcirc}$ に属するとき $f$ を**$\bigcirc$-様相的射（$\bigcirc$-modal map）**と定義する。特に公理 0.1 の $\mathbf{Con}_\infty$ において、以下は代表的な高次様相を与える：
+
 * **$n$-切断様相** $\tau_{\le n} = \|-\|_n$（$n \ge -2$：定義 9.1(2)・命題 9.3(2)）および**層化様相** $\mathbf{a}_J$（左完全様相 / lex modality）。
 * **高次開様相（Open Modality）**：$(-1)$-切断命題 $P : \mathcal{U}_\alpha$ に対し $\bigcirc_P(X) := (P \to X) = X^P$（左完全様相であり、$\mathcal{U}_{\alpha, \bigcirc_P}$ はスライス $(\infty, 1)$-トポス $\mathbf{Con}_\infty / P$ の宇宙に対応する）。
 * **高次閉様相（Closed Modality）**：$(-1)$-切断命題 $P : \mathcal{U}_\alpha$ に対し ${\Large\bullet}_P(X) := X * P := X \amalg_{X \times P} P$（ホモトピー押し出しによるジョイン；一般には左完全ではない）。
 
 ### 命題 9.5（安定直交分解同値・様相の交わりおよび高次開閉様相の断裂四角形：Rijke–Shulman–Spitters 2020）
 単価 $(\infty, 1)$-トポス $\mathbf{Con}_\infty$ の宇宙 $\mathcal{U}_\alpha$ 上において、以下が成立する：
+
 1. **安定直交分解系との同値性**：$\mathcal{U}_\alpha$ 上の高次様相 $(\bigcirc, \eta)$ を与えることは、引き戻しに関して安定な直交分解系 $(\mathcal{L}_\bigcirc, \mathcal{R}_\bigcirc)$（任意の射 $f : A \to B$ が $\bigcirc$-接続的射 $e \in \mathcal{L}_\bigcirc$ と $\bigcirc$-様相的射 $m \in \mathcal{R}_\bigcirc$ の合成 $A \xrightarrow{e} I \xrightarrow{m} B$ へホモトピー一意に分解される構造）を与えることと同値である。
 2. **複数様相の交わり**：2つのアクセス可能様相 $\bigcirc_1, \bigcirc_2$ に対し、共通の様相的対象の充満部分宇宙 $\mathcal{U}_{\alpha, \bigcirc_1} \cap \mathcal{U}_{\alpha, \bigcirc_2}$ は再び $\Sigma$-閉な反射的部分宇宙をなし、その反射子として交わり様相 $\bigcirc_1 \wedge \bigcirc_2$ が定まる。
 3. **高次開閉様相の断裂四角形（Fracture Square）**：任意の $(-1)$-切断命題 $P$ と型 $X : \mathcal{U}_\alpha$ に対し、単位射から誘導される可換図式はホモトピー引き戻し（断裂四角形）をなす：
@@ -2816,6 +2886,7 @@ $(\infty, 1)$-トポス $\mathbf{Con}_\infty$ から導かれる2つの1-圏、�
 公理 0.1 の $(\infty, 1)$-トポス $\mathbf{Con}_\infty$ 上の単体的対象の圏 $\mathrm{Fun}(\Delta^{\mathrm{op}}, \mathbf{Con}_\infty)$ における単体的対象 $A_\bullet : \Delta^{\mathrm{op}} \to \mathbf{Con}_\infty$（各 $[n] \in \Delta$ に $n$-単体対象 $A_n \in \mathbf{Con}_\infty$ を対応させる反変図式）を考える。1-単体（有向1-射）の対象 $A_1$ と0-単体（対象）の対象 $A_0$ の間の始点・終点射影 $\langle d_1, d_0 \rangle: A_1 \to A_0 \times A_0$ に沿った各点 $(x, y) : 1 \to A_0 \times A_0$ 上のホモトピーファイバーを、$A_\bullet$ における $x$ から $y$ への**有向ホム対象（Directed Hom-Object / 有向ホム型）**と定義する：
 $$\mathrm{hom}_A(x, y) \;:=\; \mathrm{fib}_{(x, y)}\left( \langle d_1, d_0 \rangle: A_1 \longrightarrow A_0 \times A_0 \right)$$
 単体的対象 $A_\bullet \in \mathrm{Fun}(\Delta^{\mathrm{op}}, \mathbf{Con}_\infty)$ が以下の2条件を満たすとき、$A_\bullet$ を $\mathbf{Con}_\infty$ における**完備Segal対象（Complete Segal Object / Rezk対象 / 内部 $(\infty, 1)$-圏）**と呼ぶ：
+
 1. **Segal条件（有向合成の一意性）**：任意の $n \ge 2$ に対し、スパイン包含 $\Delta^1 \amalg_{\Delta^0} \Delta^1 \amalg_{\Delta^0} \cdots \amalg_{\Delta^0} \Delta^1 \hookrightarrow \Delta^n$ が誘導する制限射 $A_n \xrightarrow{\simeq} A_1 \times_{A_0} \cdots \times_{A_0} A_1$ が $\mathbf{Con}_\infty$ において同値であること（これにより有向ホム対象のホモトピー的合成写像 $\circ: \mathrm{hom}_A(y, z) \times \mathrm{hom}_A(x, y) \to \mathrm{hom}_A(x, z)$ が結合律を満たして一意に定まる）。
 2. **Rezk完備性（局所単価性）**：$A_\bullet$ 内の可逆な有向射（同型射）がなす部分対象 $\mathrm{iso}_A(x, y) \hookrightarrow \mathrm{hom}_A(x, y)$ が、対象空間 $A_0$ の対称なマルティン＝レーフ同一性パス空間と正準に同値であること（同値には、退化射 $s_0 : A_0 \to A_{\mathrm{eq}} \hookrightarrow A_1$ が同値であること）：
    $$\mathrm{Id}_{A_0}(x, y) \;\xrightarrow{\;\simeq\;}\; \mathrm{iso}_A(x, y) \;\hookrightarrow\; \mathrm{hom}_A(x, y)$$
@@ -2863,6 +2934,7 @@ $$\mathrm{hom}_A(x, y) \;:=\; \mathrm{fib}_{(x, y)}\left( \langle d_1, d_0 \rang
 
 ### 補題 9.10（Pro圏の余フィルター極限完備性と関手延長 $\mathrm{Philo} \simeq \mathbf{Pro}_{\mathbb{V}_{\kappa_{\mathrm{site}}}}(\mathrm{Philo}_0)$ の余フィルター極限保存性）
 定義9.8の Pro-完備化圏 $\mathbf{Th}_\infty := \mathbf{Pro}_{\mathbb{V}_{\kappa_{\mathrm{site}}}}(\mathbf{Th}_{\mathrm{arith}})$ において以下が成立する：
+
 1. **$\mathbb{V}_{\kappa_{\mathrm{site}}}$-小余フィルター極限完備性**：SGA 4, Exposé I, §8.10.15 により、$\mathbf{Th}_\infty$ はすべての $\mathbb{V}_{\kappa_{\mathrm{site}}}$-小余フィルター極限（特に可算 $\omega^{\mathrm{op}}$-逆鎖の極限）を持つ。
 2. **延長関手 $\mathrm{Philo}$ の存在と余フィルター極限保存性**：SGA 4, Exposé I, Proposition 8.8.3 の双対（Pro完備化の普遍性）を $F := i_{\mathrm{Th}} \circ \mathrm{Philo}_0: \mathbf{Th}_{\mathrm{arith}} \to \mathbf{Th}_\infty$ に適用することで、$i_{\mathrm{Th}} \circ \mathrm{Philo}_0 \simeq \mathrm{Philo} \circ i_{\mathrm{Th}}$ を満たし、すべての $\mathbb{V}_{\kappa_{\mathrm{site}}}$-小余フィルター極限（特に $\omega^{\mathrm{op}}$-逆鎖の極限）を保存する自己関手
    $$\mathrm{Philo} \;:=\; \widehat{F} \;\simeq\; \mathbf{Pro}_{\mathbb{V}_{\kappa_{\mathrm{site}}}}(\mathrm{Philo}_0) \;:\; \mathbf{Th}_\infty \longrightarrow \mathbf{Th}_\infty$$
@@ -2888,6 +2960,7 @@ $$\mathrm{Verity} \;:=\; \mathbb{T}_\infty \;:=\; \varprojlim_{n < \omega} i_{\m
 と定める。このとき、$\mathbb{T}_\infty$ は自己関手 $\mathrm{Philo}: \mathbf{Th}_\infty \to \mathbf{Th}_\infty$ の**終余代数（Terminal Coalgebra）**をなし、構造射 $\omega_{\mathrm{Ver}}: \mathbb{T}_\infty \xrightarrow{\simeq} \mathrm{Philo}(\mathbb{T}_\infty)$ は同型射となる。
 
 **証明**：
+
 1. **構造同型 $\omega_{\mathrm{Ver}}$ とその逆射 $v = \omega_{\mathrm{Ver}}^{-1}$ の構成**：
    補題9.10の $\omega^{\mathrm{op}}$-逆極限保存性により、射影成分 $\mathrm{pr}_n^{\mathrm{Philo}} := \mathrm{Philo}(\mathrm{pr}_n): \mathrm{Philo}(\mathbb{T}_\infty) \to \mathrm{Philo}(i_{\mathrm{Th}}(\mathrm{Philo}_0^n(1_{\mathrm{Th}}))) \simeq i_{\mathrm{Th}}(\mathrm{Philo}_0^{n+1}(1_{\mathrm{Th}}))$ は $\mathrm{Philo}(\mathbb{T}_\infty)$ を極限錐とする。ここで $\bar{p}_n := i_{\mathrm{Th}}(p_n): i_{\mathrm{Th}}(\mathrm{Philo}_0^{n+1}(1_{\mathrm{Th}})) \to i_{\mathrm{Th}}(\mathrm{Philo}_0^n(1_{\mathrm{Th}}))$ と置けば、極限 $\mathbb{T}_\infty$ の普遍性により、各 $n$ で射影成分
    $$\mathrm{pr}_n \circ v \;:=\; \bar{p}_n \circ \mathrm{pr}_n^{\mathrm{Philo}} \;:\; \mathrm{Philo}(\mathbb{T}_\infty) \longrightarrow i_{\mathrm{Th}}\left(\mathrm{Philo}_0^n(1_{\mathrm{Th}})\right)$$
@@ -2901,6 +2974,7 @@ $$\mathrm{Verity} \;:=\; \mathbb{T}_\infty \;:=\; \varprojlim_{n < \omega} i_{\m
 
 ### 定理 9.12（Gödelの第2不完全性定理の適用仮定と余代数射非存在・真理 $\mathrm{Verity}$ の未達性）
 任意の理論 $\mathbb{T} = (\mathrm{HA}, A_{\mathbb{T}}) \in \mathrm{Ob}(\mathbf{Th}_{\mathrm{arith}})$ は、Gödelの第2不完全性定理の適用に必要な以下の**4つの仮定**をすべて満たす：
+
 * **（仮定①：原始再帰的公理化可能性）**：$\mathrm{HA}$ に有限個の閉文 $A_{\mathbb{T}}$ を付加した $\mathbb{T}$ の公理集合は原始再帰的であり、証明関係 $\mathrm{Prov}_{\mathbb{T}}(p, \ulcorner \varphi \urcorner)$ は原始再帰的述語として表現される。
 * **（仮定②：$\mathrm{HA}$ の包含）**：$\mathbb{T}$ は Heyting 算術 $\mathrm{HA}$（したがって Robinson 算術 $\mathrm{Q}$ の基本公理および帰納法図式）を含む。
 * **（仮定③：標準モデル健全性による無矛盾性）**：$\mathbb{N} \models A_{\mathbb{T}}$ と $\mathrm{HA}$ の標準モデル健全性により $\mathbb{T}$ は無矛盾である（$\mathbb{T} \not\vdash \bot$）。
@@ -2916,6 +2990,7 @@ $$\mathrm{Verity} \;:=\; \mathbb{T}_\infty \;:=\; \varprojlim_{n < \omega} i_{\m
    $$\mathrm{Iso}_{\mathbf{Th}_\infty}\left( i_{\mathrm{Th}}(\mathbb{T}), \, \mathbb{T}_\infty \right) \;=\; \varnothing \qquad \left(\text{すなわち } \mathrm{Verity} = \mathbb{T}_\infty \in \partial\mathbf{Th}\right)$$
 
 **証明**：
+
 1. 仮定①〜④のもとで Gödel の第2不完全性定理（および Löb の定理）が適用され、$\mathbb{T} \not\vdash \mathrm{Con}(\mathbb{T})$ が成立する。定義9.8(2)および定義9.9(1)により、射 $\alpha: \mathbb{T} \to \mathrm{Philo}_0(\mathbb{T}) = (\mathrm{HA}, A_{\mathbb{T}} \cup \{\mathrm{Con}(\mathbb{T})\})$ が存在するための必要十分条件は $\mathbb{T} \vdash \bigwedge(A_{\mathbb{T}} \cup \{\mathrm{Con}(\mathbb{T})\})$ 特に $\mathbb{T} \vdash \mathrm{Con}(\mathbb{T})$ であることだから、$\mathrm{Hom}_{\mathbf{Th}_{\mathrm{arith}}}(\mathbb{T}, \mathrm{Philo}_0(\mathbb{T})) = \varnothing$（したがって $\mathrm{Philo}_0(\mathbb{T}) \not\simeq \mathbb{T}$）が直ちに従う。
 2. もしある $\mathbb{T} \in \mathrm{Ob}(\mathbf{Th}_{\mathrm{arith}})$ に対して同型射 $h: i_{\mathrm{Th}}(\mathbb{T}) \xrightarrow{\sim} \mathbb{T}_\infty$ が $\mathbf{Th}_\infty$ 内に存在したと仮定すると、定理9.11の構造同型 $\omega_{\mathrm{Ver}}: \mathbb{T}_\infty \xrightarrow{\sim} \mathrm{Philo}(\mathbb{T}_\infty)$ による**構造移送**
    $$\tilde{\alpha} \;:=\; \mathrm{Philo}(h)^{-1} \circ \omega_{\mathrm{Ver}} \circ h \;:\; i_{\mathrm{Th}}(\mathbb{T}) \xrightarrow{\;\sim\;} \mathrm{Philo}\left(i_{\mathrm{Th}}(\mathbb{T})\right) \;\simeq\; i_{\mathrm{Th}}\left(\mathrm{Philo}_0(\mathbb{T})\right)$$
@@ -2928,6 +3003,7 @@ $$\mathrm{Id}_{\mathcal{U}_1}\left( \llbracket i_{\mathrm{Th}}(\mathbb{T}) \rrbr
 
 ### 命題 9.14（反省段階のモデル持ち上げ障害とホモトピーファイバーの空性）
 定義9.8・定理9.12の前提（無矛盾かつ原始再帰的に公理化された $\mathbb{T} = (\mathrm{HA}, A_{\mathbb{T}})$、標準的証明述語 $\mathrm{Pr}_{\mathbb{T}}(y)$ の証明関係原始再帰性・証明コード連結の原始再帰性・$\mathrm{HA}$ における $\Sigma^0_1$ 文の形式化証明可能性による HBL 条件 D1–D3 の成立、無矛盾性文 $\mathrm{Con}(\mathbb{T}) :\equiv \forall x\,(\mathrm{Prf}_{\mathbb{T}}(x, \ulcorner \bot \urcorner) \to \bot)$）のもと、$\mathbb{T}$ の古典化を $\mathbb{T}^{\mathrm{cl}} := \mathrm{PA} + A_{\mathbb{T}}$ とおき、モデル亜群間の関手 $U: \mathcal{M}' \to \mathcal{M}$ のホモトピーファイバーを $\mathrm{Fib}_{M_0}(U) := \{(N, \theta) \mid \theta: U(N) \xrightarrow{\cong} M_0\}$、特に忘却関手 $U_{\pi_{\mathbb{T}}}$ のファイバーを $\mathrm{Gap}_1(\mathbb{T}, M_0) := \mathrm{Fib}_{M_0}(U_{\pi_{\mathbb{T}}})$ と定める。
+
 1. **直観主義Kripkeモデル亜群**：定理9.12(1)（$\mathbb{T} \nvdash_{\mathrm{HA}} \mathrm{Con}(\mathbb{T})$）とKripke完全性定理（Troelstra & van Dalen 1988, Vol. I, Ch. 2, Theorem 6.8）から $w_0 \Vdash \mathbb{T}$ かつ $w_0 \nVdash \mathrm{Con}(\mathbb{T})$ なる反例世界 $w_0$ を得て、上方閉包 $W_0 := \{w \mid w_0 \preceq w\}$ へ制限したモデル $\mathcal{K}_0 \in \mathrm{Ob}(\mathrm{Mod}_{\mathrm{Kripke}}(\mathbb{T}))$ をとると、$\mathrm{Fib}_{\mathcal{K}_0}(U_{\pi_{\mathbb{T}}}) = \varnothing$。
 2. **集合値モデル亜群**：
    * **(a) $\mathrm{HA}$ 上で構文的負論理式と同値な追加公理クラス（特に初期理論 $\mathrm{HA}$ からの反復反省列 $\mathrm{Philo}_0^n(\mathrm{HA})$）**：Gödel–Gentzen 負翻訳の演繹保存性（$\mathrm{PA} + \Gamma \vdash_{\mathrm{CL}} \varphi \implies \mathrm{HA} + \Gamma^N \vdash_{\mathrm{HA}} \varphi^N$）と $\mathrm{HA}$ における等式原子の二重否定除去から $\mathbb{T}^{\mathrm{cl}} \nvdash_{\mathrm{CL}} \mathrm{Con}(\mathbb{T})$ が導かれ、古典完全性定理により $M_0 \models_{\mathbf{Set}} \mathbb{T} + \neg\mathrm{Con}(\mathbb{T})$ なる非標準モデル $M_0$ が存在して $\mathrm{Fib}_{M_0}(U_{\pi_{\mathbb{T}}}^{\mathbf{Set}}) = \varnothing$。
@@ -3375,6 +3451,7 @@ $$
 **証明**：
 (1) は命題5.9(1)および定義11.3(1)(2)から直ちに従う。
 (2) 各公準 K\*1〜K\*8 を順番に検証する（ここで $E = [\![e]\!]_W, \, E_1 = [\![e_1]\!]_W, \, E_2 = [\![e_2]\!]_W \in \mathcal{B}_W$ と置く）：
+
 * **K\*1**：任意の $X \in \mathcal{B}_W$ に対して $\mathrm{Th}(X)$ は演繹に関して閉じているため $\mathrm{Cn}(T * e) = T * e$。
 * **K\*2**：$E > 0_W$ のとき $K *_S E = U_{\alpha_{\min}(E)} \land E \le E = [\![e]\!]_W$ であり、$E = 0_W$ のとき $0_W \le E$ であるから、定義11.3(1)より常に $e \in \mathrm{Th}(K *_S E) = T * e$。
 * **K\*3・K\*4**：$\neg e \notin T \iff K \not\le \neg E \iff K \land E > 0_W$（ブール代数 $\mathcal{B}_W$ の性質による）。
@@ -3486,6 +3563,7 @@ $$
    $$
 
 **証明**：
+
 1. **（絶対連続性 $Q \ll P_E$ の確認）**：$Q \in \mathcal{G}_E(W)$ とし、任意の $A \in \Sigma_W$ に対して $P_E(A) = 0$ と仮定する。$P_E(A) = P(A \cap E)/P(E) = 0$ かつ $P(E) > 0$ より $P(A \cap E) = 0$ である。仮定 $Q \ll P$ より $Q(A \cap E) = 0$ であり、また $Q(E) = 1$ すなわち $Q(W \setminus E) = 0$ であるから、$Q(A) = Q(A \cap E) + Q(A \setminus E) = 0 + 0 = 0$ となる。ゆえに $Q \ll P_E$ が成立する。
    **（KL分解）**：$E$ 上において $\frac{dP_E}{dP} = \frac{1}{P(E)}$ であるから、Radon–Nikodym微分の連鎖律により $Q$-ほとんどいたるところ（$Q(E)=1$ より $E$ 上で）$\frac{dQ}{dP} = \frac{dQ}{dP_E} \frac{dP_E}{dP} = \frac{1}{P(E)} \frac{dQ}{dP_E}$ が成立する。よって
    $$
@@ -3970,15 +4048,6 @@ graph TD
 ---
 
 <a id="toc-heading-81"></a>
-## 謝辞・著者貢献およびAIとの共同作業に関する注記
-
-本体系の執筆および理論構築の過程においては、大規模言語モデル（AI）を研究の対話的パートナーおよび定式化・執筆の補助ツールとして活用している。本研究における基本的な発想、問題設定、哲学と数学・計算機科学などの諸領域をいかに統合するかという構想、ならびに採用する数学的枠組みの選定は著者自身が主導した。一方で、それらの構想に基づく具体的なテキストの記述、圏論的・トポス論的な定式化、および数学的証明の細部の構成においては、AIとの反復的な対話と生成プロセスを用いている。
-
-AIによって生成されたすべての数理的記述および証明は、著者自身による批判的精査を経て統合されており、本書の内容および論理的・学術的妥当性に関する最終的な責任はすべて著者に帰属する。
-
----
-
-<a id="toc-heading-82"></a>
 # 付録：一般概念論（GTC）公理的用語辞書
 
 本付録では、本論文（全13章）において導入・定義されたすべての主要概念および記号について、第0章第0.1節の方針に従い **【数学的定義（圏論的・トポス論的実体）】** と **【哲学的対応（備考Bにおける概念論的解釈）】** を明確に分離して一覧化する。
@@ -4159,7 +4228,7 @@ AIによって生成されたすべての数理的記述および証明は、著
 
 ---
 
-<a id="toc-heading-83"></a>
+<a id="toc-heading-82"></a>
 # 参考文献・総合文献表（References & Bibliography）
 
 本稿は、純粋数学（圏論・トポス理論・高次圏論・ホモトピー型理論）、数理論理学（不完全性定理・構成的算術）、形式認識論・確率・情報理論（信念改訂・動的認識論理・最適輸送・マルコフ圏）、および言語哲学・形而上学・思想史（概念論・意味論・無限判断・批判哲学）にまたがる『一般概念論（General Theory of Concepts; GTC）』全13章（第0章〜第12章）および付録の参照文献をまとめた総合文献表である。
@@ -4179,7 +4248,8 @@ AIによって生成されたすべての数理的記述および証明は、著
 ---
 
 <a id="sec-ref-1"></a>
-<a id="toc-heading-84"></a>
+
+<a id="toc-heading-83"></a>
 ## 1. トポス理論・圏論・高次圏論・ホモトピー型理論（Category & Topos Theory, Higher Toposes & HoTT）
 
 * **Adámek, Jiří (1974)**. "Free algebras and automata realizations in the language of categories." *Commentationes Mathematicae Universitatis Carolinae*, 15(4), pp. 589–602.
@@ -4441,7 +4511,8 @@ AIによって生成されたすべての数理的記述および証明は、著
 ---
 
 <a id="sec-ref-2"></a>
-<a id="toc-heading-85"></a>
+
+<a id="toc-heading-84"></a>
 ## 2. 数理論理学・不完全性・構成的算術（Mathematical Logic, Incompleteness & Constructive Arithmetic）
 
 * **Feferman, Solomon (1962)**. "Transfinite recursive progressions of axiomatic theories." *The Journal of Symbolic Logic*, 27(3), pp. 259–316.
@@ -4464,7 +4535,8 @@ AIによって生成されたすべての数理的記述および証明は、著
 ---
 
 <a id="sec-ref-3"></a>
-<a id="toc-heading-86"></a>
+
+<a id="toc-heading-85"></a>
 ## 3. 形式認識論・動的認識論理・確率・最適輸送・情報理論（Formal Epistemology, Belief Revision, Probability & Optimal Transport）
 
 * **Abramsky, Samson, and Adam Brandenburger (2011)**. "The sheaf-theoretic structure of non-locality and contextuality." *New Journal of Physics*, 13(11), 113036.
@@ -4550,7 +4622,8 @@ AIによって生成されたすべての数理的記述および証明は、著
 ---
 
 <a id="sec-ref-4"></a>
-<a id="toc-heading-87"></a>
+
+<a id="toc-heading-86"></a>
 ## 4. 言語哲学・論理哲学・形而上学・思想史（Philosophy of Language, Logic, Metaphysics & History of Ideas）
 
 * **Agamben, Giorgio (1999)**. *Potentialities: Collected Essays in Philosophy* (ed. and trans. Daniel Heller-Roazen). Stanford University Press.
@@ -4715,7 +4788,8 @@ AIによって生成されたすべての数理的記述および証明は、著
 ---
 
 <a id="sec-ref-5"></a>
-<a id="toc-heading-88"></a>
+
+<a id="toc-heading-87"></a>
 ## 5. 章別・主要依拠文献クイックリファレンス表
 
 | 章 | 主題 | 数学的・論理学的主要文献 | 哲学的・概念論的対照文献（備考B） |
@@ -4734,3 +4808,24 @@ AIによって生成されたすべての数理的記述および証明は、著
 | **第11章** | 形式認識論・語用論全般の包摂（AGM・DEL・Fitch・Isbell/Kantorovich・Giryベイズ・発話行為・談話接続詞・直示/前提/推意/曖昧性） | Lambek–Scott (1986); Alchourrón–Gärdenfors–Makinson (1985); Grove (1988); Plaza (1989); Baltag–Moss–Solecki (1998); Fitch (1963); Williamson (1982/1988); Kantorovich (1942); Villani (2009); Giry (1982); Csiszár (1975); Jeffrey (1965); Spohn (1988); Litvinov (2007) | Montague (1973); Brandom (1994, 2008); Austin (1962); Searle (1969, 1979); Bateson (1972); Luo (2012); Horn (1972); Grice (1975); Lewis (1979); Heim (1982); Kamp (1981) / Kamp–Reyle (1993); Sperber–Wilson (1986/1995); Brown–Levinson (1987); Kaplan (1989); Veltman (1996); Blakemore (2002); Asher–Lascarides (2003); Recanati (2004) |
 | **第12章** | 基礎公理の演繹的総括・静動双対性と基底変換の相対性・メタ数学的境界・今後の課題 | 全章の主要文献の統合 | Kant (1781/1787); Deleuze (1968); Lask (1911/1912) |
 | **付録** | 一般概念論（GTC）公理的用語辞書 | 全章の定義・定理の索引 | 全章の備考Bの索引 |
+
+---
+
+<a id="toc-heading-88"></a>
+# あとがき——執筆経緯・謝辞およびAIとの共同作業に関する注記
+
+<a id="toc-heading-89"></a>
+## 本論との関係および執筆経緯
+
+本書『一般概念論（General Theory of Concepts; GTC）』は、本稿作成時点において執筆中の本論『哲学論と無哲学』の補論として企図されたものを、独立の体系として定式化・編成したものである。
+
+本論における問題圏を背景としつつ、本書は、概念・被規定性・批判という基本構造を、単価高次トポスおよび圏論的・トポス論的枠組みによって独立かつ厳密に定式化することを目的として編成された。
+
+---
+
+<a id="toc-heading-90"></a>
+## 謝辞・著者貢献およびAIとの共同作業に関する注記
+
+補論である本書（本体系）の執筆および理論構築の過程においては、大規模言語モデル（AI）を研究の対話的パートナーおよび定式化・執筆の補助ツールとして活用している（なお、AIの活用は本書に限られており、本論『哲学論と無哲学』の執筆においてAIは使用していない）。本研究における基本的な発想、問題設定、哲学と数学・計算機科学などの諸領域をいかに統合するかという構想、ならびに採用する数学的枠組みの選定は著者自身が主導した。一方で、それらの構想に基づく具体的なテキストの記述、圏論的・トポス論的な定式化、および数学的証明の細部の構成においては、AIとの反復的な対話と生成プロセスを用いている。
+
+AIによって生成されたすべての数理的記述および証明は、著者自身による批判的精査を経て統合されており、本書の内容および論理的・学術的妥当性に関する最終的な責任はすべて著者に帰属する。
