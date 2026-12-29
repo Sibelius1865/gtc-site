@@ -3,6 +3,7 @@
 > An axiomatic and categorical formulation of concepts, grounding/determination relations between concepts, and theoretical critique via a univalent (∞,1)-topos, accompanied by a Lean 4 formalization ledger and empirical verification dashboard.
 
 - **Author**: 原田 太陽（はらだ たいよう / HARADA Taiyo） / Handles: `Sibelius1865`, `riding_padmasambhava`
+- **Contact**: [riding.padmasambhava@gmail.com](mailto:riding.padmasambhava@gmail.com)
 - **Title**: 一般概念論 / General Theory of Concepts (GTC)
 - **Repository**: [https://github.com/Sibelius1865/gtc](https://github.com/Sibelius1865/gtc)
 
