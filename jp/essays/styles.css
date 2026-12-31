@@ -184,12 +184,14 @@ main.content p {
   background-image: none !important;
   width: auto !important;
   height: auto !important;
-  content: "\f5a2" !important; /* bi-sun */
+  content: "\f5a2" !important;
+  /* bi-sun */
 }
 
 .navbar .quarto-color-scheme-toggle.alternate .bi::before,
 .quarto-color-scheme-toggle[aria-checked="true"] .bi::before {
-  content: "\f496" !important; /* bi-moon-stars */
+  content: "\f496" !important;
+  /* bi-moon-stars */
 }
 
 /* ==========================================
@@ -208,7 +210,7 @@ main.content p {
   gap: 0.4rem;
 }
 
-#quarto-sidebar .sidebar-title > a {
+#quarto-sidebar .sidebar-title>a {
   min-width: 0;
   flex: 1 1 auto;
   font-size: 0.9rem;
@@ -231,7 +233,7 @@ main.content p {
   margin-bottom: 0.45rem;
 }
 
-#quarto-sidebar .sidebar-item-section > .sidebar-item-container .sidebar-link {
+#quarto-sidebar .sidebar-item-section>.sidebar-item-container .sidebar-link {
   font-size: 0.78rem;
   font-weight: 700;
   color: var(--gtc-text-muted);
@@ -292,8 +294,8 @@ main.content p {
 }
 
 #quarto-margin-sidebar #TOC a.nav-link,
-.sidebar nav[role=doc-toc] ul > li > a,
-.sidebar nav[role=doc-toc] ul > li > ul > li > a {
+.sidebar nav[role=doc-toc] ul>li>a,
+.sidebar nav[role=doc-toc] ul>li>ul>li>a {
   font-size: 0.79rem;
   color: var(--gtc-text-nav);
   padding: 0.28rem 0 0.28rem 0.85rem;
@@ -304,14 +306,14 @@ main.content p {
 }
 
 #quarto-margin-sidebar #TOC a.nav-link:hover,
-.sidebar nav[role=doc-toc] ul > li > a:hover,
-.sidebar nav[role=doc-toc] ul > li > ul > li > a:hover {
+.sidebar nav[role=doc-toc] ul>li>a:hover,
+.sidebar nav[role=doc-toc] ul>li>ul>li>a:hover {
   color: var(--gtc-accent) !important;
 }
 
 #quarto-margin-sidebar #TOC a.nav-link.active,
-.sidebar nav[role=doc-toc] ul > li > a.active,
-.sidebar nav[role=doc-toc] ul > li > ul > li > a.active {
+.sidebar nav[role=doc-toc] ul>li>a.active,
+.sidebar nav[role=doc-toc] ul>li>ul>li>a.active {
   border-left: 2px solid var(--gtc-accent) !important;
   color: var(--gtc-accent) !important;
   font-weight: 600;
@@ -521,7 +523,7 @@ main.content td:first-child {
 
 /* サイドバーと本文の間の余白 */
 @media (min-width: 992px) {
-  #quarto-content > * {
+  #quarto-content>* {
     padding-top: 1.2rem;
   }
 }
@@ -767,29 +769,50 @@ body.quarto-dark .aa-DetachedOverlay {
 
 .aa-DetachedOverlay .aa-Item .search-item {
   background-color: transparent !important;
-  color: inherit !important;
+  color: var(--gtc-text) !important;
   border-color: var(--gtc-border) !important;
-}
-
-.aa-DetachedOverlay .aa-Item[aria-selected="true"] .search-item {
-  background-color: var(--gtc-accent-soft) !important;
+  border-radius: 8px;
 }
 
 .aa-DetachedOverlay .aa-Item .search-result-doc:not(.document-selectable) .search-result-title-container {
   background-color: var(--gtc-bg-subtle) !important;
-  color: inherit !important;
+  color: var(--gtc-text-heading) !important;
+  border-radius: 6px;
 }
 
-.aa-DetachedOverlay li.aa-Item .search-item mark.search-match {
+.aa-DetachedOverlay li.aa-Item[aria-selected="true"] .search-item {
   background-color: var(--gtc-accent-soft) !important;
+}
+
+.aa-DetachedOverlay li.aa-Item[aria-selected="true"] .search-item.search-result-more,
+.aa-DetachedOverlay li.aa-Item[aria-selected="true"] .search-item .search-result-section,
+.aa-DetachedOverlay li.aa-Item[aria-selected="true"] .search-item .search-result-text,
+.aa-DetachedOverlay li.aa-Item[aria-selected="true"] .search-item .search-result-title-container,
+.aa-DetachedOverlay li.aa-Item[aria-selected="true"] .search-item .search-result-text-container {
+  background-color: transparent !important;
+  color: var(--gtc-text) !important;
+}
+
+.aa-DetachedOverlay li.aa-Item[aria-selected="true"] .search-item .search-result-title {
+  color: var(--gtc-accent) !important;
+}
+
+.aa-DetachedOverlay li.aa-Item .search-item mark.search-match,
+.aa-DetachedOverlay li.aa-Item[aria-selected="true"] .search-item mark.search-match {
+  background-color: rgba(37, 99, 235, 0.16) !important;
   color: var(--gtc-accent) !important;
   border-radius: 3px;
   padding: 0 2px;
   font-weight: 600;
 }
 
+body.quarto-dark .aa-DetachedOverlay li.aa-Item .search-item mark.search-match,
+body.quarto-dark .aa-DetachedOverlay li.aa-Item[aria-selected="true"] .search-item mark.search-match {
+  background-color: rgba(96, 165, 250, 0.24) !important;
+}
+
 @media (max-width: 991.98px) {
-  #quarto-header .navbar > .container-fluid {
+  #quarto-header .navbar>.container-fluid {
     flex-wrap: wrap;
     align-items: center;
     gap: 0.25rem 0.4rem;
